@@ -17,9 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:HelloGUOSHIJUN/dsh-claude-theme#c2007e1e9b48f0aaa2166f94157d2e1730138d2c
-  version: 1.2.1
-  commit: c2007e1e9b48f0aaa2166f94157d2e1730138d2c
+  target: github:HelloGUOSHIJUN/dsh-claude-theme#99b13eb22734ee9bd59a1e764045f4763c4d376c
+  version: 1.3.1
+  commit: 99b13eb22734ee9bd59a1e764045f4763c4d376c
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-theme-claude
+    packageVersion: 1.3.1
+    integrity: sha512-8jnRwgQSkzcVbl48RTCG822xghe9F9EdvB+ptp5S6GbSOaU0PSJ4XXHfVPrd3rWkRAMZVodFt5cgQanlwhw/Aw==
+  npm:
+    name: dsh-theme-claude
+    version: 1.3.1
+    integrity: sha512-8jnRwgQSkzcVbl48RTCG822xghe9F9EdvB+ptp5S6GbSOaU0PSJ4XXHfVPrd3rWkRAMZVodFt5cgQanlwhw/Aw==
+    repository: https://github.com/HelloGUOSHIJUN/dsh-claude-theme
+    gitHead: 99b13eb22734ee9bd59a1e764045f4763c4d376c
 compatibility:
   dsh: 0.2.2-rc.5 || >=0.2.2-0
   platform:
@@ -27,6 +39,7 @@ compatibility:
 screenshots:
   - https://github.com/HelloGUOSHIJUN/dsh-claude-theme/raw/main/docs/previews/plugin-page.png
   - https://github.com/HelloGUOSHIJUN/dsh-claude-theme/raw/main/docs/previews/conversation-page.png
+listScreenshot: https://github.com/HelloGUOSHIJUN/dsh-claude-theme/raw/main/docs/previews/plugin-page.png
 review:
   compatibility: verified
   preview: verified
@@ -40,13 +53,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions: []
+  scan:
+    commit: 99b13eb22734ee9bd59a1e764045f4763c4d376c
+    packageVersion: 1.3.1
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-0"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-28T23:25:15.279Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1564
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+releaseUpdatedAt: 2026-11-28T23:25:16.353Z
+metadataUpdatedAt: 2026-11-28T23:25:16.353Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://github.com/HelloGUOSHIJUN/dsh-claude-theme/raw/main/docs/previews/plugin-page.png
+updatedAt: 2026-11-28T23:25:16.353Z

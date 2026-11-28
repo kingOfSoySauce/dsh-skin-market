@@ -30,6 +30,7 @@ screenshots:
   - https://raw.githubusercontent.com/JacobYixi/dsh-whale-ball/9c224607163469201dd662d7c3aaa5561b5be237/screenshots/ball.png
   - https://raw.githubusercontent.com/JacobYixi/dsh-whale-ball/9c224607163469201dd662d7c3aaa5561b5be237/screenshots/skins.png
   - https://raw.githubusercontent.com/JacobYixi/dsh-whale-ball/9c224607163469201dd662d7c3aaa5561b5be237/screenshots/panel-dark.png
+listScreenshot: https://raw.githubusercontent.com/JacobYixi/dsh-whale-ball/9c224607163469201dd662d7c3aaa5561b5be237/screenshots/panel-light.png
 review:
   compatibility: verified
   preview: verified
@@ -44,13 +45,21 @@ health:
     topic: pass
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: 9c224607163469201dd662d7c3aaa5561b5be237
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.1-rc.2 <0.3.0"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-22T23:26:04.892Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1565
 starsSnapshot: 0
+featuredRank: 1565
 releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/JacobYixi/dsh-whale-ball/9c224607163469201dd662d7c3aaa5561b5be237/screenshots/panel-light.png
+updatedAt: 2026-11-28T23:23:46.648Z

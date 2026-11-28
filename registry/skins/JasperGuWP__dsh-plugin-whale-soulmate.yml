@@ -22,6 +22,19 @@ install:
   target: github:JasperGuWP/dsh-plugin-whale-soulmate#3eb63d28a27e3dc3f79fd487e7a9f137d1b8a617
   version: 0.2.221
   commit: 3eb63d28a27e3dc3f79fd487e7a9f137d1b8a617
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-plugin-whale-soulmate
+    packageVersion: 0.2.221
+    integrity: sha512-nlzrkbrEKMBhSdz/GD5oSEsaiVMboQ5Dwdpz4YfvP0BoEry7U3+oTGgfhIucDBdAZ5C3HJwWZ/FQmHYRygrxpA==
+  allowBuild: dsh-plugin-whale-soulmate@https://codeload.github.com/JasperGuWP/dsh-plugin-whale-soulmate/tar.gz/3eb63d28a27e3dc3f79fd487e7a9f137d1b8a617
+  npm:
+    name: dsh-plugin-whale-soulmate
+    version: 0.2.221
+    integrity: sha512-nlzrkbrEKMBhSdz/GD5oSEsaiVMboQ5Dwdpz4YfvP0BoEry7U3+oTGgfhIucDBdAZ5C3HJwWZ/FQmHYRygrxpA==
+    repository: https://github.com/JasperGuWP/dsh-plugin-whale-soulmate
+    gitHead: 3eb63d28a27e3dc3f79fd487e7a9f137d1b8a617
 compatibility:
   dsh: unverified
   platform:
@@ -33,6 +46,7 @@ screenshots:
   - https://raw.githubusercontent.com/JasperGuWP/dsh-plugin-whale-soulmate/3eb63d28a27e3dc3f79fd487e7a9f137d1b8a617/docs/readme-banner-v2.png
   - https://raw.githubusercontent.com/JasperGuWP/dsh-plugin-whale-soulmate/3eb63d28a27e3dc3f79fd487e7a9f137d1b8a617/docs/showcase/dsbot-qq-timeline.png
   - https://raw.githubusercontent.com/JasperGuWP/dsh-plugin-whale-soulmate/3eb63d28a27e3dc3f79fd487e7a9f137d1b8a617/docs/showcase/intent-experience.png
+listScreenshot: https://raw.githubusercontent.com/JasperGuWP/dsh-plugin-whale-soulmate/3eb63d28a27e3dc3f79fd487e7a9f137d1b8a617/docs/showcase/neuron-sky.gif
 review:
   compatibility: unverified
   preview: verified
@@ -46,15 +60,25 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+  scan:
+    commit: 3eb63d28a27e3dc3f79fd487e7a9f137d1b8a617
+    packageVersion: 0.2.221
+    scannerVersion: static-v2
+    mode: static
+    result: unknown
+    checkedAt: 2026-11-28T23:24:32.591Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1567
 starsSnapshot: 3
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+releaseUpdatedAt: 2026-11-28T23:24:35.561Z
+metadataUpdatedAt: 2026-11-28T23:24:35.561Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/JasperGuWP/dsh-plugin-whale-soulmate/3eb63d28a27e3dc3f79fd487e7a9f137d1b8a617/docs/showcase/neuron-sky.gif
+updatedAt: 2026-11-28T23:24:35.561Z

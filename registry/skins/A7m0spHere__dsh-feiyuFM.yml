@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:A7m0spHere/dsh-feiyuFM#706373ee36b48075edae71318ff63892d049a85a
-  version: 0.1.2
-  commit: 706373ee36b48075edae71318ff63892d049a85a
+  target: github:A7m0spHere/dsh-feiyuFM#886558a4b261be111fc914b5eacf14eac14672fb
+  version: 0.2.0
+  commit: 886558a4b261be111fc914b5eacf14eac14672fb
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-feiyufm
-    packageVersion: 0.1.2
-    integrity: sha512-bZiqicWTNE1exzafsUqggciQPci5p/Jxx2Mg6CIo1x20Kzrxt6JG4A+bBTfFvfD2GVO8ruLu7mwm+j8PRXETXg==
+    packageVersion: 0.2.0
+    integrity: sha512-Bg2waqmyFaolXhLFPopvHrdTBtis+mDiAOn3ZgRvr1HUNNA/xTHuq25bpvJ8O4/AdiOGszKPIAGnxLJHHffisA==
   npm:
     name: dsh-feiyufm
-    version: 0.1.2
-    integrity: sha512-bZiqicWTNE1exzafsUqggciQPci5p/Jxx2Mg6CIo1x20Kzrxt6JG4A+bBTfFvfD2GVO8ruLu7mwm+j8PRXETXg==
+    version: 0.2.0
+    integrity: sha512-Bg2waqmyFaolXhLFPopvHrdTBtis+mDiAOn3ZgRvr1HUNNA/xTHuq25bpvJ8O4/AdiOGszKPIAGnxLJHHffisA==
     repository: https://github.com/A7m0spHere/dsh-feiyuFM
-    gitHead: 706373ee36b48075edae71318ff63892d049a85a
+    gitHead: 886558a4b261be111fc914b5eacf14eac14672fb
 compatibility:
   dsh: 0.2.2-rc.1
   platform:
@@ -42,7 +42,7 @@ screenshots:
   - https://raw.githubusercontent.com/A7m0spHere/dsh-feiyuFM/3b24b893803d9964c029b6d20c751a358160dc02/assets/readme/panel-dark.png
 listScreenshot: https://raw.githubusercontent.com/A7m0spHere/dsh-feiyuFM/3b24b893803d9964c029b6d20c751a358160dc02/assets/readme/panel.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
@@ -54,22 +54,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 未被本次检测范围 =0.2.0 完全覆盖（固定版本 886558a4b261be111fc914b5eacf14eac14672fb）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 706373ee36b48075edae71318ff63892d049a85a
-    packageVersion: 0.1.2
+    commit: 886558a4b261be111fc914b5eacf14eac14672fb
+    packageVersion: 0.2.0
     scannerVersion: static-v2
-    dshVersion: 0.2.2-rc.1
+    dshVersion: =0.2.0
     mode: static
     result: pass
-    checkedAt: 2026-11-18T20:23:44.534Z
+    checkedAt: 2026-11-28T23:24:59.673Z
     findings: []
 license:
   code: SEE LICENSE IN THIRD_PARTY_NOTICES.md
   commercialUse: false
-starsSnapshot: 1
 featuredRank: 1290
-releaseUpdatedAt: 2026-11-18T20:23:46.461Z
-metadataUpdatedAt: 2026-11-18T20:23:46.461Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-11-28T23:25:01.228Z
+metadataUpdatedAt: 2026-11-28T23:25:01.228Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-11-18T20:23:46.461Z
+updatedAt: 2026-11-28T23:25:01.228Z

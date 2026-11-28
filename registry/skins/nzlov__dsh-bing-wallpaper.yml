@@ -18,15 +18,28 @@ modes:
   - light
   - dark
 install:
-  target: github:nzlov/dsh-bing-wallpaper#632495de9dc8630b71e592c48160010ffd08cd99
-  version: 1.10.0
-  commit: 632495de9dc8630b71e592c48160010ffd08cd99
+  target: github:nzlov/dsh-bing-wallpaper#071d864246fd8496cff693db6386aec749a40574
+  version: 1.11.0
+  commit: 071d864246fd8496cff693db6386aec749a40574
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: "@nzlov/dsh-bing-wallpaper"
+    packageVersion: 1.11.0
+    integrity: sha512-5ic4Vnvcg/dqrkLHPxUASPk41WTBj1VJexnCDl+K4BWbHa198wPKuE7pz8OiFcH9Mkinkz/VFyrsR6Ny8eqiCA==
+  npm:
+    name: "@nzlov/dsh-bing-wallpaper"
+    version: 1.11.0
+    integrity: sha512-5ic4Vnvcg/dqrkLHPxUASPk41WTBj1VJexnCDl+K4BWbHa198wPKuE7pz8OiFcH9Mkinkz/VFyrsR6Ny8eqiCA==
+    repository: https://github.com/nzlov/dsh-bing-wallpaper
+    gitHead: 071d864246fd8496cff693db6386aec749a40574
 compatibility:
   dsh: ">=0.2.2-rc.4 <0.3.0"
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/nzlov/dsh-bing-wallpaper/632495de9dc8630b71e592c48160010ffd08cd99/assets/settings-preview.png
+listScreenshot: https://raw.githubusercontent.com/nzlov/dsh-bing-wallpaper/632495de9dc8630b71e592c48160010ffd08cd99/assets/settings-preview.png
 review:
   compatibility: verified
   preview: verified
@@ -40,14 +53,25 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+  scan:
+    commit: 071d864246fd8496cff693db6386aec749a40574
+    packageVersion: 1.11.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.4 <0.3.0"
+    mode: static
+    result: unknown
+    checkedAt: 2026-11-28T23:26:32.779Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1577
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+releaseUpdatedAt: 2026-11-28T23:26:33.678Z
+metadataUpdatedAt: 2026-11-28T23:26:33.678Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/nzlov/dsh-bing-wallpaper/632495de9dc8630b71e592c48160010ffd08cd99/assets/settings-preview.png
+updatedAt: 2026-11-28T23:26:33.678Z

@@ -25,6 +25,7 @@ compatibility:
     - web
 screenshots:
   - https://raw.githubusercontent.com/Colin-hymn/dsh-plugin-night-owl/2c8ccc692781b4c2a8ece6f9a005f99f647016d1/preview.png
+listScreenshot: https://raw.githubusercontent.com/Colin-hymn/dsh-plugin-night-owl/2c8ccc692781b4c2a8ece6f9a005f99f647016d1/preview.png
 review:
   compatibility: unverified
   preview: verified
@@ -38,14 +39,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 2c8ccc692781b4c2a8ece6f9a005f99f647016d1
+    packageVersion: 0.1.1
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-15T20:44:03.976Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1555
 starsSnapshot: 0
+featuredRank: 1555
 releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/Colin-hymn/dsh-plugin-night-owl/2c8ccc692781b4c2a8ece6f9a005f99f647016d1/preview.png
+updatedAt: 2026-11-28T23:23:46.648Z

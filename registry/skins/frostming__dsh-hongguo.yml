@@ -28,6 +28,7 @@ screenshots:
   - https://raw.githubusercontent.com/frostming/dsh-hongguo/cb00f6fe746a1287510f6d7682e0c04b6c62ec7e/docs/home.png
   - https://raw.githubusercontent.com/frostming/dsh-hongguo/cb00f6fe746a1287510f6d7682e0c04b6c62ec7e/docs/player.png
   - https://raw.githubusercontent.com/frostming/dsh-hongguo/cb00f6fe746a1287510f6d7682e0c04b6c62ec7e/docs/prompt.png
+listScreenshot: https://raw.githubusercontent.com/frostming/dsh-hongguo/cb00f6fe746a1287510f6d7682e0c04b6c62ec7e/docs/home.png
 review:
   compatibility: unverified
   preview: verified
@@ -41,14 +42,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: cb00f6fe746a1287510f6d7682e0c04b6c62ec7e
+    packageVersion: 1.2.1
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-14T23:41:59.254Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 207
 featuredRank: 1558
-starsSnapshot: 206
 releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
-starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/frostming/dsh-hongguo/cb00f6fe746a1287510f6d7682e0c04b6c62ec7e/docs/home.png
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
+starsUpdatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-11-28T23:23:46.648Z

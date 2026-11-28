@@ -15,18 +15,18 @@ modes:
   - light
   - dark
 install:
-  target: github:yicun0316/dsh-claude-slider#a27269f0018b7001e8c435056a1d89bceb2fb51c
-  version: 2.23.0
-  commit: a27269f0018b7001e8c435056a1d89bceb2fb51c
+  target: github:yicun0316/dsh-claude-slider#08a1468cd7763187c25398982be04c8af4723d2c
+  version: 2.24.1
+  commit: 08a1468cd7763187c25398982be04c8af4723d2c
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
   npm:
     name: dsh-claude-slider
-    version: 2.23.0
-    integrity: sha512-n/BpXhZYh59AEI1zzcLJEq+OYNJ9ImA/cju3BXc0L4RJ0IyfVp2kGXiAGrv+cVuIl7HdaezSm/RAJJ7rUiLilQ==
+    version: 2.24.1
+    integrity: sha512-wEebvBJU7iTF/DvYuATzugZlcN2oPQBecg+swpG4P/mX33VkZzZl4j+Pb+JRiepUjaHYub1jyONeov/FoauGRQ==
     repository: https://github.com/yicun0316/dsh-claude-slider
-    gitHead: a27269f0018b7001e8c435056a1d89bceb2fb51c
+    gitHead: 08a1468cd7763187c25398982be04c8af4723d2c
 compatibility:
   dsh: unverified
   platform:
@@ -50,19 +50,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: a27269f0018b7001e8c435056a1d89bceb2fb51c
-    packageVersion: 2.23.0
+    commit: 08a1468cd7763187c25398982be04c8af4723d2c
+    packageVersion: 2.24.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-27T21:03:51.513Z
+    checkedAt: 2026-11-28T23:24:24.424Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 998
-starsSnapshot: 5
-releaseUpdatedAt: 2026-11-27T21:03:53.043Z
-metadataUpdatedAt: 2026-11-27T21:03:53.043Z
-starsUpdatedAt: 2026-11-27T21:03:53.043Z
-updatedAt: 2026-11-27T21:03:53.043Z
+starsSnapshot: 6
+releaseUpdatedAt: 2026-11-28T23:24:25.927Z
+metadataUpdatedAt: 2026-11-28T23:24:25.927Z
+starsUpdatedAt: 2026-11-28T23:24:25.927Z
+updatedAt: 2026-11-28T23:24:25.927Z

@@ -22,6 +22,9 @@ install:
   target: github:lukeAyin/dsh-whalebook#e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768&path:/dsh-whalebook
   version: 0.1.0
   commit: e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ^0.2.0-rc.1
   platform:
@@ -33,6 +36,7 @@ screenshots:
   - https://raw.githubusercontent.com/lukeAyin/dsh-whalebook/e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768/assets/screenshots/dsh-whalebook-running-4.png
   - https://raw.githubusercontent.com/lukeAyin/dsh-whalebook/e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768/assets/screenshots/dsh-whalebook-running-5.png
   - https://raw.githubusercontent.com/lukeAyin/dsh-whalebook/e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768/assets/screenshots/dsh-whalebook-running-6.png
+listScreenshot: https://raw.githubusercontent.com/lukeAyin/dsh-whalebook/e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768/assets/screenshots/dsh-whalebook-running-1.png
 review:
   compatibility: verified
   preview: verified
@@ -43,18 +47,28 @@ health:
     readmeScreenshots: pass
     compatibility: pass
     installation: improve
-    installCommand: improve
+    installCommand: pass
     topic: pass
   suggestions:
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
-    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+  scan:
+    commit: e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    dshVersion: ^0.2.0-rc.1
+    mode: static
+    result: unknown
+    checkedAt: 2026-11-28T23:26:24.501Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1576
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+releaseUpdatedAt: 2026-11-28T23:26:29.858Z
+metadataUpdatedAt: 2026-11-28T23:26:29.858Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/lukeAyin/dsh-whalebook/e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768/assets/screenshots/dsh-whalebook-running-1.png
+updatedAt: 2026-11-28T23:26:29.858Z

@@ -17,6 +17,9 @@ install:
   target: github:ryangallager0323-jpg/dsh-skin-atelier#095149ea1351adb5154e66474b55cfb9288903aa
   version: 0.2.0
   commit: 095149ea1351adb5154e66474b55cfb9288903aa
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: 0.2.2-rc.5
   platform:
@@ -26,6 +29,7 @@ screenshots:
   - https://raw.githubusercontent.com/ryangallager0323-jpg/dsh-skin-atelier/095149ea1351adb5154e66474b55cfb9288903aa/preview/glass-input.jpg
   - https://raw.githubusercontent.com/ryangallager0323-jpg/dsh-skin-atelier/095149ea1351adb5154e66474b55cfb9288903aa/preview/glass-menu.jpg
   - https://raw.githubusercontent.com/ryangallager0323-jpg/dsh-skin-atelier/095149ea1351adb5154e66474b55cfb9288903aa/preview/glass-dark.jpg
+listScreenshot: https://raw.githubusercontent.com/ryangallager0323-jpg/dsh-skin-atelier/095149ea1351adb5154e66474b55cfb9288903aa/preview/glass-overview.jpg
 review:
   compatibility: verified
   preview: verified
@@ -34,19 +38,28 @@ health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: improve
     topic: pass
   suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: 095149ea1351adb5154e66474b55cfb9288903aa
+    packageVersion: 0.2.0
+    scannerVersion: static-v2
+    dshVersion: 0.2.2-rc.5
+    mode: static
+    result: pass
+    checkedAt: 2026-11-28T23:26:39.614Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1583
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+releaseUpdatedAt: 2026-11-28T23:26:40.002Z
+metadataUpdatedAt: 2026-11-28T23:26:40.002Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/ryangallager0323-jpg/dsh-skin-atelier/095149ea1351adb5154e66474b55cfb9288903aa/preview/glass-overview.jpg
+updatedAt: 2026-11-28T23:26:40.002Z

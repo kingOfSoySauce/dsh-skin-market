@@ -21,37 +21,53 @@ install:
   target: github:Timelk/dsh-ascii-sharks#b809b5aceafe812d95c2de1222b2ba5d752f1af4
   version: 1.0.3
   commit: b809b5aceafe812d95c2de1222b2ba5d752f1af4
+  npm:
+    name: dsh-ascii-sharks
+    version: 1.0.3
+    integrity: sha512-xysNuAiJjn5w3fHw5Om5lDkG/TH9k1DFqcf5Iw6EcnK26rLVzLSE7Kv+I/1EmylB2yi/bfivBfI0mpNEXliABw==
+    repository: https://github.com/Timelk/dsh-ascii-sharks
+    gitHead: b809b5aceafe812d95c2de1222b2ba5d752f1af4
 compatibility:
-  dsh: unverified
+  dsh: ">=0.1.5-rc.1"
   platform:
     - web
-screenshots: []
+screenshots:
+  - https://raw.githubusercontent.com/Timelk/dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/docs/preview.png
+  - https://raw.githubusercontent.com/Timelk/dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/docs/preview-motion.gif
+listScreenshot: https://raw.githubusercontent.com/Timelk/dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/docs/preview.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
-    readmeScreenshots: improve
-    compatibility: improve
+    readmeScreenshots: pass
+    compatibility: pass
     installation: pass
     installCommand: improve
     topic: pass
   suggestions:
-    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: b809b5aceafe812d95c2de1222b2ba5d752f1af4
+    packageVersion: 1.0.3
+    scannerVersion: static-v2
+    dshVersion: ">=0.1.5-rc.1"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-14T23:48:45.279Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1546
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-28T07:08:19.980Z
-metadataUpdatedAt: 2026-11-28T07:08:19.980Z
-starsUpdatedAt: 2026-11-28T07:08:19.980Z
-updatedAt: 2026-11-28T07:08:19.980Z
 marketScreenshots:
   - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/home.gif
   - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/home.png
   - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/conversation.png
+featuredRank: 1546
+releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
+starsUpdatedAt: 2026-11-28T07:08:19.980Z
+updatedAt: 2026-11-28T23:23:46.648Z

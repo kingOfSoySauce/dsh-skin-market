@@ -28,26 +28,36 @@ screenshots:
   - https://raw.githubusercontent.com/xinyang20/dsh-campus-seu/2af80e5dea7044c36f21fff5eb1e8a55291a7340/docs/screenshots/v0.3/light-mascot.jpg
   - https://raw.githubusercontent.com/xinyang20/dsh-campus-seu/2af80e5dea7044c36f21fff5eb1e8a55291a7340/docs/screenshots/v0.3/dark-mascot.jpg
   - https://raw.githubusercontent.com/xinyang20/dsh-campus-seu/2af80e5dea7044c36f21fff5eb1e8a55291a7340/docs/screenshots/v0.3/settings-mascot.jpg
+listScreenshot: https://raw.githubusercontent.com/xinyang20/dsh-campus-seu/2af80e5dea7044c36f21fff5eb1e8a55291a7340/docs/screenshots/v0.3/light-mascot.jpg
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 0.2.3-alpha.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.0-rc.2 未被本次检测范围 >=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || 0.2.3-alpha.2 完全覆盖（固定版本 2af80e5dea7044c36f21fff5eb1e8a55291a7340）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 2af80e5dea7044c36f21fff5eb1e8a55291a7340
+    packageVersion: 0.3.4
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || 0.2.3-alpha.2"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-23T23:22:31.482Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1589
 starsSnapshot: 1
+featuredRank: 1589
 releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/xinyang20/dsh-campus-seu/2af80e5dea7044c36f21fff5eb1e8a55291a7340/docs/screenshots/v0.3/light-mascot.jpg
+updatedAt: 2026-11-28T23:23:46.648Z

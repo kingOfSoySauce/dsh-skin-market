@@ -19,9 +19,15 @@ modes:
   - light
   - dark
 install:
-  target: github:qiyuelianfeng/dsh-silverwolf-theme#3b9278ff2fedf5cf4fecf8a561a9ca4db6ebc141
-  version: 0.4.0
-  commit: 3b9278ff2fedf5cf4fecf8a561a9ca4db6ebc141
+  target: github:qiyuelianfeng/dsh-silverwolf-theme#34e4966dbc0073c5ce0f984e9dc328fa30087e9d
+  version: 0.4.1
+  commit: 34e4966dbc0073c5ce0f984e9dc328fa30087e9d
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-silverwolf-theme
+    packageVersion: 0.4.1
+    integrity: sha512-Jz4OdEf+Xuq4R9slzwJ2Vs5UQfQW4RpHvjIku6hN5ha4b5cArW5BNt+tuDeUVGpJLGc+c3u9a7BY/i5MKlpgaw==
 compatibility:
   dsh: unverified
   platform:
@@ -29,6 +35,7 @@ compatibility:
 screenshots:
   - https://raw.githubusercontent.com/qiyuelianfeng/dsh-silverwolf-theme/3b9278ff2fedf5cf4fecf8a561a9ca4db6ebc141/meme/hero-silverwolf.png
   - https://raw.githubusercontent.com/qiyuelianfeng/dsh-silverwolf-theme/3b9278ff2fedf5cf4fecf8a561a9ca4db6ebc141/Background/silverwolf-lv999-art.jpg
+listScreenshot: https://raw.githubusercontent.com/qiyuelianfeng/dsh-silverwolf-theme/3b9278ff2fedf5cf4fecf8a561a9ca4db6ebc141/meme/hero-silverwolf.png
 review:
   compatibility: unverified
   preview: verified
@@ -42,14 +49,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 34e4966dbc0073c5ce0f984e9dc328fa30087e9d
+    packageVersion: 0.4.1
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-28T23:25:30.131Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1581
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+releaseUpdatedAt: 2026-11-28T23:25:30.834Z
+metadataUpdatedAt: 2026-11-28T23:25:30.834Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/qiyuelianfeng/dsh-silverwolf-theme/3b9278ff2fedf5cf4fecf8a561a9ca4db6ebc141/meme/hero-silverwolf.png
+updatedAt: 2026-11-28T23:25:30.834Z

@@ -30,6 +30,7 @@ screenshots:
   - https://raw.githubusercontent.com/LoGuai/dsh-pet-ds/c533f2ec7020de7cadb602b177dec1ce28e0b24b/docs/images/demo-1-idle.png
   - https://raw.githubusercontent.com/LoGuai/dsh-pet-ds/c533f2ec7020de7cadb602b177dec1ce28e0b24b/docs/images/demo-2-think.png
   - https://raw.githubusercontent.com/LoGuai/dsh-pet-ds/c533f2ec7020de7cadb602b177dec1ce28e0b24b/docs/images/demo-3-game.png
+listScreenshot: https://raw.githubusercontent.com/LoGuai/dsh-pet-ds/c533f2ec7020de7cadb602b177dec1ce28e0b24b/docs/images/demo-1-idle.png
 review:
   compatibility: verified
   preview: verified
@@ -45,13 +46,21 @@ health:
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: c533f2ec7020de7cadb602b177dec1ce28e0b24b
+    packageVersion: 0.2.2
+    scannerVersion: static-v2
+    dshVersion: ^0.2.0-rc.1
+    mode: static
+    result: pass
+    checkedAt: 2026-11-21T19:05:58.580Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1572
 starsSnapshot: 1
+featuredRank: 1572
 releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/LoGuai/dsh-pet-ds/c533f2ec7020de7cadb602b177dec1ce28e0b24b/docs/images/demo-1-idle.png
+updatedAt: 2026-11-28T23:23:46.648Z

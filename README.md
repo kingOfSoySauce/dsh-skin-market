@@ -16,7 +16,7 @@
 
 ### 近期收录
 
-- **2026-11-26**：[主题工坊](https://github.com/Bay-Zeddie/dsh-theme-studio)（Bay-Zeddie）——换图片/视频壁纸（原文件直供，视频走 HTTP Range 可拖进度），按 7 组 49 个宿主令牌逐令牌配色并上传自定义字体，另有玻璃质感、圆角与动效时长、整窗全屏、从壁纸取色和 12 套明暗预设，配置可存成命名档互切；目前只支持桌面端。详见[收录日志](./docs/recently-added.md#recent-2026-11-26-bay-zeddie-dsh-theme-studio)。
+- **2026-11-29**：[摸鱼短剧](https://github.com/frostming/dsh-hongguo)（frostming）——右侧边栏的短剧播放器：推荐与搜索剧集、选集按 50 集分段、0.5–2× 倍速、画中画和滚轮调音量；Agent 运行时在输入框上方列出三部可直接点开的剧，任务结束自动暂停，把播放交给浏览器播放页后切换对话也不会中断。详见[收录日志](./docs/recently-added.md#recent-2026-11-29-frostming-dsh-hongguo)。
 
 最新收录见[收录日志](./docs/recently-added.md)。
 

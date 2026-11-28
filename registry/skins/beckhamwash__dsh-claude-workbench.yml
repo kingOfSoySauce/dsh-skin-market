@@ -26,26 +26,35 @@ screenshots:
   - https://raw.githubusercontent.com/beckhamwash/dsh-claude-workbench/3ee6fd3a6e0b47a97300ae5d57b8c94a16b62ea2/preview/panes-2col.png
   - https://raw.githubusercontent.com/beckhamwash/dsh-claude-workbench/3ee6fd3a6e0b47a97300ae5d57b8c94a16b62ea2/preview/sidechat.png
   - https://raw.githubusercontent.com/beckhamwash/dsh-claude-workbench/3ee6fd3a6e0b47a97300ae5d57b8c94a16b62ea2/preview/theme-menu.png
+listScreenshot: https://raw.githubusercontent.com/beckhamwash/dsh-claude-workbench/3ee6fd3a6e0b47a97300ae5d57b8c94a16b62ea2/preview/light.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 3ee6fd3a6e0b47a97300ae5d57b8c94a16b62ea2
+    packageVersion: 0.2.2
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-16T22:00:13.800Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1553
 starsSnapshot: 0
+featuredRank: 1553
 releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/beckhamwash/dsh-claude-workbench/3ee6fd3a6e0b47a97300ae5d57b8c94a16b62ea2/preview/light.png
+updatedAt: 2026-11-28T23:23:46.648Z

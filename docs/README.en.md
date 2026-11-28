@@ -16,7 +16,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-11-26**: [Theme Studio](https://github.com/Bay-Zeddie/dsh-theme-studio) (Bay-Zeddie). See the [recent additions log](./recently-added.md#recent-2026-11-26-bay-zeddie-dsh-theme-studio).
+- **2026-11-29**: [Drama Break](https://github.com/frostming/dsh-hongguo) (frostming). See the [recent additions log](./docs/recently-added.md#recent-2026-11-29-frostming-dsh-hongguo).
 
 See the [recent additions log](./recently-added.md).
 

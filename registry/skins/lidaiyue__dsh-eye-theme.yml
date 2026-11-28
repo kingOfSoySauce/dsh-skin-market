@@ -14,15 +14,19 @@ modes:
   - light
   - dark
 install:
-  target: github:lidaiyue/dsh-eye-theme#29bf11b0d1514548c979845427b126b24466bd51
+  target: github:lidaiyue/dsh-eye-theme#0feaff314bf86c43b6f5253c8cd265f28ce1c950
   version: 2.0.0
-  commit: 29bf11b0d1514548c979845427b126b24466bd51
+  commit: 0feaff314bf86c43b6f5253c8cd265f28ce1c950
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/lidaiyue/dsh-eye-theme/29bf11b0d1514548c979845427b126b24466bd51/screenshots/eye-theme.png
+listScreenshot: https://raw.githubusercontent.com/lidaiyue/dsh-eye-theme/29bf11b0d1514548c979845427b126b24466bd51/screenshots/eye-theme.png
 review:
   compatibility: unverified
   preview: verified
@@ -36,14 +40,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 0feaff314bf86c43b6f5253c8cd265f28ce1c950
+    packageVersion: 2.0.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-28T23:26:20.982Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1569
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+releaseUpdatedAt: 2026-11-28T23:26:21.213Z
+metadataUpdatedAt: 2026-11-28T23:26:21.213Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/lidaiyue/dsh-eye-theme/29bf11b0d1514548c979845427b126b24466bd51/screenshots/eye-theme.png
+updatedAt: 2026-11-28T23:26:21.213Z

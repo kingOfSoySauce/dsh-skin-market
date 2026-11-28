@@ -27,26 +27,36 @@ compatibility:
 screenshots:
   - https://raw.githubusercontent.com/hakudi-a/Eva_dsh_Asuka_Rei/8f13154f311a145b895f56a606f36b90193f75d0/assets/screenshot-dark.png
   - https://raw.githubusercontent.com/hakudi-a/Eva_dsh_Asuka_Rei/8f13154f311a145b895f56a606f36b90193f75d0/assets/screenshot-light.png
+listScreenshot: https://raw.githubusercontent.com/hakudi-a/Eva_dsh_Asuka_Rei/8f13154f311a145b895f56a606f36b90193f75d0/assets/screenshot-dark.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.2-rc.1 || 0.2.2-rc.3 未被本次检测范围 >=0.2.2-rc.1 <0.3.0-0 完全覆盖（固定版本 8f13154f311a145b895f56a606f36b90193f75d0）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 8f13154f311a145b895f56a606f36b90193f75d0
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.1 <0.3.0-0"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-26T23:41:29.933Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1560
 starsSnapshot: 0
+featuredRank: 1560
 releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/hakudi-a/Eva_dsh_Asuka_Rei/8f13154f311a145b895f56a606f36b90193f75d0/assets/screenshot-dark.png
+updatedAt: 2026-11-28T23:23:46.648Z

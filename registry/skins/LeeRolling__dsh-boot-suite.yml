@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:LeeRolling/dsh-boot-suite#eb42b5a62441daacf5fd0deb3facc4fee8dc0957
-  version: 2.16.16
-  commit: eb42b5a62441daacf5fd0deb3facc4fee8dc0957
+  target: github:LeeRolling/dsh-boot-suite#429afec812cedb6ae087e451627d1272e9a99acf
+  version: 2.16.17
+  commit: 429afec812cedb6ae087e451627d1272e9a99acf
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-boot-suite
-    packageVersion: 2.16.16
-    integrity: sha512-lOyTsi2byOrvNrdKqNmJM9g/VrX5gvs3DrgKOj6uSepny48YYl9F+ndxRxBgboZAhdcI0yvENXIc3HXCDU7rSg==
+    packageVersion: 2.16.17
+    integrity: sha512-RerwDIFUkFEclucagtboxWT0R+/sp2mEYow9k8bKBS2Zxy9dCVmWQZkouDW+CMCec6/7iErRkgjnA1SYyt1SVA==
   npm:
     name: dsh-boot-suite
-    version: 2.16.16
-    integrity: sha512-lOyTsi2byOrvNrdKqNmJM9g/VrX5gvs3DrgKOj6uSepny48YYl9F+ndxRxBgboZAhdcI0yvENXIc3HXCDU7rSg==
+    version: 2.16.17
+    integrity: sha512-RerwDIFUkFEclucagtboxWT0R+/sp2mEYow9k8bKBS2Zxy9dCVmWQZkouDW+CMCec6/7iErRkgjnA1SYyt1SVA==
     repository: https://github.com/LeeRolling/dsh-boot-suite
-    gitHead: eb42b5a62441daacf5fd0deb3facc4fee8dc0957
+    gitHead: 429afec812cedb6ae087e451627d1272e9a99acf
 compatibility:
   dsh: unverified
   platform:
@@ -55,19 +55,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: eb42b5a62441daacf5fd0deb3facc4fee8dc0957
-    packageVersion: 2.16.16
+    commit: 429afec812cedb6ae087e451627d1272e9a99acf
+    packageVersion: 2.16.17
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-26T23:38:39.576Z
+    checkedAt: 2026-11-28T23:23:52.865Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 193
 featuredRank: 1109
-releaseUpdatedAt: 2026-11-26T23:38:40.958Z
-metadataUpdatedAt: 2026-11-26T23:38:40.958Z
-starsUpdatedAt: 2026-11-27T21:02:40.588Z
-updatedAt: 2026-11-27T21:02:40.588Z
+starsSnapshot: 195
+releaseUpdatedAt: 2026-11-28T23:23:54.145Z
+metadataUpdatedAt: 2026-11-28T23:23:54.145Z
+starsUpdatedAt: 2026-11-28T23:23:54.145Z
+updatedAt: 2026-11-28T23:23:54.145Z

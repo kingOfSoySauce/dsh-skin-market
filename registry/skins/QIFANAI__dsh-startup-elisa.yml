@@ -27,8 +27,6 @@ compatibility:
   dsh: 0.2.1-rc.5
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/QIFANAI__dsh-startup-elisa/cc3c7e4f51dc62f70f1b0c5c51731719197cb51f/home.gif
 screenshots:
   - https://raw.githubusercontent.com/QIFANAI/dsh-startup-elisa/cc3c7e4f51dc62f70f1b0c5c51731719197cb51f/docs/screenshots/glass-empty-g100.png
   - https://raw.githubusercontent.com/QIFANAI/dsh-startup-elisa/cc3c7e4f51dc62f70f1b0c5c51731719197cb51f/docs/screenshots/composer-flow.png
@@ -59,9 +57,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1256
 starsSnapshot: 1
+marketScreenshots:
+  - skin-screenshots/QIFANAI__dsh-startup-elisa/cc3c7e4f51dc62f70f1b0c5c51731719197cb51f/home.gif
+featuredRank: 1256
 releaseUpdatedAt: 2026-11-27T21:05:10.429Z
-metadataUpdatedAt: 2026-11-27T21:05:10.429Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-14T07:56:31.671Z
-updatedAt: 2026-11-27T21:05:10.429Z
+updatedAt: 2026-11-28T23:23:46.648Z
