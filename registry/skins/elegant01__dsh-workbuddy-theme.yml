@@ -16,15 +16,28 @@ tags:
 modes:
   - light
 install:
-  target: github:elegant01/dsh-workbuddy-theme#4fb8e50d1d9a9da0443e3f324913e4b866a97172
-  version: 0.9.0
-  commit: 4fb8e50d1d9a9da0443e3f324913e4b866a97172
+  target: github:elegant01/dsh-workbuddy-theme#3fb5edbf9c1d3dd0dd1683bcde33749eb461e815
+  version: 1.0.0
+  commit: 3fb5edbf9c1d3dd0dd1683bcde33749eb461e815
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-workbuddy-theme
+    packageVersion: 1.0.0
+    integrity: sha512-SCwVSf0f538eKb4pBYeVYsZdkgQGo/JFn8CmtryUq48VZ4lSqwaT9JFiITcbpIspa1JxiqsTbp1CsLpwbFya0w==
+  npm:
+    name: dsh-workbuddy-theme
+    version: 1.0.0
+    integrity: sha512-SCwVSf0f538eKb4pBYeVYsZdkgQGo/JFn8CmtryUq48VZ4lSqwaT9JFiITcbpIspa1JxiqsTbp1CsLpwbFya0w==
+    repository: https://github.com/elegant01/dsh-workbuddy-theme
+    gitHead: 3fb5edbf9c1d3dd0dd1683bcde33749eb461e815
 compatibility:
   dsh: unverified
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/elegant01/dsh-workbuddy-theme/4fb8e50d1d9a9da0443e3f324913e4b866a97172/docs/screenshots/theme.png
+listScreenshot: https://raw.githubusercontent.com/elegant01/dsh-workbuddy-theme/4fb8e50d1d9a9da0443e3f324913e4b866a97172/docs/screenshots/theme.png
 review:
   compatibility: unverified
   preview: verified
@@ -38,14 +51,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 3fb5edbf9c1d3dd0dd1683bcde33749eb461e815
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-27T21:05:48.066Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1556
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+featuredRank: 1556
+releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/elegant01/dsh-workbuddy-theme/4fb8e50d1d9a9da0443e3f324913e4b866a97172/docs/screenshots/theme.png
+updatedAt: 2026-11-28T23:23:46.648Z

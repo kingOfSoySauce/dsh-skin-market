@@ -21,16 +21,20 @@ install:
   target: github:XM-Zou/dsh-music-player#da8ae04175bde41568238a5b783baeb04b71e7fb
   version: 0.7.3
   commit: da8ae04175bde41568238a5b783baeb04b71e7fb
+  desktop:
+    mode: manual-only
+    reason: npm-repository-mismatch
 compatibility:
-  dsh: unverified
+  dsh: ">=0.2.1"
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/XM-Zou/dsh-music-player/da8ae04175bde41568238a5b783baeb04b71e7fb/docs/screenshots/player.png
   - https://raw.githubusercontent.com/XM-Zou/dsh-music-player/da8ae04175bde41568238a5b783baeb04b71e7fb/docs/screenshots/playlist-menu.png
   - https://raw.githubusercontent.com/XM-Zou/dsh-music-player/da8ae04175bde41568238a5b783baeb04b71e7fb/docs/screenshots/backup.png
+listScreenshot: https://raw.githubusercontent.com/XM-Zou/dsh-music-player/da8ae04175bde41568238a5b783baeb04b71e7fb/docs/screenshots/player.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
@@ -42,13 +46,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions: []
+  scan:
+    commit: da8ae04175bde41568238a5b783baeb04b71e7fb
+    packageVersion: 0.7.3
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.1"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-28T23:26:58.615Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1593
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:30.957Z
-metadataUpdatedAt: 2026-11-28T08:54:30.957Z
+releaseUpdatedAt: 2026-11-28T23:26:59.581Z
+metadataUpdatedAt: 2026-11-28T23:26:59.581Z
 starsUpdatedAt: 2026-11-28T08:54:30.957Z
-updatedAt: 2026-11-28T08:54:30.957Z
-listScreenshot: https://raw.githubusercontent.com/XM-Zou/dsh-music-player/da8ae04175bde41568238a5b783baeb04b71e7fb/docs/screenshots/player.png
+updatedAt: 2026-11-28T23:26:59.581Z

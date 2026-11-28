@@ -18,9 +18,12 @@ modes:
   - light
   - dark
 install:
-  target: github:weilifox/dsh-Rill-industrial-skin#b33b52f493113c9a8f9a41525890dac31f560890
-  version: 1.2.4
-  commit: b33b52f493113c9a8f9a41525890dac31f560890
+  target: github:weilifox/dsh-Rill-industrial-skin#75cbfe2f84a8ca13dee4c89df81cee3d5289ded6
+  version: 1.4.5
+  commit: 75cbfe2f84a8ca13dee4c89df81cee3d5289ded6
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
@@ -28,6 +31,7 @@ compatibility:
 screenshots:
   - https://raw.githubusercontent.com/weilifox/dsh-Rill-industrial-skin/b33b52f493113c9a8f9a41525890dac31f560890/docs/preview.png
   - https://raw.githubusercontent.com/weilifox/dsh-Rill-industrial-skin/b33b52f493113c9a8f9a41525890dac31f560890/docs/settings.png
+listScreenshot: https://raw.githubusercontent.com/weilifox/dsh-Rill-industrial-skin/b33b52f493113c9a8f9a41525890dac31f560890/docs/preview.png
 review:
   compatibility: unverified
   preview: verified
@@ -41,16 +45,23 @@ health:
     installCommand: improve
     topic: improve
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: 75cbfe2f84a8ca13dee4c89df81cee3d5289ded6
+    packageVersion: 1.4.5
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-28T23:25:38.939Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1590
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+releaseUpdatedAt: 2026-11-28T23:25:39.716Z
+metadataUpdatedAt: 2026-11-28T23:25:39.716Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/weilifox/dsh-Rill-industrial-skin/b33b52f493113c9a8f9a41525890dac31f560890/docs/preview.png
+updatedAt: 2026-11-28T23:25:39.716Z

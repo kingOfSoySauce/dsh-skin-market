@@ -29,6 +29,7 @@ screenshots:
   - https://raw.githubusercontent.com/595708049/dsh-warm-charcoal-theme/f8b9565092eb48a37248254e8f4d47d25c5ffe43/assets/screenshots/dark.png
   - https://raw.githubusercontent.com/595708049/dsh-warm-charcoal-theme/f8b9565092eb48a37248254e8f4d47d25c5ffe43/assets/screenshots/settings-light.png
   - https://raw.githubusercontent.com/595708049/dsh-warm-charcoal-theme/f8b9565092eb48a37248254e8f4d47d25c5ffe43/assets/screenshots/settings-dark.png
+listScreenshot: https://raw.githubusercontent.com/595708049/dsh-warm-charcoal-theme/f8b9565092eb48a37248254e8f4d47d25c5ffe43/assets/screenshots/light.png
 review:
   compatibility: verified
   preview: verified
@@ -42,13 +43,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions: []
+  scan:
+    commit: f8b9565092eb48a37248254e8f4d47d25c5ffe43
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-26T23:41:06.289Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1547
 starsSnapshot: 0
+featuredRank: 1547
 releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/595708049/dsh-warm-charcoal-theme/f8b9565092eb48a37248254e8f4d47d25c5ffe43/assets/screenshots/light.png
+updatedAt: 2026-11-28T23:23:46.648Z

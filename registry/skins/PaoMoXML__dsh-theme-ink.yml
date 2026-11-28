@@ -18,37 +18,48 @@ modes:
   - light
   - dark
 install:
-  target: github:PaoMoXML/dsh-theme-ink#fc9f97c142cece7d59e6af75dbf479248048612a
+  target: github:PaoMoXML/dsh-theme-ink#ce7a726311d20666652e4d90cba6e38e5a6868d0
   version: 0.1.0
-  commit: fc9f97c142cece7d59e6af75dbf479248048612a
+  commit: ce7a726311d20666652e4d90cba6e38e5a6868d0
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
-  dsh: unverified
+  dsh: ">=0.2.2-0"
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/PaoMoXML/dsh-theme-ink/fc9f97c142cece7d59e6af75dbf479248048612a/docs/settings-row.png
+listScreenshot: https://raw.githubusercontent.com/PaoMoXML/dsh-theme-ink/fc9f97c142cece7d59e6af75dbf479248048612a/docs/settings-row.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: improve
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: ce7a726311d20666652e4d90cba6e38e5a6868d0
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-0"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-27T21:06:23.131Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1580
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+featuredRank: 1580
+releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/PaoMoXML/dsh-theme-ink/fc9f97c142cece7d59e6af75dbf479248048612a/docs/settings-row.png
+updatedAt: 2026-11-28T23:23:46.648Z

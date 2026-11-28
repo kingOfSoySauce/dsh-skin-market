@@ -21,7 +21,7 @@ install:
   version: 0.6.0
   commit: ba8229ef53e093ce75fb3f2494bad23bdea45608
 compatibility:
-  dsh: unverified
+  dsh: ">=0.2.0"
   platform:
     - web
 screenshots:
@@ -31,27 +31,35 @@ screenshots:
   - https://raw.githubusercontent.com/carreyda/dsh-kairosoft-theme/ba8229ef53e093ce75fb3f2494bad23bdea45608/docs/design/kingdom-palette.png
   - https://raw.githubusercontent.com/carreyda/dsh-kairosoft-theme/ba8229ef53e093ce75fb3f2494bad23bdea45608/docs/design/park-palette.png
   - https://raw.githubusercontent.com/carreyda/dsh-kairosoft-theme/ba8229ef53e093ce75fb3f2494bad23bdea45608/docs/design/mall-palette.png
+listScreenshot: https://raw.githubusercontent.com/carreyda/dsh-kairosoft-theme/ba8229ef53e093ce75fb3f2494bad23bdea45608/docs/design/preview-light.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
-  status: improvements
+  status: healthy
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+  suggestions: []
+  scan:
+    commit: ba8229ef53e093ce75fb3f2494bad23bdea45608
+    packageVersion: 0.6.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.0"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-22T23:25:47.999Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1552
 starsSnapshot: 0
+featuredRank: 1552
 releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/carreyda/dsh-kairosoft-theme/ba8229ef53e093ce75fb3f2494bad23bdea45608/docs/design/preview-light.png
+updatedAt: 2026-11-28T23:23:46.648Z

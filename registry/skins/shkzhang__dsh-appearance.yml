@@ -21,6 +21,12 @@ install:
   target: github:shkzhang/dsh-appearance#e34d03da2e4b95d65b4cd83cb9a203beafab6192
   version: 0.1.0
   commit: e34d03da2e4b95d65b4cd83cb9a203beafab6192
+  npm:
+    name: "@skzhang/dsh-appearance"
+    version: 0.1.0
+    integrity: sha512-muwTN9zQvY2ekgEC7cmP1WA5d+hCkwtweSNBJ0etdqa6pKMA3lxtWDItNkuxySX9ISk9A52zG4ru1TmB2qdAHQ==
+    repository: https://github.com/shkzhang/dsh-appearance
+    gitHead: e34d03da2e4b95d65b4cd83cb9a203beafab6192
 compatibility:
   dsh: unverified
   platform:
@@ -29,6 +35,7 @@ screenshots:
   - https://raw.githubusercontent.com/shkzhang/dsh-appearance/e34d03da2e4b95d65b4cd83cb9a203beafab6192/assets/settings-themes.png
   - https://raw.githubusercontent.com/shkzhang/dsh-appearance/e34d03da2e4b95d65b4cd83cb9a203beafab6192/assets/settings-effects.png
   - https://raw.githubusercontent.com/shkzhang/dsh-appearance/e34d03da2e4b95d65b4cd83cb9a203beafab6192/assets/conversation.png
+listScreenshot: https://raw.githubusercontent.com/shkzhang/dsh-appearance/e34d03da2e4b95d65b4cd83cb9a203beafab6192/assets/settings-themes.png
 review:
   compatibility: unverified
   preview: verified
@@ -42,14 +49,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: e34d03da2e4b95d65b4cd83cb9a203beafab6192
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-14T23:48:37.260Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1584
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+featuredRank: 1584
+releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/shkzhang/dsh-appearance/e34d03da2e4b95d65b4cd83cb9a203beafab6192/assets/settings-themes.png
+updatedAt: 2026-11-28T23:23:46.648Z

@@ -20,6 +20,9 @@ install:
   target: github:Alooshy0827/dsh-skin-claude#25e883d6d86b76eaff4b42a0aaeb50e01f73581e
   version: 0.2.1
   commit: 25e883d6d86b76eaff4b42a0aaeb50e01f73581e
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: 0.2.2-rc.5 || 0.2.1-rc.5
   platform:
@@ -27,28 +30,38 @@ compatibility:
 screenshots:
   - https://raw.githubusercontent.com/Alooshy0827/dsh-skin-claude/25e883d6d86b76eaff4b42a0aaeb50e01f73581e/qa/v0.2.0/light-home.jpg
   - https://raw.githubusercontent.com/Alooshy0827/dsh-skin-claude/25e883d6d86b76eaff4b42a0aaeb50e01f73581e/qa/v0.2.0/dark-home.jpg
+listScreenshot: https://raw.githubusercontent.com/Alooshy0827/dsh-skin-claude/25e883d6d86b76eaff4b42a0aaeb50e01f73581e/qa/v0.2.0/light-home.jpg
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: improve
     topic: improve
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.5 || 0.2.1-rc.5 未被本次检测范围 0.2.2-rc.5 完全覆盖（固定版本 25e883d6d86b76eaff4b42a0aaeb50e01f73581e）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 25e883d6d86b76eaff4b42a0aaeb50e01f73581e
+    packageVersion: 0.2.1
+    scannerVersion: static-v2
+    dshVersion: 0.2.2-rc.5
+    mode: static
+    result: pass
+    checkedAt: 2026-11-28T23:25:50.727Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1550
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+releaseUpdatedAt: 2026-11-28T23:25:50.941Z
+metadataUpdatedAt: 2026-11-28T23:25:50.941Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/Alooshy0827/dsh-skin-claude/25e883d6d86b76eaff4b42a0aaeb50e01f73581e/qa/v0.2.0/light-home.jpg
+updatedAt: 2026-11-28T23:25:50.941Z

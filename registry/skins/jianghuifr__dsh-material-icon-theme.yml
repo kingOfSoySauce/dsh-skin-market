@@ -20,36 +20,50 @@ install:
   target: github:jianghuifr/dsh-material-icon-theme#aa5ab7ea404674e20403cecf2b4269257e6251fc
   version: 0.1.2
   commit: aa5ab7ea404674e20403cecf2b4269257e6251fc
+  npm:
+    name: "@jianghuifr/dsh-material-icon-theme"
+    version: 0.1.2
+    integrity: sha512-w+NQvuqEQWwd28izBwWfx8rC/5khuOMv0FaSMKDqq1r1ZGmarLuX6SQ9I7ZfdDlmgmgAKkCZh15NWKU336AJ2w==
+    repository: https://github.com/jianghuifr/dsh-material-icon-theme
+    gitHead: aa5ab7ea404674e20403cecf2b4269257e6251fc
 compatibility:
-  dsh: unverified
+  dsh: ">=0.2.2-rc.1"
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/jianghuifr/dsh-material-icon-theme/aa5ab7ea404674e20403cecf2b4269257e6251fc/docs/before-after.png
   - https://raw.githubusercontent.com/jianghuifr/dsh-material-icon-theme/aa5ab7ea404674e20403cecf2b4269257e6251fc/docs/workspace-folders.png
   - https://raw.githubusercontent.com/jianghuifr/dsh-material-icon-theme/aa5ab7ea404674e20403cecf2b4269257e6251fc/docs/settings.png
+listScreenshot: https://raw.githubusercontent.com/jianghuifr/dsh-material-icon-theme/aa5ab7ea404674e20403cecf2b4269257e6251fc/docs/before-after.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: improve
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: aa5ab7ea404674e20403cecf2b4269257e6251fc
+    packageVersion: 0.1.2
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.1"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-23T23:23:12.236Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1568
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+featuredRank: 1568
+releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/jianghuifr/dsh-material-icon-theme/aa5ab7ea404674e20403cecf2b4269257e6251fc/docs/before-after.png
+updatedAt: 2026-11-28T23:23:46.648Z

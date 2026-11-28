@@ -22,7 +22,7 @@ install:
   version: 0.2.1
   commit: f2a6637c9d5f1617c4cdb9ed93b2f0899fd19be1
 compatibility:
-  dsh: unverified
+  dsh: ">=0.2.2-rc.1"
   platform:
     - web
 screenshots:
@@ -31,8 +31,9 @@ screenshots:
   - https://raw.githubusercontent.com/Menpengpeng/dsh-music-player/f2a6637c9d5f1617c4cdb9ed93b2f0899fd19be1/screenshots/03-playlist.png
   - https://raw.githubusercontent.com/Menpengpeng/dsh-music-player/f2a6637c9d5f1617c4cdb9ed93b2f0899fd19be1/screenshots/05-favorites.png
   - https://raw.githubusercontent.com/Menpengpeng/dsh-music-player/f2a6637c9d5f1617c4cdb9ed93b2f0899fd19be1/screenshots/04-login.png
+listScreenshot: https://raw.githubusercontent.com/Menpengpeng/dsh-music-player/f2a6637c9d5f1617c4cdb9ed93b2f0899fd19be1/screenshots/01-search.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
@@ -44,13 +45,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions: []
+  scan:
+    commit: f2a6637c9d5f1617c4cdb9ed93b2f0899fd19be1
+    packageVersion: 0.2.1
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.1"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-24T22:18:51.149Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1574
 starsSnapshot: 1
+featuredRank: 1574
 releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/Menpengpeng/dsh-music-player/f2a6637c9d5f1617c4cdb9ed93b2f0899fd19be1/screenshots/01-search.png
+updatedAt: 2026-11-28T23:23:46.648Z

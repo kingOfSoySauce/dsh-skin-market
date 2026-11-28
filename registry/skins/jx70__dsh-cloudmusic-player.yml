@@ -17,12 +17,15 @@ modes:
   - light
   - dark
 install:
-  target: github:jx70/dsh-cloudmusic-player#ed72ca1c0f46d8c6be017deabe5294e32762bb63
-  version: 0.7.22
-  commit: ed72ca1c0f46d8c6be017deabe5294e32762bb63
+  target: github:jx70/dsh-cloudmusic-player#bedfc6fbd1faa759a796adbfc5b92682e0c6f70c
+  version: 0.7.23
+  commit: bedfc6fbd1faa759a796adbfc5b92682e0c6f70c
   desktop:
-    mode: manual-only
-    reason: npm-repository-mismatch
+    mode: managed
+    registry: npm
+    packageName: dsh-cloudmusic-player
+    packageVersion: 0.7.23
+    integrity: sha512-/4qZxatuEzm7+z3t+YWCfTGf1aqdQPimjo/hiURHDVBSi9XBYJTCCOtb82y5d2pAbe0hKYjhkk7lUJJKh3yUMg==
 compatibility:
   dsh: 0.1.0--rc.6-4b6bfb.svg || 0.1.0-rc.6
   platform:
@@ -43,22 +46,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.1.0--rc.6-4b6bfb.svg || 0.1.0-rc.6 未被本次检测范围 >=0.1.0-rc.6 完全覆盖（固定版本 ed72ca1c0f46d8c6be017deabe5294e32762bb63）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.1.0--rc.6-4b6bfb.svg || 0.1.0-rc.6 未被本次检测范围 >=0.1.0-rc.6 完全覆盖（固定版本 bedfc6fbd1faa759a796adbfc5b92682e0c6f70c）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: ed72ca1c0f46d8c6be017deabe5294e32762bb63
-    packageVersion: 0.7.22
+    commit: bedfc6fbd1faa759a796adbfc5b92682e0c6f70c
+    packageVersion: 0.7.23
     scannerVersion: static-v2
     dshVersion: ">=0.1.0-rc.6"
     mode: static
     result: pass
-    checkedAt: 2026-11-27T21:04:56.267Z
+    checkedAt: 2026-11-28T23:25:19.245Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1526
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-27T21:04:56.476Z
-metadataUpdatedAt: 2026-11-27T21:04:56.476Z
+releaseUpdatedAt: 2026-11-28T23:25:19.466Z
+metadataUpdatedAt: 2026-11-28T23:25:19.466Z
 starsUpdatedAt: 2026-11-15T16:38:24.792Z
-updatedAt: 2026-11-27T21:04:56.476Z
+updatedAt: 2026-11-28T23:25:19.466Z

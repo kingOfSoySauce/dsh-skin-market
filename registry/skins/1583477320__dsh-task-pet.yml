@@ -20,6 +20,12 @@ install:
   target: github:1583477320/dsh-task-pet#f48536e0dea265630e86ff422be789e3fe4d83e8
   version: 0.1.0
   commit: f48536e0dea265630e86ff422be789e3fe4d83e8
+  npm:
+    name: dsh-task-pet
+    version: 0.1.0
+    integrity: sha512-YrHO1cob1/GOTUIQ5iFVlLvyjuzlb16IlBVCh6/2U24YDNHsNmjHyUtNINgkdRF0gvl2ubG8SR+B7drMtgNdpw==
+    repository: https://github.com/1583477320/dsh-task-pet
+    gitHead: f48536e0dea265630e86ff422be789e3fe4d83e8
 compatibility:
   dsh: unverified
   platform:
@@ -27,6 +33,7 @@ compatibility:
 screenshots:
   - https://raw.githubusercontent.com/1583477320/dsh-task-pet/f48536e0dea265630e86ff422be789e3fe4d83e8/docs/desktop.png
   - https://raw.githubusercontent.com/1583477320/dsh-task-pet/f48536e0dea265630e86ff422be789e3fe4d83e8/docs/inapp.png
+listScreenshot: https://raw.githubusercontent.com/1583477320/dsh-task-pet/f48536e0dea265630e86ff422be789e3fe4d83e8/docs/desktop.png
 review:
   compatibility: unverified
   preview: verified
@@ -40,16 +47,23 @@ health:
     installCommand: improve
     topic: improve
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: f48536e0dea265630e86ff422be789e3fe4d83e8
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-15T20:43:38.904Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1548
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+featuredRank: 1548
+releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/1583477320/dsh-task-pet/f48536e0dea265630e86ff422be789e3fe4d83e8/docs/desktop.png
+updatedAt: 2026-11-28T23:23:46.648Z

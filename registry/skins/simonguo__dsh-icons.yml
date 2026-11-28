@@ -19,33 +19,48 @@ install:
   target: github:simonguo/dsh-icons#aca98dbd93353b5644ca690818457c756db9e303
   version: 1.0.1
   commit: aca98dbd93353b5644ca690818457c756db9e303
+  npm:
+    name: dsh-icons
+    version: 1.0.1
+    integrity: sha512-F3tp8dH6hCjrrrdZSo04G2XhsHf0FQRobR0rnQcsGdE4rvy2ff+BdRYJjkXwtgp4kGib3D2tJHDMxunVj3psfw==
+    repository: https://github.com/simonguo/dsh-icons
+    gitHead: aca98dbd93353b5644ca690818457c756db9e303
 compatibility:
   dsh: 0.2.2-rc.1
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/simonguo/dsh-icons/aca98dbd93353b5644ca690818457c756db9e303/docs/images/native-file-tree.webp
+listScreenshot: https://raw.githubusercontent.com/simonguo/dsh-icons/aca98dbd93353b5644ca690818457c756db9e303/docs/images/native-file-tree.webp
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: improve
     topic: pass
   suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: aca98dbd93353b5644ca690818457c756db9e303
+    packageVersion: 1.0.1
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-16T22:01:14.283Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1587
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+featuredRank: 1587
+releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/simonguo/dsh-icons/aca98dbd93353b5644ca690818457c756db9e303/docs/images/native-file-tree.webp
+updatedAt: 2026-11-28T23:23:46.648Z

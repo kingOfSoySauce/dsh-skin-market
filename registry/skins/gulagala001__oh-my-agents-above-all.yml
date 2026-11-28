@@ -17,9 +17,12 @@ modes:
   - light
   - dark
 install:
-  target: github:gulagala001/oh-my-agents-above-all#894995a972874b88d00297359593be1d33a33550
-  version: 0.2.2-rc.3.omaa.0.17.16
-  commit: 894995a972874b88d00297359593be1d33a33550
+  target: github:gulagala001/oh-my-agents-above-all#5661a16d82d2a6f582d5b1cdcb25c48a39809058
+  version: 0.2.2-rc.3.omaa.0.17.19
+  commit: 5661a16d82d2a6f582d5b1cdcb25c48a39809058
+  desktop:
+    mode: manual-only
+    reason: npm-version-not-stable
 compatibility:
   dsh: 0.2.2-rc.3 || 0.2.2--rc.3-0969da || 0.2.2-rc.3.omaa
   platform:
@@ -27,28 +30,41 @@ compatibility:
 screenshots:
   - https://raw.githubusercontent.com/gulagala001/oh-my-agents-above-all/894995a972874b88d00297359593be1d33a33550/docs/images/frontend-015/codex-dark.png
   - https://raw.githubusercontent.com/gulagala001/oh-my-agents-above-all/894995a972874b88d00297359593be1d33a33550/docs/images/frontend-015/codex-light.png
+listScreenshot: https://raw.githubusercontent.com/gulagala001/oh-my-agents-above-all/894995a972874b88d00297359593be1d33a33550/docs/images/frontend-015/codex-dark.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: manual-only
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: improve
     installCommand: improve
     topic: pass
   suggestions:
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.3 || 0.2.2--rc.3-0969da || 0.2.2-rc.3.omaa 未被本次检测范围 0.2.2-rc.3 完全覆盖（固定版本 5661a16d82d2a6f582d5b1cdcb25c48a39809058）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 5661a16d82d2a6f582d5b1cdcb25c48a39809058
+    packageVersion: 0.2.2-rc.3.omaa.0.17.19
+    scannerVersion: static-v2
+    dshVersion: 0.2.2-rc.3
+    mode: static
+    result: unknown
+    checkedAt: 2026-11-28T23:24:26.512Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: Apache-2.0
   commercialUse: true
 featuredRank: 1561
 starsSnapshot: 4
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+releaseUpdatedAt: 2026-11-28T23:24:27.077Z
+metadataUpdatedAt: 2026-11-28T23:24:27.077Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/gulagala001/oh-my-agents-above-all/894995a972874b88d00297359593be1d33a33550/docs/images/frontend-015/codex-dark.png
+updatedAt: 2026-11-28T23:24:27.077Z
