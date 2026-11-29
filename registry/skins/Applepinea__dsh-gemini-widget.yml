@@ -1,0 +1,18 @@
+url: https://github.com/Applepinea/dsh-gemini-widget
+name:
+  zh: Gemini娘挂件
+  en: Gemini Girl Widget
+author: Applepinea
+description: 常驻 DSH 界面右下角的 Gemini娘人物挂件，五帧表情跟随会话状态切换——待机、思考时「吃大米」、等你确认授权时鼓嘴、点她时 >< 、回合结束时呲牙笑；旁边实时浮出上下文占用、Token、缓存命中率与余额，输入框下还有一条紧凑统计栏。支持拖动吸附四角、尺寸 64–180px 可调、透明度与按压音效（小黄鸭现场合成）。尺寸、音效、提醒开关都在设置面板里。
+category: pet
+tags:
+  - gemini
+  - catgirl
+  - desktop-pet
+  - telemetry
+  - token-usage
+  - session-state
+  - web-audio
+modes:
+  - light
+  - dark
