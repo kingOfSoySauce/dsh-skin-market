@@ -1,0 +1,53 @@
+id: u1s1.king.dsh.live2d.ras
+name:
+  zh: RAS Live2D 桌宠
+  en: RAISE A SUILEN Live2D Pet
+author: U1s1-king
+description: RAISE A SUILEN Live2D 桌宠：五位角色（LAYER、LOCK、MASKING、PAREO、CHU²）常驻右下角，可拖拽与切换 226 套换装，点击抚摸互动并带表情包与问候；模型本地同源加载，完全离线。
+repo: https://github.com/U1s1-king/dsh-live2d-ras
+package: dsh-live2d-ras
+rowId: ui-live2d-ras
+category: pet
+tags:
+  - pet
+modes:
+  - light
+  - dark
+install:
+  target: github:U1s1-king/dsh-live2d-ras#5edb32768bbd8b7af538ad33fb5fc158eea010fb
+  version: 0.1.0
+  commit: 5edb32768bbd8b7af538ad33fb5fc158eea010fb
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: CC-BY-NC-SA-4.0
+  commercialUse: false
+featuredRank: 1630
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+marketScreenshots:
+  - skin-screenshots/U1s1-king__dsh-live2d-ras/5edb32768bbd8b7af538ad33fb5fc158eea010fb/home.png
+  - skin-screenshots/U1s1-king__dsh-live2d-ras/5edb32768bbd8b7af538ad33fb5fc158eea010fb/conversation.png
+  - skin-screenshots/U1s1-king__dsh-live2d-ras/5edb32768bbd8b7af538ad33fb5fc158eea010fb/settings.png

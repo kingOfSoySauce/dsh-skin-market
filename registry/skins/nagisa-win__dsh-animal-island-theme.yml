@@ -1,0 +1,54 @@
+id: nagisa.win.dsh.animal.island.theme
+name:
+  zh: 动物岛主题
+  en: Animal Island Theme
+author: nagisa-win
+description: 动物岛主题：奶油色与青绿配色，胶囊按钮带按压底边、内嵌式开关，西文使用 Nunito 圆体，中文优化中西文间距、标点挤压与禁则换行；浅色与深色两套都包含。
+repo: https://github.com/nagisa-win/dsh-animal-island-theme
+package: dsh-animal-island-theme
+rowId: animal-island-theme
+category: skin
+tags:
+  - appearance
+  - theme
+modes:
+  - light
+  - dark
+install:
+  target: github:nagisa-win/dsh-animal-island-theme#96ddea7a1b774ced76a7b3e0c60bab4716175f27
+  version: 0.1.0
+  commit: 96ddea7a1b774ced76a7b3e0c60bab4716175f27
+compatibility:
+  dsh: ">=0.2.2-rc.1"
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: pass
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1617
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/home.png
+  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/conversation.png
+  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/settings.png

@@ -1,0 +1,54 @@
+id: herta.st.dsh.theme.herta
+name:
+  zh: 黑塔主题
+  en: Herta Theme
+author: HerTa-st
+description: 黑塔主题：启动时逐帧播放一段 ASCII 开场（冷启动一次，最多 15 秒即收场），界面换成紫罗兰配色，背景是一层可换壁纸；自带四张背景（默认「魔女阳台」），也可填图片网址、导入本机图片或用纯色，设置里另有「黑塔外观」页调遮罩与配色。
+repo: https://github.com/HerTa-st/dsh-theme-herta
+package: dsh-theme-herta
+rowId: ui-theme-herta
+category: skin
+tags:
+  - theme
+  - splash
+modes:
+  - light
+  - dark
+install:
+  target: github:HerTa-st/dsh-theme-herta#9fa4112e97f2b118cae6c8d780daca3241807978
+  version: 0.1.0
+  commit: 9fa4112e97f2b118cae6c8d780daca3241807978
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1606
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:07.095Z
+metadataUpdatedAt: 2026-11-29T05:29:07.095Z
+starsUpdatedAt: 2026-11-29T05:29:07.095Z
+updatedAt: 2026-11-29T05:29:07.095Z
+marketScreenshots:
+  - skin-screenshots/HerTa-st__dsh-theme-herta/9fa4112e97f2b118cae6c8d780daca3241807978/home.png
+  - skin-screenshots/HerTa-st__dsh-theme-herta/9fa4112e97f2b118cae6c8d780daca3241807978/conversation.png
+  - skin-screenshots/HerTa-st__dsh-theme-herta/9fa4112e97f2b118cae6c8d780daca3241807978/settings.png

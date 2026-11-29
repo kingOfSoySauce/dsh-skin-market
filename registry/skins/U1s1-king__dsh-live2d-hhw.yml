@@ -1,0 +1,53 @@
+id: u1s1.king.dsh.live2d.hhw
+name:
+  zh: HHW Live2D 桌宠
+  en: Hello, Happy World! Live2D Pet
+author: U1s1-king
+description: Hello, Happy World! Live2D 桌宠：五位角色（心、薰、育美、花音、美咲）常驻右下角，可拖拽、切换角色与 429 套换装，含点击抚摸互动、表情包与问候；模型同源本地加载，完全离线。
+repo: https://github.com/U1s1-king/dsh-live2d-hhw
+package: dsh-live2d-hhw
+rowId: ui-live2d-hhw
+category: pet
+tags:
+  - pet
+modes:
+  - light
+  - dark
+install:
+  target: github:U1s1-king/dsh-live2d-hhw#880be40fc1f06e0a317aa10e5830a0a2d5723749
+  version: 0.1.0
+  commit: 880be40fc1f06e0a317aa10e5830a0a2d5723749
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: CC-BY-NC-SA-4.0
+  commercialUse: false
+featuredRank: 1628
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+marketScreenshots:
+  - skin-screenshots/U1s1-king__dsh-live2d-hhw/880be40fc1f06e0a317aa10e5830a0a2d5723749/home.png
+  - skin-screenshots/U1s1-king__dsh-live2d-hhw/880be40fc1f06e0a317aa10e5830a0a2d5723749/conversation.png
+  - skin-screenshots/U1s1-king__dsh-live2d-hhw/880be40fc1f06e0a317aa10e5830a0a2d5723749/settings.png

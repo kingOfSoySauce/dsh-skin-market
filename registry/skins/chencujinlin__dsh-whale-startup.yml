@@ -1,0 +1,49 @@
+id: chencujinlin.dsh.whale.startup
+name:
+  zh: 鲸鱼娘开场
+  en: Whale Girl Startup
+author: chencujinlin
+description: 鲸鱼娘开场：桌面端启动时鲸鱼娘在原生加载页等候，拍走加载提示后居中放大、举手欢呼「开工！」，随即淡出退场；角色为七个关键姿势的有限动画，遵循「减少动态」偏好、默认无声音。
+repo: https://github.com/chencujinlin/dsh-whale-startup
+package: dsh-whale-startup
+rowId: whale-startup
+category: splash
+tags:
+  - splash
+modes:
+  - light
+  - dark
+install:
+  target: github:chencujinlin/dsh-whale-startup#2e29ac1ef194cf302a3b2b9de2bc91302dd908a8
+  version: 1.1.2
+  commit: 2e29ac1ef194cf302a3b2b9de2bc91302dd908a8
+compatibility:
+  dsh: 0.2.1-rc.2
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/chencujinlin/dsh-whale-startup/2e29ac1ef194cf302a3b2b9de2bc91302dd908a8/docs/preview.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: NOASSERTION
+  commercialUse: false
+featuredRank: 1599
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:07.095Z
+metadataUpdatedAt: 2026-11-29T05:29:07.095Z
+starsUpdatedAt: 2026-11-29T05:29:07.095Z
+updatedAt: 2026-11-29T05:29:07.095Z
+listScreenshot: https://raw.githubusercontent.com/chencujinlin/dsh-whale-startup/2e29ac1ef194cf302a3b2b9de2bc91302dd908a8/docs/preview.png

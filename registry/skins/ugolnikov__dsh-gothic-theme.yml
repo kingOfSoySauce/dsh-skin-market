@@ -1,0 +1,54 @@
+id: ugolnikov.dsh.gothic.theme
+name:
+  zh: 哥特主题
+  en: Gothic Theme
+author: ugolnikov
+description: 哥特主题：近黑表面、骨白文字与酒红主按钮（含发送键）重绘界面，品牌鱼标换成尖拱玫瑰花窗 SVG 徽记，会话时间后加小十字；共 82 个令牌，随外观浅/深开关，另附羊皮纸灰的浅色变体，不下载字体或素材。
+repo: https://github.com/ugolnikov/dsh-gothic-theme
+package: dsh-gothic-theme
+rowId: gothic-theme
+category: skin
+tags:
+  - theme
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:ugolnikov/dsh-gothic-theme#0f4778b6945eaf290ac5ef92c271ea90d4bd102c
+  version: 1.0.0
+  commit: 0f4778b6945eaf290ac5ef92c271ea90d4bd102c
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1629
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+marketScreenshots:
+  - skin-screenshots/ugolnikov__dsh-gothic-theme/0f4778b6945eaf290ac5ef92c271ea90d4bd102c/home.png
+  - skin-screenshots/ugolnikov__dsh-gothic-theme/0f4778b6945eaf290ac5ef92c271ea90d4bd102c/conversation.png
+  - skin-screenshots/ugolnikov__dsh-gothic-theme/0f4778b6945eaf290ac5ef92c271ea90d4bd102c/settings.png

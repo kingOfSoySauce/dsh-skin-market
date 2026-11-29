@@ -1,0 +1,55 @@
+id: zcslack17858645276.del.dsh.theme.tuner
+name:
+  zh: 主题调色器
+  en: Theme Color Tuner
+author: zcslack17858645276-del
+description: 主题调色器：在「设置 › 通用」加三行强调色/背景/前景选择，下拉胶囊里含 10 个预设色板、十六进制输入与恢复默认，点开即可调；只覆盖改动的那组令牌，语义色保持原样，选择存于本机 localStorage 并即时生效。
+repo: https://github.com/zcslack17858645276-del/dsh-theme-tuner
+package: "@local/dsh-theme-tuner"
+rowId: theme-tuner
+category: skin
+tags:
+  - theme
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:zcslack17858645276-del/dsh-theme-tuner#18f784cdec8337b449e82d6d7ee91573704b28a0
+  version: 0.1.0
+  commit: 18f784cdec8337b449e82d6d7ee91573704b28a0
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1639
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+marketScreenshots:
+  - skin-screenshots/zcslack17858645276-del__dsh-theme-tuner/18f784cdec8337b449e82d6d7ee91573704b28a0/home.png
+  - skin-screenshots/zcslack17858645276-del__dsh-theme-tuner/18f784cdec8337b449e82d6d7ee91573704b28a0/conversation.png
+  - skin-screenshots/zcslack17858645276-del__dsh-theme-tuner/18f784cdec8337b449e82d6d7ee91573704b28a0/settings.png

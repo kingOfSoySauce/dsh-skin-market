@@ -1,0 +1,52 @@
+id: enderbull.dsh.mist.ink.theme
+name:
+  zh: 雾墨
+  en: Mist Ink
+author: EnderBull
+description: 雾墨主题：把近黑底换成石墨灰并整体降低对比度，左侧栏做成悬浮毛玻璃卡片，输入区与弹层可调毛玻璃强度；只作用于深色模式，面板开关或 Ctrl+Alt+M 可随时切回默认深色。
+repo: https://github.com/EnderBull/dsh-mist-ink-theme
+package: dsh-mist-ink-theme
+rowId: dsh-mist-ink-theme
+category: skin
+tags:
+  - appearance
+  - theme
+modes:
+  - dark
+install:
+  target: github:EnderBull/dsh-mist-ink-theme#76a29e097f37bceaecf5db7282145bc82b0e0c47
+  version: 0.1.2
+  commit: 76a29e097f37bceaecf5db7282145bc82b0e0c47
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1602
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:07.095Z
+metadataUpdatedAt: 2026-11-29T05:29:07.095Z
+starsUpdatedAt: 2026-11-29T05:29:07.095Z
+updatedAt: 2026-11-29T05:29:07.095Z
+marketScreenshots:
+  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/home.png
+  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/conversation.png
+  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/settings.png

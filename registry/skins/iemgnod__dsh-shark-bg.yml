@@ -1,0 +1,54 @@
+id: iemgnod.dsh.shark.bg
+name:
+  zh: ASCII 鲨鱼背景层
+  en: ASCII Shark Backdrop
+author: iemgnod
+description: ASCII 鲨鱼背景层：8 种鲨鱼按体型缩放巡游、追捕上百条 boids 集群小鱼，默认 6 条，可在设置里调遮罩、数量、体型、密度、游速与网格浓度；随深浅色模式自适应，页面隐藏时暂停。
+repo: https://github.com/iemgnod/dsh-shark-bg
+package: dsh-shark-bg
+rowId: dsh-shark-bg
+category: skin
+tags:
+  - appearance
+  - theme
+  - motion
+modes:
+  - light
+  - dark
+install:
+  target: github:iemgnod/dsh-shark-bg#0b6046daf5eea768123eac0c37291c64e0be4657
+  version: 0.2.3
+  commit: 0b6046daf5eea768123eac0c37291c64e0be4657
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/iemgnod/dsh-shark-bg/0b6046daf5eea768123eac0c37291c64e0be4657/docs/light.png
+  - https://raw.githubusercontent.com/iemgnod/dsh-shark-bg/0b6046daf5eea768123eac0c37291c64e0be4657/docs/dark.png
+  - https://raw.githubusercontent.com/iemgnod/dsh-shark-bg/0b6046daf5eea768123eac0c37291c64e0be4657/docs/settings.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1608
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:07.095Z
+metadataUpdatedAt: 2026-11-29T05:29:07.095Z
+starsUpdatedAt: 2026-11-29T05:29:07.095Z
+updatedAt: 2026-11-29T05:29:07.095Z
+listScreenshot: https://raw.githubusercontent.com/iemgnod/dsh-shark-bg/0b6046daf5eea768123eac0c37291c64e0be4657/docs/light.png

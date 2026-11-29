@@ -1,0 +1,52 @@
+id: wang1293965662.ai.dsh.whale.float.desktop
+name:
+  zh: 小鲸鱼浮窗
+  en: Whale Float
+author: wang1293965662-ai
+description: 小鲸鱼浮窗桌宠：显示余额与峰谷时段，并用实时花销气泡提示，开合动画锚定不跳；支持鼠标拖拽与悬停高亮，随包便携后端与 1280×1280 立绘，启动 4 秒后自动拉起本地服务。
+repo: https://github.com/wang1293965662-ai/dsh-whale-float-desktop
+package: dsh-whale-float-desktop
+rowId: ui-pet-float
+category: pet
+tags:
+  - pet
+  - desktop
+modes:
+  - light
+  - dark
+install:
+  target: github:wang1293965662-ai/dsh-whale-float-desktop#68ec3d742bffba4573b171b997f70fa6070dd6bb
+  version: 2.0.0
+  commit: 68ec3d742bffba4573b171b997f70fa6070dd6bb
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/wang1293965662-ai/dsh-whale-float-desktop/68ec3d742bffba4573b171b997f70fa6070dd6bb/server/pet-art.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1631
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+listScreenshot: https://raw.githubusercontent.com/wang1293965662-ai/dsh-whale-float-desktop/68ec3d742bffba4573b171b997f70fa6070dd6bb/server/pet-art.png

@@ -1,0 +1,55 @@
+id: l359199387.dsh.pet.enhance
+name:
+  zh: 小蓝鲸增强
+  en: Little Blue Whale Enhancer
+author: l359199387
+description: 桌宠能力增强包：双击宠物打开对话，能看屏、口述带教并把步骤写入本机技能，违法或破坏性请求会拒绝或先确认；需先安装配套桌宠插件，目前仅支持 Windows 10/11。
+repo: https://github.com/l359199387/dsh-pet-enhance
+package: dsh-pet-enhance
+rowId: dsh-pet-enhance
+category: pet
+tags:
+  - pet
+  - assistant
+modes:
+  - light
+  - dark
+install:
+  target: github:l359199387/dsh-pet-enhance#76d1899aaa503f06dfc125e20e675a2b7a8fb66d
+  version: 1.0.0
+  commit: 76d1899aaa503f06dfc125e20e675a2b7a8fb66d
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: Apache-2.0
+  commercialUse: true
+featuredRank: 1613
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/home.png
+  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/conversation.png
+  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/settings.png

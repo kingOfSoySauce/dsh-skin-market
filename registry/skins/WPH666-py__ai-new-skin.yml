@@ -1,0 +1,55 @@
+id: wph666.py.ai.new.skin
+name:
+  zh: AI 娘壁纸
+  en: AI Girl Wallpaper
+author: WPH666-py
+description: AI 娘壁纸皮肤：65 张壁纸按单张（37）、一行两列（16）、两行两列（12）分组，一键设为编辑器背景或 Windows 桌面壁纸；编辑器背景选择存在浏览器本地，下次打开自动恢复。
+repo: https://github.com/WPH666-py/ai-new-skin
+package: ai-new-skin
+rowId: ai-new-skin
+category: skin
+tags:
+  - skin
+  - wallpaper
+modes:
+  - light
+  - dark
+install:
+  target: github:WPH666-py/ai-new-skin#2c14fe8637b5879716a4e6cba452c51084b7eebe
+  version: 0.1.0
+  commit: 2c14fe8637b5879716a4e6cba452c51084b7eebe
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1633
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+marketScreenshots:
+  - skin-screenshots/WPH666-py__ai-new-skin/2c14fe8637b5879716a4e6cba452c51084b7eebe/home.png
+  - skin-screenshots/WPH666-py__ai-new-skin/2c14fe8637b5879716a4e6cba452c51084b7eebe/conversation.png
+  - skin-screenshots/WPH666-py__ai-new-skin/2c14fe8637b5879716a4e6cba452c51084b7eebe/settings.png

@@ -1,0 +1,54 @@
+id: alterofficial.dsh.theme.sakura.mist
+name:
+  zh: 樱雾
+  en: Sakura Mist
+author: aLterofficial
+description: 樱雾主题：以暖玫瑰纸色与低饱和粉调重绘整套界面，浅色是暖樱纸、深色是暮樱，配圆角石子感、纸纹与柔光；注入一层自带样式表（配色令牌 + 纸纹）并跟随外观的浅色/深色开关。
+repo: https://github.com/aLterofficial/dsh-theme-sakura-mist
+package: dsh-theme-sakura-mist
+rowId: sakura-mist-theme
+category: skin
+tags:
+  - theme
+modes:
+  - light
+  - dark
+install:
+  target: github:aLterofficial/dsh-theme-sakura-mist#f5ca5db6c6cacc415889873763b1515c4716ea4e
+  version: 1.0.0
+  commit: f5ca5db6c6cacc415889873763b1515c4716ea4e
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1596
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:07.095Z
+metadataUpdatedAt: 2026-11-29T05:29:07.095Z
+starsUpdatedAt: 2026-11-29T05:29:07.095Z
+updatedAt: 2026-11-29T05:29:07.095Z
+marketScreenshots:
+  - skin-screenshots/aLterofficial__dsh-theme-sakura-mist/f5ca5db6c6cacc415889873763b1515c4716ea4e/home.png
+  - skin-screenshots/aLterofficial__dsh-theme-sakura-mist/f5ca5db6c6cacc415889873763b1515c4716ea4e/conversation.png
+  - skin-screenshots/aLterofficial__dsh-theme-sakura-mist/f5ca5db6c6cacc415889873763b1515c4716ea4e/settings.png

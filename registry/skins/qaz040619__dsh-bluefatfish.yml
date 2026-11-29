@@ -1,0 +1,53 @@
+id: qaz040619.dsh.bluefatfish
+name:
+  zh: 深海大肥鱼
+  en: Deep-Sea Bigfish
+author: qaz040619
+description: 深海大肥鱼皮肤：80 条令牌铺「晴海白昼」与「深海夜」两套配色，背景两层（海面图 + 海水纱）、侧栏渐变与鲸鱼娘水印，左上角大字标兼作皮肤总开关；运行中状态文案换成 10 条台词每 6 秒轮播，另注册一门「鲸鱼语」语言。
+repo: https://github.com/qaz040619/dsh-bluefatfish
+package: dsh-blue-fat-fish
+rowId: dsh-blue-fat-fish
+category: skin
+tags:
+  - skin
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:qaz040619/dsh-bluefatfish#ad5372f1baeba9543f6279a33adf90ec730c37e3
+  version: 1.0.1
+  commit: ad5372f1baeba9543f6279a33adf90ec730c37e3
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/qaz040619/dsh-bluefatfish/ad5372f1baeba9543f6279a33adf90ec730c37e3/docs/screenshots/01-overview.jpg
+  - https://raw.githubusercontent.com/qaz040619/dsh-bluefatfish/ad5372f1baeba9543f6279a33adf90ec730c37e3/docs/screenshots/02-turn-status.jpg
+  - https://raw.githubusercontent.com/qaz040619/dsh-bluefatfish/ad5372f1baeba9543f6279a33adf90ec730c37e3/docs/screenshots/03-switch-off.jpg
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: NOASSERTION
+  commercialUse: false
+featuredRank: 1618
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+listScreenshot: https://raw.githubusercontent.com/qaz040619/dsh-bluefatfish/ad5372f1baeba9543f6279a33adf90ec730c37e3/docs/screenshots/01-overview.jpg

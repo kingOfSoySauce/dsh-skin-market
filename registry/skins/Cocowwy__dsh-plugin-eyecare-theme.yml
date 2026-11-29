@@ -1,0 +1,53 @@
+id: cocowwy.dsh.plugin.eyecare.theme
+name:
+  zh: 护眼主题
+  en: Eye-care Theme
+author: Cocowwy
+description: 护眼主题：11 套协调配色（4 套亮色、7 套深色）覆盖页面、侧栏、输入区、文字、边框、状态色、Markdown、气泡与滚动条，点预设即时切换并记住选择；也可启用/停用/重置，或用 JSON 编辑器覆盖任意公开主题令牌。
+repo: https://github.com/Cocowwy/dsh-plugin-eyecare-theme
+package: dsh-plugin-eyecare-theme
+rowId: ui-eyecare-theme
+category: skin
+tags:
+  - theme
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:Cocowwy/dsh-plugin-eyecare-theme#fe51bbbceab78d1d480725fff7bfe87fcbc6da54
+  version: 0.2.0
+  commit: fe51bbbceab78d1d480725fff7bfe87fcbc6da54
+compatibility:
+  dsh: 0.1.0-rc.6
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1600
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:07.095Z
+metadataUpdatedAt: 2026-11-29T05:29:07.095Z
+starsUpdatedAt: 2026-11-29T05:29:07.095Z
+updatedAt: 2026-11-29T05:29:07.095Z
+marketScreenshots:
+  - skin-screenshots/Cocowwy__dsh-plugin-eyecare-theme/fe51bbbceab78d1d480725fff7bfe87fcbc6da54/home.png
+  - skin-screenshots/Cocowwy__dsh-plugin-eyecare-theme/fe51bbbceab78d1d480725fff7bfe87fcbc6da54/conversation.png
+  - skin-screenshots/Cocowwy__dsh-plugin-eyecare-theme/fe51bbbceab78d1d480725fff7bfe87fcbc6da54/settings.png

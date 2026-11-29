@@ -19183,6 +19183,816 @@
       },
       "override": true,
       "nameSource": "pinned README + maintainer copy review"
+    },
+    "alterofficial.dsh.theme.sakura.mist": {
+      "name": {
+        "zh": "樱雾",
+        "en": "Sakura Mist"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "樱雾主题：以暖玫瑰纸色与低饱和粉调重绘整套界面，浅色是暖樱纸、深色是暮樱，配圆角石子感、纸纹与柔光；注入一层自带样式表（配色令牌 + 纸纹）并跟随外观的浅色/深色开关。",
+        "en": "Sakura Mist theme: warm rose-paper and low-saturation pink tones reskin the interface in two schemes, Warm Sakura Paper for light and Dusk Sakura for dark, with stone-rounded corners, paper grain and soft glow; it injects its own stylesheet (palette tokens plus paper texture) and follows the light/dark appearance switch."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "2cfc72cbc5067c94a16a9d805988cd137f01d88f154dcadc955ccd565d8d8972",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "ayauta.dsh.music.player": {
+      "name": {
+        "zh": "本地 Hi-Res 音乐库",
+        "en": "Hi-Res Local Music"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "本地 Hi-Res 音乐播放器：侧栏底部常驻迷你播放行，展开为带进度与音量的播放面板，音乐库按歌曲、文件夹、专辑、艺术家、播放列表、收藏、最近添加与队列 8 类浏览；播放由独立 mpv 0.41+ 进程经 Windows 命名管道驱动。",
+        "en": "A local hi-res music player: a mini-player row docked in the sidebar expands into a progress-and-volume panel, and the library browses songs, folders, albums, artists, playlists, favorites, recent additions and the queue in eight views; playback runs in a separate mpv 0.41+ process over Windows named pipes."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "de0bb6996b1bb7b70e26791d8299f2ad5f8f750ae94159fe27692abc237a9869",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "bai111111.dsh.pet.luotianyi": {
+      "name": {
+        "zh": "洛天依桌宠",
+        "en": "Luo Tianyi Desktop Pet"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "洛天依桌宠：悬浮可拖动，抚摸、喂食、睡觉、换图等预设动作配台词气泡，台词可选预设或 AI 实时生成；支持 AI 自动抠图换形象，并带 token 用量与费用统计栏。",
+        "en": "Luo Tianyi desktop pet: a draggable singer with petting, feeding, sleeping and image-swap actions plus speech bubbles that use presets or live AI replies; AI background removal swaps her look, and a token-usage and cost panel sits below."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "a03b76af22c18fb1062a529a38a813452a22f2385f3ed8707f4bb4c34800bdb5",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "chencujinlin.dsh.whale.startup": {
+      "name": {
+        "zh": "鲸鱼娘开场",
+        "en": "Whale Girl Startup"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "鲸鱼娘开场：桌面端启动时鲸鱼娘在原生加载页等候，拍走加载提示后居中放大、举手欢呼「开工！」，随即淡出退场；角色为七个关键姿势的有限动画，遵循「减少动态」偏好、默认无声音。",
+        "en": "Whale Girl Startup: on desktop launch the whale girl waits on the native loading screen, swats the loading hint away, grows to centre and cheers before fading out; seven key poses drive the limited animation, it honours reduced-motion and starts silent."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "c78eae00cffb357bf63f6835fc6636eed67b6129000d90d6c05306fdd4ab04cc",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "cocowwy.dsh.plugin.eyecare.theme": {
+      "name": {
+        "zh": "护眼主题",
+        "en": "Eye-care Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "护眼主题：11 套协调配色（4 套亮色、7 套深色）覆盖页面、侧栏、输入区、文字、边框、状态色、Markdown、气泡与滚动条，点预设即时切换并记住选择；也可启用/停用/重置，或用 JSON 编辑器覆盖任意公开主题令牌。",
+        "en": "Eye-care Theme: eleven coordinated palettes (four light, seven dark) cover page, sidebar, input, text, borders, status colors, Markdown, bubbles and scrollbars, switching instantly from a preset and remembered across reloads; enable, disable or reset, or override any public theme token through a JSON editor."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "bb797f3d94ab3adc887b75f12e60f2b1b2a36da39abed3800d9b222e518a7b82",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "denghui1835.brand": {
+      "name": {
+        "zh": "南农计协品牌",
+        "en": "NJAU-CA Brand"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "协会品牌与人设包：用侧栏标识、页面标题和主题色替换界面品牌，并向系统提示词注入一段协会人设；主题色为 #0B5FFF（亮）与 #4D93F8（暗），品牌位以 priority -1 占用侧栏单值槽。",
+        "en": "An association brand and persona pack: it replaces the interface branding with a sidebar mark, page title and theme color, and injects an association persona into the system prompt; theme colors are #0B5FFF (light) and #4D93F8 (dark), with the brand slot claimed at priority -1."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "feb4eb9b8c259d5e78e57f307d0b747608e209c372ee4be9d10fe499740f2d25",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "enderbull.dsh.mist.ink.theme": {
+      "name": {
+        "zh": "雾墨",
+        "en": "Mist Ink"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "雾墨主题：把近黑底换成石墨灰并整体降低对比度，左侧栏做成悬浮毛玻璃卡片，输入区与弹层可调毛玻璃强度；只作用于深色模式，面板开关或 Ctrl+Alt+M 可随时切回默认深色。",
+        "en": "Mist Ink theme: swaps the near-black canvas for graphite grey with softer contrast, turns the sidebar into a floating frosted-glass card and offers adjustable glass strength for inputs and overlays; dark mode only, toggled from its panel or Ctrl+Alt+M."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "fe7eef8813728b8b6b1f0eff627416a2d903c9b3aa93f2be9ed88df1c1b5223e",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "eric782155.dsh.lilac.skin": {
+      "name": {
+        "zh": "丁香皮肤",
+        "en": "Lilac Skin"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "丁香皮肤：紫罗兰与丁香紫重绘整套界面，101 个颜色令牌各带浅/深两值——浅色是淡紫表面配深紫主按钮，深色转为近黑紫配淡丁香主按钮；用户气泡、轮次导航条与滚动条一并换色，停用即还原。",
+        "en": "Lilac Skin: violet and lilac repaint the whole interface with 101 color tokens, each carrying light and dark values — pale lilac surfaces with a deep purple primary button in light mode, near-black purple with pale lilac in dark — plus matching user bubbles, turn navigation bar and scrollbars; disabling it restores the defaults."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "bb32f103c7087b4e320f6e71de2d1627b9c16302a1c8ec242cad8e375a735096",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "fatihtoprakk.dsh.scaefy.light.themes": {
+      "name": {
+        "zh": "Scaefy 浅色主题集",
+        "en": "Scaefy Light Themes"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Scaefy 浅色主题集：27 套浅色配色，从 Scaefy OpenCode 浅色主题移植，整套覆盖界面语义色 token；在 设置 → 通用 → 外观 的「Scaefy theme」选择器里挑选，选择按浏览器保存。",
+        "en": "Scaefy light themes: 27 light palettes ported from the Scaefy OpenCode light themes, covering the full set of semantic interface color tokens; pick one from the Scaefy theme selector under Settings → General → Appearance, and the choice is stored in the browser."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "ba19e8f6757e97ea041796b94785da6327872d3adce985bb618272bd06fa74c0",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "fox007xp.dsh.plugin.bg.color": {
+      "name": {
+        "zh": "界面背景色调节",
+        "en": "Background Color Panel"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "界面背景色调节面板：8 套浅/深配色组合一键套用，也能用取色器或十六进制输入分区微调整窗、面板、浮层和侧边栏，改动即时生效、不刷新页面并记住选择。",
+        "en": "Background color panel: eight light/dark preset pairs apply in one click, with per-region pickers or hex input tuning the window, panels, overlays and sidebar; changes take effect instantly without a reload and persist."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "e2808260b35bd719466ab058b284f54e216d12896c5e21f2ebed62704e7f33ba",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "herta.st.dsh.theme.herta": {
+      "name": {
+        "zh": "黑塔主题",
+        "en": "Herta Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "黑塔主题：启动时逐帧播放一段 ASCII 开场（冷启动一次，最多 15 秒即收场），界面换成紫罗兰配色，背景是一层可换壁纸；自带四张背景（默认「魔女阳台」），也可填图片网址、导入本机图片或用纯色，设置里另有「黑塔外观」页调遮罩与配色。",
+        "en": "Herta Theme: a frame-by-frame ASCII opening plays on cold start (once, capped at 15 seconds), the interface turns violet, and a swapable wallpaper sits behind it; four built-in backgrounds ship with Witch Balcony as default, and the backdrop can also come from an image URL, a local import or a solid color, with a Herta Appearance settings page for mask and palette."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "558b544f2883b0b2f703ee0031c832f2e7f2bee90f0339db40df139a14ef3c46",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "hutao71566.dsh.skin.tianyi.azure": {
+      "name": {
+        "zh": "天依蓝",
+        "en": "Tianyi Azure"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "洛天依主题皮肤：亮色云端城堡与暗色夜空两套插画随明暗切换，强调色固定为 #66CCFF，侧栏带夜雨纸伞半身像与舞台光；插画浓度与侧栏装饰共 4 条滑条（亮暗各 2）可调。",
+        "en": "A Luo Tianyi theme skin: light cloud-castle and dark night-sky illustrations switch with the color scheme, the accent is fixed at #66CCFF, and the sidebar carries an umbrella portrait and stage light; four sliders (two per scheme) tune illustration density and sidebar decoration."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "ff3cdd357dc84fe2d62f239e498392686241d3d5eb8e076b654be80d0b9cb2f6",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "iemgnod.dsh.shark.bg": {
+      "name": {
+        "zh": "ASCII 鲨鱼背景层",
+        "en": "ASCII Shark Backdrop"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "ASCII 鲨鱼背景层：8 种鲨鱼按体型缩放巡游、追捕上百条 boids 集群小鱼，默认 6 条，可在设置里调遮罩、数量、体型、密度、游速与网格浓度；随深浅色模式自适应，页面隐藏时暂停。",
+        "en": "ASCII shark backdrop: eight species roam at scaled sizes and hunt shoals of boids fish, six by default, with mask, count, size, density, speed and grid controls in settings; adapts to light and dark and pauses while the page is hidden."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "e0d80d24b1864e18c17203087799c22b1fabd282de7e0d26fd4207aa49870d2f",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "jimmeebingo.dsh.music.deck": {
+      "name": {
+        "zh": "音乐卡",
+        "en": "Music Deck"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "悬浮音乐控制卡：读取 Windows 系统媒体会话（GSMTC），显示并控制 QQ 音乐、网易云音乐与 Spotify 的曲目、封面与进度；右下角常驻封面胶囊，可切换来源，窄窗口自动收成两行紧凑布局，仅支持 Windows 10 1809+ 与 Windows 11。",
+        "en": "Floating music controls: it reads Windows system media sessions (GSMTC) to show and control tracks, cover art and progress from QQ Music, NetEase Cloud Music and Spotify; a cover capsule stays in the lower-right corner, sources can be switched, narrow windows collapse to a two-row compact layout, and it supports Windows 10 1809+ and Windows 11 only."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "ecdc236ec4249fe995199043f7cb9c3f440b45ccc7e109ae13568e476c302909",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "km5473.dsh.customizable.theme": {
+      "name": {
+        "zh": "外观全项自定义",
+        "en": "Customizable Appearance"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "外观全项自定义：壁纸、明暗两套各 19 个颜色项、主题名/描述/欢迎语、浅深双名称与六个表情位全部可改，支持配置导出导入；另带 AI 生成配色（传立绘、填提示词、粘回 JSON 自动配好 19 色）与聊天框高斯/高级模糊开关。",
+        "en": "Customizable Appearance: wallpaper, 19 color slots per light and dark scheme, theme name, description, welcome line, scheme labels and six sticker slots are all editable, with config export and import; an AI palette mode takes a character illustration, fills the prompt and applies the pasted JSON to all 19 colors, alongside gaussian and advanced blur toggles for chat cards."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "1d0d0baf702af0aa5d70c727016a29a2ea7673c76bb7d923d35b8402c13af003",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "l359199387.dsh.pet.enhance": {
+      "name": {
+        "zh": "小蓝鲸增强",
+        "en": "Little Blue Whale Enhancer"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "桌宠能力增强包：双击宠物打开对话，能看屏、口述带教并把步骤写入本机技能，违法或破坏性请求会拒绝或先确认；需先安装配套桌宠插件，目前仅支持 Windows 10/11。",
+        "en": "A companion-pet enhancement pack: double-clicking the pet opens a chat where it can watch the screen, dictate step-by-step guidance and write those steps into local skills, while unsafe or destructive requests are refused or confirmed first; it requires the companion pet plugin and currently supports Windows 10/11 only."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "89bde14ef2bf1f7d0165fb235b71a9ceeb7b16c2a2dda6f807769cf5579c4856",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "lastseek.dsh.aurora.glass": {
+      "name": {
+        "zh": "极光玻璃 · 暗色",
+        "en": "Aurora Glass Dark"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "极光玻璃 · 暗色皮肤：极光壁纸配磨砂玻璃面板、细描边与薄荷绿签名色，137 个颜色令牌覆盖半透明近黑底与胶囊动作；只改令牌与样式表，不渲染自有 DOM、不联网。",
+        "en": "Aurora Glass Dark skin: aurora wallpaper with frosted panes, hairline borders and a mint accent, 137 colour tokens spanning translucent near-black surfaces and capsule actions; one theme plus one stylesheet, no extra DOM and no network."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "21249b848fb19656f17caeb296f6263334ca7ea9bc83bc74e2dc32363cbe3656",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "le.overdue.dsh.theme": {
+      "name": {
+        "zh": "Overdue 暖色主题",
+        "en": "Overdue Warm Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Overdue 暖色主题：一层配色令牌而非独立主题条目，浅色是奶油底配墨黑主按钮与柔和紫强调，深色是暖炭底配琥珀强调；后续新增令牌不覆盖、无设置项也不联网，另加一条鼠标悬停时的图标缩放样式。",
+        "en": "Overdue Warm theme: a token layer rather than a separate theme entry — cream surfaces with ink-black primary buttons and a soft purple accent in light, warm charcoal with amber in dark; tokens added later are left untouched, it adds no settings row and makes no network calls, plus a hover-only icon scale rule."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "50548c0b4ab207926b83c50d1d7561c4e9a47d9e86ed9780726b0636df371e83",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "lingqi.07.std.dsh.ui.theme": {
+      "name": {
+        "zh": "阿罗娜主题",
+        "en": "Arona Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "蔚蓝档案·阿罗娜主题：亮色浅蓝白底、暗色深蓝底的整套界面 token 配色随系统明暗切换，内置 3 张壁纸并支持上传自定义图；面板可选不透明或玻璃两档，侧栏带纹理与角色立绘。",
+        "en": "A Blue Archive Arona theme: a full interface token palette with light blue-white light mode and deep blue dark mode that follows the system scheme, three built-in wallpapers plus custom uploads, and a panel that switches between opaque and glass styles, with sidebar textures and a character portrait."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "ff90c44c5d295e39b7dd81265faf14739c0cf7b47c5b7ae3aa98c342ca6565e8",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "lqc11cql.dsh.comic.skin": {
+      "name": {
+        "zh": "漫画贴纸主题",
+        "en": "Comic Sticker Skin"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "漫画贴纸主题：新粗野主义漫画风，奶油网点纸底、墨线描边、硬投影与贴纸按钮覆盖聊天、侧栏、设置、菜单、弹窗、代码块与表格；纯 CSS，可从设置或输入框下方贴纸开关，关闭即回到原主题。",
+        "en": "Comic Sticker Skin: a neo-brutalist manga look with cream halftone paper, ink outlines, hard offset shadows and sticker buttons across chat, sidebar, settings, menus, dialogs, code blocks and tables; pure CSS, toggled from settings or a sticker under the composer, and off restores the previous theme."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "ace33f034195934505c80c334e83caa7e4f031a08f4763dd4069c4416be65e6f",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "mahiru0427.dsh.vesna.theme": {
+      "name": {
+        "zh": "薇斯纳主题",
+        "en": "Vesna Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "薇斯纳全窗口壁纸主题：浅色用奶白遮罩、深色用海军蓝遮罩，双手托脸的无边框壁纸铺满窗口，六款卡通表情接入侧栏「新会话」、欢迎区与发送按钮；聊天框可在液态玻璃与 3px 高斯模糊两种效果间切换。",
+        "en": "The Vesna full-window wallpaper theme: a cream veil in light mode and a navy veil in dark mode over a borderless face-in-hands wallpaper, with six cartoon expressions on the New Session entry, the welcome area and the send button; the chat surface switches between a liquid-glass effect and a 3px Gaussian blur."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "c2620a017581cff019877ef829dbe3ec784900f3526798384795b26459d81f63",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "nagisa.win.dsh.animal.island.theme": {
+      "name": {
+        "zh": "动物岛主题",
+        "en": "Animal Island Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "动物岛主题：奶油色与青绿配色，胶囊按钮带按压底边、内嵌式开关，西文使用 Nunito 圆体，中文优化中西文间距、标点挤压与禁则换行；浅色与深色两套都包含。",
+        "en": "Animal Island theme: cream and teal palette with pill buttons that have a pressed lip, inset switches, Nunito for Latin text and tuned CJK spacing, punctuation squeezing and line-break rules; light and dark are both included."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "f13405671b876bc37c9693ee3ff6185120f865b149ae85c0ba2d5ca02249546d",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "qaz040619.dsh.bluefatfish": {
+      "name": {
+        "zh": "深海大肥鱼",
+        "en": "Deep-Sea Bigfish"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "深海大肥鱼皮肤：80 条令牌铺「晴海白昼」与「深海夜」两套配色，背景两层（海面图 + 海水纱）、侧栏渐变与鲸鱼娘水印，左上角大字标兼作皮肤总开关；运行中状态文案换成 10 条台词每 6 秒轮播，另注册一门「鲸鱼语」语言。",
+        "en": "Deep-Sea Bigfish skin: 80 tokens paint two palettes, Clear-Sea Daylight and Deep-Sea Night, over a two-layer backdrop (sea surface plus water veil) with a gradient sidebar and a whale-girl watermark; the corner wordmark doubles as the on/off switch, and the running status line rotates through ten lines every six seconds through a bundled whale-language locale."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "0d545c6f2e63d6c1db858ce35b3a10b4d46e27fbe9595bf18ad685fcfb1205e1",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "raheemmi.dsh.theme.palette": {
+      "name": {
+        "zh": "调色盘",
+        "en": "Palette Picker"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "调色盘选择器：在 设置 → 通用 增加一行 9 套配色（含 Obsidian 近黑与 Cyberpunk 霓虹 HUD——自带 44px 网格、扫描线与渐变品牌标记），叠在当前明暗外观之上；选择写入插件配置并跨重启保留。",
+        "en": "A palette picker: a Settings → General row offers nine palettes (including the near-black Obsidian and the Cyberpunk neon HUD with its 44px grid, scanlines and gradient brand mark) layered over the current light or dark appearance; the choice is written to plugin config and survives restarts."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "22cc4d6a0fdcf72a62b94ed3118fad8d0bca2ac20d6093b429049b7272fbf704",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "saylordevs.dsh.plugin.theme.packs": {
+      "name": {
+        "zh": "编辑器主题包",
+        "en": "Editor Themes"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "编辑器主题包：19 套取自 vscodethemes 安装榜与一周热榜的编辑器配色（Tokyo Night 系列、GitHub Dark、One Dark Pro、Dracula、Monokai Pro、Everforest 等），在设置 ▸ 通用 ▸ 外观下方的主题行点选切换。",
+        "en": "Editor Themes: nineteen editor colour schemes drawn from vscodethemes' most-installed and weekly-trending lists (Tokyo Night variants, GitHub Dark, One Dark Pro, Dracula, Monokai Pro, Everforest and more), picked from a row under Appearance in General settings."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "e2273af32ed359a3052767527b6f639680c4050bf862d050612582896e595329",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "songwenhao.onedark.dsh.theme": {
+      "name": {
+        "zh": "One Dark Pro 三变体",
+        "en": "One Dark Pro Variants"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "One Dark Pro 主题：把 Atom 的 One Dark Pro 配色移植成三个深色变体（经典、Darker、Night Flat），注册为可切换主题并在设置里选；代码块用悬浮面板观感、圆角与语言胶囊，另带终端（TUI）主题。",
+        "en": "One Dark Pro theme: ports the Atom One Dark Pro palette into three dark variants (classic, Darker, Night Flat) registered as switchable themes picked in Settings, with floating-panel code blocks, rounded corners and a language pill, plus matching terminal (TUI) themes."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "cef4f279cdce59ca39bdfb2f1d688a0fe7b1477a77bfb1bf5d0089bd0db74c96",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "suwenner.dsh.live2d.theme": {
+      "name": {
+        "zh": "Live2D 背景与看板娘",
+        "en": "Live2D Backdrop & Companion"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Q 版 Live2D 看板娘与背景美化：内置 HK416、Pio 两个模型，支持眼神跟随、点击随机动作、拖动、缩放、隐藏与切换；设置面板可实时改背景图、主色、文本色与模型尺寸，配置写回插件文件。",
+        "en": "A chibi Live2D companion and backdrop pack: two built-in models (HK416 and Pio) support eye tracking, random click actions, dragging, scaling, hiding and switching; the settings panel edits the background image, accent, text color and model size live and writes the config back to disk."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "c9ac2bab7369368684662ba2a853dd4f654dd66934fe19f4f30a7975af31f75b",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "theheartfickle.dsh.one.dark.pro": {
+      "name": {
+        "zh": "One Dark Pro 四宫格",
+        "en": "One Dark Pro Four-mode"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "One Dark Pro 主题：把 VSCode 的 One Dark Pro 配色映射到主题令牌，并把外观设置的主题选择扩成 浅色 / 深色 / 跟随系统 / One Dark Pro 四宫格。",
+        "en": "One Dark Pro theme: maps the VSCode One Dark Pro palette onto theme tokens and extends the appearance picker into a four-cell grid of light, dark, follow-system and One Dark Pro."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "9eb2f46ae01e7e35803e2f50de6fc2776180dbc8a86ecbaeec629370bd5b3c80",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "u1s1.king.dsh.live2d.afterglow": {
+      "name": {
+        "zh": "Afterglow Live2D 桌宠",
+        "en": "Afterglow Live2D Companion"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Afterglow Live2D 桌宠：右下角站着 Afterglow 五位成员之一，可拖动、视线跟随鼠标、空闲随机动作与台词气泡，点击互动还能拍照存 PNG；角色与 426 套换装本地同源加载，切换面板显示角色头像与中文换装名。",
+        "en": "Afterglow Live2D companion: one of the five Afterglow members stands in the bottom-right corner, draggable, following the cursor, idling into random actions and speech bubbles, with click interaction and PNG snapshots; five characters and 426 outfits load locally from the same origin, and the switch panel shows character icons and Chinese outfit names."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "49a121f965c37f4a1a591a6c20739f011a983464f183fa2fd1a849bc0e37b928",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "u1s1.king.dsh.live2d.avemujica": {
+      "name": {
+        "zh": "Ave Mujica 桌宠",
+        "en": "Ave Mujica Live2D Pet"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Ave Mujica 五位成员的 Live2D 桌宠，合计 46 套换装；支持拖拽、角色切换与台词气泡，模型本地同源加载、零网络请求。",
+        "en": "A Live2D companion featuring the five Ave Mujica members with 46 outfits in total; it supports dragging, character switching and speech bubbles, with models loaded locally from the same origin and zero network requests."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "0c9c67e4ee03c4f68f80ad4a1d2eb13b94e7ed691605be25c958354dd11a1c17",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "u1s1.king.dsh.live2d.hhw": {
+      "name": {
+        "zh": "HHW Live2D 桌宠",
+        "en": "Hello, Happy World! Live2D Pet"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Hello, Happy World! Live2D 桌宠：五位角色（心、薰、育美、花音、美咲）常驻右下角，可拖拽、切换角色与 429 套换装，含点击抚摸互动、表情包与问候；模型同源本地加载，完全离线。",
+        "en": "Hello, Happy World! Live2D pet: five characters — Kokoro, Kaoru, Hagumi, Kanon and Misaki — sit at the bottom-right with drag, character switching and 429 outfits, plus click/pet interactions, emotes and greetings; models load locally and run fully offline."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "9daf05090bf3d336342a75e6a7c78ac88a127c3e70caeffceedfb12e350e576b",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "u1s1.king.dsh.live2d.morfonica": {
+      "name": {
+        "zh": "Morfonica Live2D 桌宠",
+        "en": "Morfonica Live2D Companion"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Morfonica Live2D 桌宠：右下角可选 Morfonica 五位成员，262 套换装（Cubism 2）本地加载、完全离线，支持拖动、点击/抚摸互动与表情包；模型位置与显示状态记忆在独立键里，另有每日问候与按季节/时刻触发的祝福台词。",
+        "en": "Morfonica Live2D companion: five Morfonica members with 262 outfits (Cubism 2) load locally and stay fully offline, draggable with click and pet interactions plus emoji reactions; position and visibility persist under dedicated keys, and the companion greets you daily with seasonal and hourly festival lines."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "4fd8187832b53fce3db5c1fbbf318b61f44628593e99b75305719142e27156e5",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "u1s1.king.dsh.live2d.pastelpalettes": {
+      "name": {
+        "zh": "Pastel*Palettes 桌宠",
+        "en": "Pastel*Palettes Live2D Pet"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Pastel*Palettes 五位成员的 Live2D 桌宠，合计 426 套换装（常服／演出／活动／生日等，中文换装名）；支持视线跟随、点击互动、拖拽移动与 PNG 拍照。",
+        "en": "A Live2D companion featuring the five Pastel*Palettes members with 426 outfits (casual, stage, event, birthday and more, with Chinese outfit names); it supports eye tracking, click interactions, dragging and PNG snapshots."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "9185c86a2282a09c1d234a47c906ea14972ada707b1a87fc1d233bf3e1d0418f",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "u1s1.king.dsh.live2d.ras": {
+      "name": {
+        "zh": "RAS Live2D 桌宠",
+        "en": "RAISE A SUILEN Live2D Pet"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "RAISE A SUILEN Live2D 桌宠：五位角色（LAYER、LOCK、MASKING、PAREO、CHU²）常驻右下角，可拖拽与切换 226 套换装，点击抚摸互动并带表情包与问候；模型本地同源加载，完全离线。",
+        "en": "RAISE A SUILEN Live2D pet: five characters — Layer, Lock, Masking, Pareo and Chu² — dock at the bottom-right with drag, 226 outfits, click/pet reactions plus emotes and greetings; models load locally and run fully offline."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "3f02c4e6c25be85d2206f03858d7b209494d5ccde2b6c46a6c6ed0ee30ba7a7f",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "ugolnikov.dsh.gothic.theme": {
+      "name": {
+        "zh": "哥特主题",
+        "en": "Gothic Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "哥特主题：近黑表面、骨白文字与酒红主按钮（含发送键）重绘界面，品牌鱼标换成尖拱玫瑰花窗 SVG 徽记，会话时间后加小十字；共 82 个令牌，随外观浅/深开关，另附羊皮纸灰的浅色变体，不下载字体或素材。",
+        "en": "Gothic Theme: near-black surfaces, bone text and oxblood primary buttons (composer send included) reskin the interface, the fish brand mark becomes a pointed-arch rose-window emblem and small crosses trail session times; 82 tokens follow the light/dark appearance switch, a parchment-grey light variant ships too, and no fonts or assets are downloaded."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "3955d61af0663ab4c027b45840e29b35743e15a958b7d79d692046f6881fa0b7",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "wang1293965662.ai.dsh.whale.float.desktop": {
+      "name": {
+        "zh": "小鲸鱼浮窗",
+        "en": "Whale Float"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "小鲸鱼浮窗桌宠：显示余额与峰谷时段，并用实时花销气泡提示，开合动画锚定不跳；支持鼠标拖拽与悬停高亮，随包便携后端与 1280×1280 立绘，启动 4 秒后自动拉起本地服务。",
+        "en": "A little-whale floating widget pet: it shows balance and peak/off-peak periods with live spending bubbles, and its anchored open/close animation never jumps; it supports mouse dragging and hover highlighting, ships a portable backend and a 1280×1280 illustration, and starts its local services four seconds after launch."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "64045fbf99165e08eae641489429acb351ac9e7510be57bc6664129d66447a38",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "wangquanqing.dsh.coopanion.pet": {
+      "name": {
+        "zh": "Coopanion 桌宠",
+        "en": "Coopanion Pet"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Coopanion 桌宠：鲸鱼娘与纯代码绘制的 Coo 两种形象在界面下沿走动，气泡显示你当前在看文件、写文件或跑命令等状态，配 3 条对话栈、悬停按钮条与右键菜单；音效由 Web Audio 合成，形象包在沙箱 iframe 内加载，桌面端另可开独立透明置顶窗口。",
+        "en": "Coopanion pet: a whale girl and the code-drawn Coo walk along the lower edge, with a bubble showing whether you are reading files, writing or running commands, a three-message dialogue stack, hover bar and context menu; effects are synthesised with Web Audio, figure packs run in a sandboxed iframe, and desktop can host her in a separate transparent always-on-top window."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "7849e0eefbe01dce4ec08102f72b2ffbe7b3adde940df3ea3e2ce732fc57549a",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "wha7ev9r.dsh.firefly.theme": {
+      "name": {
+        "zh": "薄荷萤火",
+        "en": "Firefly Mint Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "薄荷萤火：薄荷与青绿配色叠在浅/深两套外观之上，覆盖公开的主题令牌，并补一条 body 继承文字色规则，让未声明前景色的界面元素也落在萤火色板上；模型选择器里的模型名同样用主文字色保持可读，卸载即移除令牌层与样式。",
+        "en": "Firefly Mint Theme: mint and teal palettes layer over both light and dark appearances, overriding the documented theme tokens and adding an inherited body text color so surfaces without their own foreground follow the Firefly palette; model IDs in the picker stay legible on the primary label token, and unloading removes the layer and its style."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "0cb7c307b1e5705bc9894d80980a10ddb9a73dbdb51348d0d690834d8f3c47a1",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "wph666.py.ai.new.skin": {
+      "name": {
+        "zh": "AI 娘壁纸",
+        "en": "AI Girl Wallpaper"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "AI 娘壁纸皮肤：65 张壁纸按单张（37）、一行两列（16）、两行两列（12）分组，一键设为编辑器背景或 Windows 桌面壁纸；编辑器背景选择存在浏览器本地，下次打开自动恢复。",
+        "en": "An AI-girl wallpaper skin: 65 wallpapers grouped as singles (37), one-row pairs (16) and two-row grids (12), each set as the editor backdrop or as the Windows desktop wallpaper in one click; the editor-backdrop choice is stored in the browser and restored on the next visit."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "d853a1c61c16ddfd9a5209dd7881f7ea17dfe15bca6c0e8564975e867b80b379",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "wrh.byte.whale.girl.hud": {
+      "name": {
+        "zh": "小鲸鱼娘桌宠",
+        "en": "Whale Girl HUD"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "小鲸鱼娘桌宠：透明立绘悬浮在界面右下角并轻微上下漂浮，点击弹出气泡显示账号额度与本会话运行状态，Agent 运行时漂浮加快并出现绿色脉冲点；可拖动并记住位置，气泡打开期间每 60 秒刷新。",
+        "en": "Whale Girl HUD: a transparent cut-out mascot floats at the bottom-right, and clicking her shows account credit and the current session status while faster bobbing and a pulsing dot signal running work; drag to reposition with remembered placement, refreshing every 60 seconds while open."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "3b8106e67e74d28264cb7ef2160f2912a801d09592125104f80cc2cf7b6f755d",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "xenwithcode.xen.theme": {
+      "name": {
+        "zh": "XEN 主题",
+        "en": "XEN THEME"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "XEN 主题：以近黑 #101113 画布与 #D0E0F0 淡蓝灰文字为主的 ANSI 配色，每套明/暗各映射 118 个界面令牌，代码块套完整 ANSI 16 色语华与 JetBrains Mono；附带高对比模式与 /xen 命令一键回默认主题，浅色为同一色系的玫瑰粉变体。",
+        "en": "XEN THEME: an ANSI-based palette built on a near-black #101113 canvas with #D0E0F0 pastel blue-grey text, mapping 118 interface tokens per scheme and applying the full 16-color ANSI set to code blocks with JetBrains Mono; it adds a high-contrast mode and a /xen command to restore the default theme, plus a rose light variant of the same hue family."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "3df210ddf33b474f9f64e7fe4d7488bffa2ce4edb1bee9f8bc604beff62d4960",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "yujingqh.dsh.chat.bubble.skin": {
+      "name": {
+        "zh": "气泡聊天皮肤",
+        "en": "Bubble Chat Skin"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "社交软件风格气泡聊天皮肤：900px 宽对话区与可调高度输入框，6 套节气主题色加 AI／我的气泡独立配色；Ctrl+↑↓ 调输入框高度、Ctrl+Shift+←→ 调内容宽度，彩色气泡下代码块仍保持可读。",
+        "en": "A social-app-style bubble chat skin: a 900px conversation column with an adjustable input box, six solar-term palettes plus independent AI and user bubble colors; Ctrl+↑↓ adjusts input height and Ctrl+Shift+←→ adjusts content width, and code blocks stay readable inside colored bubbles."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "f9f7d931cd3130479a9d079c2e5da8985613176b6a3e00d8ad3251f6f31befc8",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "yuumakobayashi.dsh.retrogpt.skin": {
+      "name": {
+        "zh": "RetroGPT 皮肤",
+        "en": "RetroGPT Skin"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "RetroGPT 皮肤：复刻 2022 年 ChatGPT 网页版观感——深灰侧边栏、绿色标志、纸飞机发送按钮与单列对话，保留原有交互并支持浅色/深色切换，可在对话标题栏切换主题。",
+        "en": "RetroGPT Skin: recreates the 2022 ChatGPT web look with a dark grey sidebar, green mark, paper-plane send button and a single-column conversation, keeping existing interactions plus light and dark themes switched from the conversation title bar."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "60466f7a412c971bbd261a2782e507eceacc60e18b1e8c4794bee40d01c5877c",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "zcslack17858645276.del.dsh.theme.tuner": {
+      "name": {
+        "zh": "主题调色器",
+        "en": "Theme Color Tuner"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "主题调色器：在「设置 › 通用」加三行强调色/背景/前景选择，下拉胶囊里含 10 个预设色板、十六进制输入与恢复默认，点开即可调；只覆盖改动的那组令牌，语义色保持原样，选择存于本机 localStorage 并即时生效。",
+        "en": "Theme Color Tuner: adds accent, background and foreground rows to Settings › General with dropdown pills holding ten preset swatches, hex input and a reset, expanded inline; only the edited token group is overridden, semantic colors stay as shipped, and choices persist in localStorage and apply instantly."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "58f8a1a62f7b7f742595955e06973acaccd6c252eb3eefa9dd9e8dcce06c8085",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "zdjmrq.dsh.shadertoy.skin": {
+      "name": {
+        "zh": "ShaderToy 背景",
+        "en": "ShaderToy Backdrop"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "实时 ShaderToy 背景皮肤：零依赖 WebGL2 播放器加背景库与玻璃壳界面，自带 15 个预设（3 个自写 MIT、11 个第三方作品、1 个变体）；支持粘贴代码、多文件项目与本地目录导入，背景参数与自定义预设写入 shader-skin.json。",
+        "en": "A realtime ShaderToy backdrop skin: a zero-dependency WebGL2 player with a background library and glass shell, shipping 15 presets (three MIT originals, 11 third-party works, one variant); it imports pasted code, multi-file projects and local directories, and stores background settings and custom presets in shader-skin.json."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "4b8c74e648b0d0684f1fce01c5d8894a043a592b0612d53db830c71c0de245ec",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
     }
   }
 }

@@ -1,0 +1,50 @@
+id: wangquanqing.dsh.coopanion.pet
+name:
+  zh: Coopanion 桌宠
+  en: Coopanion Pet
+author: wangquanqing
+description: Coopanion 桌宠：鲸鱼娘与纯代码绘制的 Coo 两种形象在界面下沿走动，气泡显示你当前在看文件、写文件或跑命令等状态，配 3 条对话栈、悬停按钮条与右键菜单；音效由 Web Audio 合成，形象包在沙箱 iframe 内加载，桌面端另可开独立透明置顶窗口。
+repo: https://github.com/wangquanqing/dsh-coopanion-pet
+package: dsh-coopanion-pet
+rowId: dsh-coopanion-pet
+category: pet
+tags:
+  - pet
+modes:
+  - light
+  - dark
+install:
+  target: github:wangquanqing/dsh-coopanion-pet#22ff9a4ad9a29e4275137df6c359ac3dcc29a234
+  version: 1.9.1
+  commit: 22ff9a4ad9a29e4275137df6c359ac3dcc29a234
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/wangquanqing/dsh-coopanion-pet/22ff9a4ad9a29e4275137df6c359ac3dcc29a234/assets/whale/schemes/chatgpt/tex/hair_back.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: AGPL-3.0
+  commercialUse: true
+featuredRank: 1632
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+listScreenshot: https://raw.githubusercontent.com/wangquanqing/dsh-coopanion-pet/22ff9a4ad9a29e4275137df6c359ac3dcc29a234/assets/whale/schemes/chatgpt/tex/hair_back.png
