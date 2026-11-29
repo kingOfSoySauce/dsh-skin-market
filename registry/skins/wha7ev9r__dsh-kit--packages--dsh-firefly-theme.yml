@@ -1,0 +1,54 @@
+id: wha7ev9r.dsh.firefly.theme
+name:
+  zh: 薄荷萤火
+  en: Firefly Mint Theme
+author: wha7ev9r
+description: 薄荷萤火：薄荷与青绿配色叠在浅/深两套外观之上，覆盖公开的主题令牌，并补一条 body 继承文字色规则，让未声明前景色的界面元素也落在萤火色板上；模型选择器里的模型名同样用主文字色保持可读，卸载即移除令牌层与样式。
+repo: https://github.com/wha7ev9r/dsh-kit
+subpath: packages/dsh-firefly-theme
+package: "@wha7ever/dsh-firefly-theme"
+rowId: firefly-theme
+category: skin
+tags:
+  - theme
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:wha7ev9r/dsh-kit#b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868&path:/packages/dsh-firefly-theme
+  version: 0.1.2
+  commit: b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868
+compatibility:
+  dsh: 0.1.7-rc.2
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1634
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+marketScreenshots:
+  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/home.png
+  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/conversation.png
+  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/settings.png

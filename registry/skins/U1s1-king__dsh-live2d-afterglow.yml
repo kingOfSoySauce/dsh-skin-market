@@ -1,0 +1,53 @@
+id: u1s1.king.dsh.live2d.afterglow
+name:
+  zh: Afterglow Live2D 桌宠
+  en: Afterglow Live2D Companion
+author: U1s1-king
+description: Afterglow Live2D 桌宠：右下角站着 Afterglow 五位成员之一，可拖动、视线跟随鼠标、空闲随机动作与台词气泡，点击互动还能拍照存 PNG；角色与 426 套换装本地同源加载，切换面板显示角色头像与中文换装名。
+repo: https://github.com/U1s1-king/dsh-live2d-afterglow
+package: dsh-live2d-afterglow
+rowId: ui-live2d-afterglow
+category: pet
+tags:
+  - pet
+modes:
+  - light
+  - dark
+install:
+  target: github:U1s1-king/dsh-live2d-afterglow#108e8a811c08baecf3193f93cd5f926896dbe0f5
+  version: 0.1.0
+  commit: 108e8a811c08baecf3193f93cd5f926896dbe0f5
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: CC-BY-NC-SA-4.0
+  commercialUse: false
+featuredRank: 1624
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/U1s1-king__dsh-live2d-afterglow/108e8a811c08baecf3193f93cd5f926896dbe0f5/home.png
+  - skin-screenshots/U1s1-king__dsh-live2d-afterglow/108e8a811c08baecf3193f93cd5f926896dbe0f5/conversation.png
+  - skin-screenshots/U1s1-king__dsh-live2d-afterglow/108e8a811c08baecf3193f93cd5f926896dbe0f5/settings.png

@@ -1,0 +1,50 @@
+id: wrh.byte.whale.girl.hud
+name:
+  zh: 小鲸鱼娘桌宠
+  en: Whale Girl HUD
+author: wrh-byte
+description: 小鲸鱼娘桌宠：透明立绘悬浮在界面右下角并轻微上下漂浮，点击弹出气泡显示账号额度与本会话运行状态，Agent 运行时漂浮加快并出现绿色脉冲点；可拖动并记住位置，气泡打开期间每 60 秒刷新。
+repo: https://github.com/wrh-byte/Whale-girl-hud
+package: whale-girl-hud
+rowId: whale-girl-hud
+category: pet
+tags:
+  - pet
+modes:
+  - light
+  - dark
+install:
+  target: github:wrh-byte/Whale-girl-hud#fd79692f9c7de25fd8f5541063688008ce469b91
+  version: 1.4.0
+  commit: fd79692f9c7de25fd8f5541063688008ce469b91
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/assets/pet.webp
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1635
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+listScreenshot: https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/assets/pet.webp

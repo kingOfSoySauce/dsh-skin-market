@@ -1,0 +1,54 @@
+id: raheemmi.dsh.theme.palette
+name:
+  zh: 调色盘
+  en: Palette Picker
+author: raheemmi
+description: 调色盘选择器：在 设置 → 通用 增加一行 9 套配色（含 Obsidian 近黑与 Cyberpunk 霓虹 HUD——自带 44px 网格、扫描线与渐变品牌标记），叠在当前明暗外观之上；选择写入插件配置并跨重启保留。
+repo: https://github.com/raheemmi/dsh-theme-palette
+package: "@local/dsh-theme-palette"
+rowId: theme-palette
+category: skin
+tags:
+  - skin
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:raheemmi/dsh-theme-palette#b0486fdea6f97fbe559414e044af42b50b5b9e47
+  version: 1.0.0
+  commit: b0486fdea6f97fbe559414e044af42b50b5b9e47
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1619
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/home.png
+  - skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/conversation.png
+  - skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/settings.png

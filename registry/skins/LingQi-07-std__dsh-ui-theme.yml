@@ -1,0 +1,54 @@
+id: lingqi.07.std.dsh.ui.theme
+name:
+  zh: 阿罗娜主题
+  en: Arona Theme
+author: LingQi-07-std
+description: 蔚蓝档案·阿罗娜主题：亮色浅蓝白底、暗色深蓝底的整套界面 token 配色随系统明暗切换，内置 3 张壁纸并支持上传自定义图；面板可选不透明或玻璃两档，侧栏带纹理与角色立绘。
+repo: https://github.com/LingQi-07-std/dsh-ui-theme
+package: "@dsh-external/dsh-client-ui-theme-bluearchive"
+rowId: ui-theme-bluearchive
+category: skin
+tags:
+  - theme
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:LingQi-07-std/dsh-ui-theme#41a0534fe3b947e58eca83d719fabfc3c7056b36
+  version: 0.2.0-dev
+  commit: 41a0534fe3b947e58eca83d719fabfc3c7056b36
+compatibility:
+  dsh: ">=0.2.0-rc.2 <0.3.0"
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: pass
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1615
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/LingQi-07-std__dsh-ui-theme/41a0534fe3b947e58eca83d719fabfc3c7056b36/home.png
+  - skin-screenshots/LingQi-07-std__dsh-ui-theme/41a0534fe3b947e58eca83d719fabfc3c7056b36/conversation.png
+  - skin-screenshots/LingQi-07-std__dsh-ui-theme/41a0534fe3b947e58eca83d719fabfc3c7056b36/settings.png

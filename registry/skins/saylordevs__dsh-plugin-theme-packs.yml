@@ -1,0 +1,53 @@
+id: saylordevs.dsh.plugin.theme.packs
+name:
+  zh: 编辑器主题包
+  en: Editor Themes
+author: saylordevs
+description: 编辑器主题包：19 套取自 vscodethemes 安装榜与一周热榜的编辑器配色（Tokyo Night 系列、GitHub Dark、One Dark Pro、Dracula、Monokai Pro、Everforest 等），在设置 ▸ 通用 ▸ 外观下方的主题行点选切换。
+repo: https://github.com/saylordevs/dsh-plugin-theme-packs
+package: dsh-plugin-theme-packs
+rowId: theme-packs
+category: skin
+tags:
+  - appearance
+  - theme
+modes:
+  - light
+  - dark
+install:
+  target: github:saylordevs/dsh-plugin-theme-packs#6c8a5190c6eda94fbd876818e503714b9a1dd754
+  version: 0.2.0
+  commit: 6c8a5190c6eda94fbd876818e503714b9a1dd754
+compatibility:
+  dsh: ">=0.2.2-rc.4"
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1620
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/home.png
+  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/conversation.png
+  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/settings.png

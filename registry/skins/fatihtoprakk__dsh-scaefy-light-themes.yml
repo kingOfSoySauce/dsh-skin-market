@@ -1,0 +1,54 @@
+id: fatihtoprakk.dsh.scaefy.light.themes
+name:
+  zh: Scaefy 浅色主题集
+  en: Scaefy Light Themes
+author: fatihtoprakk
+description: Scaefy 浅色主题集：27 套浅色配色，从 Scaefy OpenCode 浅色主题移植，整套覆盖界面语义色 token；在 设置 → 通用 → 外观 的「Scaefy theme」选择器里挑选，选择按浏览器保存。
+repo: https://github.com/fatihtoprakk/dsh-scaefy-light-themes
+package: "@scaefy/dsh-light-themes"
+rowId: scaefy-light-themes
+category: skin
+tags:
+  - theme
+  - appearance
+modes:
+  - light
+install:
+  target: github:fatihtoprakk/dsh-scaefy-light-themes#920f561f1864379170367b424595369fc99f317f
+  version: 1.0.0
+  commit: 920f561f1864379170367b424595369fc99f317f
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1604
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:07.095Z
+metadataUpdatedAt: 2026-11-29T05:29:07.095Z
+starsUpdatedAt: 2026-11-29T05:29:07.095Z
+updatedAt: 2026-11-29T05:29:07.095Z
+marketScreenshots:
+  - skin-screenshots/fatihtoprakk__dsh-scaefy-light-themes/920f561f1864379170367b424595369fc99f317f/home.png
+  - skin-screenshots/fatihtoprakk__dsh-scaefy-light-themes/920f561f1864379170367b424595369fc99f317f/conversation.png
+  - skin-screenshots/fatihtoprakk__dsh-scaefy-light-themes/920f561f1864379170367b424595369fc99f317f/settings.png

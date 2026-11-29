@@ -1,0 +1,54 @@
+id: u1s1.king.dsh.live2d.avemujica
+name:
+  zh: Ave Mujica 桌宠
+  en: Ave Mujica Live2D Pet
+author: U1s1-king
+description: Ave Mujica 五位成员的 Live2D 桌宠，合计 46 套换装；支持拖拽、角色切换与台词气泡，模型本地同源加载、零网络请求。
+repo: https://github.com/U1s1-king/dsh-live2d-avemujica
+package: dsh-live2d-avemujica
+rowId: ui-avemujica
+category: pet
+tags:
+  - pet
+  - live2d
+modes:
+  - light
+  - dark
+install:
+  target: github:U1s1-king/dsh-live2d-avemujica#5da138eee99d87854181e78cc75fd9394894b5dc
+  version: 0.1.0
+  commit: 5da138eee99d87854181e78cc75fd9394894b5dc
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: CC-BY-NC-SA-4.0
+  commercialUse: false
+featuredRank: 1625
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/home.png
+  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/conversation.png
+  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/settings.png

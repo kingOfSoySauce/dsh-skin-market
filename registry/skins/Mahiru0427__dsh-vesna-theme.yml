@@ -1,0 +1,54 @@
+id: mahiru0427.dsh.vesna.theme
+name:
+  zh: 薇斯纳主题
+  en: Vesna Theme
+author: Mahiru0427
+description: 薇斯纳全窗口壁纸主题：浅色用奶白遮罩、深色用海军蓝遮罩，双手托脸的无边框壁纸铺满窗口，六款卡通表情接入侧栏「新会话」、欢迎区与发送按钮；聊天框可在液态玻璃与 3px 高斯模糊两种效果间切换。
+repo: https://github.com/Mahiru0427/dsh-vesna-theme
+package: dsh-vesna-theme
+rowId: vesna-theme
+category: skin
+tags:
+  - theme
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:Mahiru0427/dsh-vesna-theme#1852deef122467180d76c32fb86ad62308f5f09f
+  version: 0.3.6
+  commit: 1852deef122467180d76c32fb86ad62308f5f09f
+compatibility:
+  dsh: 0.2.0-rc.2
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: pass
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1616
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/home.png
+  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/conversation.png
+  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/settings.png

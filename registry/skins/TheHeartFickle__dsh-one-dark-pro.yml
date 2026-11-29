@@ -1,0 +1,55 @@
+id: theheartfickle.dsh.one.dark.pro
+name:
+  zh: One Dark Pro 四宫格
+  en: One Dark Pro Four-mode
+author: TheHeartFickle
+description: One Dark Pro 主题：把 VSCode 的 One Dark Pro 配色映射到主题令牌，并把外观设置的主题选择扩成 浅色 / 深色 / 跟随系统 / One Dark Pro 四宫格。
+repo: https://github.com/TheHeartFickle/dsh-one-dark-pro
+package: "@the-heart-fickle/dsh-one-dark-pro"
+rowId: one-dark-pro
+category: skin
+tags:
+  - appearance
+  - theme
+modes:
+  - light
+  - dark
+install:
+  target: github:TheHeartFickle/dsh-one-dark-pro#0071f108f84eff24f3ba44c3eb7176dbfafadba7
+  version: 0.1.0
+  commit: 0071f108f84eff24f3ba44c3eb7176dbfafadba7
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1623
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/TheHeartFickle__dsh-one-dark-pro/0071f108f84eff24f3ba44c3eb7176dbfafadba7/home.png
+  - skin-screenshots/TheHeartFickle__dsh-one-dark-pro/0071f108f84eff24f3ba44c3eb7176dbfafadba7/conversation.png
+  - skin-screenshots/TheHeartFickle__dsh-one-dark-pro/0071f108f84eff24f3ba44c3eb7176dbfafadba7/settings.png

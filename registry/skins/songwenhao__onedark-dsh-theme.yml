@@ -1,0 +1,52 @@
+id: songwenhao.onedark.dsh.theme
+name:
+  zh: One Dark Pro 三变体
+  en: One Dark Pro Variants
+author: songwenhao
+description: One Dark Pro 主题：把 Atom 的 One Dark Pro 配色移植成三个深色变体（经典、Darker、Night Flat），注册为可切换主题并在设置里选；代码块用悬浮面板观感、圆角与语言胶囊，另带终端（TUI）主题。
+repo: https://github.com/songwenhao/onedark-dsh-theme
+package: onedark-dsh-theme
+rowId: onedark
+category: skin
+tags:
+  - theme
+modes:
+  - dark
+install:
+  target: github:songwenhao/onedark-dsh-theme#3bcff00ebc8d8500268fd8ca1afe62ed187b9357
+  version: 0.2.1
+  commit: 3bcff00ebc8d8500268fd8ca1afe62ed187b9357
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1621
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/home.png
+  - skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/conversation.png
+  - skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/settings.png

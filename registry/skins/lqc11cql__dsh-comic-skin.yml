@@ -1,0 +1,52 @@
+id: lqc11cql.dsh.comic.skin
+name:
+  zh: 漫画贴纸主题
+  en: Comic Sticker Skin
+author: lqc11cql
+description: 漫画贴纸主题：新粗野主义漫画风，奶油网点纸底、墨线描边、硬投影与贴纸按钮覆盖聊天、侧栏、设置、菜单、弹窗、代码块与表格；纯 CSS，可从设置或输入框下方贴纸开关，关闭即回到原主题。
+repo: https://github.com/lqc11cql/dsh-comic-skin
+package: dsh-comic-skin
+rowId: comic-skin
+category: skin
+tags:
+  - appearance
+  - skin
+modes:
+  - light
+install:
+  target: github:lqc11cql/dsh-comic-skin#e797ae0e295d0138744cb05dfba6f5d5ae9c8b27
+  version: 1.0.2
+  commit: e797ae0e295d0138744cb05dfba6f5d5ae9c8b27
+compatibility:
+  dsh: 0.2.2-rc.3
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1614
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/lqc11cql__dsh-comic-skin/e797ae0e295d0138744cb05dfba6f5d5ae9c8b27/home.png
+  - skin-screenshots/lqc11cql__dsh-comic-skin/e797ae0e295d0138744cb05dfba6f5d5ae9c8b27/conversation.png
+  - skin-screenshots/lqc11cql__dsh-comic-skin/e797ae0e295d0138744cb05dfba6f5d5ae9c8b27/settings.png

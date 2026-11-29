@@ -1,0 +1,53 @@
+id: lastseek.dsh.aurora.glass
+name:
+  zh: 极光玻璃 · 暗色
+  en: Aurora Glass Dark
+author: lastseek
+description: 极光玻璃 · 暗色皮肤：极光壁纸配磨砂玻璃面板、细描边与薄荷绿签名色，137 个颜色令牌覆盖半透明近黑底与胶囊动作；只改令牌与样式表，不渲染自有 DOM、不联网。
+repo: https://github.com/lastseek/dsh-aurora-glass
+package: dsh-aurora-glass
+rowId: aurora-glass
+category: skin
+tags:
+  - appearance
+  - skin
+modes:
+  - dark
+install:
+  target: github:lastseek/dsh-aurora-glass#3c037b90b1d6dcebef9558d4368cce392c490e0a
+  version: 1.5.0
+  commit: 3c037b90b1d6dcebef9558d4368cce392c490e0a
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1611
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/lastseek__dsh-aurora-glass/3c037b90b1d6dcebef9558d4368cce392c490e0a/home.png
+  - skin-screenshots/lastseek__dsh-aurora-glass/3c037b90b1d6dcebef9558d4368cce392c490e0a/conversation.png
+  - skin-screenshots/lastseek__dsh-aurora-glass/3c037b90b1d6dcebef9558d4368cce392c490e0a/settings.png

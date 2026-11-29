@@ -1,0 +1,54 @@
+id: yuumakobayashi.dsh.retrogpt.skin
+name:
+  zh: RetroGPT 皮肤
+  en: RetroGPT Skin
+author: YuumaKobayashi
+description: RetroGPT 皮肤：复刻 2022 年 ChatGPT 网页版观感——深灰侧边栏、绿色标志、纸飞机发送按钮与单列对话，保留原有交互并支持浅色/深色切换，可在对话标题栏切换主题。
+repo: https://github.com/YuumaKobayashi/dsh-retroGPT-skin
+package: dsh-retrogpt-skin
+rowId: retrogpt-skin
+category: skin
+tags:
+  - appearance
+  - skin
+modes:
+  - light
+  - dark
+install:
+  target: github:YuumaKobayashi/dsh-retroGPT-skin#cd3800a0e045a52bed8f27ec0a5a0c2911bd0297
+  version: 0.7.5
+  commit: cd3800a0e045a52bed8f27ec0a5a0c2911bd0297
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1638
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+marketScreenshots:
+  - skin-screenshots/YuumaKobayashi__dsh-retroGPT-skin/cd3800a0e045a52bed8f27ec0a5a0c2911bd0297/home.png
+  - skin-screenshots/YuumaKobayashi__dsh-retroGPT-skin/cd3800a0e045a52bed8f27ec0a5a0c2911bd0297/conversation.png
+  - skin-screenshots/YuumaKobayashi__dsh-retroGPT-skin/cd3800a0e045a52bed8f27ec0a5a0c2911bd0297/settings.png

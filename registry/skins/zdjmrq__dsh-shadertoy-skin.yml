@@ -1,0 +1,52 @@
+id: zdjmrq.dsh.shadertoy.skin
+name:
+  zh: ShaderToy 背景
+  en: ShaderToy Backdrop
+author: zdjmrq
+description: 实时 ShaderToy 背景皮肤：零依赖 WebGL2 播放器加背景库与玻璃壳界面，自带 15 个预设（3 个自写 MIT、11 个第三方作品、1 个变体）；支持粘贴代码、多文件项目与本地目录导入，背景参数与自定义预设写入 shader-skin.json。
+repo: https://github.com/zdjmrq/dsh-shadertoy-skin
+package: dsh-shadertoy-skin
+rowId: shadertoy-skin
+category: skin
+tags:
+  - appearance
+  - shader
+modes:
+  - light
+  - dark
+install:
+  target: github:zdjmrq/dsh-shadertoy-skin#11e4c90091c5af724ed98d96aca84487ecccf539
+  version: 0.4.7
+  commit: 11e4c90091c5af724ed98d96aca84487ecccf539
+compatibility:
+  dsh: 0.2.2-rc.1
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1640
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+marketScreenshots:
+  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/home.png
+  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/conversation.png
+  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/settings.png

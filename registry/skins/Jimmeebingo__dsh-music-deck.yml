@@ -1,0 +1,54 @@
+id: jimmeebingo.dsh.music.deck
+name:
+  zh: 音乐卡
+  en: Music Deck
+author: Jimmeebingo
+description: 悬浮音乐控制卡：读取 Windows 系统媒体会话（GSMTC），显示并控制 QQ 音乐、网易云音乐与 Spotify 的曲目、封面与进度；右下角常驻封面胶囊，可切换来源，窄窗口自动收成两行紧凑布局，仅支持 Windows 10 1809+ 与 Windows 11。
+repo: https://github.com/Jimmeebingo/dsh-music-deck
+package: dsh-music-deck
+rowId: music-deck
+category: player
+tags:
+  - player
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:Jimmeebingo/dsh-music-deck#55942b112c6e17ba528b4846588425d85982021e
+  version: 1.0.4
+  commit: 55942b112c6e17ba528b4846588425d85982021e
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1609
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:07.095Z
+metadataUpdatedAt: 2026-11-29T05:29:07.095Z
+starsUpdatedAt: 2026-11-29T05:29:07.095Z
+updatedAt: 2026-11-29T05:29:07.095Z
+marketScreenshots:
+  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/home.png
+  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/conversation.png
+  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/settings.png

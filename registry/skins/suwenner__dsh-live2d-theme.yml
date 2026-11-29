@@ -1,0 +1,54 @@
+id: suwenner.dsh.live2d.theme
+name:
+  zh: Live2D 背景与看板娘
+  en: Live2D Backdrop & Companion
+author: suwenner
+description: Q 版 Live2D 看板娘与背景美化：内置 HK416、Pio 两个模型，支持眼神跟随、点击随机动作、拖动、缩放、隐藏与切换；设置面板可实时改背景图、主色、文本色与模型尺寸，配置写回插件文件。
+repo: https://github.com/suwenner/dsh-live2d-theme
+package: dsh-live2d-theme
+rowId: dsh-live2d-theme
+category: skin
+tags:
+  - appearance
+  - live2d
+modes:
+  - light
+  - dark
+install:
+  target: github:suwenner/dsh-live2d-theme#f712a463dc383558de0c720f12021939a85bcd63
+  version: 1.0.0
+  commit: f712a463dc383558de0c720f12021939a85bcd63
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1622
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:24.367Z
+metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+starsUpdatedAt: 2026-11-29T05:29:24.367Z
+updatedAt: 2026-11-29T05:29:24.367Z
+marketScreenshots:
+  - skin-screenshots/suwenner__dsh-live2d-theme/f712a463dc383558de0c720f12021939a85bcd63/home.png
+  - skin-screenshots/suwenner__dsh-live2d-theme/f712a463dc383558de0c720f12021939a85bcd63/conversation.png
+  - skin-screenshots/suwenner__dsh-live2d-theme/f712a463dc383558de0c720f12021939a85bcd63/settings.png

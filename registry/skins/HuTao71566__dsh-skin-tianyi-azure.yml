@@ -1,0 +1,55 @@
+id: hutao71566.dsh.skin.tianyi.azure
+name:
+  zh: 天依蓝
+  en: Tianyi Azure
+author: HuTao71566
+description: "洛天依主题皮肤：亮色云端城堡与暗色夜空两套插画随明暗切换，强调色固定为 #66CCFF，侧栏带夜雨纸伞半身像与舞台光；插画浓度与侧栏装饰共 4 条滑条（亮暗各 2）可调。"
+repo: https://github.com/HuTao71566/dsh-skin-tianyi-azure
+package: dsh-skin-tianyi-azure
+rowId: ui-skin-tianyi-azure
+category: skin
+tags:
+  - skin
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:HuTao71566/dsh-skin-tianyi-azure#5ebc24ffd6baeccd2338b56a5269b5191ff7bfcf
+  version: 1.17.0
+  commit: 5ebc24ffd6baeccd2338b56a5269b5191ff7bfcf
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1607
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:07.095Z
+metadataUpdatedAt: 2026-11-29T05:29:07.095Z
+starsUpdatedAt: 2026-11-29T05:29:07.095Z
+updatedAt: 2026-11-29T05:29:07.095Z
+marketScreenshots:
+  - skin-screenshots/HuTao71566__dsh-skin-tianyi-azure/5ebc24ffd6baeccd2338b56a5269b5191ff7bfcf/home.png
+  - skin-screenshots/HuTao71566__dsh-skin-tianyi-azure/5ebc24ffd6baeccd2338b56a5269b5191ff7bfcf/conversation.png
+  - skin-screenshots/HuTao71566__dsh-skin-tianyi-azure/5ebc24ffd6baeccd2338b56a5269b5191ff7bfcf/settings.png

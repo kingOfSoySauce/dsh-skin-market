@@ -1,0 +1,53 @@
+id: yujingqh.dsh.chat.bubble.skin
+name:
+  zh: 气泡聊天皮肤
+  en: Bubble Chat Skin
+author: yujingqh
+description: 社交软件风格气泡聊天皮肤：900px 宽对话区与可调高度输入框，6 套节气主题色加 AI／我的气泡独立配色；Ctrl+↑↓ 调输入框高度、Ctrl+Shift+←→ 调内容宽度，彩色气泡下代码块仍保持可读。
+repo: https://github.com/yujingqh/dsh-chat-bubble-skin
+package: dsh-chat-bubble
+rowId: dsh-chat-bubble
+category: skin
+tags:
+  - skin
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:yujingqh/dsh-chat-bubble-skin#dce59f838d30644fc01643aedfc3e91c76ec8397
+  version: 1.0.2
+  commit: dce59f838d30644fc01643aedfc3e91c76ec8397
+compatibility:
+  dsh: 0.1.7-rc.2 || 0.2.0-rc.2
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: improve
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1637
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+starsUpdatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-29T05:29:39.477Z
+marketScreenshots:
+  - skin-screenshots/yujingqh__dsh-chat-bubble-skin/dce59f838d30644fc01643aedfc3e91c76ec8397/home.png
+  - skin-screenshots/yujingqh__dsh-chat-bubble-skin/dce59f838d30644fc01643aedfc3e91c76ec8397/conversation.png
+  - skin-screenshots/yujingqh__dsh-chat-bubble-skin/dce59f838d30644fc01643aedfc3e91c76ec8397/settings.png
