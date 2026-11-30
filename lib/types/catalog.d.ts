@@ -23,6 +23,8 @@ export interface CatalogStoreOptions {
     refreshIntervalMs?: number;
     fetcher?: (url: string, init: RequestInit) => Promise<FetchResponse>;
     now?: () => number;
+    /** Apply release observations from the catalog envelope. Defaults to DSH_SKIN_MARKET_INSTALL_POLICY=1. */
+    installPolicy?: boolean;
 }
 export declare class CatalogStore {
     private readonly profileDir;
@@ -36,6 +38,9 @@ export declare class CatalogStore {
     private readonly refreshIntervalMs;
     private readonly fetcher;
     private readonly now;
+    private readonly installPolicy;
+    /** Fold release observations onto entries; disabled keeps the exact v1 catalog. */
+    private accepted;
     constructor(profileDir: string, options?: CatalogStoreOptions);
     snapshot(): CatalogSnapshot;
     refresh(force?: boolean): Promise<CatalogSnapshot>;

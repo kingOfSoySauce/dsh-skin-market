@@ -129,6 +129,19 @@ export declare class LoaderMetadataError extends Error {
 }
 export declare function packageLoaderOwnershipAt(packageDirectory: string, packageName: string): PackageLoaderOwnership;
 export declare function packageLoaderIdentities(profileDir: string, packageName: string): LoaderIdentity[];
+/** The sole primary loader id a package declares, or null when ambiguous. */
+export declare function packagePrimaryLoaderRowId(packageDirectory: string, packageName: string): string | null;
+/** The authoritative loader id of the artifact currently on disk, if any. */
+export declare function installedPrimaryLoaderRowId(profileDir: string, skin: SkinEntry): string | null;
+/**
+ * Replace a catalog rowId hint with the loader id the installed package declares.
+ *
+ * Catalog rowId stays required on the wire for clients published before this
+ * behavior existed, but the installed artifact is authoritative. Only packages
+ * whose installed source already matches the reviewed entry are considered, so
+ * a stale or foreign dependency never renames a catalog entry.
+ */
+export declare function reconcileCatalogLoaderIds(profileDir: string, skins: readonly SkinEntry[]): SkinEntry[];
 export declare function installedLoaderIdentities(profileDir: string, excludePackage?: string, excludedRootPackages?: readonly string[]): LoaderIdentity[];
 /** Root bundles whose reviewed predecessor can be withdrawn before selection. */
 export declare function verifiedDesktopLegacyPackages(profileDir: string, skin: SkinEntry): string[];

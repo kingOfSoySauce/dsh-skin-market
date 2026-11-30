@@ -1,4 +1,4 @@
-import type { CatalogFile, NpmInstallSource, SkinEntry } from './types.ts';
+import type { CatalogFile, InstallPolicy, NpmInstallSource, SkinEntry } from './types.ts';
 type WireSkinEntry = Omit<SkinEntry, 'install'> & {
     install: Omit<SkinEntry['install'], 'npm'>;
 };
@@ -6,6 +6,7 @@ type WireSkinEntry = Omit<SkinEntry, 'install'> & {
 export interface CatalogWireFile extends Omit<CatalogFile, 'skins'> {
     skins: WireSkinEntry[];
     npmSources?: Record<string, NpmInstallSource>;
+    installPolicies?: Record<string, InstallPolicy>;
 }
 /**
  * Expand the backwards-compatible wire format without mutating its input.

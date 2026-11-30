@@ -17,6 +17,7 @@ export declare function isNpmInstallTarget(skin: SkinEntry, target: string): boo
 export declare function repositoryIdentity(value: unknown): string | null;
 /** Validate the provenance fields before trusting a catalog's npm alternative. */
 export declare function reviewedNpmSourceError(skin: SkinEntry): string | null;
+export declare function isNpmDependencySpec(spec: string, packageName: string): boolean;
 /** Ordinary updates retain the source family recorded in the live profile. */
 export declare function updateInstallTarget(skin: SkinEntry, currentSpec: string | undefined): string;
 /**

@@ -85,6 +85,12 @@ export declare class SkinLifecycle {
     private readonly registryPlanCache;
     get waitingReason(): string | undefined;
     constructor(host: LifecycleHost, options: LifecycleOptions, catalog?: SkinEntry[]);
+    /** Installed loader ids are authoritative; the catalog value remains a hint. */
+    private setCatalog;
+    /** Adopt an actual loader id into the in-memory catalog and keep every later step consistent. */
+    private adoptLoaderRowId;
+    /** Re-read the installed package after materialization and adopt its primary loader id. */
+    private adoptInstalledLoaderRowId;
     get catalog(): SkinEntry[];
     private get hostKind();
     private get management();
@@ -196,6 +202,19 @@ export declare class SkinLifecycle {
     private assertReplacementArtifact;
     /** An ordinary Desktop update must retain the installed source family. */
     private desktopUpdateTarget;
+    /** The official in-place update target for an installed skin, when this Host can replace it. */
+    private managedUpdateTargetFor;
+    /**
+     * Replace an installed skin through the official pluginManager transaction.
+     * The Host removes the installed copy, installs the exact target and restores
+     * the removed version when the target fails.
+     * @param skin - the catalog entry whose target was already resolved.
+     * @param operation - the running update operation.
+     * @param target - the exact target the Host replaces the installed copy with.
+     * @returns true when the Host installed the target; false when it refused
+     *   before removing anything, so the ordinary install path may run.
+     */
+    private managedUpdateSkin;
     private installPackage;
     private installCompanions;
     private claimManagedCompanion;
