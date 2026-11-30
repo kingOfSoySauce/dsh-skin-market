@@ -1,3 +1,4 @@
+import type { OperationMessageKey, OperationMessageParams } from './operation-message.ts';
 import type { SkinEntry } from './types.ts';
 export type DesktopInstallSkin = Pick<SkinEntry, 'repo' | 'package' | 'subpath' | 'install' | 'review'>;
 export type DesktopInstallPlan = {
@@ -6,6 +7,8 @@ export type DesktopInstallPlan = {
 } | {
     kind: 'manual';
     reason: string;
+    reasonKey?: OperationMessageKey;
+    reasonParams?: OperationMessageParams;
 };
 /** Browser-safe policy shared by the market UI and the Host lifecycle. */
 export declare function desktopInstallPlan(skin: DesktopInstallSkin, official: boolean, allowUnverified?: boolean): DesktopInstallPlan;

@@ -1,8 +1,11 @@
 import { type CommandOptions, type CommandResult, type HostPnpmInvocation, type PluginRunner } from './commands.ts';
+import { type OperationMessageKey, type OperationMessageParams } from './operation-message.ts';
 import type { DshRuntime } from './types.ts';
 /** Structural Host service contract; no Electron or generated Client proxy dependency. */
 export interface OfficialPluginManagerLike {
     installBundle(spec: string, options?: Record<string, unknown>): Promise<unknown>;
+    /** DSH 0.2.x replaces an installed bundle in place, restoring it when the target fails. */
+    updateBundle?(name: string, version: string, options?: Record<string, unknown>): Promise<unknown>;
     removeBundle(name: string): Promise<unknown>;
     /** DSH 0.2.1 exposes the configured registry and its ordered fallbacks. */
     registries?(): Promise<unknown>;
@@ -72,10 +75,15 @@ export interface OfficialManagementEvents {
 export interface OfficialCapability {
     available: boolean;
     reason?: string;
+    reasonKey?: OperationMessageKey;
+    reasonParams?: OperationMessageParams;
 }
 export interface OfficialManagementCapabilities {
     install: OfficialCapability;
+    /** The install-based update path (`installBundle`) this market used before updateBundle was available. */
     update: OfficialCapability;
+    /** The official `pluginManager.updateBundle`: one Host transaction with its own rollback. */
+    managedUpdate: OfficialCapability;
     enable: OfficialCapability;
     disable: OfficialCapability;
     remove: OfficialCapability;
@@ -89,6 +97,16 @@ export interface OfficialInspectionOptions {
     registry?: string | null;
     signal?: AbortSignal;
 }
+/** The steps the Host announces while it replaces an installed bundle. */
+export type ManagedUpdateStep = 'checking' | 'removing' | 'installing' | 'restoring';
+/** One official in-place update: the exact target the Host replaces and how to follow its progress. */
+export interface ManagedUpdateOptions extends CommandOptions {
+    requestId: string;
+    /** The Git spec pinned to a full commit of the installed repository directory; required for Git copies. */
+    spec?: string;
+    /** The registry asked first, or null for pnpm's own configuration. */
+    registry?: string | null;
+}
 export interface OfficialManagementAdapter {
     /** Newly installed code on these Hosts may need restart; saving enablement is still supported. */
     readonly installRequiresRestart: boolean;
@@ -96,6 +114,8 @@ export interface OfficialManagementAdapter {
     setBundleEnabled(name: string, enabled: boolean, options?: CommandOptions): Promise<CommandResult>;
     setPluginEnabled(entryId: string, enabled: boolean, options?: CommandOptions): Promise<CommandResult>;
     inspect(spec: string, options?: OfficialInspectionOptions): Promise<unknown>;
+    /** Replace an installed bundle with a strictly newer version through the Host's own transaction. */
+    updateBundle?(name: string, version: string, options: ManagedUpdateOptions): Promise<CommandResult>;
     listBundles(): Promise<unknown>;
     listPlugins(): Promise<unknown>;
     /** Ordered registry bases supplied by the official host, when available. */

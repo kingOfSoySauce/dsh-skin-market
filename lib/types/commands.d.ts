@@ -1,5 +1,5 @@
 import type { MarketHostKind } from './types.ts';
-import type { OfficialInstallProgress, OfficialManagementAdapter, OfficialManagementResult } from './official-desktop.ts';
+import type { ManagedUpdateStep, OfficialInstallProgress, OfficialManagementAdapter, OfficialManagementResult } from './official-desktop.ts';
 import { type RegistryPlanProvider } from './registry-plan.ts';
 export interface CommandResult {
     exitCode: number | null;
@@ -17,6 +17,8 @@ export interface CommandOptions {
     onStdout?: (chunk: string) => void;
     onStderr?: (chunk: string) => void;
     onManagementState?: (state: OfficialInstallProgress) => void;
+    /** The official Host announced an update step for this operation's request id. */
+    onUpdateStep?: (step: ManagedUpdateStep) => void;
 }
 export type CommandExecutor = (file: string, args: readonly string[], options?: CommandOptions) => Promise<CommandResult>;
 export interface PluginInstallRequest {
