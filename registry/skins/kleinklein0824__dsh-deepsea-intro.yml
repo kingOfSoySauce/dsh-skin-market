@@ -1,14 +1,28 @@
-url: https://github.com/kleinklein0824/dsh-deepsea-intro
+id: kleinklein0824.dsh.deepsea.intro
 name:
   zh: 深海序章
   en: Deep-sea Intro
 author: kleinklein0824
 description: Twelve particle-based cold-start animations for DeepSeek Harness, with a live gallery preview and per-animation palette controls.
+repo: https://github.com/kleinklein0824/dsh-deepsea-intro
+package: dsh-deepsea-intro
+rowId: deepsea-intro
 category: splash
 tags:
   - animation
   - particles
   - cold-start
+modes:
+  - light
+  - dark
+install:
+  target: github:kleinklein0824/dsh-deepsea-intro#6dec315d0e3081be2565d34ad9cbf0eb30b51cc7
+  version: 0.1.0
+  commit: 6dec315d0e3081be2565d34ad9cbf0eb30b51cc7
+compatibility:
+  dsh: unverified
+  platform:
+    - web
 screenshots:
   - https://raw.githubusercontent.com/kleinklein0824/dsh-deepsea-intro/6dec315d0e3081be2565d34ad9cbf0eb30b51cc7/assets/preview-nebula.gif
   - https://raw.githubusercontent.com/kleinklein0824/dsh-deepsea-intro/6dec315d0e3081be2565d34ad9cbf0eb30b51cc7/assets/preview-sonar.gif
@@ -18,3 +32,28 @@ screenshots:
   - https://raw.githubusercontent.com/kleinklein0824/dsh-deepsea-intro/6dec315d0e3081be2565d34ad9cbf0eb30b51cc7/assets/preview-sonar-plus.gif
   - https://raw.githubusercontent.com/kleinklein0824/dsh-deepsea-intro/6dec315d0e3081be2565d34ad9cbf0eb30b51cc7/assets/preview-event-horizon.gif
   - https://raw.githubusercontent.com/kleinklein0824/dsh-deepsea-intro/6dec315d0e3081be2565d34ad9cbf0eb30b51cc7/assets/preview-aurora-loom.gif
+review:
+  compatibility: unverified
+  preview: verified
+  installation: manual-only
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: improve
+    installCommand: improve
+    topic: pass
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1000
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-30T22:52:10.226Z
+metadataUpdatedAt: 2026-11-30T22:52:10.226Z
+starsUpdatedAt: 2026-11-30T22:52:10.226Z
+updatedAt: 2026-11-30T22:52:10.226Z
