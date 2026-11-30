@@ -21,6 +21,12 @@ install:
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
+  npm:
+    name: dsh-eye-comfort
+    version: 0.3.27
+    integrity: sha512-usaCabVCjGriZXwRNu2gW6dX4WTBh6RVm1pp1fD2t/NKwDw1EMr2wv05HjKsxRolOY+VYiFH5Ka1nL2R1BZnqA==
+    repository: https://github.com/AaronKate/dsh-codex-appearance
+    gitHead: 3df0c173ebf49c4890f8d1d2f0690a9da2d3d146
 compatibility:
   dsh: 0.2.0-rc.2
   platform:
@@ -56,9 +62,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1000
-releaseUpdatedAt: 2026-11-26T23:40:11.589Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-11-30T09:23:22.214Z
 metadataUpdatedAt: 2026-11-26T23:40:11.589Z
 starsUpdatedAt: 2026-10-30T03:54:07.219Z
-updatedAt: 2026-11-26T23:40:11.589Z
+updatedAt: 2026-11-30T09:23:22.214Z

@@ -18,10 +18,17 @@ install:
   target: github:U1s1-king/dsh-live2d-avemujica#5da138eee99d87854181e78cc75fd9394894b5dc
   version: 0.1.0
   commit: 5da138eee99d87854181e78cc75fd9394894b5dc
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/home.png
+  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/conversation.png
+  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -34,21 +41,24 @@ health:
     compatibility: improve
     installation: pass
     installCommand: pass
-    topic: improve
+    topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 5da138eee99d87854181e78cc75fd9394894b5dc
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-30T09:23:06.882Z
+    findings: []
 license:
   code: CC-BY-NC-SA-4.0
   commercialUse: false
 featuredRank: 1625
-starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:24.367Z
-metadataUpdatedAt: 2026-11-29T05:29:24.367Z
-starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-11-29T05:29:24.367Z
-marketScreenshots:
-  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/home.png
-  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/conversation.png
-  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/settings.png
+starsSnapshot: 2
+releaseUpdatedAt: 2026-11-30T09:23:06.883Z
+metadataUpdatedAt: 2026-11-30T09:23:06.883Z
+starsUpdatedAt: 2026-11-30T09:23:06.883Z
+updatedAt: 2026-11-30T09:23:06.883Z

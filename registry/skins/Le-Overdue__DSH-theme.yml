@@ -18,11 +18,20 @@ install:
   target: github:Le-Overdue/DSH-theme#91c54d1f84b7a476dd76de4996965f432c3a2057
   version: 1.0.0
   commit: 91c54d1f84b7a476dd76de4996965f432c3a2057
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
     - web
-screenshots: []
+marketScreenshots:
+  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/home.png
+  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/conversation.png
+  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/settings.png
+screenshots:
+  - https://raw.githubusercontent.com/Le-Overdue/DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/assets/screenshot-1.png
+listScreenshot: https://raw.githubusercontent.com/Le-Overdue/DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/assets/screenshot-1.png
 review:
   compatibility: unverified
   preview: verified
@@ -30,24 +39,28 @@ review:
 health:
   status: improvements
   checks:
-    readmeScreenshots: pass
+    readmeScreenshots: improve
     compatibility: improve
     installation: pass
     installCommand: pass
-    topic: improve
+    topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 91c54d1f84b7a476dd76de4996965f432c3a2057
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-30T09:24:06.858Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1612
-starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:24.367Z
-metadataUpdatedAt: 2026-11-29T05:29:24.367Z
-starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-11-29T05:29:24.367Z
-marketScreenshots:
-  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/home.png
-  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/conversation.png
-  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/settings.png
+starsSnapshot: 1
+releaseUpdatedAt: 2026-11-30T09:24:06.963Z
+metadataUpdatedAt: 2026-11-30T09:24:06.963Z
+starsUpdatedAt: 2026-11-30T09:24:06.963Z
+updatedAt: 2026-11-30T09:24:06.963Z

@@ -15,9 +15,9 @@ modes:
   - light
   - dark
 install:
-  target: github:ahian-lee/dsh-bliss-glass#2613de7e173fbf8d5e6ef7f72838a9415aa30d8a
-  version: 1.0.5
-  commit: 2613de7e173fbf8d5e6ef7f72838a9415aa30d8a
+  target: github:ahian-lee/dsh-bliss-glass#2177b43bc839e80bb26f09a8b0ad2897490d77d9
+  version: 1.0.6
+  commit: 2177b43bc839e80bb26f09a8b0ad2897490d77d9
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -44,19 +44,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 2613de7e173fbf8d5e6ef7f72838a9415aa30d8a
-    packageVersion: 1.0.5
+    commit: 2177b43bc839e80bb26f09a8b0ad2897490d77d9
+    packageVersion: 1.0.6
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-16T09:16:27.050Z
+    checkedAt: 2026-11-30T09:23:22.858Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 999
-releaseUpdatedAt: 2026-11-16T09:48:54.442Z
-metadataUpdatedAt: 2026-11-16T09:48:54.442Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-11-30T09:23:23.788Z
+metadataUpdatedAt: 2026-11-30T09:23:23.788Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-11-16T09:48:54.442Z
+updatedAt: 2026-11-30T09:23:23.788Z

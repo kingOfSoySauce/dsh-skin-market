@@ -18,10 +18,17 @@ install:
   target: github:yujingqh/dsh-chat-bubble-skin#dce59f838d30644fc01643aedfc3e91c76ec8397
   version: 1.0.2
   commit: dce59f838d30644fc01643aedfc3e91c76ec8397
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: 0.1.7-rc.2 || 0.2.0-rc.2
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/yujingqh__dsh-chat-bubble-skin/dce59f838d30644fc01643aedfc3e91c76ec8397/home.png
+  - skin-screenshots/yujingqh__dsh-chat-bubble-skin/dce59f838d30644fc01643aedfc3e91c76ec8397/conversation.png
+  - skin-screenshots/yujingqh__dsh-chat-bubble-skin/dce59f838d30644fc01643aedfc3e91c76ec8397/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -31,23 +38,29 @@ health:
   status: improvements
   checks:
     readmeScreenshots: improve
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: improve
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: dce59f838d30644fc01643aedfc3e91c76ec8397
+    packageVersion: 1.0.2
+    scannerVersion: static-v2
+    dshVersion: 0.1.7-rc.2 || 0.2.0-rc.2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-30T09:23:12.598Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1637
-starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:39.477Z
-metadataUpdatedAt: 2026-11-29T05:29:39.477Z
-starsUpdatedAt: 2026-11-29T05:29:39.477Z
-updatedAt: 2026-11-29T05:29:39.477Z
-marketScreenshots:
-  - skin-screenshots/yujingqh__dsh-chat-bubble-skin/dce59f838d30644fc01643aedfc3e91c76ec8397/home.png
-  - skin-screenshots/yujingqh__dsh-chat-bubble-skin/dce59f838d30644fc01643aedfc3e91c76ec8397/conversation.png
-  - skin-screenshots/yujingqh__dsh-chat-bubble-skin/dce59f838d30644fc01643aedfc3e91c76ec8397/settings.png
+starsSnapshot: 2
+releaseUpdatedAt: 2026-11-30T09:23:12.599Z
+metadataUpdatedAt: 2026-11-30T09:23:12.599Z
+starsUpdatedAt: 2026-11-30T09:23:12.599Z
+updatedAt: 2026-11-30T09:23:12.599Z

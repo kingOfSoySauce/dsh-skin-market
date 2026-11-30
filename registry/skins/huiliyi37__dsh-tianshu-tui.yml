@@ -19,9 +19,12 @@ modes:
   - light
   - dark
 install:
-  target: github:huiliyi37/dsh-tianshu-tui#6719a0407e1930fcb9e706b22813d5304305c20d
-  version: 1.0.0-rc.5
-  commit: 6719a0407e1930fcb9e706b22813d5304305c20d
+  target: github:huiliyi37/dsh-tianshu-tui#60d32c12771538abe9c7770e65c08bbeabcbfea2
+  version: 1.0.0-rc.10
+  commit: 60d32c12771538abe9c7770e65c08bbeabcbfea2
+  desktop:
+    mode: manual-only
+    reason: npm-version-not-stable
 compatibility:
   dsh: 0.2.2-rc.1
   platform:
@@ -29,28 +32,41 @@ compatibility:
 screenshots:
   - https://raw.githubusercontent.com/huiliyi37/dsh-tianshu-tui/6719a0407e1930fcb9e706b22813d5304305c20d/docs/promo.png
   - https://raw.githubusercontent.com/huiliyi37/dsh-tianshu-tui/6719a0407e1930fcb9e706b22813d5304305c20d/docs/tui-screenshot.jpg
+listScreenshot: https://raw.githubusercontent.com/huiliyi37/dsh-tianshu-tui/6719a0407e1930fcb9e706b22813d5304305c20d/docs/promo.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: manual-only
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: improve
     installCommand: improve
     topic: pass
   suggestions:
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 未被本次检测范围 >=0.2.2-rc.3 <0.3.0-0 完全覆盖（固定版本 60d32c12771538abe9c7770e65c08bbeabcbfea2）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 60d32c12771538abe9c7770e65c08bbeabcbfea2
+    packageVersion: 1.0.0-rc.10
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.3 <0.3.0-0"
+    mode: static
+    result: unknown
+    checkedAt: 2026-11-30T09:20:23.332Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: Apache-2.0
   commercialUse: true
 featuredRank: 1641
 starsSnapshot: 319
-releaseUpdatedAt: 2026-11-30T08:48:30.673Z
-metadataUpdatedAt: 2026-11-30T08:48:30.673Z
+releaseUpdatedAt: 2026-11-30T09:20:23.593Z
+metadataUpdatedAt: 2026-11-30T09:20:23.593Z
 starsUpdatedAt: 2026-11-30T08:48:30.673Z
-updatedAt: 2026-11-30T08:48:30.673Z
-listScreenshot: https://raw.githubusercontent.com/huiliyi37/dsh-tianshu-tui/6719a0407e1930fcb9e706b22813d5304305c20d/docs/promo.png
+updatedAt: 2026-11-30T09:20:23.593Z

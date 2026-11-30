@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Anionex/dsh-eye-care#e242e3a836c64b9ed0e9411abd96b6d34478d2bf
-  version: 0.1.3
-  commit: e242e3a836c64b9ed0e9411abd96b6d34478d2bf
+  target: github:Anionex/dsh-eye-care#07b3cf77f836130e2ccd4457624eb5172f20cab3
+  version: 0.1.4
+  commit: 07b3cf77f836130e2ccd4457624eb5172f20cab3
   desktop:
     mode: managed
     registry: npm
     packageName: "@anionex/dsh-eye-care"
-    packageVersion: 0.1.3
-    integrity: sha512-Z4+XzQnt6idDgW/m7vbg7WkScKmF1eVU+pRt4WowVcE8uoVm+6BRJBeDdk8a9qKZ7DU9Fh0ScQ07yaOZhz2grg==
+    packageVersion: 0.1.4
+    integrity: sha512-cU3dFLjylRZYnJmEoJOxDN3+WrrzzVWF5hNP/2D+cLS//9HbDf1lk9Kgvaw75mRXY7uDOfR08eRsb91GO3+Ilg==
   npm:
     name: "@anionex/dsh-eye-care"
-    version: 0.1.3
-    integrity: sha512-Z4+XzQnt6idDgW/m7vbg7WkScKmF1eVU+pRt4WowVcE8uoVm+6BRJBeDdk8a9qKZ7DU9Fh0ScQ07yaOZhz2grg==
+    version: 0.1.4
+    integrity: sha512-cU3dFLjylRZYnJmEoJOxDN3+WrrzzVWF5hNP/2D+cLS//9HbDf1lk9Kgvaw75mRXY7uDOfR08eRsb91GO3+Ilg==
     repository: https://github.com/Anionex/dsh-eye-care
-    gitHead: e242e3a836c64b9ed0e9411abd96b6d34478d2bf
+    gitHead: 07b3cf77f836130e2ccd4457624eb5172f20cab3
 compatibility:
   dsh: ^0.1.0-rc.6
   platform:
@@ -55,20 +55,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: e242e3a836c64b9ed0e9411abd96b6d34478d2bf
-    packageVersion: 0.1.3
+    commit: 07b3cf77f836130e2ccd4457624eb5172f20cab3
+    packageVersion: 0.1.4
     scannerVersion: static-v2
-    dshVersion: ^0.1.0-rc.6 || 0.2.0-rc.2 || 0.2.1-rc.2
+    dshVersion: ^0.1.0-rc.6 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.2-rc.5 || 0.2.3-alpha.3
     mode: static
     result: pass
-    checkedAt: 2026-10-18T09:46:23.321Z
+    checkedAt: 2026-11-30T09:22:31.898Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
 featuredRank: 57
-releaseUpdatedAt: 2026-10-18T09:46:24.108Z
-metadataUpdatedAt: 2026-10-18T09:46:24.108Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-11-30T09:22:32.459Z
+metadataUpdatedAt: 2026-11-30T09:22:32.459Z
 starsUpdatedAt: 2026-09-18T21:37:28.559Z
-updatedAt: 2026-10-18T09:46:24.108Z
+updatedAt: 2026-11-30T09:22:32.459Z

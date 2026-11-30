@@ -18,25 +18,24 @@ install:
   version: 1.4.0
   commit: fd79692f9c7de25fd8f5541063688008ce469b91
 compatibility:
-  dsh: unverified
+  dsh: ">=0.2.1-rc.3 <0.3.0"
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/assets/pet.webp
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
     topic: improve
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
 license:
   code: MIT
@@ -44,7 +43,7 @@ license:
 featuredRank: 1635
 starsSnapshot: 0
 releaseUpdatedAt: 2026-11-29T05:29:39.477Z
-metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+metadataUpdatedAt: 2026-11-30T09:04:40.763Z
 starsUpdatedAt: 2026-11-29T05:29:39.477Z
-updatedAt: 2026-11-29T05:29:39.477Z
+updatedAt: 2026-11-30T09:04:40.763Z
 listScreenshot: https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/assets/pet.webp

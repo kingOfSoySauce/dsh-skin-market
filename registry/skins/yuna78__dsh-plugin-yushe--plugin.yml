@@ -22,6 +22,18 @@ install:
   target: github:yuna78/dsh-plugin-yushe#d0e6108ad91334d459f09065c90048433f9d400d&path:/plugin
   version: 0.55.0
   commit: d0e6108ad91334d459f09065c90048433f9d400d
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-plugin-yushe
+    packageVersion: 0.55.0
+    integrity: sha512-UniaCr+IrBf2Z1EMGPp6HORmGCt5FirzTzzlma6JDe7t5tWYj86CT8R4NkOWfjcMNHFjyqAHi9FRh/J9KmmovQ==
+  npm:
+    name: dsh-plugin-yushe
+    version: 0.55.0
+    integrity: sha512-UniaCr+IrBf2Z1EMGPp6HORmGCt5FirzTzzlma6JDe7t5tWYj86CT8R4NkOWfjcMNHFjyqAHi9FRh/J9KmmovQ==
+    repository: https://github.com/yuna78/dsh-plugin-yushe
+    gitHead: d0e6108ad91334d459f09065c90048433f9d400d
 compatibility:
   dsh: ">=0.2.1-rc.2 <0.3.0"
   platform:
@@ -32,6 +44,7 @@ screenshots:
   - https://raw.githubusercontent.com/yuna78/dsh-plugin-yushe/d0e6108ad91334d459f09065c90048433f9d400d/docs/screenshots/features.webp
   - https://raw.githubusercontent.com/yuna78/dsh-plugin-yushe/d0e6108ad91334d459f09065c90048433f9d400d/docs/screenshots/cast.webp
   - https://raw.githubusercontent.com/yuna78/dsh-plugin-yushe/d0e6108ad91334d459f09065c90048433f9d400d/docs/screenshots/poses.webp
+listScreenshot: https://raw.githubusercontent.com/yuna78/dsh-plugin-yushe/d0e6108ad91334d459f09065c90048433f9d400d/docs/screenshots/poses.gif
 review:
   compatibility: verified
   preview: verified
@@ -45,14 +58,25 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+  scan:
+    commit: d0e6108ad91334d459f09065c90048433f9d400d
+    packageVersion: 0.55.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.1-rc.2 <0.3.0"
+    mode: static
+    result: unknown
+    checkedAt: 2026-11-30T09:21:06.705Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1595
 starsSnapshot: 11
-releaseUpdatedAt: 2026-11-28T08:54:30.957Z
-metadataUpdatedAt: 2026-11-28T23:10:27.176Z
+releaseUpdatedAt: 2026-11-30T09:21:08.562Z
+metadataUpdatedAt: 2026-11-30T09:21:08.562Z
 starsUpdatedAt: 2026-11-28T08:54:30.957Z
-updatedAt: 2026-11-28T23:10:27.176Z
-listScreenshot: https://raw.githubusercontent.com/yuna78/dsh-plugin-yushe/d0e6108ad91334d459f09065c90048433f9d400d/docs/screenshots/poses.gif
+updatedAt: 2026-11-30T09:21:08.562Z

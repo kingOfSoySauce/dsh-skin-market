@@ -18,10 +18,17 @@ install:
   target: github:U1s1-king/dsh-live2d-pastelpalettes#56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09
   version: 0.1.0
   commit: 56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/home.png
+  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/conversation.png
+  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -34,21 +41,24 @@ health:
     compatibility: improve
     installation: pass
     installCommand: pass
-    topic: improve
+    topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-30T09:23:07.309Z
+    findings: []
 license:
   code: CC-BY-NC-SA-4.0
   commercialUse: false
 featuredRank: 1627
-starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:39.477Z
-metadataUpdatedAt: 2026-11-29T05:29:39.477Z
-starsUpdatedAt: 2026-11-29T05:29:39.477Z
-updatedAt: 2026-11-29T05:29:39.477Z
-marketScreenshots:
-  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/home.png
-  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/conversation.png
-  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/settings.png
+starsSnapshot: 2
+releaseUpdatedAt: 2026-11-30T09:23:07.310Z
+metadataUpdatedAt: 2026-11-30T09:23:07.310Z
+starsUpdatedAt: 2026-11-30T09:23:07.310Z
+updatedAt: 2026-11-30T09:23:07.310Z

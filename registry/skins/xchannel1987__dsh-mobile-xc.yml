@@ -30,6 +30,9 @@ compatibility:
   dsh: ">=0.1.7-rc.1"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/xchannel1987__dsh-mobile-xc/48afb6b005c130a231cedf71f18865273eda4599/home.png
+  - skin-screenshots/xchannel1987__dsh-mobile-xc/48afb6b005c130a231cedf71f18865273eda4599/conversation.png
 screenshots: []
 review:
   compatibility: verified
@@ -57,12 +60,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 3
-marketScreenshots:
-  - skin-screenshots/xchannel1987__dsh-mobile-xc/48afb6b005c130a231cedf71f18865273eda4599/home.png
-  - skin-screenshots/xchannel1987__dsh-mobile-xc/48afb6b005c130a231cedf71f18865273eda4599/conversation.png
 featuredRank: 999
+starsSnapshot: 3
 releaseUpdatedAt: 2026-11-18T20:23:14.888Z
-metadataUpdatedAt: 2026-11-19T20:19:47.913Z
+metadataUpdatedAt: 2026-11-30T09:22:25.555Z
 starsUpdatedAt: 2026-10-30T03:54:03.224Z
-updatedAt: 2026-11-19T20:19:47.913Z
+updatedAt: 2026-11-30T09:22:25.555Z

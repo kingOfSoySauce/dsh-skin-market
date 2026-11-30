@@ -21,6 +21,18 @@ install:
   target: github:xmlans/dsh-telegram-style#a4e58d17f82b6be713eef51d77a0f5a651836cba
   version: 0.1.0
   commit: a4e58d17f82b6be713eef51d77a0f5a651836cba
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-telegram-style
+    packageVersion: 0.1.0
+    integrity: sha512-NhWe/9dDy1KAIFXtK4JDxDL6KPHyQ24WEncnJXnEzInXJaGMXVk5v+23CBreoz60ma9HVFn5oCXCBsTH628tWg==
+  npm:
+    name: dsh-telegram-style
+    version: 0.1.0
+    integrity: sha512-NhWe/9dDy1KAIFXtK4JDxDL6KPHyQ24WEncnJXnEzInXJaGMXVk5v+23CBreoz60ma9HVFn5oCXCBsTH628tWg==
+    repository: https://github.com/xmlans/dsh-telegram-style
+    gitHead: a4e58d17f82b6be713eef51d77a0f5a651836cba
 compatibility:
   dsh: ">=0.1.5-rc.1"
   platform:
@@ -30,6 +42,7 @@ screenshots:
   - https://raw.githubusercontent.com/xmlans/dsh-telegram-style/a4e58d17f82b6be713eef51d77a0f5a651836cba/docs/screenshots/telegram-home-dark.png
   - https://raw.githubusercontent.com/xmlans/dsh-telegram-style/a4e58d17f82b6be713eef51d77a0f5a651836cba/docs/screenshots/telegram-conversation-light.png
   - https://raw.githubusercontent.com/xmlans/dsh-telegram-style/a4e58d17f82b6be713eef51d77a0f5a651836cba/docs/screenshots/telegram-conversation-dark.png
+listScreenshot: https://raw.githubusercontent.com/xmlans/dsh-telegram-style/a4e58d17f82b6be713eef51d77a0f5a651836cba/docs/screenshots/telegram-home-light.png
 review:
   compatibility: verified
   preview: verified
@@ -43,14 +56,25 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+  scan:
+    commit: a4e58d17f82b6be713eef51d77a0f5a651836cba
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.1.5-rc.1"
+    mode: static
+    result: unknown
+    checkedAt: 2026-11-30T09:23:11.520Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1592
 starsSnapshot: 2
-releaseUpdatedAt: 2026-11-28T08:54:30.957Z
-metadataUpdatedAt: 2026-11-28T08:54:30.957Z
+releaseUpdatedAt: 2026-11-30T09:23:11.981Z
+metadataUpdatedAt: 2026-11-30T09:23:11.981Z
 starsUpdatedAt: 2026-11-28T08:54:30.957Z
-updatedAt: 2026-11-28T08:54:30.957Z
-listScreenshot: https://raw.githubusercontent.com/xmlans/dsh-telegram-style/a4e58d17f82b6be713eef51d77a0f5a651836cba/docs/screenshots/telegram-home-light.png
+updatedAt: 2026-11-30T09:23:11.981Z

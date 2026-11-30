@@ -21,6 +21,9 @@ install:
   target: github:Menpengpeng/dsh-music-player#f2a6637c9d5f1617c4cdb9ed93b2f0899fd19be1
   version: 0.2.1
   commit: f2a6637c9d5f1617c4cdb9ed93b2f0899fd19be1
+  desktop:
+    mode: manual-only
+    reason: npm-repository-mismatch
 compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
@@ -57,9 +60,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1574
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-11-30T09:24:16.742Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-11-30T09:24:16.742Z

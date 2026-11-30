@@ -23,7 +23,7 @@
 
 ### 近期收录
 
-- **2026-11-29**：[摸鱼短剧](https://github.com/frostming/dsh-hongguo)（frostming）——右侧边栏的短剧播放器：推荐与搜索剧集、选集按 50 集分段、0.5–2× 倍速、画中画和滚轮调音量；Agent 运行时在输入框上方列出三部可直接点开的剧，任务结束自动暂停，把播放交给浏览器播放页后切换对话也不会中断。详见[收录日志](./docs/recently-added.md#recent-2026-11-29-frostming-dsh-hongguo)。
+- **2026-11-30**：[天枢终端](https://github.com/huiliyi37/dsh-tianshu-tui)（huiliyi37）——把终端变成完整编程工作区的交互式 TUI：自研 ANSI 渲染，流式 Markdown、工具卡与结构化 diff，会话恢复/分叉/回退，slash 命令、快捷键与可选 Vim 键位，图片粘贴与视觉桥、LSP 诊断也都在同一界面里。内置 16 个调色板（2 套亮色、14 套暗色），启动时按终端明暗自动挑选，16 色终端自动降级。详见[收录日志](./docs/recently-added.md#recent-2026-11-30-huiliyi37-dsh-tianshu-tui)。
 
 最新收录见[收录日志](./docs/recently-added.md)。
 
