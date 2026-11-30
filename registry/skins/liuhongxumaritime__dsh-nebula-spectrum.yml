@@ -1,0 +1,56 @@
+id: liuhongxumaritime.dsh.nebula.spectrum
+name:
+  zh: 星云光谱
+  en: Nebula Spectrum
+author: liuhongxumaritime
+description: 极光画布主题，共八套版本：深色四套（青蓝、余烬、朱红、霓虹）与浅色四套（彩虹、暖阳、冰蓝、玫瑰），每套在窗口顶端画一道光谱细线、给输入框套双层光谱描边与渐变发送按钮，侧栏是着色玻璃。设置里的「跟随外观」会在深色时切青蓝、浅色时切彩虹，不接管宿主原生外观控件。
+repo: https://github.com/liuhongxumaritime/dsh-nebula-spectrum
+package: "@local/dsh-nebula-spectrum"
+rowId: nebula-spectrum
+category: skin
+tags:
+  - theme
+  - aurora
+  - dark
+  - light
+  - gradient
+  - glass
+modes:
+  - light
+  - dark
+install:
+  target: github:liuhongxumaritime/dsh-nebula-spectrum#084d077163edd64d56b7d94df2f9190ae79cda8a
+  version: 0.3.0
+  commit: 084d077163edd64d56b7d94df2f9190ae79cda8a
+compatibility:
+  dsh: 0.2.2-rc.3
+  platform:
+    - web
+screenshots: []
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: improve
+    topic: pass
+  suggestions:
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1644
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-30T08:48:30.673Z
+metadataUpdatedAt: 2026-11-30T08:48:30.673Z
+starsUpdatedAt: 2026-11-30T08:48:30.673Z
+updatedAt: 2026-11-30T08:48:30.673Z
+marketScreenshots:
+  - skin-screenshots/liuhongxumaritime__dsh-nebula-spectrum/084d077163edd64d56b7d94df2f9190ae79cda8a/home.png
+  - skin-screenshots/liuhongxumaritime__dsh-nebula-spectrum/084d077163edd64d56b7d94df2f9190ae79cda8a/conversation.png
+  - skin-screenshots/liuhongxumaritime__dsh-nebula-spectrum/084d077163edd64d56b7d94df2f9190ae79cda8a/settings.png

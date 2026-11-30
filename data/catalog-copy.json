@@ -19993,6 +19993,132 @@
       },
       "override": true,
       "nameSource": "pinned README + maintainer copy review"
+    },
+    "0x3fffff.plugin": {
+      "name": {
+        "zh": "Deep Pet 桌宠",
+        "en": "Deep Pet"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Windows x64 桌宠：透明置顶小窗随任务状态打字、庆祝、垮脸，空闲播待机动画；可拖动奔跑、贴边吸附，气泡报进度，双击查 DeepSeek 余额。",
+        "en": "Deep Pet: a frameless, transparent, always-on-top desktop pet for Windows x64. It mirrors the run state — typing while a task runs, celebrating on completion, slumping on errors — and plays random idle animations in between. Drag it to play an eight-frame run and snap it to screen edges; bubbles show real task progress from todo/tool data, and double-clicking checks your DeepSeek API balance with a low-balance reminder. Right-click opens settings for size, bubble style and duration, lines, sound and position reset."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "c2a2c66354e57bf101c315d08dcdb2b1aafc1226d9082bc0d11764dfa2df40af",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "huiliyi37.dsh.tianshu.tui": {
+      "name": {
+        "zh": "天枢终端",
+        "en": "Tianshu Terminal"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "把终端变成完整编程工作区的交互式 TUI：自研 ANSI 渲染，流式 Markdown、工具卡与结构化 diff，会话恢复/分叉/回退，slash 命令、快捷键与可选 Vim 键位，图片粘贴与视觉桥、LSP 诊断也都在同一界面里。内置 16 个调色板（2 套亮色、14 套暗色），启动时按终端明暗自动挑选，16 色终端自动降级。",
+        "en": "An interactive terminal UI that turns the terminal into a full coding workspace: a self-built lightweight ANSI renderer with streaming Markdown, tool cards and structured diffs, session resume/fork/rewind, slash commands and a full shortcut set with optional Vim keys, plus inline image paste with a vision bridge and LSP diagnostics. Sixteen palettes (two light, fourteen dark) are picked from the terminal's background on startup, with automatic degradation to 16 colours."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "1a8040bccaf33a9bde0d890b20cbf94fc6e367ba445cf89da51a62514dd5ad54",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "juryorca.isaac.basement": {
+      "name": {
+        "zh": "Isaac Basement",
+        "en": "Isaac Basement"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Isaac Basement 主题：地下室风格的界面皮肤，含火把与门等页面装饰，以独立皮肤包的形式在页面内启用与卸载。",
+        "en": "Isaac Basement theme: a basement-styled interface skin with torch and door decorations, shipped as a self-contained skin package that enables and removes itself in the page."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "f7a0b30a03e0619f9e2d7f0861cd2fffb7683ca274c0720ac48b63ab2b058851",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "liuhongxumaritime.dsh.nebula.spectrum": {
+      "name": {
+        "zh": "星云光谱",
+        "en": "Nebula Spectrum"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "极光画布主题，共八套版本：深色四套（青蓝、余烬、朱红、霓虹）与浅色四套（彩虹、暖阳、冰蓝、玫瑰），每套在窗口顶端画一道光谱细线、给输入框套双层光谱描边与渐变发送按钮，侧栏是着色玻璃。设置里的「跟随外观」会在深色时切青蓝、浅色时切彩虹，不接管宿主原生外观控件。",
+        "en": "An aurora-canvas theme in eight editions — four dark (Indigo, Ember, Crimson, Neon) and four light (Rainbow, Sunrise, Glacier, Rose) — each drawing a spectrum hairline across the window top, a two-layer spectrum rim around the composer with a gradient send button, and a tinted glass sidebar. Follow appearance picks Indigo in dark and Rainbow in light, while the built-in appearance controls keep full authority."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "8236e2317d2edf418e9972b856128ca2ac768fd74a3384dfc844be000f956aa2",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "proletari.dsh.plugin": {
+      "name": {
+        "zh": "深深桌宠",
+        "en": "Shenshen Pet"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "把深深放进侧边：7 组 × 6 帧的透明 APNG（共 42 帧，608×608）随任务切换待机眨眼、敲键盘、思考、庆祝与排错，单击挥手、拖动后奔跑（左右两向各 8 帧）再小跳。保留上游的 API 余额、本机用量、角色、气泡与音效设置，思考态只在上游已报告提问/审批挂起时出现。",
+        "en": "Puts Shenshen in the corner: 42 transparent APNG frames (seven six-frame clips at 608×608) for idle blinking, typing, thinking, celebrating and error recovery, with a wave on click and a run (eight frames per direction) then a hop when dragged. It keeps the upstream API balance, local usage, role, bubble and sound settings; the thinking state appears only where the upstream already reports a pending question or approval."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "22e5617dc9c003e3a1e51a49e903e39666a21c6d37bf89fe8f36b4e9bb3e20d5",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "zouyiqaq.dsh.skin.blossom": {
+      "name": {
+        "zh": "桃子气泡水",
+        "en": "Peach Fizz"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "rose-pine Dawn 底色的暖色主题：195 项浅色 / 147 项深色 token；气泡上浮、五颗固定星摇摆缩放、粒子星两侧自转，减弱动态效果时全停。",
+        "en": "A warm theme on a rose-pine Dawn base: 195 light and 147 dark design tokens plus syntax-highlight colours, with contrast audited at build time. The decoration layer keeps moving — bubbles drift upward, five fixed stars rock, scale and pulse on separate cycles, and particle stars rotate on both sides and respawn elsewhere. Each particle is randomised, so the scene never repeats; with reduced motion on, all decoration stops. Visual layer only."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "b9d5eb6399c0ce6bce6d355af0e41389b4ffe4dc48ab6988e4dfafe88af42d27",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "tyruslabs.io.dsh.panel.theme": {
+      "name": {
+        "zh": "侧边栏渐变背景",
+        "en": "Sidebar Gradient Background"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "给左侧边栏加可调背景：基础色与不透明度、渐变、光晕、可读性蒙层与若干快速预设，支持 JSON 备份；总开关关闭后完全恢复默认外观，全部在浏览器本地运行。",
+        "en": "Adjustable left-sidebar background: base color and opacity, gradient, glow, a readability veil and quick presets, with JSON backup; the master switch restores the default look and everything runs locally in the browser."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "1e8c5d39fcbeb75448a48579afa90c94a41c0ffb26e89ccd2ff729f35d3d64ae",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
     }
   }
 }
