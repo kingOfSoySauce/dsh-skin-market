@@ -1,9 +1,12 @@
-url: https://github.com/Applepinea/dsh-gemini-widget
+id: applepinea.dsh.gemini.widget
 name:
   zh: Gemini娘挂件
   en: Gemini Girl Widget
 author: Applepinea
 description: 常驻 DSH 界面右下角的 Gemini娘人物挂件，五帧表情跟随会话状态切换——待机、思考时「吃大米」、等你确认授权时鼓嘴、点她时 >< 、回合结束时呲牙笑；旁边实时浮出上下文占用、Token、缓存命中率与余额，输入框下还有一条紧凑统计栏。支持拖动吸附四角、尺寸 64–180px 可调、透明度与按压音效（小黄鸭现场合成）。尺寸、音效、提醒开关都在设置面板里。
+repo: https://github.com/Applepinea/dsh-gemini-widget
+package: dsh-gemini-widget
+rowId: dsh-gemini-widget
 category: pet
 tags:
   - gemini
@@ -16,3 +19,39 @@ tags:
 modes:
   - light
   - dark
+install:
+  target: github:Applepinea/dsh-gemini-widget#420d76e03b69db4cb7a475bb4fea5fd4327e7b58
+  version: 0.1.4
+  commit: 420d76e03b69db4cb7a475bb4fea5fd4327e7b58
+compatibility:
+  dsh: ">=0.2.0-rc.1"
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/Applepinea/dsh-gemini-widget/HEAD/docs/screenshot-stats.png
+  - https://raw.githubusercontent.com/Applepinea/dsh-gemini-widget/HEAD/docs/screenshot-card.png
+  - https://raw.githubusercontent.com/Applepinea/dsh-gemini-widget/HEAD/docs/screenshot-settings.png
+  - https://raw.githubusercontent.com/Applepinea/dsh-gemini-widget/HEAD/docs/screenshot-wait.png
+  - https://raw.githubusercontent.com/Applepinea/dsh-gemini-widget/HEAD/assets/icon.png?v=2
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: healthy
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions: []
+license:
+  code: AGPL-3.0-or-later
+  commercialUse: true
+featuredRank: 1000
+starsSnapshot: 1
+releaseUpdatedAt: 2026-11-30T09:10:56.755Z
+metadataUpdatedAt: 2026-11-30T09:10:56.755Z
+starsUpdatedAt: 2026-11-30T09:10:56.755Z
+updatedAt: 2026-11-30T09:10:56.755Z
