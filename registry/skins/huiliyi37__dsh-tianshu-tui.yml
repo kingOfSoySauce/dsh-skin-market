@@ -1,0 +1,56 @@
+id: huiliyi37.dsh.tianshu.tui
+name:
+  zh: 天枢终端
+  en: Tianshu Terminal
+author: huiliyi37
+description: 把终端变成完整编程工作区的交互式 TUI：自研 ANSI 渲染，流式 Markdown、工具卡与结构化 diff，会话恢复/分叉/回退，slash 命令、快捷键与可选 Vim 键位，图片粘贴与视觉桥、LSP 诊断也都在同一界面里。内置 16 个调色板（2 套亮色、14 套暗色），启动时按终端明暗自动挑选，16 色终端自动降级。
+repo: https://github.com/huiliyi37/dsh-tianshu-tui
+package: "@huiliyi37/dsh-tianshu-tui"
+rowId: tui-runner
+category: skin
+tags:
+  - tui
+  - terminal
+  - markdown
+  - slash-commands
+  - lsp
+  - themes
+modes:
+  - light
+  - dark
+install:
+  target: github:huiliyi37/dsh-tianshu-tui#6719a0407e1930fcb9e706b22813d5304305c20d
+  version: 1.0.0-rc.5
+  commit: 6719a0407e1930fcb9e706b22813d5304305c20d
+compatibility:
+  dsh: 0.2.2-rc.1
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/huiliyi37/dsh-tianshu-tui/6719a0407e1930fcb9e706b22813d5304305c20d/docs/promo.png
+  - https://raw.githubusercontent.com/huiliyi37/dsh-tianshu-tui/6719a0407e1930fcb9e706b22813d5304305c20d/docs/tui-screenshot.jpg
+review:
+  compatibility: verified
+  preview: verified
+  installation: manual-only
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: improve
+    installCommand: improve
+    topic: pass
+  suggestions:
+    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+license:
+  code: Apache-2.0
+  commercialUse: true
+featuredRank: 1641
+starsSnapshot: 319
+releaseUpdatedAt: 2026-11-30T08:48:30.673Z
+metadataUpdatedAt: 2026-11-30T08:48:30.673Z
+starsUpdatedAt: 2026-11-30T08:48:30.673Z
+updatedAt: 2026-11-30T08:48:30.673Z
+listScreenshot: https://raw.githubusercontent.com/huiliyi37/dsh-tianshu-tui/6719a0407e1930fcb9e706b22813d5304305c20d/docs/promo.png

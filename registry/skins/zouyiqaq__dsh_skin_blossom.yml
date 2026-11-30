@@ -1,0 +1,57 @@
+id: zouyiqaq.dsh.skin.blossom
+name:
+  zh: 桃子气泡水
+  en: Peach Fizz
+author: zouyiqaq
+description: rose-pine Dawn 底色的暖色主题：195 项浅色 / 147 项深色 token；气泡上浮、五颗固定星摇摆缩放、粒子星两侧自转，减弱动态效果时全停。
+repo: https://github.com/zouyiqaq/dsh_skin_blossom
+package: peach-fizz
+rowId: peach-fizz
+category: skin
+tags:
+  - theme
+  - dynamic
+  - animated-decorations
+  - warm
+modes:
+  - light
+  - dark
+install:
+  target: github:zouyiqaq/dsh_skin_blossom#fcd2d508634b02b55a0f585e701445f20c76ef01
+  version: 1.0.0
+  commit: fcd2d508634b02b55a0f585e701445f20c76ef01
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/ZOUYIQAQ/dsh_skin_blossom/fcd2d508634b02b55a0f585e701445f20c76ef01/assets/preview-empty.jpg
+  - https://raw.githubusercontent.com/ZOUYIQAQ/dsh_skin_blossom/fcd2d508634b02b55a0f585e701445f20c76ef01/assets/preview-chat.jpg
+  - https://raw.githubusercontent.com/zouyiqaq/dsh_skin_blossom/fcd2d508634b02b55a0f585e701445f20c76ef01/assets/preview-empty.jpg
+  - https://raw.githubusercontent.com/zouyiqaq/dsh_skin_blossom/fcd2d508634b02b55a0f585e701445f20c76ef01/assets/preview-chat.jpg
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: NOASSERTION
+  commercialUse: false
+featuredRank: 1645
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-30T08:48:30.673Z
+metadataUpdatedAt: 2026-11-30T08:48:30.673Z
+starsUpdatedAt: 2026-11-30T08:48:30.673Z
+updatedAt: 2026-11-30T08:48:30.673Z
+listScreenshot: https://raw.githubusercontent.com/ZOUYIQAQ/dsh_skin_blossom/fcd2d508634b02b55a0f585e701445f20c76ef01/assets/preview-empty.jpg

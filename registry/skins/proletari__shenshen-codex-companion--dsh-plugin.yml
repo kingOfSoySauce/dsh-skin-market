@@ -1,0 +1,56 @@
+id: proletari.dsh.plugin
+name:
+  zh: 深深桌宠
+  en: Shenshen Pet
+author: proletari
+description: 把深深放进侧边：7 组 × 6 帧的透明 APNG（共 42 帧，608×608）随任务切换待机眨眼、敲键盘、思考、庆祝与排错，单击挥手、拖动后奔跑（左右两向各 8 帧）再小跳。保留上游的 API 余额、本机用量、角色、气泡与音效设置，思考态只在上游已报告提问/审批挂起时出现。
+repo: https://github.com/proletari/shenshen-codex-companion
+subpath: dsh-plugin
+package: dsh-shenshen-companion
+rowId: dsh-shenshen-companion
+category: pet
+tags:
+  - apng
+  - character
+  - click-drag
+  - api-balance
+  - light-dark
+modes:
+  - light
+  - dark
+install:
+  target: github:proletari/shenshen-codex-companion#a7d86a5830771a14139a9fd452dfc4a8587b27df&path:/dsh-plugin
+  version: 0.1.0
+  commit: a7d86a5830771a14139a9fd452dfc4a8587b27df
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/proletari/shenshen-codex-companion/a7d86a5830771a14139a9fd452dfc4a8587b27df/docs/shenshen/preview.jpg
+  - https://raw.githubusercontent.com/proletari/shenshen-codex-companion/a7d86a5830771a14139a9fd452dfc4a8587b27df/dsh-plugin/docs/preview.jpg
+review:
+  compatibility: unverified
+  preview: verified
+  installation: manual-only
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: improve
+    installCommand: pass
+    topic: pass
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1646
+starsSnapshot: 0
+releaseUpdatedAt: 2026-11-30T08:48:30.673Z
+metadataUpdatedAt: 2026-11-30T08:48:30.673Z
+starsUpdatedAt: 2026-11-30T08:48:30.673Z
+updatedAt: 2026-11-30T08:48:30.673Z
+listScreenshot: https://raw.githubusercontent.com/proletari/shenshen-codex-companion/a7d86a5830771a14139a9fd452dfc4a8587b27df/docs/shenshen/preview.jpg
