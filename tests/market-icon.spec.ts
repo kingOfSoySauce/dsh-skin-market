@@ -82,16 +82,25 @@ describe('MarketMark', () => {
     expect(attribute(tag(mark({ active: false }), 'svg'), 'data-active')).toBe('false')
   })
 
-  it('keeps the glyph content near the rim instead of leaving a wide halo', () => {
+  it('closes the content gap without letting the glyph touch the rim', () => {
     const numbers = MARKET_MARK_SHIRT_D.match(/-?\d+(?:\.\d+)?/g)?.map(Number) ?? []
     const xs = numbers.filter((_, index) => index % 2 === 0)
     const ys = numbers.filter((_, index) => index % 2 === 1)
     const width = Math.max(...xs) - Math.min(...xs)
     const height = Math.max(...ys) - Math.min(...ys)
-    expect(width / 256).toBeGreaterThan(0.8)
-    expect(width / 256).toBeLessThan(0.9)
-    expect(height / 256).toBeGreaterThan(0.68)
-    expect((256 - width) / 2).toBeLessThan(30)
+    // Small, conservative tightening from the original 59% width; not a new mark.
+    expect(width / 256).toBeGreaterThan(0.66)
+    expect(width / 256).toBeLessThan(0.72)
+    expect(height / 256).toBeGreaterThan(0.54)
+    expect(height / 256).toBeLessThan(0.61)
+    expect((256 - width) / 2).toBeGreaterThan(35)
+    // The disc must stay continuous: every knockout vertex keeps a rim margin.
+    let clearance = Infinity
+    for (let index = 0; index < numbers.length; index += 2) {
+      const radius = Math.hypot(numbers[index] - 128, numbers[index + 1] - 128)
+      clearance = Math.min(clearance, 128 - radius)
+    }
+    expect(clearance).toBeGreaterThan(24)
   })
 
   it('shares its geometry with the public tab icon and the plugin asset', () => {
@@ -104,7 +113,7 @@ describe('MarketMark', () => {
     // Full circle centred at 128,128 then the t-shirt silhouette.
     expect(MARKET_MARK_CIRCLE_D.startsWith('M128 0 A128 128 0 1 0')).toBe(true)
     expect(MARKET_MARK_CIRCLE_D).toBe('M128 0 A128 128 0 1 0 128 256 A128 128 0 1 0 128 0 Z')
-    expect(MARKET_MARK_SHIRT_D.startsWith('M 225.45 53.57')).toBe(true)
+    expect(MARKET_MARK_SHIRT_D.startsWith('M 205.96 68.46')).toBe(true)
   })
 
   it('paints with currentColor only, so the settings text color supplies light and dark', () => {
