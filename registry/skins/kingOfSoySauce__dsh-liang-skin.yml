@@ -20,8 +20,11 @@ install:
   version: 0.1.21
   commit: cc1e57f83d9c22bb89b7076e7cdc74d5f1fe7ba0
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: "@leon___/dsh-client-liang-intensity-skin"
+    packageVersion: 0.1.21
+    integrity: sha512-DPfOxtQSqVuQ8hBlS74EFIPqyeIdEIEIfkOoOKsKh2d+pSar1ogxcEzT8GTZoje2Xgnwl/SNBRjnEVcmOKQUqQ==
   npm:
     name: "@leon___/dsh-client-liang-intensity-skin"
     version: 0.1.21
