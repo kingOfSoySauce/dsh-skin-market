@@ -1,4 +1,11 @@
-# DSH 皮肤市场 <sub><a href="./docs/README.en.md">English</a></sub>
+<p align="center">
+  <a href="#manual-update">安装</a> ·
+  <a href="#install-troubleshooting">常见问题</a> ·
+  <a href="#给皮肤作者">提交或修正我的皮肤</a> ·
+  <a href="./docs/README.en.md">English</a>
+</p>
+
+# DSH 皮肤市场 [![npm version](https://img.shields.io/npm/v/dsh-skin-market.svg?style=flat)](https://www.npmjs.com/package/dsh-skin-market) [![npm downloads](https://img.shields.io/npm/dm/dsh-skin-market.svg?style=flat)](https://www.npmjs.com/package/dsh-skin-market)
 
 浏览、搜索、安装并管理 DSH 皮肤。
 

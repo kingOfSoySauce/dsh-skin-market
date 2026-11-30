@@ -1,4 +1,11 @@
-# DSH Skin Market <sub><a href="../README.md">中文</a></sub>
+<p align="center">
+  <a href="#manual-update">Install</a> ·
+  <a href="#install-troubleshooting">Common problems</a> ·
+  <a href="#for-skin-authors">Submit or update a skin entry</a> ·
+  <a href="../README.md">中文</a>
+</p>
+
+# DSH Skin Market [![npm version](https://img.shields.io/npm/v/dsh-skin-market.svg?style=flat)](https://www.npmjs.com/package/dsh-skin-market) [![npm downloads](https://img.shields.io/npm/dm/dsh-skin-market.svg?style=flat)](https://www.npmjs.com/package/dsh-skin-market)
 
 A community skin market embedded in DSH settings: browse, search, install, use, disable, pin, update, and uninstall DSH skins.
 
@@ -16,7 +23,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-11-29**: [Drama Break](https://github.com/frostming/dsh-hongguo) (frostming). See the [recent additions log](./docs/recently-added.md#recent-2026-11-29-frostming-dsh-hongguo).
+- **2026-11-29**: [Drama Break](https://github.com/frostming/dsh-hongguo) (frostming). See the [recent additions log](./recently-added.md#recent-2026-11-29-frostming-dsh-hongguo).
 
 See the [recent additions log](./recently-added.md).
 
