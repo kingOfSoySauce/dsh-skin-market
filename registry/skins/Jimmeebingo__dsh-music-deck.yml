@@ -18,10 +18,26 @@ install:
   target: github:Jimmeebingo/dsh-music-deck#55942b112c6e17ba528b4846588425d85982021e
   version: 1.0.4
   commit: 55942b112c6e17ba528b4846588425d85982021e
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-music-deck
+    packageVersion: 1.0.4
+    integrity: sha512-26sXObzWJzNGsU4mKC7RzFIJcyMdsuz9ZF+2KwOSpmUxHDUdnJU3WSPDr5kxz1MQtcpmosOcli8MB6SEVhQauQ==
+  npm:
+    name: dsh-music-deck
+    version: 1.0.4
+    integrity: sha512-26sXObzWJzNGsU4mKC7RzFIJcyMdsuz9ZF+2KwOSpmUxHDUdnJU3WSPDr5kxz1MQtcpmosOcli8MB6SEVhQauQ==
+    repository: https://github.com/Jimmeebingo/dsh-music-deck
+    gitHead: 55942b112c6e17ba528b4846588425d85982021e
 compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/home.png
+  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/conversation.png
+  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -30,25 +46,29 @@ review:
 health:
   status: improvements
   checks:
-    readmeScreenshots: pass
+    readmeScreenshots: improve
     compatibility: improve
     installation: pass
     installCommand: improve
-    topic: improve
+    topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - README 图片未通过文件、尺寸或图片 hash 检查，请补充可核验的运行截图。
+  scan:
+    commit: 55942b112c6e17ba528b4846588425d85982021e
+    packageVersion: 1.0.4
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-30T09:22:47.726Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1609
-starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:07.095Z
-metadataUpdatedAt: 2026-11-29T05:29:07.095Z
-starsUpdatedAt: 2026-11-29T05:29:07.095Z
-updatedAt: 2026-11-29T05:29:07.095Z
-marketScreenshots:
-  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/home.png
-  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/conversation.png
-  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/settings.png
+starsSnapshot: 2
+releaseUpdatedAt: 2026-11-30T09:22:47.901Z
+metadataUpdatedAt: 2026-11-30T09:22:47.901Z
+starsUpdatedAt: 2026-11-30T09:22:47.901Z
+updatedAt: 2026-11-30T09:22:47.901Z

@@ -21,6 +21,10 @@ install:
   target: github:kiligzzz/dsh-ui-appearance#17020ab8ebd629f9e6669cd01a1b9f92d26fe47f
   version: 0.1.7
   commit: 17020ab8ebd629f9e6669cd01a1b9f92d26fe47f
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
+  allowBuild: "@kiligzzz/dsh-ui-appearance@https://codeload.github.com/kiligzzz/dsh-ui-appearance/tar.gz/17020ab8ebd629f9e6669cd01a1b9f92d26fe47f"
 compatibility:
   dsh: unverified
   platform:
@@ -30,6 +34,7 @@ screenshots:
   - https://raw.githubusercontent.com/kiligzzz/dsh-ui-appearance/17020ab8ebd629f9e6669cd01a1b9f92d26fe47f/docs/screenshot-wallpaper.png
   - https://raw.githubusercontent.com/kiligzzz/dsh-ui-appearance/17020ab8ebd629f9e6669cd01a1b9f92d26fe47f/docs/screenshot-desktop-fancy.webp
   - https://raw.githubusercontent.com/kiligzzz/dsh-ui-appearance/17020ab8ebd629f9e6669cd01a1b9f92d26fe47f/docs/screenshot-desktop-compat.webp
+listScreenshot: https://raw.githubusercontent.com/kiligzzz/dsh-ui-appearance/17020ab8ebd629f9e6669cd01a1b9f92d26fe47f/docs/screenshot-settings.png
 review:
   compatibility: unverified
   preview: verified
@@ -43,15 +48,25 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+  scan:
+    commit: 17020ab8ebd629f9e6669cd01a1b9f92d26fe47f
+    packageVersion: 0.1.7
+    scannerVersion: static-v2
+    mode: static
+    result: unknown
+    checkedAt: 2026-11-30T09:24:03.368Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1571
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+releaseUpdatedAt: 2026-11-30T09:24:03.649Z
+metadataUpdatedAt: 2026-11-30T09:24:03.649Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/kiligzzz/dsh-ui-appearance/17020ab8ebd629f9e6669cd01a1b9f92d26fe47f/docs/screenshot-settings.png
+updatedAt: 2026-11-30T09:24:03.649Z

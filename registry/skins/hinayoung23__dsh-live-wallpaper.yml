@@ -20,6 +20,12 @@ install:
   target: github:hinayoung23/dsh-live-wallpaper#05f499deb93fce1da896accbc342ef2a0f50d403
   version: 0.3.2
   commit: 05f499deb93fce1da896accbc342ef2a0f50d403
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-live-wallpaper
+    packageVersion: 0.3.2
+    integrity: sha512-J1b08I3WYOiUM2bfQIffeSicml8JBRzldF9zLCLO+jKo+ylZOznD81pNitXUpgoYZPTqKfd2DxboYKYvBGn5zQ==
   npm:
     name: dsh-live-wallpaper
     version: 0.3.2
@@ -30,6 +36,10 @@ compatibility:
   dsh: 0.1.2-rc.1
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/home.gif
+  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/home.png
+  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/conversation.png
 screenshots: []
 review:
   compatibility: verified
@@ -58,13 +68,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
-marketScreenshots:
-  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/home.gif
-  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/home.png
-  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/conversation.png
 featuredRank: 1525
-releaseUpdatedAt: 2026-11-16T09:48:54.442Z
-metadataUpdatedAt: 2026-11-16T09:48:54.442Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-11-30T09:22:43.184Z
+metadataUpdatedAt: 2026-11-30T09:22:43.184Z
 starsUpdatedAt: 2026-11-15T16:38:24.792Z
-updatedAt: 2026-11-16T09:48:54.442Z
+updatedAt: 2026-11-30T09:22:43.184Z

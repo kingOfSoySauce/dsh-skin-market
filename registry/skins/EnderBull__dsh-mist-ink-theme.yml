@@ -17,36 +17,58 @@ install:
   target: github:EnderBull/dsh-mist-ink-theme#76a29e097f37bceaecf5db7282145bc82b0e0c47
   version: 0.1.2
   commit: 76a29e097f37bceaecf5db7282145bc82b0e0c47
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-mist-ink-theme
+    packageVersion: 0.1.2
+    integrity: sha512-ZlrD8qdR2GUNgfQu4rb86+md1dYApIcjtgZgoghpisZ6iKWr/u/w/w6eM7bkYHeuzjsS47gRUgZL8HhYSR8INA==
+  npm:
+    name: dsh-mist-ink-theme
+    version: 0.1.2
+    integrity: sha512-ZlrD8qdR2GUNgfQu4rb86+md1dYApIcjtgZgoghpisZ6iKWr/u/w/w6eM7bkYHeuzjsS47gRUgZL8HhYSR8INA==
+    repository: https://github.com/EnderBull/dsh-mist-ink-theme
+    gitHead: 76a29e097f37bceaecf5db7282145bc82b0e0c47
 compatibility:
-  dsh: unverified
+  dsh: ">=0.2.0"
   platform:
     - web
-screenshots: []
+marketScreenshots:
+  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/home.png
+  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/conversation.png
+  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/settings.png
+screenshots:
+  - https://raw.githubusercontent.com/EnderBull/dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/screenshots/landing.webp
+listScreenshot: https://raw.githubusercontent.com/EnderBull/dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/screenshots/landing.webp
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
-    readmeScreenshots: pass
-    compatibility: improve
+    readmeScreenshots: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
-    topic: improve
+    topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+  scan:
+    commit: 76a29e097f37bceaecf5db7282145bc82b0e0c47
+    packageVersion: 0.1.2
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.0"
+    mode: static
+    result: pass
+    checkedAt: 2026-11-30T09:23:44.196Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1602
-starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:07.095Z
-metadataUpdatedAt: 2026-11-29T05:29:07.095Z
-starsUpdatedAt: 2026-11-29T05:29:07.095Z
-updatedAt: 2026-11-29T05:29:07.095Z
-marketScreenshots:
-  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/home.png
-  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/conversation.png
-  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/settings.png
+starsSnapshot: 1
+releaseUpdatedAt: 2026-11-30T09:23:44.305Z
+metadataUpdatedAt: 2026-11-30T09:23:44.305Z
+starsUpdatedAt: 2026-11-30T09:23:44.305Z
+updatedAt: 2026-11-30T09:23:44.305Z

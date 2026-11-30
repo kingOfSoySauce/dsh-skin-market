@@ -15,38 +15,66 @@ modes:
   - light
   - dark
 install:
-  target: github:zdjmrq/dsh-shadertoy-skin#11e4c90091c5af724ed98d96aca84487ecccf539
+  target: github:zdjmrq/dsh-shadertoy-skin#02b919c8bbd74b6422d01bff3ee251a9a963b1c7
   version: 0.4.7
-  commit: 11e4c90091c5af724ed98d96aca84487ecccf539
+  commit: 02b919c8bbd74b6422d01bff3ee251a9a963b1c7
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-shadertoy-skin
+    packageVersion: 0.4.7
+    integrity: sha512-plX++smlQ674tDBQyRKlI663tGDpfm4ZlCwLwcTgO7zNqkH/Na4mHQpD6bJcFFf4f4L/JDLVenlkxMlNgAyfLg==
+  npm:
+    name: dsh-shadertoy-skin
+    version: 0.4.7
+    integrity: sha512-plX++smlQ674tDBQyRKlI663tGDpfm4ZlCwLwcTgO7zNqkH/Na4mHQpD6bJcFFf4f4L/JDLVenlkxMlNgAyfLg==
+    repository: https://github.com/zdjmrq/dsh-shadertoy-skin
+    gitHead: 02b919c8bbd74b6422d01bff3ee251a9a963b1c7
 compatibility:
   dsh: 0.2.2-rc.1
   platform:
     - web
-screenshots: []
+marketScreenshots:
+  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/home.png
+  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/conversation.png
+  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/settings.png
+screenshots:
+  - https://raw.githubusercontent.com/zdjmrq/dsh-shadertoy-skin/02b919c8bbd74b6422d01bff3ee251a9a963b1c7/docs/market/01-rain-window.png
+  - https://raw.githubusercontent.com/zdjmrq/dsh-shadertoy-skin/02b919c8bbd74b6422d01bff3ee251a9a963b1c7/docs/market/02-take-on-me.png
+  - https://raw.githubusercontent.com/zdjmrq/dsh-shadertoy-skin/02b919c8bbd74b6422d01bff3ee251a9a963b1c7/docs/market/03-never-gonna-give-you-up.png
+  - https://raw.githubusercontent.com/zdjmrq/dsh-shadertoy-skin/02b919c8bbd74b6422d01bff3ee251a9a963b1c7/docs/market/04-mario.png
+  - https://raw.githubusercontent.com/zdjmrq/dsh-shadertoy-skin/02b919c8bbd74b6422d01bff3ee251a9a963b1c7/docs/market/05-seascape.png
+listScreenshot: https://raw.githubusercontent.com/zdjmrq/dsh-shadertoy-skin/02b919c8bbd74b6422d01bff3ee251a9a963b1c7/docs/market/01-rain-window.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
-    readmeScreenshots: pass
-    compatibility: pass
+    readmeScreenshots: improve
+    compatibility: improve
     installation: pass
     installCommand: pass
-    topic: improve
+    topic: pass
   suggestions:
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 未被本次检测范围 =1.2 完全覆盖（固定版本 02b919c8bbd74b6422d01bff3ee251a9a963b1c7）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 02b919c8bbd74b6422d01bff3ee251a9a963b1c7
+    packageVersion: 0.4.7
+    scannerVersion: static-v2
+    dshVersion: =1.2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-30T09:21:57.542Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1640
-starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:39.477Z
-metadataUpdatedAt: 2026-11-29T05:29:39.477Z
-starsUpdatedAt: 2026-11-29T05:29:39.477Z
-updatedAt: 2026-11-29T05:29:39.477Z
-marketScreenshots:
-  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/home.png
-  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/conversation.png
-  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/settings.png
+starsSnapshot: 4
+releaseUpdatedAt: 2026-11-30T09:21:58.251Z
+metadataUpdatedAt: 2026-11-30T09:21:58.251Z
+starsUpdatedAt: 2026-11-30T09:21:58.251Z
+updatedAt: 2026-11-30T09:21:58.251Z

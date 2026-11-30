@@ -20,21 +20,21 @@ modes:
   - light
   - dark
 install:
-  target: github:DawnCHL/dsh-islands-ui#4f6af6eae71c6067c4ac175957a28ce2e18fdba7
-  version: 1.2.7
-  commit: 4f6af6eae71c6067c4ac175957a28ce2e18fdba7
+  target: github:DawnCHL/dsh-islands-ui#f1bc5f9f44c5d02cb74b1b3eb6a1650c206f3d11
+  version: 1.3.0
+  commit: f1bc5f9f44c5d02cb74b1b3eb6a1650c206f3d11
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-islands-ui
-    packageVersion: 1.2.7
-    integrity: sha512-wxlunz48hb5xnpW53WBC7EQGMMZQ9U7m9yCHaL5OjcLGuZ8fC+9HtBzCnYAEDruONp+voSwrKcsvCzQMmXSc4A==
+    packageVersion: 1.3.0
+    integrity: sha512-yzkV/0ARdzfQond3f5NW9qmo8puvkNfuy2On4rntwQYHQUidaU6kJp9bc5F7YSx0RjkhieXuhmI2MN02J/LGmg==
   npm:
     name: dsh-islands-ui
-    version: 1.2.7
-    integrity: sha512-wxlunz48hb5xnpW53WBC7EQGMMZQ9U7m9yCHaL5OjcLGuZ8fC+9HtBzCnYAEDruONp+voSwrKcsvCzQMmXSc4A==
+    version: 1.3.0
+    integrity: sha512-yzkV/0ARdzfQond3f5NW9qmo8puvkNfuy2On4rntwQYHQUidaU6kJp9bc5F7YSx0RjkhieXuhmI2MN02J/LGmg==
     repository: https://github.com/DawnCHL/dsh-islands-ui
-    gitHead: 4f6af6eae71c6067c4ac175957a28ce2e18fdba7
+    gitHead: f1bc5f9f44c5d02cb74b1b3eb6a1650c206f3d11
 compatibility:
   dsh: ">=0.2.2-rc.1 <0.3.0-0"
   platform:
@@ -61,20 +61,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 4f6af6eae71c6067c4ac175957a28ce2e18fdba7
-    packageVersion: 1.2.7
+    commit: f1bc5f9f44c5d02cb74b1b3eb6a1650c206f3d11
+    packageVersion: 1.3.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1 <0.3.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-24T22:17:14.565Z
+    checkedAt: 2026-11-30T09:21:01.599Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 13
 featuredRank: 1000
-releaseUpdatedAt: 2026-11-25T21:28:40.788Z
-metadataUpdatedAt: 2026-11-25T21:28:40.788Z
+starsSnapshot: 13
+releaseUpdatedAt: 2026-11-30T09:21:02.668Z
+metadataUpdatedAt: 2026-11-30T09:21:02.668Z
 starsUpdatedAt: 2026-11-26T23:38:57.390Z
-updatedAt: 2026-11-26T23:38:57.390Z
+updatedAt: 2026-11-30T09:21:02.668Z

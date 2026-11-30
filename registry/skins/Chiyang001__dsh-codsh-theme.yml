@@ -20,10 +20,17 @@ install:
   target: github:Chiyang001/dsh-codsh-theme#5682891468196f1b0727c2fcb7bda0ed2b08af55
   version: 0.3.59
   commit: 5682891468196f1b0727c2fcb7bda0ed2b08af55
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/home.png
+  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/conversation.png
+  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -52,13 +59,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 10
-marketScreenshots:
-  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/home.png
-  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/conversation.png
-  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/settings.png
 featuredRank: 1532
-releaseUpdatedAt: 2026-11-15T16:38:24.792Z
-metadataUpdatedAt: 2026-11-15T20:40:53.617Z
+starsSnapshot: 10
+releaseUpdatedAt: 2026-11-30T09:21:07.678Z
+metadataUpdatedAt: 2026-11-30T09:21:07.678Z
 starsUpdatedAt: 2026-11-15T16:38:24.792Z
-updatedAt: 2026-11-15T20:40:53.617Z
+updatedAt: 2026-11-30T09:21:07.678Z

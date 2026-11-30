@@ -21,6 +21,18 @@ install:
   target: github:Max-Null/dsh-node-appearance#fa12c360c4128c98fe1de9c84c743cf70769df1d
   version: 0.11.0
   commit: fa12c360c4128c98fe1de9c84c743cf70769df1d
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: "@max-null/dsh-node-appearance"
+    packageVersion: 0.11.0
+    integrity: sha512-8O3Fs8hln45FQTZ0Pm02zyryWYSHjREM/S4vflv3yLGp8g8O7aXsWfYIHUxkRQXS3kQ0ZEtGt23gBv6Z0fSA5w==
+  npm:
+    name: "@max-null/dsh-node-appearance"
+    version: 0.11.0
+    integrity: sha512-8O3Fs8hln45FQTZ0Pm02zyryWYSHjREM/S4vflv3yLGp8g8O7aXsWfYIHUxkRQXS3kQ0ZEtGt23gBv6Z0fSA5w==
+    repository: https://github.com/Max-Null/dsh-node-appearance
+    gitHead: fa12c360c4128c98fe1de9c84c743cf70769df1d
 compatibility:
   dsh: ">=0.1.7-rc.2 <0.3.0"
   platform:
@@ -29,6 +41,7 @@ screenshots:
   - https://raw.githubusercontent.com/Max-Null/dsh-node-appearance/fa12c360c4128c98fe1de9c84c743cf70769df1d/docs/shots/%E4%BC%9A%E8%AF%9D%E9%9D%A2%E6%9D%BF%E6%88%AA%E5%9B%BE.png
   - https://raw.githubusercontent.com/Max-Null/dsh-node-appearance/fa12c360c4128c98fe1de9c84c743cf70769df1d/docs/shots/%E8%AE%BE%E7%BD%AE%E5%8D%A1%E7%89%87.png
   - https://raw.githubusercontent.com/Max-Null/dsh-node-appearance/fa12c360c4128c98fe1de9c84c743cf70769df1d/docs/shots/%E6%8F%90%E9%97%AE%E5%8D%A1%E7%89%87%E6%88%AA%E5%9B%BE.png
+listScreenshot: https://raw.githubusercontent.com/Max-Null/dsh-node-appearance/fa12c360c4128c98fe1de9c84c743cf70769df1d/docs/shots/%E4%BC%9A%E8%AF%9D%E9%9D%A2%E6%9D%BF%E6%88%AA%E5%9B%BE.png
 review:
   compatibility: verified
   preview: verified
@@ -42,15 +55,26 @@ health:
     installCommand: improve
     topic: pass
   suggestions:
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+  scan:
+    commit: fa12c360c4128c98fe1de9c84c743cf70769df1d
+    packageVersion: 0.11.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.1.7-rc.2 <0.3.0"
+    mode: static
+    result: unknown
+    checkedAt: 2026-11-30T09:22:14.117Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1573
 starsSnapshot: 3
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+releaseUpdatedAt: 2026-11-30T09:22:15.579Z
+metadataUpdatedAt: 2026-11-30T09:22:15.579Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://raw.githubusercontent.com/Max-Null/dsh-node-appearance/fa12c360c4128c98fe1de9c84c743cf70769df1d/docs/shots/%E4%BC%9A%E8%AF%9D%E9%9D%A2%E6%9D%BF%E6%88%AA%E5%9B%BE.png
+updatedAt: 2026-11-30T09:22:15.579Z

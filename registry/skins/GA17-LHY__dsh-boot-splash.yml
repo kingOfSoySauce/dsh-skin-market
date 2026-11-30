@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:GA17-LHY/dsh-boot-splash#6dd58cb072f3f5972dcc290c27af99ff5900f052
-  version: 0.6.1
-  commit: 6dd58cb072f3f5972dcc290c27af99ff5900f052
+  target: github:GA17-LHY/dsh-boot-splash#583e354532b85e8800ddc50282e4f21bd93f0a53
+  version: 0.6.2
+  commit: 583e354532b85e8800ddc50282e4f21bd93f0a53
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -49,19 +49,19 @@ health:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 6dd58cb072f3f5972dcc290c27af99ff5900f052
-    packageVersion: 0.6.1
+    commit: 583e354532b85e8800ddc50282e4f21bd93f0a53
+    packageVersion: 0.6.2
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-10T12:27:20.319Z
+    checkedAt: 2026-11-30T09:21:17.212Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 8
 featuredRank: 1128
-releaseUpdatedAt: 2026-11-10T18:11:15.809Z
-metadataUpdatedAt: 2026-11-10T18:11:15.809Z
+starsSnapshot: 8
+releaseUpdatedAt: 2026-11-30T09:21:17.213Z
+metadataUpdatedAt: 2026-11-30T09:21:17.213Z
 starsUpdatedAt: 2026-11-10T18:11:15.809Z
-updatedAt: 2026-11-10T18:11:15.809Z
+updatedAt: 2026-11-30T09:21:17.213Z

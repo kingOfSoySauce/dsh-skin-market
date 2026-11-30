@@ -23,7 +23,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-11-29**: [Drama Break](https://github.com/frostming/dsh-hongguo) (frostming). See the [recent additions log](./recently-added.md#recent-2026-11-29-frostming-dsh-hongguo).
+- **2026-11-30**: [Tianshu Terminal](https://github.com/huiliyi37/dsh-tianshu-tui) (huiliyi37). See the [recent additions log](./docs/recently-added.md#recent-2026-11-30-huiliyi37-dsh-tianshu-tui).
 
 See the [recent additions log](./recently-added.md).
 

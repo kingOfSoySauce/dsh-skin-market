@@ -18,10 +18,17 @@ install:
   target: github:Mahiru0427/dsh-vesna-theme#1852deef122467180d76c32fb86ad62308f5f09f
   version: 0.3.6
   commit: 1852deef122467180d76c32fb86ad62308f5f09f
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: 0.2.0-rc.2
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/home.png
+  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/conversation.png
+  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -31,24 +38,29 @@ health:
   status: improvements
   checks:
     readmeScreenshots: improve
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: improve
-    topic: improve
+    topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: 1852deef122467180d76c32fb86ad62308f5f09f
+    packageVersion: 0.3.6
+    scannerVersion: static-v2
+    dshVersion: 0.2.0-rc.2
+    mode: static
+    result: pass
+    checkedAt: 2026-11-30T09:21:50.554Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1616
-starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:24.367Z
-metadataUpdatedAt: 2026-11-29T05:29:24.367Z
-starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-11-29T05:29:24.367Z
-marketScreenshots:
-  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/home.png
-  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/conversation.png
-  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/settings.png
+starsSnapshot: 4
+releaseUpdatedAt: 2026-11-30T09:21:50.554Z
+metadataUpdatedAt: 2026-11-30T09:21:50.554Z
+starsUpdatedAt: 2026-11-30T09:21:50.554Z
+updatedAt: 2026-11-30T09:21:50.554Z

@@ -16,12 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:zhijun-dai/Solarized-dsh-theme#a5b4bd74062688f3de805050422e6168091952f8
-  version: 0.2.3
-  commit: a5b4bd74062688f3de805050422e6168091952f8
+  target: github:zhijun-dai/Solarized-dsh-theme#78038224b5fa049229101405d54ef122af508ef0
+  version: 0.2.4
+  commit: 78038224b5fa049229101405d54ef122af508ef0
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: "@yuquexianzhou/solarized-dsh-theme"
+    packageVersion: 0.2.4
+    integrity: sha512-X6cP/GK6HwRXlomNxNj+lRB197x98M4pKoFUieiSg7KRkXaCfSgK3MVLDybNWEgQokKpQo1Mx6M7ru9B8u/V5Q==
+  npm:
+    name: "@yuquexianzhou/solarized-dsh-theme"
+    version: 0.2.4
+    integrity: sha512-X6cP/GK6HwRXlomNxNj+lRB197x98M4pKoFUieiSg7KRkXaCfSgK3MVLDybNWEgQokKpQo1Mx6M7ru9B8u/V5Q==
+    repository: https://github.com/zhijun-dai/Solarized-dsh-theme
+    gitHead: 78038224b5fa049229101405d54ef122af508ef0
 compatibility:
   dsh: ^0.1.0-rc.6
   platform:
@@ -48,20 +57,20 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: a5b4bd74062688f3de805050422e6168091952f8
-    packageVersion: 0.2.3
+    commit: 78038224b5fa049229101405d54ef122af508ef0
+    packageVersion: 0.2.4
     scannerVersion: static-v2
     dshVersion: ^0.1.0-rc.6
     mode: static
     result: pass
-    checkedAt: 2026-10-20T22:15:31.218Z
+    checkedAt: 2026-11-30T09:21:19.043Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 8
 featuredRank: 12
-releaseUpdatedAt: 2026-11-09T00:13:39.663Z
-metadataUpdatedAt: 2026-10-20T22:15:32.241Z
+starsSnapshot: 8
+releaseUpdatedAt: 2026-11-30T09:21:19.896Z
+metadataUpdatedAt: 2026-11-30T09:21:19.896Z
 starsUpdatedAt: 2026-10-14T22:14:07.282Z
-updatedAt: 2026-11-09T00:13:39.663Z
+updatedAt: 2026-11-30T09:21:19.896Z

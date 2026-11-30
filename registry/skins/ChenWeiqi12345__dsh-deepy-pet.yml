@@ -23,6 +23,9 @@ compatibility:
   dsh: ">=0.2.0 <0.3.0"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/ChenWeiqi12345__dsh-deepy-pet/4722d6b847eb04626898bac534ba2d6d2329b7af/home.png
+  - skin-screenshots/ChenWeiqi12345__dsh-deepy-pet/4722d6b847eb04626898bac534ba2d6d2329b7af/conversation.png
 screenshots: []
 review:
   compatibility: verified
@@ -50,12 +53,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/ChenWeiqi12345__dsh-deepy-pet/4722d6b847eb04626898bac534ba2d6d2329b7af/home.png
-  - skin-screenshots/ChenWeiqi12345__dsh-deepy-pet/4722d6b847eb04626898bac534ba2d6d2329b7af/conversation.png
 featuredRank: 1000
+starsSnapshot: 1
 releaseUpdatedAt: 2026-10-25T18:22:32.727Z
-metadataUpdatedAt: 2026-11-15T20:40:53.617Z
+metadataUpdatedAt: 2026-11-30T09:23:33.145Z
 starsUpdatedAt: 2026-11-10T00:42:47.982Z
-updatedAt: 2026-11-15T20:40:53.617Z
+updatedAt: 2026-11-30T09:23:33.145Z

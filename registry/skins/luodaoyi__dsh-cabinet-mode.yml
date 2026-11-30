@@ -21,8 +21,11 @@ install:
   version: 0.9.3
   commit: 7e783b7d9767a8ad13a918fb89c1d0690dba18b5
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-cabinet-mode
+    packageVersion: 0.9.3
+    integrity: sha512-vtUKTCwKyBWB7nTxLyonfOWdHZeelAyHttruNqjeFiuK3ObeHoL5O+hxg404Vbk84j4q2XMcbIUO9+PHfS7rXQ==
   npm:
     name: dsh-cabinet-mode
     version: 0.9.3
@@ -63,9 +66,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 38
 featuredRank: 1239
-releaseUpdatedAt: 2026-11-25T21:28:40.788Z
+starsSnapshot: 39
+releaseUpdatedAt: 2026-11-30T09:20:42.211Z
 metadataUpdatedAt: 2026-11-17T20:49:48.252Z
-starsUpdatedAt: 2026-11-27T21:02:40.588Z
-updatedAt: 2026-11-27T21:02:40.588Z
+starsUpdatedAt: 2026-11-30T09:20:42.211Z
+updatedAt: 2026-11-30T09:20:42.211Z
