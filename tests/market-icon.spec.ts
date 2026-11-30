@@ -109,6 +109,9 @@ describe('MarketMark', () => {
     expect(faviconPath).toBeDefined()
     expect(MARKET_MARK_PATH).toBe(faviconPath)
     expect(MARKET_MARK_PATH).toBe(assetPath)
+    // The site header renders the same mark, so the page and its tab icon cannot drift.
+    const siteMark = read('site/main.tsx').match(/const BRAND_MARK_PATH = '([^']+)'/)
+    expect(siteMark?.[1]).toBe(MARKET_MARK_PATH)
     expect(MARKET_MARK_PATH).toBe(MARKET_MARK_CIRCLE_D + ' ' + MARKET_MARK_SHIRT_D)
     // Full circle centred at 128,128 then the t-shirt silhouette.
     expect(MARKET_MARK_CIRCLE_D.startsWith('M128 0 A128 128 0 1 0')).toBe(true)
