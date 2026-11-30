@@ -1,6 +1,7 @@
 import { createElement as h } from 'react'
 import * as primitives from '@deepseek-ai/dsh-client-ui-primitives'
 import { SkinMarketSection } from './SkinMarketSection.tsx'
+import { MarketMark, type MarketMarkProps } from './market-icon.tsx'
 import { createDesktopPluginPanel } from './desktop-plugin-panel.ts'
 import { createTranslator, hostDictionaries, type MessageKey, type Translator } from './i18n.ts'
 
@@ -190,6 +191,13 @@ export function apply(ctx: ClientContext): void {
   ctx.slots.inject('settings.section', () => ctx.slots.register({
     name: 'settings.section', id: 'skin-market', order: 45, label: () => t('nav.market'), locale: namespace, inject: () => ({ t: hostT }),
   }, () => h(SkinMarketSection, { t, clientRuntime, desktopPluginPanel, layout: 'fill' })))
+  // The settings shell falls back to a gear when the section does not also own
+  // the nav icon slot. Same id and order keep the icon paired with the section;
+  // the injection stays dormant on hosts without that slot. The host renders
+  // the component inside the nav button, so it must paint with currentColor.
+  ctx.slots.inject('settings.section.icon', () => ctx.slots.register({
+    name: 'settings.section.icon', id: 'skin-market', order: 45,
+  }, (props?: MarketMarkProps) => h(MarketMark, props)))
   // The injection stays dormant on older hosts and registers when the new
   // Plugins page owns this slot. Both entry points use the same market UI.
   ctx.slots.inject('plugins.bundle.config', () => ctx.slots.register({

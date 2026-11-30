@@ -192,7 +192,10 @@
 .cardSourceAction { flex: none; padding: 0; color: inherit; border: 0; background: transparent; font: inherit; line-height: inherit; white-space: nowrap; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
 .cardSourceAction:hover, .cardSourceAction:focus-visible { color: var(--dsw-alias-label-primary); }
 .cardSourceAction:disabled { color: var(--dsw-alias-label-dimmed); cursor: default; }
-.feedMeta { display: inline-flex; flex: none; align-items: center; gap: 4px; white-space: nowrap; }
+/* Mirror the public site's card stats row (site.css .feed-card-stats): the host
+   base font is larger, so the caption scale has to be set explicitly here. */
+.feedMeta { display: inline-flex; flex: none; align-items: center; gap: 4px; color: var(--dsw-alias-label-caption); font-size: 11px; font-weight: 400; line-height: 18px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.feedMeta svg { flex: none; }
 .cardInlineActions { display: flex; width: 100%; min-width: 0; max-width: 100%; align-items: center; gap: 4px; flex: none; flex-wrap: nowrap; justify-content: flex-end; }
 .cardAction { min-height: 24px; height: 24px; padding-inline: 6px; border-radius: var(--dsw-radius-sm); font-size: 11px; line-height: 16px; white-space: nowrap; flex: none; }
 .cardActionProgress { display: inline-flex; min-height: 24px; align-items: center; gap: 4px; color: var(--dsw-alias-label-caption); font-size: 11px; line-height: 17px; }
