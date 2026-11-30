@@ -3,9 +3,9 @@ import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
 import {
-  MARKET_MARK_CIRCLE_D,
-  MARKET_MARK_PATH,
-  MARKET_MARK_SHIRT_D,
+  MARKET_MARK_RING,
+  MARKET_MARK_SHIRT_PATH,
+  MARKET_MARK_SHIRT_TRANSFORM,
   MARKET_MARK_VIEWBOX,
   MarketMark,
 } from '../src/client/market-icon.tsx'
@@ -39,10 +39,6 @@ function attribute(element: string | undefined, name: string): string | undefine
   return end < 0 ? undefined : element.slice(valueStart, end)
 }
 
-function pathData(markup: string): string | undefined {
-  return attribute(tag(markup, 'path'), 'd')
-}
-
 /** Every literal paint value used by fill=/stroke= attributes, in markup or source. */
 function colorLiterals(markup: string): string[] {
   const values: string[] = []
@@ -58,21 +54,37 @@ function colorLiterals(markup: string): string[] {
   return values
 }
 
+function ringOf(markup: string): string | undefined {
+  return tag(markup, 'circle')
+}
+
+function shirtOf(markup: string): string | undefined {
+  return tag(markup, 'path')
+}
+
 describe('MarketMark', () => {
-  it('renders the circular site-tab mark as a decorative inline SVG', () => {
+  it('renders the circular ring and clean t-shirt glyph as a decorative inline SVG', () => {
     const markup = mark()
     const root = tag(markup, 'svg')
+    const ring = ringOf(markup)
+    const shirt = shirtOf(markup)
     expect(root).toBeDefined()
     expect(attribute(root, 'viewBox')).toBe(MARKET_MARK_VIEWBOX)
-    expect(MARKET_MARK_VIEWBOX).toBe('0 0 256 256')
     expect(attribute(root, 'width')).toBe('16')
     expect(attribute(root, 'height')).toBe('16')
     expect(attribute(root, 'aria-hidden')).toBe('true')
     expect(attribute(root, 'data-tone')).toBe('duotone')
     expect(attribute(root, 'data-active')).toBeUndefined()
-    expect(pathData(markup)).toBe(MARKET_MARK_PATH)
-    expect(attribute(tag(markup, 'path'), 'fill')).toBe('currentColor')
-    expect(attribute(tag(markup, 'path'), 'fill-rule')).toBe('evenodd')
+    expect(attribute(ring, 'cx')).toBe(String(MARKET_MARK_RING.cx))
+    expect(attribute(ring, 'cy')).toBe(String(MARKET_MARK_RING.cy))
+    expect(attribute(ring, 'r')).toBe(String(MARKET_MARK_RING.radius))
+    expect(attribute(ring, 'fill')).toBe('none')
+    expect(attribute(ring, 'stroke')).toBe('currentColor')
+    expect(attribute(ring, 'stroke-width')).toBe(String(MARKET_MARK_RING.strokeWidth))
+    expect(attribute(ring, 'opacity')).toBe(String(MARKET_MARK_RING.duotoneOpacity))
+    expect(attribute(shirt, 'd')).toBe(MARKET_MARK_SHIRT_PATH)
+    expect(attribute(shirt, 'transform')).toBe(MARKET_MARK_SHIRT_TRANSFORM)
+    expect(attribute(shirt, 'fill')).toBe('currentColor')
   })
 
   it('takes its size and active state from the host props', () => {
@@ -82,17 +94,22 @@ describe('MarketMark', () => {
     expect(attribute(tag(mark({ active: false }), 'svg'), 'data-active')).toBe('false')
   })
 
-  it('shares its geometry with the public tab icon and the plugin asset', () => {
-    const faviconPath = pathData(read('site/public/favicon.svg'))
-    const assetPath = pathData(read('assets/icon.svg'))
-    expect(faviconPath).toBeDefined()
-    expect(MARKET_MARK_PATH).toBe(faviconPath)
-    expect(MARKET_MARK_PATH).toBe(assetPath)
-    expect(MARKET_MARK_PATH).toBe(MARKET_MARK_CIRCLE_D + ' ' + MARKET_MARK_SHIRT_D)
-    // Full circle centred at 128,128 then the t-shirt silhouette.
-    expect(MARKET_MARK_CIRCLE_D.startsWith('M128 0 A128 128 0 1 0')).toBe(true)
-    expect(MARKET_MARK_CIRCLE_D).toBe('M128 0 A128 128 0 1 0 128 256 A128 128 0 1 0 128 0 Z')
-    expect(MARKET_MARK_SHIRT_D.startsWith('M195.21 76.67 ')).toBe(true)
+  it('keeps the ring and glyph in one ink while the duotone ring stays lighter', () => {
+    expect(attribute(ringOf(mark({ tone: 'mono' })), 'opacity')).toBe('1')
+    expect(attribute(ringOf(mark({ tone: 'duotone' })), 'opacity')).toBe(String(MARKET_MARK_RING.duotoneOpacity))
+    expect(MARKET_MARK_RING.duotoneOpacity).toBeLessThan(1)
+  })
+
+  it('shares its exact geometry with the plugin asset and the public tab icon', () => {
+    const asset = read('assets/icon.svg')
+    const favicon = read('site/public/favicon.svg')
+    expect(asset).toBe(favicon)
+    expect(ringOf(asset)).toBeDefined()
+    expect(attribute(ringOf(asset), 'r')).toBe(String(MARKET_MARK_RING.radius))
+    expect(attribute(ringOf(asset), 'stroke-width')).toBe(String(MARKET_MARK_RING.strokeWidth))
+    expect(attribute(ringOf(asset), 'opacity')).toBe(String(MARKET_MARK_RING.duotoneOpacity))
+    expect(attribute(shirtOf(asset), 'd')).toBe(MARKET_MARK_SHIRT_PATH)
+    expect(attribute(shirtOf(asset), 'transform')).toBe(MARKET_MARK_SHIRT_TRANSFORM)
   })
 
   it('paints with currentColor only, so the settings text color supplies light and dark', () => {
@@ -111,17 +128,6 @@ describe('MarketMark', () => {
     expect(source).not.toContain('hsl(')
   })
 
-  it('offers a single-ink mono variant with a circular boundary and the t-shirt glyph', () => {
-    const markup = mark({ tone: 'mono' })
-    expect(attribute(tag(markup, 'svg'), 'data-tone')).toBe('mono')
-    const circle = tag(markup, 'circle')
-    expect(circle).toBeDefined()
-    expect(attribute(circle, 'stroke')).toBe('currentColor')
-    expect(attribute(circle, 'fill')).toBe('none')
-    expect(pathData(markup)).toBe(MARKET_MARK_SHIRT_D)
-    expect(markup).not.toContain(MARKET_MARK_CIRCLE_D)
-  })
-
   it('registers the settings nav icon slot next to the paired section', () => {
     const index = read('src/client/index.ts')
     const sectionStart = index.indexOf("ctx.slots.inject('settings.section',")
@@ -132,13 +138,12 @@ describe('MarketMark', () => {
     expect(pluginsStart).toBeGreaterThan(iconStart)
     const section = index.slice(sectionStart, iconStart)
     const icon = index.slice(iconStart, pluginsStart)
-    // The icon registration must reuse the section id and order so the host pairs them.
     expect(section).toContain("id: 'skin-market'")
     expect(section).toContain('order: 45')
     expect(icon).toContain("name: 'settings.section.icon'")
     expect(icon).toContain("id: 'skin-market'")
     expect(icon).toContain('order: 45')
     expect(icon).toContain('h(MarketMark, props)')
-    expect(index).toContain("import { MarketMark")
+    expect(index).toContain('import { MarketMark')
   })
 })

@@ -3,16 +3,7 @@ import { describe, expect, it } from 'vitest'
 
 const root = new URL('../', import.meta.url)
 const pluginCss = readFileSync(new URL('src/client/SkinMarket.module.css', root), 'utf8')
-const siteCss = readFileSync(new URL('site/site.css', root), 'utf8')
 const pluginSection = readFileSync(new URL('src/client/SkinMarketSection.tsx', root), 'utf8')
-
-/** Caption scale the public site uses for a card's star count. */
-const siteCardStatsScale = {
-  'font-size': '11px',
-  'line-height': '18px',
-  'font-weight': '400',
-  gap: '4px',
-} as const
 
 function escapeRegExp(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
@@ -47,26 +38,22 @@ function declarationsFor(css: string, selector: string): Record<string, string> 
   return declarations
 }
 
-const pluginFeedMeta = declarationsFor(pluginCss, '.feedMeta')
-const siteFeedCardStats = declarationsFor(siteCss, '.feed-card-stats')
+const feedMeta = declarationsFor(pluginCss, '.feedMeta')
 
 describe('market card star meta typography', () => {
-  it('uses the public site card stats scale', () => {
-    expect(pluginFeedMeta, '.feedMeta declarations').toBeDefined()
-    expect(siteFeedCardStats, '.feed-card-stats declarations').toBeDefined()
-    for (const [property, value] of Object.entries(siteCardStatsScale)) {
-      expect(pluginFeedMeta![property], `.feedMeta ${property}`).toBe(value)
-      expect(siteFeedCardStats![property], `.feed-card-stats ${property}`).toBe(value)
-    }
+  it('uses the host official secondary metadata scale instead of the muted site caption', () => {
+    expect(feedMeta, '.feedMeta declarations').toBeDefined()
+    expect(feedMeta!['color']).toBe('var(--dsw-alias-label-secondary)')
+    expect(feedMeta!['color']).not.toBe('var(--dsw-alias-label-caption)')
+    expect(feedMeta!['font-size']).toBe('var(--dsw-font-xxs-12-font-size)')
+    expect(feedMeta!['line-height']).toBe('var(--dsw-font-xxs-12-line-height)')
+    expect(feedMeta!['font-weight']).toBe('400')
   })
 
-  it('maps both star meta colors to their design-token caption color', () => {
-    expect(pluginFeedMeta!['color'], '.feedMeta color').toBe('var(--dsw-alias-label-caption)')
-    expect(siteFeedCardStats!['color'], '.feed-card-stats color').toBe('var(--caption)')
-  })
-
-  it('keeps tabular numerals and a rigid star glyph so star counts do not shift the title row', () => {
-    expect(pluginFeedMeta!['font-variant-numeric'], '.feedMeta font-variant-numeric').toBe('tabular-nums')
+  it('keeps the caption row compact and numerically stable', () => {
+    expect(feedMeta!['gap']).toBe('4px')
+    expect(feedMeta!['font-variant-numeric']).toBe('tabular-nums')
+    expect(feedMeta!['white-space']).toBe('nowrap')
     expect(declarationsFor(pluginCss, '.feedMeta svg')?.['flex'], '.feedMeta svg flex').toBe('none')
   })
 
