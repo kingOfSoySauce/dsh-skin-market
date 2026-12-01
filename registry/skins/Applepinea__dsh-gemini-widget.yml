@@ -23,6 +23,9 @@ install:
   target: github:Applepinea/dsh-gemini-widget#420d76e03b69db4cb7a475bb4fea5fd4327e7b58
   version: 0.1.4
   commit: 420d76e03b69db4cb7a475bb4fea5fd4327e7b58
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.0-rc.1"
   platform:
@@ -33,6 +36,7 @@ screenshots:
   - https://raw.githubusercontent.com/Applepinea/dsh-gemini-widget/HEAD/docs/screenshot-settings.png
   - https://raw.githubusercontent.com/Applepinea/dsh-gemini-widget/HEAD/docs/screenshot-wait.png
   - https://raw.githubusercontent.com/Applepinea/dsh-gemini-widget/HEAD/assets/icon.png?v=2
+listScreenshot: https://raw.githubusercontent.com/Applepinea/dsh-gemini-widget/420d76e03b69db4cb7a475bb4fea5fd4327e7b58/docs/screenshot-stats.png
 review:
   compatibility: verified
   preview: verified
@@ -46,12 +50,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions: []
+  scan:
+    commit: 420d76e03b69db4cb7a475bb4fea5fd4327e7b58
+    packageVersion: 0.1.4
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.0-rc.1"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-01T01:35:53.955Z
+    findings: []
 license:
   code: AGPL-3.0-or-later
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-30T09:10:56.755Z
-metadataUpdatedAt: 2026-11-30T09:10:56.755Z
+releaseUpdatedAt: 2026-12-01T01:35:54.656Z
+metadataUpdatedAt: 2026-12-01T01:35:54.656Z
 starsUpdatedAt: 2026-11-30T09:10:56.755Z
-updatedAt: 2026-11-30T09:10:56.755Z
+updatedAt: 2026-12-01T01:35:54.656Z

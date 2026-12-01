@@ -21,6 +21,12 @@ install:
   target: github:Timelk/dsh-ascii-sharks#b809b5aceafe812d95c2de1222b2ba5d752f1af4
   version: 1.0.3
   commit: b809b5aceafe812d95c2de1222b2ba5d752f1af4
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-ascii-sharks
+    packageVersion: 1.0.3
+    integrity: sha512-xysNuAiJjn5w3fHw5Om5lDkG/TH9k1DFqcf5Iw6EcnK26rLVzLSE7Kv+I/1EmylB2yi/bfivBfI0mpNEXliABw==
   npm:
     name: dsh-ascii-sharks
     version: 1.0.3
@@ -31,6 +37,10 @@ compatibility:
   dsh: ">=0.1.5-rc.1"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/home.gif
+  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/home.png
+  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/conversation.png
 screenshots:
   - https://raw.githubusercontent.com/Timelk/dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/docs/preview.png
   - https://raw.githubusercontent.com/Timelk/dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/docs/preview-motion.gif
@@ -61,13 +71,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/home.gif
-  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/home.png
-  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/conversation.png
 featuredRank: 1546
-releaseUpdatedAt: 2026-11-28T23:23:46.648Z
-metadataUpdatedAt: 2026-11-28T23:23:46.648Z
-starsUpdatedAt: 2026-11-28T07:08:19.980Z
-updatedAt: 2026-11-28T23:23:46.648Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-01T01:35:35.637Z
+metadataUpdatedAt: 2026-12-01T01:35:35.637Z
+starsUpdatedAt: 2026-12-01T01:35:35.637Z
+updatedAt: 2026-12-01T01:35:35.637Z

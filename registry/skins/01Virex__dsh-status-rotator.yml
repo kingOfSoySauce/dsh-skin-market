@@ -16,9 +16,9 @@ modes:
   - light
   - dark
 install:
-  target: github:01Virex/dsh-status-rotator#1559ac4a1e1c3615b8e9454c554419a54e2c28b1
+  target: github:01Virex/dsh-status-rotator#04aca9d9c648c045b109fa09eae48b90df73482f
   version: 0.38.0
-  commit: 1559ac4a1e1c3615b8e9454c554419a54e2c28b1
+  commit: 04aca9d9c648c045b109fa09eae48b90df73482f
   desktop:
     mode: managed
     registry: npm
@@ -51,19 +51,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 1559ac4a1e1c3615b8e9454c554419a54e2c28b1
+    commit: 04aca9d9c648c045b109fa09eae48b90df73482f
     packageVersion: 0.38.0
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-25T21:28:47.373Z
+    checkedAt: 2026-12-01T01:32:55.615Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1106
 starsSnapshot: 239
-releaseUpdatedAt: 2026-11-25T21:28:48.770Z
-metadataUpdatedAt: 2026-11-25T21:28:48.770Z
+releaseUpdatedAt: 2026-12-01T01:32:56.684Z
+metadataUpdatedAt: 2026-12-01T01:32:56.684Z
 starsUpdatedAt: 2026-11-27T21:02:40.588Z
-updatedAt: 2026-11-27T21:02:40.588Z
+updatedAt: 2026-12-01T01:32:56.684Z

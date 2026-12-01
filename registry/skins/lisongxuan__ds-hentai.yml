@@ -13,9 +13,9 @@ tags:
 modes:
   - light
 install:
-  target: github:lisongxuan/ds-hentai#ddd914b2197356fae3d52d0f7374c5e5123f1067
+  target: github:lisongxuan/ds-hentai#dd880d9ae5bd43958a92f2c9a9ad58061d6304c7
   version: 0.7.4
-  commit: ddd914b2197356fae3d52d0f7374c5e5123f1067
+  commit: dd880d9ae5bd43958a92f2c9a9ad58061d6304c7
   desktop:
     mode: managed
     registry: npm
@@ -27,7 +27,7 @@ install:
     version: 0.7.4
     integrity: sha512-BidvBTQp8PaGG3HBekl34j9B7VsxEVfuFiIFx3QLL4ZGdYWhON0dJnQonn/vUB66ee2FSJznMcMkCi8v6vGk+A==
     repository: https://github.com/lisongxuan/ds-hentai
-    gitHead: ddd914b2197356fae3d52d0f7374c5e5123f1067
+    gitHead: dd880d9ae5bd43958a92f2c9a9ad58061d6304c7
 compatibility:
   dsh: 0.1.0-rc.6
   platform:
@@ -50,20 +50,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: ddd914b2197356fae3d52d0f7374c5e5123f1067
+    commit: dd880d9ae5bd43958a92f2c9a9ad58061d6304c7
     packageVersion: 0.7.4
     scannerVersion: static-v2
     dshVersion: ">=0.0.1-rc.5 <0.1.0 || >=0.1.0-0 <0.1.1 || >=0.1.1-0 <0.1.2 || >=0.1.2-0 <0.1.3 || >=0.1.3-0 <0.1.4 || >=0.1.4-0 <0.1.5 || >=0.1.5-0 <0.1.6 || >=0.1.6-0 <0.1.7 || >=0.1.7-0 <0.1.8 || >=0.1.8-0 <0.1.9 || >=0.1.9-0 <0.1.10 || >=0.1.10-0 <0.1.11 || >=0.1.11-0 <0.1.12 || >=0.1.12-0 <0.1.13 || >=0.1.13-0 <0.1.14 || >=0.1.14-0 <0.1.15 || >=0.1.15-0 <0.1.16 || >=0.1.16-0 <0.1.17 || >=0.1.17-0 <0.1.18 || >=0.1.18-0 <0.1.19 || >=0.1.19-0 <0.2.0 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3 || >=0.2.3-0 <0.2.4 || >=0.2.4-0 <0.2.5 || >=0.2.5-0 <0.2.6 || >=0.2.6-0 <0.2.7 || >=0.2.7-0 <0.2.8 || >=0.2.8-0 <0.2.9 || >=0.2.9-0 <0.3.0 || >=0.3.0-0 <0.3.1 || >=0.3.1-0 <0.3.2 || >=0.3.2-0 <0.3.3 || >=0.3.3-0 <0.3.4 || >=0.3.4-0 <0.3.5 || >=0.3.5-0 <0.3.6 || >=0.3.6-0 <0.3.7 || >=0.3.7-0 <0.3.8 || >=0.3.8-0 <0.3.9 || >=0.3.9-0 <0.4.0 || >=0.4.0-0 || >=1.0.0-0 || >=2.0.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-30T09:22:11.196Z
+    checkedAt: 2026-12-01T01:34:42.752Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1095
 starsSnapshot: 3
-releaseUpdatedAt: 2026-11-30T09:22:11.723Z
-metadataUpdatedAt: 2026-11-30T09:22:11.723Z
+releaseUpdatedAt: 2026-12-01T01:34:43.377Z
+metadataUpdatedAt: 2026-12-01T01:34:43.377Z
 starsUpdatedAt: 2026-10-30T03:53:41.003Z
-updatedAt: 2026-11-30T09:22:11.723Z
+updatedAt: 2026-12-01T01:34:43.377Z
