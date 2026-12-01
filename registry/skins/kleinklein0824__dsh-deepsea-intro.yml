@@ -3,7 +3,7 @@ name:
   zh: 深海序章
   en: Deep-sea Intro
 author: kleinklein0824
-description: Twelve particle-based cold-start animations for DeepSeek Harness, with a live gallery preview and per-animation palette controls.
+description: Twelve renderer-driven particle opening animations for DeepSeek Harness, with a live gallery preview and per-animation palette controls.
 repo: https://github.com/kleinklein0824/dsh-deepsea-intro
 package: dsh-deepsea-intro
 rowId: deepsea-intro
