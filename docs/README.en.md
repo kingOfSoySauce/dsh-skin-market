@@ -23,7 +23,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-11-30**: [Tianshu Terminal](https://github.com/huiliyi37/dsh-tianshu-tui) (huiliyi37). See the [recent additions log](./docs/recently-added.md#recent-2026-11-30-huiliyi37-dsh-tianshu-tui).
+- **2026-12-01**: [Gemini Girl Widget](https://github.com/Applepinea/dsh-gemini-widget) (Applepinea). See the [recent additions log](./docs/recently-added.md#recent-2026-12-01-applepinea-dsh-gemini-widget).
 
 See the [recent additions log](./recently-added.md).
 

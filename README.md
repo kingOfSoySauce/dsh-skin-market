@@ -23,7 +23,7 @@
 
 ### 近期收录
 
-- **2026-11-30**：[天枢终端](https://github.com/huiliyi37/dsh-tianshu-tui)（huiliyi37）——把终端变成完整编程工作区的交互式 TUI：自研 ANSI 渲染，流式 Markdown、工具卡与结构化 diff，会话恢复/分叉/回退，slash 命令、快捷键与可选 Vim 键位，图片粘贴与视觉桥、LSP 诊断也都在同一界面里。内置 16 个调色板（2 套亮色、14 套暗色），启动时按终端明暗自动挑选，16 色终端自动降级。详见[收录日志](./docs/recently-added.md#recent-2026-11-30-huiliyi37-dsh-tianshu-tui)。
+- **2026-12-01**：[Gemini娘挂件](https://github.com/Applepinea/dsh-gemini-widget)（Applepinea）——常驻 DSH 界面右下角的 Gemini娘人物挂件，五帧表情跟随会话状态切换——待机、思考时「吃大米」、等你确认授权时鼓嘴、点她时 >。详见[收录日志](./docs/recently-added.md#recent-2026-12-01-applepinea-dsh-gemini-widget)。
 
 最新收录见[收录日志](./docs/recently-added.md)。
 
