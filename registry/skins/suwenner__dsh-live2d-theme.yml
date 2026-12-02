@@ -25,10 +25,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/suwenner__dsh-live2d-theme/f712a463dc383558de0c720f12021939a85bcd63/home.png
-  - skin-screenshots/suwenner__dsh-live2d-theme/f712a463dc383558de0c720f12021939a85bcd63/conversation.png
-  - skin-screenshots/suwenner__dsh-live2d-theme/f712a463dc383558de0c720f12021939a85bcd63/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -56,9 +52,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1622
 starsSnapshot: 3
+marketScreenshots:
+  - skin-screenshots/suwenner__dsh-live2d-theme/f712a463dc383558de0c720f12021939a85bcd63/home.png
+  - skin-screenshots/suwenner__dsh-live2d-theme/f712a463dc383558de0c720f12021939a85bcd63/conversation.png
+  - skin-screenshots/suwenner__dsh-live2d-theme/f712a463dc383558de0c720f12021939a85bcd63/settings.png
+featuredRank: 1622
 releaseUpdatedAt: 2026-11-30T09:22:20.900Z
-metadataUpdatedAt: 2026-11-30T09:22:20.900Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-30T09:22:20.900Z
-updatedAt: 2026-11-30T09:22:20.900Z
+updatedAt: 2026-12-02T10:37:08.792Z

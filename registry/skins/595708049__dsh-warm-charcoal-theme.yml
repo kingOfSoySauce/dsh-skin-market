@@ -17,9 +17,12 @@ modes:
   - light
   - dark
 install:
-  target: github:595708049/dsh-warm-charcoal-theme#f8b9565092eb48a37248254e8f4d47d25c5ffe43
+  target: github:595708049/dsh-warm-charcoal-theme#fcdf95d75bbedef3d7b5a526a18b7d060d1cd3d4
   version: 1.0.0
-  commit: f8b9565092eb48a37248254e8f4d47d25c5ffe43
+  commit: fcdf95d75bbedef3d7b5a526a18b7d060d1cd3d4
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
   platform:
@@ -44,20 +47,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: f8b9565092eb48a37248254e8f4d47d25c5ffe43
+    commit: fcdf95d75bbedef3d7b5a526a18b7d060d1cd3d4
     packageVersion: 1.0.0
     scannerVersion: static-v2
     dshVersion: ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-26T23:41:06.289Z
+    checkedAt: 2026-12-02T10:40:32.057Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1547
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T23:23:46.648Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T10:40:33.298Z
+metadataUpdatedAt: 2026-12-02T10:40:33.298Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T10:40:33.298Z

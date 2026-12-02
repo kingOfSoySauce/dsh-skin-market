@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:luodaoyi/dsh-cabinet-mode#7e783b7d9767a8ad13a918fb89c1d0690dba18b5
+  target: github:luodaoyi/dsh-cabinet-mode#ae166a4fa1cd93e3b4bb47ea413c682e6f584132
   version: 0.9.3
-  commit: 7e783b7d9767a8ad13a918fb89c1d0690dba18b5
+  commit: ae166a4fa1cd93e3b4bb47ea413c682e6f584132
   desktop:
     mode: managed
     registry: npm
@@ -31,7 +31,7 @@ install:
     version: 0.9.3
     integrity: sha512-vtUKTCwKyBWB7nTxLyonfOWdHZeelAyHttruNqjeFiuK3ObeHoL5O+hxg404Vbk84j4q2XMcbIUO9+PHfS7rXQ==
     repository: https://github.com/luodaoyi/dsh-cabinet-mode
-    gitHead: 7e783b7d9767a8ad13a918fb89c1d0690dba18b5
+    gitHead: ae166a4fa1cd93e3b4bb47ea413c682e6f584132
 compatibility:
   dsh: 0.2.2-rc.1 || 0.2.1-rc.3 || 0.2.1-rc.5
   platform:
@@ -53,22 +53,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 || 0.2.1-rc.3 || 0.2.1-rc.5 未被本次检测范围 0.2.1-rc.5 完全覆盖（固定版本 7e783b7d9767a8ad13a918fb89c1d0690dba18b5）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 || 0.2.1-rc.3 || 0.2.1-rc.5 未被本次检测范围 0.2.1-rc.5 完全覆盖（固定版本 ae166a4fa1cd93e3b4bb47ea413c682e6f584132）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 7e783b7d9767a8ad13a918fb89c1d0690dba18b5
+    commit: ae166a4fa1cd93e3b4bb47ea413c682e6f584132
     packageVersion: 0.9.3
     scannerVersion: static-v2
     dshVersion: 0.2.1-rc.5
     mode: static
     result: pass
-    checkedAt: 2026-11-17T20:49:46.611Z
+    checkedAt: 2026-12-02T10:37:32.088Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1239
 starsSnapshot: 39
-releaseUpdatedAt: 2026-11-30T09:20:42.211Z
-metadataUpdatedAt: 2026-11-17T20:49:48.252Z
+releaseUpdatedAt: 2026-12-02T10:37:33.412Z
+metadataUpdatedAt: 2026-12-02T10:37:33.412Z
 starsUpdatedAt: 2026-11-30T09:20:42.211Z
-updatedAt: 2026-11-30T09:20:42.211Z
+updatedAt: 2026-12-02T10:37:33.412Z

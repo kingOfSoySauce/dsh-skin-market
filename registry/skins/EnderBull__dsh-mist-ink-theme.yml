@@ -33,10 +33,6 @@ compatibility:
   dsh: ">=0.2.0"
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/home.png
-  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/conversation.png
-  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/settings.png
 screenshots:
   - https://raw.githubusercontent.com/EnderBull/dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/screenshots/landing.webp
 listScreenshot: https://raw.githubusercontent.com/EnderBull/dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/screenshots/landing.webp
@@ -66,9 +62,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1602
 starsSnapshot: 1
+marketScreenshots:
+  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/home.png
+  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/conversation.png
+  - skin-screenshots/EnderBull__dsh-mist-ink-theme/76a29e097f37bceaecf5db7282145bc82b0e0c47/settings.png
+featuredRank: 1602
 releaseUpdatedAt: 2026-11-30T09:23:44.305Z
-metadataUpdatedAt: 2026-11-30T09:23:44.305Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-30T09:23:44.305Z
-updatedAt: 2026-11-30T09:23:44.305Z
+updatedAt: 2026-12-02T10:37:08.792Z

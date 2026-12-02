@@ -17,6 +17,12 @@ install:
   target: github:Re50Na/dsh-tokyonight-theme#720fef0132208edd72b4b6f380f11f641744984a
   version: 0.1.0
   commit: 720fef0132208edd72b4b6f380f11f641744984a
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-tokyonight-theme
+    packageVersion: 0.1.0
+    integrity: sha512-KFVQNDZPnqtNQUsuILggP0Q9VxFQOCOQRzraPR5bop+v9vIrR7VkLfFoRSOmaQjBTGZAjmP83D2xf0qhbO75gQ==
   npm:
     name: dsh-tokyonight-theme
     version: 0.1.0
@@ -58,9 +64,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1582
-releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T10:42:31.586Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T10:42:31.586Z

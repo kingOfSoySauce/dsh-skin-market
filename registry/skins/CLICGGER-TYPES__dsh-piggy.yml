@@ -14,18 +14,18 @@ modes:
   - light
   - dark
 install:
-  target: github:CLICGGER-TYPES/dsh-piggy#0bfb99e5053ef73f844bdeddff183074ada563c7
-  version: 0.37.3-rc.6
-  commit: 0bfb99e5053ef73f844bdeddff183074ada563c7
+  target: github:CLICGGER-TYPES/dsh-piggy#b1eaad58c0625f61a0fd22e424cab303122d4d04
+  version: 0.37.3-rc.7
+  commit: b1eaad58c0625f61a0fd22e424cab303122d4d04
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
   npm:
     name: dsh-piggy
-    version: 0.37.3-rc.6
-    integrity: sha512-Ue21MqqeXawD5pNs7dVmr5HFKZB/4Z9maepm8P9bUVkOq2idaRzEP2JlQqjG69Rg14tIsdNV3D8lpsXYgqib+w==
+    version: 0.37.3-rc.7
+    integrity: sha512-hUfwa9qAbqzlftwnoQRQ2tjfYCTYGHLpYsxywfRqsv1W0w+uXXPaB+rd+gu4OYNAC2zgMEejEP4V8DtKizbX1g==
     repository: https://github.com/CLICGGER-TYPES/dsh-piggy
-    gitHead: 0bfb99e5053ef73f844bdeddff183074ada563c7
+    gitHead: b1eaad58c0625f61a0fd22e424cab303122d4d04
 compatibility:
   dsh: unverified
   platform:
@@ -55,12 +55,12 @@ health:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: 0bfb99e5053ef73f844bdeddff183074ada563c7
-    packageVersion: 0.37.3-rc.6
+    commit: b1eaad58c0625f61a0fd22e424cab303122d4d04
+    packageVersion: 0.37.3-rc.7
     scannerVersion: static-v2
     mode: static
     result: unknown
-    checkedAt: 2026-11-30T09:20:42.613Z
+    checkedAt: 2026-12-02T10:37:32.920Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -68,8 +68,8 @@ license:
   code: MIT
   commercialUse: true
 featuredRank: 969
-starsSnapshot: 35
-releaseUpdatedAt: 2026-11-30T09:20:43.324Z
-metadataUpdatedAt: 2026-11-30T09:20:43.324Z
-starsUpdatedAt: 2026-11-18T20:22:24.874Z
-updatedAt: 2026-11-30T09:20:43.324Z
+starsSnapshot: 36
+releaseUpdatedAt: 2026-12-02T10:37:34.082Z
+metadataUpdatedAt: 2026-12-02T10:37:34.082Z
+starsUpdatedAt: 2026-12-02T10:37:34.082Z
+updatedAt: 2026-12-02T10:37:34.082Z

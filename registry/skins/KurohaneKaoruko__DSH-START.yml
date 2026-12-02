@@ -26,8 +26,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/KurohaneKaoruko__DSH-START/b85f3e30aefd81846ab8a98f707a2270a21b8c0e/home.gif
 screenshots:
   - https://raw.githubusercontent.com/KurohaneKaoruko/DSH-START/b85f3e30aefd81846ab8a98f707a2270a21b8c0e/docs/boot.png
   - https://raw.githubusercontent.com/KurohaneKaoruko/DSH-START/b85f3e30aefd81846ab8a98f707a2270a21b8c0e/docs/granted.png
@@ -58,9 +56,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1380
 starsSnapshot: 2
+marketScreenshots:
+  - skin-screenshots/KurohaneKaoruko__DSH-START/b85f3e30aefd81846ab8a98f707a2270a21b8c0e/home.gif
+featuredRank: 1380
 releaseUpdatedAt: 2026-11-14T23:45:47.071Z
-metadataUpdatedAt: 2026-11-30T09:22:49.870Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-14T11:57:59.992Z
-updatedAt: 2026-11-30T09:22:49.870Z
+updatedAt: 2026-12-02T10:37:08.792Z

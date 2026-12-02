@@ -18,36 +18,48 @@ install:
   target: github:saylordevs/dsh-plugin-theme-packs#6c8a5190c6eda94fbd876818e503714b9a1dd754
   version: 0.2.0
   commit: 6c8a5190c6eda94fbd876818e503714b9a1dd754
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.2-rc.4"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/home.png
+  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/conversation.png
+  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/settings.png
 screenshots: []
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: improve
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
-    topic: improve
+    topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.2-rc.4 未被本次检测范围 >=0.2.2-rc.4 <0.3.0 完全覆盖（固定版本 6c8a5190c6eda94fbd876818e503714b9a1dd754）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 6c8a5190c6eda94fbd876818e503714b9a1dd754
+    packageVersion: 0.2.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.4 <0.3.0"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-02T10:42:35.693Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1620
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:24.367Z
-metadataUpdatedAt: 2026-11-29T05:29:24.367Z
+releaseUpdatedAt: 2026-12-02T10:42:35.694Z
+metadataUpdatedAt: 2026-12-02T10:42:35.694Z
 starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-11-29T05:29:24.367Z
-marketScreenshots:
-  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/home.png
-  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/conversation.png
-  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/settings.png
+updatedAt: 2026-12-02T10:42:35.694Z

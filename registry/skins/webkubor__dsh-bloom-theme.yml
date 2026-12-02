@@ -16,12 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:webkubor/dsh-bloom-theme#2105f133e16b9573a0edafbd509fd5650e0eba38
-  version: 0.30.3
-  commit: 2105f133e16b9573a0edafbd509fd5650e0eba38
+  target: github:webkubor/dsh-bloom-theme#c858421e99a4913148d224ba6af86b27e608dcff
+  version: 0.30.4
+  commit: c858421e99a4913148d224ba6af86b27e608dcff
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-bloom-theme
+    packageVersion: 0.30.4
+    integrity: sha512-bZnNKb7NCxQDvgGNkeOMFpdzSCRHRbVWvzTXw/VzRfumUeIhBy40ynvvn3bgADx6i6xyY3ae30StKAR5PxAL7w==
+  npm:
+    name: dsh-bloom-theme
+    version: 0.30.4
+    integrity: sha512-bZnNKb7NCxQDvgGNkeOMFpdzSCRHRbVWvzTXw/VzRfumUeIhBy40ynvvn3bgADx6i6xyY3ae30StKAR5PxAL7w==
+    repository: https://github.com/webkubor/dsh-bloom-theme
+    gitHead: c858421e99a4913148d224ba6af86b27e608dcff
 compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
@@ -47,20 +56,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 2105f133e16b9573a0edafbd509fd5650e0eba38
-    packageVersion: 0.30.3
+    commit: c858421e99a4913148d224ba6af86b27e608dcff
+    packageVersion: 0.30.4
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-01T01:32:52.997Z
+    checkedAt: 2026-12-02T10:37:16.649Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 193
-starsSnapshot: 329
-releaseUpdatedAt: 2026-12-01T01:32:55.220Z
-metadataUpdatedAt: 2026-12-01T01:32:55.220Z
-starsUpdatedAt: 2026-12-01T01:32:55.220Z
-updatedAt: 2026-12-01T01:32:55.220Z
+starsSnapshot: 332
+releaseUpdatedAt: 2026-12-02T10:37:19.042Z
+metadataUpdatedAt: 2026-12-02T10:37:19.042Z
+starsUpdatedAt: 2026-12-02T10:37:19.042Z
+updatedAt: 2026-12-02T10:37:19.042Z

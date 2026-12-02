@@ -28,8 +28,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/bbbbbmy__dsh-moe-bear-skin/ac38d16d47dcc5549db1315429743c3b80e5910e/home.gif
 screenshots:
   - https://raw.githubusercontent.com/bbbbbmy/dsh-moe-bear-skin/ac38d16d47dcc5549db1315429743c3b80e5910e/docs/preview.png
   - https://raw.githubusercontent.com/bbbbbmy/dsh-moe-bear-skin/ac38d16d47dcc5549db1315429743c3b80e5910e/docs/preview-gallery.webp
@@ -62,9 +60,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1301
 starsSnapshot: 1
+marketScreenshots:
+  - skin-screenshots/bbbbbmy__dsh-moe-bear-skin/ac38d16d47dcc5549db1315429743c3b80e5910e/home.gif
+featuredRank: 1301
 releaseUpdatedAt: 2026-11-14T23:46:55.649Z
-metadataUpdatedAt: 2026-11-30T09:23:29.296Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-11-30T09:23:29.296Z
+updatedAt: 2026-12-02T10:37:08.792Z

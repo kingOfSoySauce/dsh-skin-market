@@ -18,10 +18,17 @@ install:
   target: github:Eric782155/dsh-lilac-skin#9a9fc44aebd0762991ae2329538bc6f83e6c1f9a
   version: 1.0.0
   commit: 9a9fc44aebd0762991ae2329538bc6f83e6c1f9a
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.2-rc.5"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/home.png
+  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/conversation.png
+  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -34,21 +41,25 @@ health:
     compatibility: pass
     installation: pass
     installCommand: improve
-    topic: improve
+    topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: 9a9fc44aebd0762991ae2329538bc6f83e6c1f9a
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.5"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-02T10:41:09.686Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1603
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:07.095Z
-metadataUpdatedAt: 2026-11-30T09:04:40.763Z
+releaseUpdatedAt: 2026-12-02T10:41:09.687Z
+metadataUpdatedAt: 2026-12-02T10:41:09.687Z
 starsUpdatedAt: 2026-11-29T05:29:07.095Z
-updatedAt: 2026-11-30T09:04:40.763Z
-marketScreenshots:
-  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/home.png
-  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/conversation.png
-  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/settings.png
+updatedAt: 2026-12-02T10:41:09.687Z

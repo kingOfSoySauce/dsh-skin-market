@@ -27,8 +27,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/ayanamirei0__dsh-ayanami-theme/6ac46a6595df9fa4605711f34264f618ef9dd66d/home.gif
 screenshots:
   - https://raw.githubusercontent.com/ayanamirei0/dsh-ayanami-theme/6ac46a6595df9fa4605711f34264f618ef9dd66d/preview.png
 listScreenshot: skin-screenshots/ayanamirei0__dsh-ayanami-theme/6ac46a6595df9fa4605711f34264f618ef9dd66d/home.gif
@@ -59,9 +57,11 @@ health:
 license:
   code: UNLICENSED
   commercialUse: false
-featuredRank: 1213
 starsSnapshot: 2
+marketScreenshots:
+  - skin-screenshots/ayanamirei0__dsh-ayanami-theme/6ac46a6595df9fa4605711f34264f618ef9dd66d/home.gif
+featuredRank: 1213
 releaseUpdatedAt: 2026-11-14T23:45:24.171Z
-metadataUpdatedAt: 2026-11-30T09:22:32.978Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-14T07:53:29.580Z
-updatedAt: 2026-11-30T09:22:32.978Z
+updatedAt: 2026-12-02T10:37:08.792Z

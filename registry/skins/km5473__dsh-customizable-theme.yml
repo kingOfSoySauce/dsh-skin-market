@@ -34,10 +34,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/km5473__dsh-customizable-theme/8721d8c2718380043f84cd61e1d8e49ea56bddb4/home.png
-  - skin-screenshots/km5473__dsh-customizable-theme/8721d8c2718380043f84cd61e1d8e49ea56bddb4/conversation.png
-  - skin-screenshots/km5473__dsh-customizable-theme/8721d8c2718380043f84cd61e1d8e49ea56bddb4/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -65,9 +61,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1610
 starsSnapshot: 4
+marketScreenshots:
+  - skin-screenshots/km5473__dsh-customizable-theme/8721d8c2718380043f84cd61e1d8e49ea56bddb4/home.png
+  - skin-screenshots/km5473__dsh-customizable-theme/8721d8c2718380043f84cd61e1d8e49ea56bddb4/conversation.png
+  - skin-screenshots/km5473__dsh-customizable-theme/8721d8c2718380043f84cd61e1d8e49ea56bddb4/settings.png
+featuredRank: 1610
 releaseUpdatedAt: 2026-11-30T09:21:48.839Z
-metadataUpdatedAt: 2026-11-30T09:21:48.839Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-30T09:21:48.839Z
-updatedAt: 2026-11-30T09:21:48.839Z
+updatedAt: 2026-12-02T10:37:08.792Z

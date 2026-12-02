@@ -17,12 +17,16 @@ install:
   target: github:seaflynowing/dsh-skin-zhengwu#50af2104c287d88e7ad6b3d5d50bcce44dc30d1e
   version: 1.0.1
   commit: 50af2104c287d88e7ad6b3d5d50bcce44dc30d1e
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.0"
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/seaflynowing/dsh-skin-zhengwu/HEAD/docs/hero-new-session.png
+listScreenshot: https://raw.githubusercontent.com/seaflynowing/dsh-skin-zhengwu/50af2104c287d88e7ad6b3d5d50bcce44dc30d1e/docs/hero-new-session.png
 review:
   compatibility: verified
   preview: verified
@@ -37,12 +41,21 @@ health:
     topic: pass
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: 50af2104c287d88e7ad6b3d5d50bcce44dc30d1e
+    packageVersion: 1.0.1
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.0"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-02T10:42:36.135Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T04:58:27.013Z
-metadataUpdatedAt: 2026-11-29T04:58:27.013Z
+releaseUpdatedAt: 2026-12-02T10:42:36.349Z
+metadataUpdatedAt: 2026-12-02T10:42:36.349Z
 starsUpdatedAt: 2026-11-29T04:58:27.013Z
-updatedAt: 2026-11-29T04:58:27.013Z
+updatedAt: 2026-12-02T10:42:36.349Z

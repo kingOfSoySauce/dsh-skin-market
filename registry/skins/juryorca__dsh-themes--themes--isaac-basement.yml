@@ -19,10 +19,17 @@ install:
   target: github:juryorca/dsh-themes#ef192b210f1fd737e5fa61d8699ea979b39f18eb&path:/themes/isaac-basement
   version: 0.1.0
   commit: ef192b210f1fd737e5fa61d8699ea979b39f18eb
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/juryorca__dsh-themes--themes--isaac-basement/ef192b210f1fd737e5fa61d8699ea979b39f18eb/home.png
+  - skin-screenshots/juryorca__dsh-themes--themes--isaac-basement/ef192b210f1fd737e5fa61d8699ea979b39f18eb/conversation.png
+  - skin-screenshots/juryorca__dsh-themes--themes--isaac-basement/ef192b210f1fd737e5fa61d8699ea979b39f18eb/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -38,18 +45,22 @@ health:
     topic: improve
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: ef192b210f1fd737e5fa61d8699ea979b39f18eb
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-02T10:41:39.129Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1643
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-30T08:48:30.673Z
-metadataUpdatedAt: 2026-11-30T08:48:30.673Z
+releaseUpdatedAt: 2026-12-02T10:41:39.130Z
+metadataUpdatedAt: 2026-12-02T10:41:39.130Z
 starsUpdatedAt: 2026-11-30T08:48:30.673Z
-updatedAt: 2026-11-30T08:48:30.673Z
-marketScreenshots:
-  - skin-screenshots/juryorca__dsh-themes--themes--isaac-basement/ef192b210f1fd737e5fa61d8699ea979b39f18eb/home.png
-  - skin-screenshots/juryorca__dsh-themes--themes--isaac-basement/ef192b210f1fd737e5fa61d8699ea979b39f18eb/conversation.png
-  - skin-screenshots/juryorca__dsh-themes--themes--isaac-basement/ef192b210f1fd737e5fa61d8699ea979b39f18eb/settings.png
+updatedAt: 2026-12-02T10:41:39.130Z

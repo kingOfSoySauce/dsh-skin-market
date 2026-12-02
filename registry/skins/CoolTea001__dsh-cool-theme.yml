@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:CoolTea001/dsh-cool-plugins#35bf9664b745a7aad55322d0692f1cdc740883e1&path:/plugins/dsh-cool-theme
+  target: github:CoolTea001/dsh-cool-plugins#fed7078ea8544dbaf88ffbf2511bd6c7202a8b62&path:/plugins/dsh-cool-theme
   version: 0.11.1
-  commit: 35bf9664b745a7aad55322d0692f1cdc740883e1
+  commit: fed7078ea8544dbaf88ffbf2511bd6c7202a8b62
   desktop:
     mode: managed
     registry: npm
@@ -31,7 +31,7 @@ install:
     version: 0.11.1
     integrity: sha512-3B4kKn9wTnmx9YVbpBMtvac219wSVzR9tEngcwz727aUi5MsVm1ttMcASDdDEr0oUCKxbB6bYSqCsmlrGX/wIA==
     repository: https://github.com/CoolTea001/dsh-cool-plugins
-    gitHead: 35bf9664b745a7aad55322d0692f1cdc740883e1
+    gitHead: fed7078ea8544dbaf88ffbf2511bd6c7202a8b62
 compatibility:
   dsh: unverified
   platform:
@@ -55,19 +55,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 35bf9664b745a7aad55322d0692f1cdc740883e1
+    commit: fed7078ea8544dbaf88ffbf2511bd6c7202a8b62
     packageVersion: 0.11.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-20T19:58:32.828Z
+    checkedAt: 2026-12-02T10:39:16.830Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1056
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-22T07:23:33.000Z
-metadataUpdatedAt: 2026-11-22T23:23:40.441Z
+releaseUpdatedAt: 2026-12-02T10:39:17.808Z
+metadataUpdatedAt: 2026-12-02T10:39:17.808Z
 starsUpdatedAt: 2026-11-28T23:23:46.648Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T10:39:17.808Z

@@ -25,10 +25,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/YuumaKobayashi__dsh-retroGPT-skin/cd3800a0e045a52bed8f27ec0a5a0c2911bd0297/home.png
-  - skin-screenshots/YuumaKobayashi__dsh-retroGPT-skin/cd3800a0e045a52bed8f27ec0a5a0c2911bd0297/conversation.png
-  - skin-screenshots/YuumaKobayashi__dsh-retroGPT-skin/cd3800a0e045a52bed8f27ec0a5a0c2911bd0297/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -57,9 +53,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1638
 starsSnapshot: 5
+marketScreenshots:
+  - skin-screenshots/YuumaKobayashi__dsh-retroGPT-skin/cd3800a0e045a52bed8f27ec0a5a0c2911bd0297/home.png
+  - skin-screenshots/YuumaKobayashi__dsh-retroGPT-skin/cd3800a0e045a52bed8f27ec0a5a0c2911bd0297/conversation.png
+  - skin-screenshots/YuumaKobayashi__dsh-retroGPT-skin/cd3800a0e045a52bed8f27ec0a5a0c2911bd0297/settings.png
+featuredRank: 1638
 releaseUpdatedAt: 2026-11-30T09:21:41.996Z
-metadataUpdatedAt: 2026-11-30T09:21:41.996Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-30T09:21:41.996Z
-updatedAt: 2026-11-30T09:21:41.996Z
+updatedAt: 2026-12-02T10:37:08.792Z

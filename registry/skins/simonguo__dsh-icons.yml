@@ -19,6 +19,12 @@ install:
   target: github:simonguo/dsh-icons#aca98dbd93353b5644ca690818457c756db9e303
   version: 1.0.1
   commit: aca98dbd93353b5644ca690818457c756db9e303
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-icons
+    packageVersion: 1.0.1
+    integrity: sha512-F3tp8dH6hCjrrrdZSo04G2XhsHf0FQRobR0rnQcsGdE4rvy2ff+BdRYJjkXwtgp4kGib3D2tJHDMxunVj3psfw==
   npm:
     name: dsh-icons
     version: 1.0.1
@@ -58,9 +64,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1587
-releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T10:42:41.307Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T10:42:41.307Z
