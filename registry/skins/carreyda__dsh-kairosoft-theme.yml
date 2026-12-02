@@ -20,6 +20,9 @@ install:
   target: github:carreyda/dsh-kairosoft-theme#ba8229ef53e093ce75fb3f2494bad23bdea45608
   version: 0.6.0
   commit: ba8229ef53e093ce75fb3f2494bad23bdea45608
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.0"
   platform:
@@ -57,9 +60,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1552
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T23:26:16.028Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T23:26:16.028Z

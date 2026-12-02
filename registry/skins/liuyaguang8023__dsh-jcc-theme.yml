@@ -20,6 +20,9 @@ install:
   target: github:liuyaguang8023/dsh-jcc-theme#956967c10af52cdb56b806a64dfe917e377066b7
   version: 0.2.0
   commit: 956967c10af52cdb56b806a64dfe917e377066b7
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.0-rc.1 || >=0.2.0-rc.1 <0.3.0-0 || 0.2.1-rc.2"
   platform:
@@ -56,9 +59,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1150
-releaseUpdatedAt: 2026-11-13T04:37:09.826Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T23:27:11.528Z
 metadataUpdatedAt: 2026-11-16T09:48:54.442Z
 starsUpdatedAt: 2026-11-13T04:37:09.826Z
-updatedAt: 2026-11-16T09:48:54.442Z
+updatedAt: 2026-12-02T23:27:11.528Z

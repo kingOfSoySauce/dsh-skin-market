@@ -28,6 +28,8 @@ compatibility:
   dsh: 0.2.0-rc.2
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/zhongyichang1998__dsh-open-meadow/52090c659c6bbe0dbd71493e25c96c1652399fdc/home.gif
 screenshots:
   - https://raw.githubusercontent.com/zhongyichang1998/dsh-open-meadow/52090c659c6bbe0dbd71493e25c96c1652399fdc/docs/screenshots/settings.jpg
   - https://raw.githubusercontent.com/zhongyichang1998/dsh-open-meadow/52090c659c6bbe0dbd71493e25c96c1652399fdc/assets/production/coast.webp
@@ -57,11 +59,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/zhongyichang1998__dsh-open-meadow/52090c659c6bbe0dbd71493e25c96c1652399fdc/home.gif
 featuredRank: 1507
+starsSnapshot: 0
 releaseUpdatedAt: 2026-11-15T20:46:39.227Z
-metadataUpdatedAt: 2026-11-15T20:46:39.227Z
+metadataUpdatedAt: 2026-12-02T23:28:35.562Z
 starsUpdatedAt: 2026-11-14T12:00:04.493Z
-updatedAt: 2026-11-15T20:46:39.227Z
+updatedAt: 2026-12-02T23:28:35.562Z

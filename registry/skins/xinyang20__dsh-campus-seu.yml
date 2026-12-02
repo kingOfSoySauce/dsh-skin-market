@@ -20,6 +20,9 @@ install:
   target: github:xinyang20/dsh-campus-seu#2af80e5dea7044c36f21fff5eb1e8a55291a7340
   version: 0.3.4
   commit: 2af80e5dea7044c36f21fff5eb1e8a55291a7340
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: 0.2.3-alpha.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.0-rc.2
   platform:
@@ -55,9 +58,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1589
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-02T23:25:40.982Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T23:25:40.982Z

@@ -24,6 +24,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/zampie__sakura-afternoon-skin/eb134ba54642c7b0a29d5900a4875d44a77fa3f0/home.png
+  - skin-screenshots/zampie__sakura-afternoon-skin/eb134ba54642c7b0a29d5900a4875d44a77fa3f0/conversation.png
+  - skin-screenshots/zampie__sakura-afternoon-skin/eb134ba54642c7b0a29d5900a4875d44a77fa3f0/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -51,13 +55,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/zampie__sakura-afternoon-skin/eb134ba54642c7b0a29d5900a4875d44a77fa3f0/home.png
-  - skin-screenshots/zampie__sakura-afternoon-skin/eb134ba54642c7b0a29d5900a4875d44a77fa3f0/conversation.png
-  - skin-screenshots/zampie__sakura-afternoon-skin/eb134ba54642c7b0a29d5900a4875d44a77fa3f0/settings.png
 featuredRank: 1000
+starsSnapshot: 0
 releaseUpdatedAt: 2026-10-25T18:22:32.727Z
-metadataUpdatedAt: 2026-11-11T13:17:15.192Z
+metadataUpdatedAt: 2026-12-02T23:28:29.078Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-11-11T13:17:15.192Z
+updatedAt: 2026-12-02T23:28:29.078Z
