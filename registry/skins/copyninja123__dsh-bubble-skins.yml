@@ -33,6 +33,8 @@ compatibility:
   dsh: ">=0.2.0"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/copyninja123__dsh-bubble-skins/6c40f944fd36286630f72409d65f11b109c2c7d7/conversation.png
 screenshots:
   - https://raw.githubusercontent.com/copyninja123/dsh-bubble-skins/6c40f944fd36286630f72409d65f11b109c2c7d7/assets/styles/bubble-ds-whale-girl/preview.png
 listScreenshot: https://raw.githubusercontent.com/copyninja123/dsh-bubble-skins/6c40f944fd36286630f72409d65f11b109c2c7d7/assets/styles/bubble-ds-whale-girl/preview.png
@@ -61,11 +63,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/copyninja123__dsh-bubble-skins/6c40f944fd36286630f72409d65f11b109c2c7d7/conversation.png
 featuredRank: 1000
+starsSnapshot: 0
 releaseUpdatedAt: 2026-10-25T18:22:32.727Z
-metadataUpdatedAt: 2026-11-16T09:48:54.442Z
+metadataUpdatedAt: 2026-12-02T23:26:22.714Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-11-16T09:48:54.442Z
+updatedAt: 2026-12-02T23:26:22.714Z

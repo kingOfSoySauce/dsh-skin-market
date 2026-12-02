@@ -25,10 +25,6 @@ compatibility:
   dsh: ">=0.2.2-rc.4"
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/home.png
-  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/conversation.png
-  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -57,9 +53,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1620
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/home.png
+  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/conversation.png
+  - skin-screenshots/saylordevs__dsh-plugin-theme-packs/6c8a5190c6eda94fbd876818e503714b9a1dd754/settings.png
+featuredRank: 1620
 releaseUpdatedAt: 2026-12-02T10:42:35.694Z
-metadataUpdatedAt: 2026-12-02T10:42:35.694Z
+metadataUpdatedAt: 2026-12-02T23:22:34.681Z
 starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-12-02T10:42:35.694Z
+updatedAt: 2026-12-02T23:22:34.681Z

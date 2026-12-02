@@ -27,6 +27,8 @@ compatibility:
   dsh: 0.2.1-rc.3
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/XiaoSiKe__zero-one-lingjie-theme/b8a375dd32af5be0ace7eecc1693324e4852caf3/home.gif
 screenshots:
   - https://raw.githubusercontent.com/XiaoSiKe/zero-one-lingjie-theme/b8a375dd32af5be0ace7eecc1693324e4852caf3/docs/screenshots/desktop-preview.jpg
   - https://raw.githubusercontent.com/XiaoSiKe/zero-one-lingjie-theme/b8a375dd32af5be0ace7eecc1693324e4852caf3/docs/screenshots/wallpaper-preview.jpg
@@ -58,11 +60,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/XiaoSiKe__zero-one-lingjie-theme/b8a375dd32af5be0ace7eecc1693324e4852caf3/home.gif
 featuredRank: 1278
+starsSnapshot: 1
 releaseUpdatedAt: 2026-11-25T21:28:40.788Z
-metadataUpdatedAt: 2026-11-25T21:28:40.788Z
+metadataUpdatedAt: 2026-12-02T23:25:40.616Z
 starsUpdatedAt: 2026-11-14T07:57:16.245Z
-updatedAt: 2026-11-25T21:28:40.788Z
+updatedAt: 2026-12-02T23:25:40.616Z

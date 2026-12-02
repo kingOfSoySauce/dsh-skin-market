@@ -19,6 +19,9 @@ install:
   target: github:EN-linkes/dsh-sao-theme#30058030b5e30220aeee41372a0bf254d63f0da3
   version: 1.0.3
   commit: 30058030b5e30220aeee41372a0bf254d63f0da3
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
@@ -54,9 +57,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1135
-releaseUpdatedAt: 2026-11-13T04:37:09.826Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T23:26:33.502Z
 metadataUpdatedAt: 2026-11-14T00:22:37.200Z
 starsUpdatedAt: 2026-11-13T04:37:09.826Z
-updatedAt: 2026-11-14T00:22:37.200Z
+updatedAt: 2026-12-02T23:26:33.502Z

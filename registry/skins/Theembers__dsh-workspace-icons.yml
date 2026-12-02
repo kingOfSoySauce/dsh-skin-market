@@ -20,6 +20,9 @@ install:
   target: github:Theembers/dsh-workspace-icons#247236c7c3ebaada0a89751c1b26fb0185a7ee06
   version: 0.1.0
   commit: 247236c7c3ebaada0a89751c1b26fb0185a7ee06
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.2-rc.1 <0.3.0-0"
   platform:
@@ -56,9 +59,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1588
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-02T23:25:30.223Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T23:25:30.223Z

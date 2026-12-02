@@ -24,6 +24,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/dreamtao2199__dsh-colors/39751b4e3fbb5dce7874750dc481c104d9740a0c/home.png
+  - skin-screenshots/dreamtao2199__dsh-colors/39751b4e3fbb5dce7874750dc481c104d9740a0c/conversation.png
+  - skin-screenshots/dreamtao2199__dsh-colors/39751b4e3fbb5dce7874750dc481c104d9740a0c/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -51,13 +55,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/dreamtao2199__dsh-colors/39751b4e3fbb5dce7874750dc481c104d9740a0c/home.png
-  - skin-screenshots/dreamtao2199__dsh-colors/39751b4e3fbb5dce7874750dc481c104d9740a0c/conversation.png
-  - skin-screenshots/dreamtao2199__dsh-colors/39751b4e3fbb5dce7874750dc481c104d9740a0c/settings.png
 featuredRank: 1000
+starsSnapshot: 0
 releaseUpdatedAt: 2026-10-25T18:22:32.727Z
-metadataUpdatedAt: 2026-11-10T00:42:47.982Z
+metadataUpdatedAt: 2026-12-02T23:26:30.077Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-11-10T00:42:47.982Z
+updatedAt: 2026-12-02T23:26:30.077Z

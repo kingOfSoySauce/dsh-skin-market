@@ -20,6 +20,12 @@ install:
   target: github:1583477320/dsh-task-pet#f48536e0dea265630e86ff422be789e3fe4d83e8
   version: 0.1.0
   commit: f48536e0dea265630e86ff422be789e3fe4d83e8
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-task-pet
+    packageVersion: 0.1.0
+    integrity: sha512-YrHO1cob1/GOTUIQ5iFVlLvyjuzlb16IlBVCh6/2U24YDNHsNmjHyUtNINgkdRF0gvl2ubG8SR+B7drMtgNdpw==
   npm:
     name: dsh-task-pet
     version: 0.1.0
@@ -61,9 +67,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1548
-releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T23:25:57.603Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T23:25:57.603Z

@@ -21,6 +21,9 @@ install:
   target: github:Moosphan/dsh-media-tab#eccb0e5258e799c8fac82bb8dfd25a803aa13e2b
   version: 0.1.0
   commit: eccb0e5258e799c8fac82bb8dfd25a803aa13e2b
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.0-rc.1 <0.4.0-0"
   platform:
@@ -53,9 +56,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1575
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T23:27:22.299Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T23:27:22.299Z

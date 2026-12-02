@@ -20,6 +20,9 @@ install:
   target: github:hakudi-a/Eva_dsh_Asuka_Rei#8f13154f311a145b895f56a606f36b90193f75d0
   version: 1.0.0
   commit: 8f13154f311a145b895f56a606f36b90193f75d0
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.2-rc.1 || 0.2.2-rc.3"
   platform:
@@ -54,9 +57,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1560
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T23:26:43.626Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T23:26:43.626Z

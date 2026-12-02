@@ -18,9 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:yryd/dafy-whale-theme#4e231a7bb32e4919b01a8ed338ef4023bb432899
-  version: 2.1.0
-  commit: 4e231a7bb32e4919b01a8ed338ef4023bb432899
+  target: github:yryd/dafy-whale-theme#4247342b9aa33120bef9ff8af68c45cf24166270
+  version: 2.5.2
+  commit: 4247342b9aa33120bef9ff8af68c45cf24166270
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dafy-whale-theme
+    packageVersion: 2.5.2
+    integrity: sha512-6Fl9frmS+YNjXVh8QFl/4NRdRKGqR0pcuzV7wKiWNId95ZMv6kmsmkV1BF2I+PyZLGsPHyFsiGfRyfJeorZlLQ==
+  npm:
+    name: dafy-whale-theme
+    version: 2.5.2
+    integrity: sha512-6Fl9frmS+YNjXVh8QFl/4NRdRKGqR0pcuzV7wKiWNId95ZMv6kmsmkV1BF2I+PyZLGsPHyFsiGfRyfJeorZlLQ==
+    repository: https://github.com/yryd/dafy-whale-theme
+    gitHead: 4247342b9aa33120bef9ff8af68c45cf24166270
 compatibility:
   dsh: ^0.1.7-rc.2
   platform:
@@ -28,27 +40,40 @@ compatibility:
 screenshots:
   - https://raw.githubusercontent.com/yryd/dafy-whale-theme/4e231a7bb32e4919b01a8ed338ef4023bb432899/preview.png
   - https://raw.githubusercontent.com/yryd/dafy-whale-theme/4e231a7bb32e4919b01a8ed338ef4023bb432899/settings.png
+listScreenshot: https://raw.githubusercontent.com/yryd/dafy-whale-theme/4e231a7bb32e4919b01a8ed338ef4023bb432899/preview.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: manual-only
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: improve
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+    - DSH 兼容范围待核对：保留的市场范围 ^0.1.7-rc.2 未被本次检测范围 >=0.2.3-alpha.3 完全覆盖（固定版本 4247342b9aa33120bef9ff8af68c45cf24166270）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 4247342b9aa33120bef9ff8af68c45cf24166270
+    packageVersion: 2.5.2
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.3-alpha.3"
+    mode: static
+    result: unknown
+    checkedAt: 2026-12-02T23:28:24.067Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1591
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:30.957Z
-metadataUpdatedAt: 2026-11-28T08:54:30.957Z
+releaseUpdatedAt: 2026-12-02T23:28:25.055Z
+metadataUpdatedAt: 2026-12-02T23:28:25.055Z
 starsUpdatedAt: 2026-11-28T08:54:30.957Z
-updatedAt: 2026-11-28T08:54:30.957Z
-listScreenshot: https://raw.githubusercontent.com/yryd/dafy-whale-theme/4e231a7bb32e4919b01a8ed338ef4023bb432899/preview.png
+updatedAt: 2026-12-02T23:28:25.055Z

@@ -20,6 +20,12 @@ install:
   target: github:jianghuifr/dsh-material-icon-theme#aa5ab7ea404674e20403cecf2b4269257e6251fc
   version: 0.1.2
   commit: aa5ab7ea404674e20403cecf2b4269257e6251fc
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: "@jianghuifr/dsh-material-icon-theme"
+    packageVersion: 0.1.2
+    integrity: sha512-w+NQvuqEQWwd28izBwWfx8rC/5khuOMv0FaSMKDqq1r1ZGmarLuX6SQ9I7ZfdDlmgmgAKkCZh15NWKU336AJ2w==
   npm:
     name: "@jianghuifr/dsh-material-icon-theme"
     version: 0.1.2
@@ -61,9 +67,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1568
-releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T23:26:55.776Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T23:26:55.776Z

@@ -25,10 +25,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/home.png
-  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/conversation.png
-  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -58,9 +54,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1598
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/home.png
+  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/conversation.png
+  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/settings.png
+featuredRank: 1598
 releaseUpdatedAt: 2026-12-02T10:40:41.722Z
-metadataUpdatedAt: 2026-12-02T10:40:41.722Z
+metadataUpdatedAt: 2026-12-02T23:22:34.681Z
 starsUpdatedAt: 2026-11-29T05:29:07.095Z
-updatedAt: 2026-12-02T10:40:41.722Z
+updatedAt: 2026-12-02T23:22:34.681Z

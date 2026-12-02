@@ -21,6 +21,12 @@ install:
   target: github:shkzhang/dsh-appearance#e34d03da2e4b95d65b4cd83cb9a203beafab6192
   version: 0.1.0
   commit: e34d03da2e4b95d65b4cd83cb9a203beafab6192
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: "@skzhang/dsh-appearance"
+    packageVersion: 0.1.0
+    integrity: sha512-muwTN9zQvY2ekgEC7cmP1WA5d+hCkwtweSNBJ0etdqa6pKMA3lxtWDItNkuxySX9ISk9A52zG4ru1TmB2qdAHQ==
   npm:
     name: "@skzhang/dsh-appearance"
     version: 0.1.0
@@ -61,9 +67,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1584
-releaseUpdatedAt: 2026-11-28T23:23:46.648Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-02T23:25:24.456Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T23:25:24.456Z

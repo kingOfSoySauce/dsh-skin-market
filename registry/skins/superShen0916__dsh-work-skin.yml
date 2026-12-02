@@ -19,6 +19,9 @@ install:
   target: github:superShen0916/dsh-work-skin#75e66e387cb5f98118258a6546056c619501535d
   version: 1.1.0
   commit: 75e66e387cb5f98118258a6546056c619501535d
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: 0.2.2-rc.1
   platform:
@@ -55,9 +58,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1586
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-02T23:25:29.130Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T23:25:29.130Z

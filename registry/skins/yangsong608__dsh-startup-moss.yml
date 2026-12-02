@@ -27,6 +27,8 @@ compatibility:
   dsh: 0.2.1-rc.2
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/yangsong608__dsh-startup-moss/0dc2d0722efee8f8294745b93bcf59daf83975b2/launch.gif
 screenshots:
   - https://raw.githubusercontent.com/yangsong608/dsh-startup-moss/0dc2d0722efee8f8294745b93bcf59daf83975b2/docs/screenshots/boot.png
   - https://raw.githubusercontent.com/yangsong608/dsh-startup-moss/0dc2d0722efee8f8294745b93bcf59daf83975b2/docs/screenshots/emblem-moss.png
@@ -59,11 +61,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/yangsong608__dsh-startup-moss/0dc2d0722efee8f8294745b93bcf59daf83975b2/launch.gif
 featuredRank: 1487
+starsSnapshot: 0
 releaseUpdatedAt: 2026-11-15T20:46:27.045Z
-metadataUpdatedAt: 2026-11-16T21:57:57.826Z
+metadataUpdatedAt: 2026-12-02T23:28:20.712Z
 starsUpdatedAt: 2026-11-14T12:00:04.493Z
-updatedAt: 2026-11-16T21:57:57.826Z
+updatedAt: 2026-12-02T23:28:20.712Z

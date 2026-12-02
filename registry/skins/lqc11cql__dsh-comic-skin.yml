@@ -24,10 +24,6 @@ compatibility:
   dsh: 0.2.2-rc.3
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/lqc11cql__dsh-comic-skin/e797ae0e295d0138744cb05dfba6f5d5ae9c8b27/home.png
-  - skin-screenshots/lqc11cql__dsh-comic-skin/e797ae0e295d0138744cb05dfba6f5d5ae9c8b27/conversation.png
-  - skin-screenshots/lqc11cql__dsh-comic-skin/e797ae0e295d0138744cb05dfba6f5d5ae9c8b27/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -56,9 +52,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1614
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/lqc11cql__dsh-comic-skin/e797ae0e295d0138744cb05dfba6f5d5ae9c8b27/home.png
+  - skin-screenshots/lqc11cql__dsh-comic-skin/e797ae0e295d0138744cb05dfba6f5d5ae9c8b27/conversation.png
+  - skin-screenshots/lqc11cql__dsh-comic-skin/e797ae0e295d0138744cb05dfba6f5d5ae9c8b27/settings.png
+featuredRank: 1614
 releaseUpdatedAt: 2026-12-02T10:41:57.729Z
-metadataUpdatedAt: 2026-12-02T10:41:57.729Z
+metadataUpdatedAt: 2026-12-02T23:22:34.681Z
 starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-12-02T10:41:57.729Z
+updatedAt: 2026-12-02T23:22:34.681Z

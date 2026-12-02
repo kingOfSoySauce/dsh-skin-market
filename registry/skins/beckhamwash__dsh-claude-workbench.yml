@@ -17,6 +17,9 @@ install:
   target: github:beckhamwash/dsh-claude-workbench#3ee6fd3a6e0b47a97300ae5d57b8c94a16b62ea2
   version: 0.2.2
   commit: 3ee6fd3a6e0b47a97300ae5d57b8c94a16b62ea2
+  desktop:
+    mode: manual-only
+    reason: npm-repository-mismatch
 compatibility:
   dsh: 0.2.2-rc.1
   platform:
@@ -52,9 +55,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1553
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T23:26:11.090Z
 metadataUpdatedAt: 2026-11-28T23:23:46.648Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T23:26:11.090Z
