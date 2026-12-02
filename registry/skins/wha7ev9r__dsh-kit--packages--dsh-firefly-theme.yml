@@ -19,10 +19,26 @@ install:
   target: github:wha7ev9r/dsh-kit#b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868&path:/packages/dsh-firefly-theme
   version: 0.1.2
   commit: b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: "@wha7ever/dsh-firefly-theme"
+    packageVersion: 0.1.2
+    integrity: sha512-mxRIoUYv47j80F72Vh3/JcYpqFiQ7f3e0wizsgk12AW+hfbdMQuqIyhxljh2D1Vy1M8z7sbsYc05yo8KShS4wA==
+  npm:
+    name: "@wha7ever/dsh-firefly-theme"
+    version: 0.1.2
+    integrity: sha512-mxRIoUYv47j80F72Vh3/JcYpqFiQ7f3e0wizsgk12AW+hfbdMQuqIyhxljh2D1Vy1M8z7sbsYc05yo8KShS4wA==
+    repository: https://github.com/wha7ev9r/dsh-kit
+    gitHead: b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868
 compatibility:
   dsh: 0.1.7-rc.2
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/home.png
+  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/conversation.png
+  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -32,23 +48,29 @@ health:
   status: improvements
   checks:
     readmeScreenshots: improve
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: improve
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868
+    packageVersion: 0.1.2
+    scannerVersion: static-v2
+    dshVersion: 0.1.7-rc.2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-02T10:43:09.694Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1634
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:39.477Z
-metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+releaseUpdatedAt: 2026-12-02T10:43:10.396Z
+metadataUpdatedAt: 2026-12-02T10:43:10.396Z
 starsUpdatedAt: 2026-11-29T05:29:39.477Z
-updatedAt: 2026-11-29T05:29:39.477Z
-marketScreenshots:
-  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/home.png
-  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/conversation.png
-  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/settings.png
+updatedAt: 2026-12-02T10:43:10.396Z

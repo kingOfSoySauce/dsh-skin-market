@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Cui-chengyu/dsh-wechat-theme#5c0fe13ef9a3275d107557c73c342113252f4504
+  target: github:Cui-chengyu/dsh-wechat-theme#62d08805f5e79019cd9b0ffe43787d059378df42
   version: 0.1.0
-  commit: 5c0fe13ef9a3275d107557c73c342113252f4504
+  commit: 62d08805f5e79019cd9b0ffe43787d059378df42
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -46,20 +46,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 5c0fe13ef9a3275d107557c73c342113252f4504
+    commit: 62d08805f5e79019cd9b0ffe43787d059378df42
     packageVersion: 0.1.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.0-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:44:05.955Z
+    checkedAt: 2026-12-02T10:40:57.018Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1315
-releaseUpdatedAt: 2026-11-15T20:44:06.166Z
-metadataUpdatedAt: 2026-11-15T20:44:06.166Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T10:40:57.524Z
+metadataUpdatedAt: 2026-12-02T10:40:57.524Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-11-15T20:44:06.166Z
+updatedAt: 2026-12-02T10:40:57.524Z

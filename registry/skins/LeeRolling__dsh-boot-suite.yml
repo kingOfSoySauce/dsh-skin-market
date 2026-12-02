@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:LeeRolling/dsh-boot-suite#6cc8660d71161ddf966495bb342675213ff87925
+  target: github:LeeRolling/dsh-boot-suite#5aa5cde893e7abc0fe4e38fde6eeb176da580cb9
   version: 2.16.18
-  commit: 6cc8660d71161ddf966495bb342675213ff87925
+  commit: 5aa5cde893e7abc0fe4e38fde6eeb176da580cb9
   desktop:
     mode: managed
     registry: npm
@@ -32,7 +32,7 @@ install:
     version: 2.16.18
     integrity: sha512-Mib6FEhys09sPmZsOV4bculZSRrGx/kiEfVzp4UFRmqWGO8+hLINbe0f3pzSyK3qPXRIVWt9jfx6a6VHM8nWGw==
     repository: https://github.com/LeeRolling/dsh-boot-suite
-    gitHead: 6cc8660d71161ddf966495bb342675213ff87925
+    gitHead: 5aa5cde893e7abc0fe4e38fde6eeb176da580cb9
 compatibility:
   dsh: unverified
   platform:
@@ -55,19 +55,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 6cc8660d71161ddf966495bb342675213ff87925
+    commit: 5aa5cde893e7abc0fe4e38fde6eeb176da580cb9
     packageVersion: 2.16.18
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-01T01:32:56.920Z
+    checkedAt: 2026-12-02T10:37:19.567Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1109
-starsSnapshot: 198
-releaseUpdatedAt: 2026-12-01T01:32:57.627Z
-metadataUpdatedAt: 2026-12-01T01:32:57.627Z
-starsUpdatedAt: 2026-11-30T09:20:27.498Z
-updatedAt: 2026-12-01T01:32:57.627Z
+starsSnapshot: 201
+releaseUpdatedAt: 2026-12-02T10:37:20.512Z
+metadataUpdatedAt: 2026-12-02T10:37:20.512Z
+starsUpdatedAt: 2026-12-02T10:37:20.512Z
+updatedAt: 2026-12-02T10:37:20.512Z

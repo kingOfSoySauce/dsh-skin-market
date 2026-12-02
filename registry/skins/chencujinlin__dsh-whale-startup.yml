@@ -17,33 +17,44 @@ install:
   target: github:chencujinlin/dsh-whale-startup#2e29ac1ef194cf302a3b2b9de2bc91302dd908a8
   version: 1.1.2
   commit: 2e29ac1ef194cf302a3b2b9de2bc91302dd908a8
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: 0.2.1-rc.2
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/chencujinlin/dsh-whale-startup/2e29ac1ef194cf302a3b2b9de2bc91302dd908a8/docs/preview.png
+listScreenshot: https://raw.githubusercontent.com/chencujinlin/dsh-whale-startup/2e29ac1ef194cf302a3b2b9de2bc91302dd908a8/docs/preview.png
 review:
   compatibility: verified
   preview: verified
   installation: verified
 health:
-  status: improvements
+  status: healthy
   checks:
     readmeScreenshots: pass
     compatibility: pass
     installation: pass
     installCommand: pass
-    topic: improve
-  suggestions:
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    topic: pass
+  suggestions: []
+  scan:
+    commit: 2e29ac1ef194cf302a3b2b9de2bc91302dd908a8
+    packageVersion: 1.1.2
+    scannerVersion: static-v2
+    dshVersion: 0.2.1-rc.2 || 0.2.1-rc.3
+    mode: static
+    result: pass
+    checkedAt: 2026-12-02T10:40:51.286Z
+    findings: []
 license:
   code: NOASSERTION
   commercialUse: false
 featuredRank: 1599
-starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:07.095Z
-metadataUpdatedAt: 2026-11-29T05:29:07.095Z
-starsUpdatedAt: 2026-11-29T05:29:07.095Z
-updatedAt: 2026-11-29T05:29:07.095Z
-listScreenshot: https://raw.githubusercontent.com/chencujinlin/dsh-whale-startup/2e29ac1ef194cf302a3b2b9de2bc91302dd908a8/docs/preview.png
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-02T10:40:51.297Z
+metadataUpdatedAt: 2026-12-02T10:40:51.297Z
+starsUpdatedAt: 2026-12-02T10:40:51.297Z
+updatedAt: 2026-12-02T10:40:51.297Z

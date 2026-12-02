@@ -16,21 +16,21 @@ tags:
 modes:
   - light
 install:
-  target: github:elegant01/dsh-workbuddy-theme#3fb5edbf9c1d3dd0dd1683bcde33749eb461e815
-  version: 1.0.0
-  commit: 3fb5edbf9c1d3dd0dd1683bcde33749eb461e815
+  target: github:elegant01/dsh-workbuddy-theme#6489639cfdb748498dde38f9bc364bc0699950fd
+  version: 1.4.1
+  commit: 6489639cfdb748498dde38f9bc364bc0699950fd
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-workbuddy-theme
-    packageVersion: 1.0.0
-    integrity: sha512-SCwVSf0f538eKb4pBYeVYsZdkgQGo/JFn8CmtryUq48VZ4lSqwaT9JFiITcbpIspa1JxiqsTbp1CsLpwbFya0w==
+    packageVersion: 1.4.1
+    integrity: sha512-qsdxnrULOURBCHK2W6yr19Ptc3lbOw+jWqNW2U79Iq2x3m+YqVKZ+E38gNfHg4K8F3aHnJwNOsH8rwWJ17hg/A==
   npm:
     name: dsh-workbuddy-theme
-    version: 1.0.0
-    integrity: sha512-SCwVSf0f538eKb4pBYeVYsZdkgQGo/JFn8CmtryUq48VZ4lSqwaT9JFiITcbpIspa1JxiqsTbp1CsLpwbFya0w==
+    version: 1.4.1
+    integrity: sha512-qsdxnrULOURBCHK2W6yr19Ptc3lbOw+jWqNW2U79Iq2x3m+YqVKZ+E38gNfHg4K8F3aHnJwNOsH8rwWJ17hg/A==
     repository: https://github.com/elegant01/dsh-workbuddy-theme
-    gitHead: 3fb5edbf9c1d3dd0dd1683bcde33749eb461e815
+    gitHead: 6489639cfdb748498dde38f9bc364bc0699950fd
 compatibility:
   dsh: unverified
   platform:
@@ -53,19 +53,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 3fb5edbf9c1d3dd0dd1683bcde33749eb461e815
-    packageVersion: 1.0.0
+    commit: 6489639cfdb748498dde38f9bc364bc0699950fd
+    packageVersion: 1.4.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-27T21:05:48.066Z
+    checkedAt: 2026-12-02T10:41:08.729Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1556
-releaseUpdatedAt: 2026-11-28T23:23:46.648Z
-metadataUpdatedAt: 2026-11-28T23:23:46.648Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-02T10:41:09.043Z
+metadataUpdatedAt: 2026-12-02T10:41:09.043Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T23:23:46.648Z
+updatedAt: 2026-12-02T10:41:09.043Z

@@ -18,36 +18,48 @@ install:
   target: github:xenwithcode/xen-theme#7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553
   version: 1.0.0
   commit: 7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.2-rc.3 <0.3.0 || 0.2.2-rc.3 || 0.1.0-rc.5"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/home.png
+  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/conversation.png
+  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/settings.png
 screenshots: []
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: improve
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
-    topic: improve
+    topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.2-rc.3 <0.3.0 || 0.2.2-rc.3 || 0.1.0-rc.5 未被本次检测范围 >=0.2.2-rc.3 <0.3.0 完全覆盖（固定版本 7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.3 <0.3.0"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-02T10:43:16.513Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1636
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:39.477Z
-metadataUpdatedAt: 2026-11-29T05:29:39.477Z
+releaseUpdatedAt: 2026-12-02T10:43:16.514Z
+metadataUpdatedAt: 2026-12-02T10:43:16.514Z
 starsUpdatedAt: 2026-11-29T05:29:39.477Z
-updatedAt: 2026-11-29T05:29:39.477Z
-marketScreenshots:
-  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/home.png
-  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/conversation.png
-  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/settings.png
+updatedAt: 2026-12-02T10:43:16.514Z

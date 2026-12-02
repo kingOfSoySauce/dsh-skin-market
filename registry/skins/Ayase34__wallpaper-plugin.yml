@@ -27,10 +27,6 @@ compatibility:
   dsh: 0.1.0-rc.5
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/Ayase34__wallpaper-plugin/ed1cf6e1cd010e5a99f18d80a8a86fcbba050f9f/home.png
-  - skin-screenshots/Ayase34__wallpaper-plugin/ed1cf6e1cd010e5a99f18d80a8a86fcbba050f9f/conversation.png
-  - skin-screenshots/Ayase34__wallpaper-plugin/ed1cf6e1cd010e5a99f18d80a8a86fcbba050f9f/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -59,9 +55,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1522
 starsSnapshot: 14
+marketScreenshots:
+  - skin-screenshots/Ayase34__wallpaper-plugin/ed1cf6e1cd010e5a99f18d80a8a86fcbba050f9f/home.png
+  - skin-screenshots/Ayase34__wallpaper-plugin/ed1cf6e1cd010e5a99f18d80a8a86fcbba050f9f/conversation.png
+  - skin-screenshots/Ayase34__wallpaper-plugin/ed1cf6e1cd010e5a99f18d80a8a86fcbba050f9f/settings.png
+featuredRank: 1522
 releaseUpdatedAt: 2026-11-30T09:21:00.332Z
-metadataUpdatedAt: 2026-11-30T09:21:00.332Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-15T16:38:24.792Z
-updatedAt: 2026-11-30T09:21:00.332Z
+updatedAt: 2026-12-02T10:37:08.792Z

@@ -26,8 +26,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/Ian-Yunqi__dsh-plugin-boot-whale-maid/44d215cd3ef034d1a138ed9c3d5bbf9b610864d4/home.gif
 screenshots:
   - https://raw.githubusercontent.com/Ian-Yunqi/dsh-plugin-boot-whale-maid/44d215cd3ef034d1a138ed9c3d5bbf9b610864d4/screenshots/deepseek-stage.png
 listScreenshot: skin-screenshots/Ian-Yunqi__dsh-plugin-boot-whale-maid/44d215cd3ef034d1a138ed9c3d5bbf9b610864d4/home.gif
@@ -56,9 +54,11 @@ health:
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
-featuredRank: 1356
 starsSnapshot: 3
+marketScreenshots:
+  - skin-screenshots/Ian-Yunqi__dsh-plugin-boot-whale-maid/44d215cd3ef034d1a138ed9c3d5bbf9b610864d4/home.gif
+featuredRank: 1356
 releaseUpdatedAt: 2026-11-14T23:44:54.269Z
-metadataUpdatedAt: 2026-11-30T09:22:07.033Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-14T11:56:57.679Z
-updatedAt: 2026-11-30T09:22:07.033Z
+updatedAt: 2026-12-02T10:37:08.792Z

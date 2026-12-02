@@ -20,9 +20,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Small-tailqwq/dsh-deep-whale#c653a4bb2739e801627e051fae87a198107e96bf&path:/maid-atelier
+  target: github:Small-tailqwq/dsh-deep-whale#357279e884af4e18992fc831dd161da6258b299d&path:/maid-atelier
   version: 0.2.0-alpha.1
-  commit: c653a4bb2739e801627e051fae87a198107e96bf
+  commit: 357279e884af4e18992fc831dd161da6258b299d
   desktop:
     mode: manual-only
     reason: npm-version-not-stable
@@ -37,7 +37,7 @@ install:
     version: 0.2.0-alpha.1
     integrity: sha512-q/yqWhIGo3q25IfU3dOJNbAA/XQ4SfuFDgcKqfSAzPJuHbxudCoTUq5CJpNMOxIiM+OwDTjElNVbWIo2zl1Low==
     repository: https://github.com/Small-tailqwq/dsh-deep-whale
-    gitHead: c653a4bb2739e801627e051fae87a198107e96bf
+    gitHead: 357279e884af4e18992fc831dd161da6258b299d
 compatibility:
   dsh: 0.1.0-rc.6
   platform:
@@ -59,23 +59,23 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.1.0-rc.6 未被本次检测范围 ^0.1.12 完全覆盖（固定版本 c653a4bb2739e801627e051fae87a198107e96bf）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.1.0-rc.6 未被本次检测范围 ^0.1.12 完全覆盖（固定版本 357279e884af4e18992fc831dd161da6258b299d）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: c653a4bb2739e801627e051fae87a198107e96bf
+    commit: 357279e884af4e18992fc831dd161da6258b299d
     packageVersion: 0.2.0-alpha.1
     scannerVersion: static-v2
     dshVersion: ^0.1.12
     mode: static
     result: pass
-    checkedAt: 2026-11-27T21:02:42.872Z
+    checkedAt: 2026-12-02T10:37:12.909Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
   notice: 仅限非商业使用；详情页必须保留原仓库 NOTICE 署名链。
 featuredRank: 2
-starsSnapshot: 3162
-releaseUpdatedAt: 2026-11-27T21:02:44.836Z
-metadataUpdatedAt: 2026-11-27T21:02:44.836Z
-starsUpdatedAt: 2026-12-01T01:32:51.196Z
-updatedAt: 2026-12-01T01:32:51.196Z
+starsSnapshot: 3167
+releaseUpdatedAt: 2026-12-02T10:37:14.851Z
+metadataUpdatedAt: 2026-12-02T10:37:14.851Z
+starsUpdatedAt: 2026-12-02T10:37:14.851Z
+updatedAt: 2026-12-02T10:37:14.851Z

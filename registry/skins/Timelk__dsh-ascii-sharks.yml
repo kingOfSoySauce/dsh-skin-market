@@ -37,10 +37,6 @@ compatibility:
   dsh: ">=0.1.5-rc.1"
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/home.gif
-  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/home.png
-  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/conversation.png
 screenshots:
   - https://raw.githubusercontent.com/Timelk/dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/docs/preview.png
   - https://raw.githubusercontent.com/Timelk/dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/docs/preview-motion.gif
@@ -71,9 +67,13 @@ health:
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 3
+marketScreenshots:
+  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/home.gif
+  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/home.png
+  - skin-screenshots/Timelk__dsh-ascii-sharks/b809b5aceafe812d95c2de1222b2ba5d752f1af4/conversation.png
 featuredRank: 1546
-starsSnapshot: 2
 releaseUpdatedAt: 2026-12-01T01:35:35.637Z
-metadataUpdatedAt: 2026-12-01T01:35:35.637Z
-starsUpdatedAt: 2026-12-01T01:35:35.637Z
-updatedAt: 2026-12-01T01:35:35.637Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+starsUpdatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-02T10:37:08.792Z

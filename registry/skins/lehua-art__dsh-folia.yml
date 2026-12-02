@@ -21,6 +21,18 @@ install:
   target: github:lehua-art/dsh-folia#8159e42ea57ae978b63f7edb396d6f89bf98ecd4
   version: 4.4.0
   commit: 8159e42ea57ae978b63f7edb396d6f89bf98ecd4
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-folia
+    packageVersion: 4.4.0
+    integrity: sha512-rqTBHwLctUbWVqtIZQTbLQm/6dSWsCKDo1ugzlm9zmmTodvrxBnJFH6PRqEp020PyqUz+UDsfx7RZpbJKemCbw==
+  npm:
+    name: dsh-folia
+    version: 4.4.0
+    integrity: sha512-rqTBHwLctUbWVqtIZQTbLQm/6dSWsCKDo1ugzlm9zmmTodvrxBnJFH6PRqEp020PyqUz+UDsfx7RZpbJKemCbw==
+    repository: https://github.com/lehua-art/dsh-folia
+    gitHead: 8159e42ea57ae978b63f7edb396d6f89bf98ecd4
 compatibility:
   dsh: 0.2.0-rc.1
   platform:
@@ -34,6 +46,7 @@ screenshots:
   - https://raw.githubusercontent.com/lehua-art/dsh-folia/8159e42ea57ae978b63f7edb396d6f89bf98ecd4/assets/readme/key-lang-zh-dark.png
   - https://raw.githubusercontent.com/lehua-art/dsh-folia/8159e42ea57ae978b63f7edb396d6f89bf98ecd4/assets/readme/key-lang-zh-light.png
   - https://raw.githubusercontent.com/lehua-art/dsh-folia/8159e42ea57ae978b63f7edb396d6f89bf98ecd4/assets/readme/key-lang-en-dark.png
+listScreenshot: https://github.com/elysia395/dsh-folia/releases/download/media-v1/main-interface.gif
 review:
   compatibility: verified
   preview: verified
@@ -47,15 +60,26 @@ health:
     installCommand: pass
     topic: improve
   suggestions:
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+  scan:
+    commit: 8159e42ea57ae978b63f7edb396d6f89bf98ecd4
+    packageVersion: 4.4.0
+    scannerVersion: static-v2
+    dshVersion: ^0.2.0-rc.1
+    mode: static
+    result: unknown
+    checkedAt: 2026-12-02T10:41:48.304Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1570
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:19.354Z
-metadataUpdatedAt: 2026-11-28T08:54:19.354Z
+releaseUpdatedAt: 2026-12-02T10:41:51.421Z
+metadataUpdatedAt: 2026-12-02T10:41:51.421Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T08:54:19.354Z
-listScreenshot: https://github.com/elysia395/dsh-folia/releases/download/media-v1/main-interface.gif
+updatedAt: 2026-12-02T10:41:51.421Z

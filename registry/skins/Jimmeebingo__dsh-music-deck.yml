@@ -34,10 +34,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/home.png
-  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/conversation.png
-  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -66,9 +62,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1609
 starsSnapshot: 2
+marketScreenshots:
+  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/home.png
+  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/conversation.png
+  - skin-screenshots/Jimmeebingo__dsh-music-deck/55942b112c6e17ba528b4846588425d85982021e/settings.png
+featuredRank: 1609
 releaseUpdatedAt: 2026-11-30T09:22:47.901Z
-metadataUpdatedAt: 2026-11-30T09:22:47.901Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-30T09:22:47.901Z
-updatedAt: 2026-11-30T09:22:47.901Z
+updatedAt: 2026-12-02T10:37:08.792Z

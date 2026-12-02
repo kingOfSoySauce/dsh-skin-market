@@ -20,12 +20,16 @@ install:
   target: github:haixiao-ll/dsh-pet-mind#407748b6c8e7a1d7351c5d331c61bc87b783b2b5
   version: 0.5.0
   commit: 407748b6c8e7a1d7351c5d331c61bc87b783b2b5
+  desktop:
+    mode: manual-only
+    reason: npm-lifecycle-scripts:prepack
 compatibility:
   dsh: ^0.2.0-rc.1
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/haixiao-ll/dsh-pet-mind/407748b6c8e7a1d7351c5d331c61bc87b783b2b5/docs/2026-11-15%20014659.jpg
+listScreenshot: https://raw.githubusercontent.com/haixiao-ll/dsh-pet-mind/407748b6c8e7a1d7351c5d331c61bc87b783b2b5/docs/2026-11-15%20014659.jpg
 review:
   compatibility: verified
   preview: verified
@@ -39,16 +43,27 @@ health:
     installCommand: improve
     topic: improve
   suggestions:
-    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+  scan:
+    commit: 407748b6c8e7a1d7351c5d331c61bc87b783b2b5
+    packageVersion: 0.5.0
+    scannerVersion: static-v2
+    dshVersion: ^0.2.0-rc.1
+    mode: static
+    result: unknown
+    checkedAt: 2026-12-02T10:41:22.099Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1562
 starsSnapshot: 0
-releaseUpdatedAt: 2026-11-28T08:54:06.932Z
-metadataUpdatedAt: 2026-11-28T08:54:06.932Z
+releaseUpdatedAt: 2026-12-02T10:41:22.386Z
+metadataUpdatedAt: 2026-12-02T10:41:22.386Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T08:54:06.932Z
-listScreenshot: https://raw.githubusercontent.com/haixiao-ll/dsh-pet-mind/407748b6c8e7a1d7351c5d331c61bc87b783b2b5/docs/2026-11-15%20014659.jpg
+updatedAt: 2026-12-02T10:41:22.386Z

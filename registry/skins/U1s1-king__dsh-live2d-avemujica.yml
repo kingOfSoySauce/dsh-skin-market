@@ -25,10 +25,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/home.png
-  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/conversation.png
-  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -56,9 +52,13 @@ health:
 license:
   code: CC-BY-NC-SA-4.0
   commercialUse: false
-featuredRank: 1625
 starsSnapshot: 2
+marketScreenshots:
+  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/home.png
+  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/conversation.png
+  - skin-screenshots/U1s1-king__dsh-live2d-avemujica/5da138eee99d87854181e78cc75fd9394894b5dc/settings.png
+featuredRank: 1625
 releaseUpdatedAt: 2026-11-30T09:23:06.883Z
-metadataUpdatedAt: 2026-11-30T09:23:06.883Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-30T09:23:06.883Z
-updatedAt: 2026-11-30T09:23:06.883Z
+updatedAt: 2026-12-02T10:37:08.792Z

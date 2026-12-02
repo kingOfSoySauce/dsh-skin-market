@@ -18,10 +18,17 @@ install:
   target: github:nagisa-win/dsh-animal-island-theme#96ddea7a1b774ced76a7b3e0c60bab4716175f27
   version: 0.1.0
   commit: 96ddea7a1b774ced76a7b3e0c60bab4716175f27
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/home.png
+  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/conversation.png
+  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -39,16 +46,21 @@ health:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: 96ddea7a1b774ced76a7b3e0c60bab4716175f27
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.1"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-02T10:42:12.205Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1617
-starsSnapshot: 0
-releaseUpdatedAt: 2026-11-29T05:29:24.367Z
-metadataUpdatedAt: 2026-11-29T05:29:24.367Z
-starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-11-29T05:29:24.367Z
-marketScreenshots:
-  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/home.png
-  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/conversation.png
-  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/settings.png
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-02T10:42:12.206Z
+metadataUpdatedAt: 2026-12-02T10:42:12.206Z
+starsUpdatedAt: 2026-12-02T10:42:12.206Z
+updatedAt: 2026-12-02T10:42:12.206Z

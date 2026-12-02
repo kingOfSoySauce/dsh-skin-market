@@ -35,8 +35,6 @@ compatibility:
   dsh: ">=0.2.0-rc.1 <0.3.0-0"
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/Iris-change__dsh-eva-skins/33dde33557635ad28c7d41f14ab78de8d58b7170/home-mari.gif
 screenshots:
   - https://raw.githubusercontent.com/Iris-change/dsh-eva-skins/2c577415bdd8ea5ca589a5f0004e0ed2ae2a10c4/docs/boot.jpg
   - https://raw.githubusercontent.com/Iris-change/dsh-eva-skins/2c577415bdd8ea5ca589a5f0004e0ed2ae2a10c4/docs/skins.jpg
@@ -67,9 +65,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1228
 starsSnapshot: 20
+marketScreenshots:
+  - skin-screenshots/Iris-change__dsh-eva-skins/33dde33557635ad28c7d41f14ab78de8d58b7170/home-mari.gif
+featuredRank: 1228
 releaseUpdatedAt: 2026-11-14T23:44:04.483Z
-metadataUpdatedAt: 2026-11-30T09:20:56.480Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
 starsUpdatedAt: 2026-11-30T09:20:56.480Z
-updatedAt: 2026-11-30T09:20:56.480Z
+updatedAt: 2026-12-02T10:37:08.792Z

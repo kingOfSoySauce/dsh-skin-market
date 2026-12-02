@@ -28,10 +28,6 @@ compatibility:
   dsh: ">=0.2.1-rc.2 <0.3.0-0"
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png
-  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/conversation.png
-  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/settings.png
 screenshots:
   - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png
   - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/conversation.png
@@ -62,9 +58,13 @@ health:
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 18
+marketScreenshots:
+  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png
+  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/conversation.png
+  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/settings.png
 featuredRank: 1000
-starsSnapshot: 17
 releaseUpdatedAt: 2026-11-25T21:29:11.500Z
-metadataUpdatedAt: 2026-11-30T09:20:58.609Z
-starsUpdatedAt: 2026-11-25T21:29:11.500Z
-updatedAt: 2026-11-30T09:20:58.609Z
+metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+starsUpdatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-02T10:37:08.792Z
