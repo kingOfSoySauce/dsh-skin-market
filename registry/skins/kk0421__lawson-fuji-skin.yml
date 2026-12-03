@@ -27,8 +27,6 @@ compatibility:
   dsh: 0.2.1-rc.2
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/kk0421__lawson-fuji-skin/4f50d5d4814b6bd2ed3bfad2204816760cdf9381/home.gif
 screenshots:
   - https://raw.githubusercontent.com/kk0421/lawson-fuji-skin/4f50d5d4814b6bd2ed3bfad2204816760cdf9381/docs/preview.jpg
   - https://raw.githubusercontent.com/kk0421/lawson-fuji-skin/4f50d5d4814b6bd2ed3bfad2204816760cdf9381/docs/window-controls.png
@@ -61,9 +59,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1165
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/kk0421__lawson-fuji-skin/4f50d5d4814b6bd2ed3bfad2204816760cdf9381/home.gif
+featuredRank: 1165
 releaseUpdatedAt: 2026-11-14T00:24:30.668Z
-metadataUpdatedAt: 2026-12-02T23:27:01.343Z
+metadataUpdatedAt: 2026-12-03T14:59:01.226Z
 starsUpdatedAt: 2026-11-13T04:37:09.826Z
-updatedAt: 2026-12-02T23:27:01.343Z
+updatedAt: 2026-12-03T14:59:01.226Z
