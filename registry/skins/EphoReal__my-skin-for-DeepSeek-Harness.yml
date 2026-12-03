@@ -1,0 +1,50 @@
+id: ephoreal.my.skin.for.deepseek.harness
+name:
+  zh: My Skin · 五色
+  en: My Skin · Five Tones
+author: EphoReal
+description: 五套预设皮肤——紫夜、深海、午夜、樱花与纸张，各配浅色与深色两版；可从壁纸自动取色生成配色，再用透明度、模糊、噪点与全局饱和度微调，主色也能自选。
+repo: https://github.com/EphoReal/my-skin-for-DeepSeek-Harness
+package: my-skin
+rowId: my-skin
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:EphoReal/my-skin-for-DeepSeek-Harness#341cba2d7c6b094cd62ce0970fcfc0ae50d0af61
+  version: 1.0.0
+  commit: 341cba2d7c6b094cd62ce0970fcfc0ae50d0af61
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/EphoReal/my-skin-for-DeepSeek-Harness/341cba2d7c6b094cd62ce0970fcfc0ae50d0af61/screenshots/screenshot1.png
+  - https://raw.githubusercontent.com/EphoReal/my-skin-for-DeepSeek-Harness/341cba2d7c6b094cd62ce0970fcfc0ae50d0af61/screenshots/screenshot2.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+license:
+  code: GPL-3.0
+  commercialUse: true
+featuredRank: 1648
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-03T23:39:01.671Z
+metadataUpdatedAt: 2026-12-03T23:39:01.671Z
+starsUpdatedAt: 2026-12-03T23:39:01.671Z
+updatedAt: 2026-12-03T23:39:01.671Z
+listScreenshot: https://raw.githubusercontent.com/EphoReal/my-skin-for-DeepSeek-Harness/341cba2d7c6b094cd62ce0970fcfc0ae50d0af61/screenshots/screenshot1.png
