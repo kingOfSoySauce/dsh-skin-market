@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:pyyxzi/dsh-deepmoyu#acd0a842f43bf8bac8844dd969ed04f98e19422c
-  version: 2.8.2
-  commit: acd0a842f43bf8bac8844dd969ed04f98e19422c
+  target: github:pyyxzi/dsh-deepmoyu#180f42f11a0b002e41602b53fd33800fd26efcf5
+  version: 3.0.5
+  commit: 180f42f11a0b002e41602b53fd33800fd26efcf5
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-deepmoyu
-    packageVersion: 2.8.2
-    integrity: sha512-sWUoq5JUEYHok7c1LmGOPMb25mnE7Qn7H1OI2mfajn0crlnFs/IIGcQZw0jexbWWyCrIG5xfotxroiFPbYX5Iw==
+    packageVersion: 3.0.5
+    integrity: sha512-5XezxBP/jgeNal1imbhtbUj9beermsd3fO7k7IZP4q6IPWKGqq3H5vA/v4TIepsxJB7xShQ+aFntdRNBS0HyPw==
   npm:
     name: dsh-deepmoyu
-    version: 2.8.2
-    integrity: sha512-sWUoq5JUEYHok7c1LmGOPMb25mnE7Qn7H1OI2mfajn0crlnFs/IIGcQZw0jexbWWyCrIG5xfotxroiFPbYX5Iw==
+    version: 3.0.5
+    integrity: sha512-5XezxBP/jgeNal1imbhtbUj9beermsd3fO7k7IZP4q6IPWKGqq3H5vA/v4TIepsxJB7xShQ+aFntdRNBS0HyPw==
     repository: https://github.com/pyyxzi/dsh-deepmoyu
-    gitHead: acd0a842f43bf8bac8844dd969ed04f98e19422c
+    gitHead: 180f42f11a0b002e41602b53fd33800fd26efcf5
 compatibility:
   dsh: ">=0.1.7-rc.1"
   platform:
@@ -54,20 +54,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: acd0a842f43bf8bac8844dd969ed04f98e19422c
-    packageVersion: 2.8.2
+    commit: 180f42f11a0b002e41602b53fd33800fd26efcf5
+    packageVersion: 3.0.5
     scannerVersion: static-v2
     dshVersion: ">=0.1.7-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:48:26.807Z
+    checkedAt: 2026-12-03T14:59:59.890Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 3
 featuredRank: 1254
-releaseUpdatedAt: 2026-11-14T23:48:27.431Z
-metadataUpdatedAt: 2026-11-14T23:48:27.431Z
+starsSnapshot: 3
+releaseUpdatedAt: 2026-12-03T15:00:00.594Z
+metadataUpdatedAt: 2026-12-03T15:00:00.594Z
 starsUpdatedAt: 2026-12-02T23:22:34.681Z
-updatedAt: 2026-12-02T23:22:34.681Z
+updatedAt: 2026-12-03T15:00:00.594Z

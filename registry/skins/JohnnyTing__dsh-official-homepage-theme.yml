@@ -17,25 +17,29 @@ modes:
   - light
   - dark
 install:
-  target: github:JohnnyTing/dsh-official-homepage-theme#5c35e0c93511a2e6006772997e2caad190ff51e7
-  version: 1.0.13
-  commit: 5c35e0c93511a2e6006772997e2caad190ff51e7
+  target: github:JohnnyTing/dsh-official-homepage-theme#e1fdc52526fa0ffc599ea0e7914ffeafba1eb545
+  version: 1.0.14
+  commit: e1fdc52526fa0ffc599ea0e7914ffeafba1eb545
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-official-homepage-theme
-    packageVersion: 1.0.13
-    integrity: sha512-TV4x9fi1C0y3kL2jMfQPZiPndkNnOMbaQTSYpR0o5ZVzOplSZgCfLdKsLlNTvpQ1ztv4P1pDMt6Z7zlEvTAerQ==
+    packageVersion: 1.0.14
+    integrity: sha512-cZ5IzQUvOQKZ9h6T4/fNVGud18LUqxxldHu6xS2H9tJgD4UcY3fhXYWRHzyHYoh2Rg51N9eV+BHckS4j+AX5aA==
   npm:
     name: dsh-official-homepage-theme
-    version: 1.0.13
-    integrity: sha512-TV4x9fi1C0y3kL2jMfQPZiPndkNnOMbaQTSYpR0o5ZVzOplSZgCfLdKsLlNTvpQ1ztv4P1pDMt6Z7zlEvTAerQ==
+    version: 1.0.14
+    integrity: sha512-cZ5IzQUvOQKZ9h6T4/fNVGud18LUqxxldHu6xS2H9tJgD4UcY3fhXYWRHzyHYoh2Rg51N9eV+BHckS4j+AX5aA==
     repository: https://github.com/JohnnyTing/dsh-official-homepage-theme
-    gitHead: 5c35e0c93511a2e6006772997e2caad190ff51e7
+    gitHead: e1fdc52526fa0ffc599ea0e7914ffeafba1eb545
 compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/JohnnyTing__dsh-official-homepage-theme/29384e9f968abdfc10ab60d681930c00250bd438/home.png
+  - skin-screenshots/JohnnyTing__dsh-official-homepage-theme/29384e9f968abdfc10ab60d681930c00250bd438/conversation.png
+  - skin-screenshots/JohnnyTing__dsh-official-homepage-theme/29384e9f968abdfc10ab60d681930c00250bd438/settings.png
 screenshots:
   - https://raw.githubusercontent.com/JohnnyTing/dsh-official-homepage-theme/3dc1ee72510db857257ff292d7f3aca1d3f46bb8/static/preview.gif
   - https://raw.githubusercontent.com/JohnnyTing/dsh-official-homepage-theme/3dc1ee72510db857257ff292d7f3aca1d3f46bb8/static/preview.png
@@ -56,23 +60,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 5c35e0c93511a2e6006772997e2caad190ff51e7
-    packageVersion: 1.0.13
+    commit: e1fdc52526fa0ffc599ea0e7914ffeafba1eb545
+    packageVersion: 1.0.14
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-17T20:49:53.987Z
+    checkedAt: 2026-12-03T14:59:22.326Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 23
-marketScreenshots:
-  - skin-screenshots/JohnnyTing__dsh-official-homepage-theme/29384e9f968abdfc10ab60d681930c00250bd438/home.png
-  - skin-screenshots/JohnnyTing__dsh-official-homepage-theme/29384e9f968abdfc10ab60d681930c00250bd438/conversation.png
-  - skin-screenshots/JohnnyTing__dsh-official-homepage-theme/29384e9f968abdfc10ab60d681930c00250bd438/settings.png
 featuredRank: 1035
-releaseUpdatedAt: 2026-11-17T20:49:57.740Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+starsSnapshot: 23
+releaseUpdatedAt: 2026-12-03T14:59:23.608Z
+metadataUpdatedAt: 2026-12-03T14:59:23.608Z
 starsUpdatedAt: 2026-11-06T00:08:18.130Z
-updatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-03T14:59:23.608Z

@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:troodon/dsh-big-fat-fish-girl#cd82c2e956746985365637dc2b3f2c987cc22663
-  version: 0.8.0
-  commit: cd82c2e956746985365637dc2b3f2c987cc22663
+  target: github:troodon/dsh-big-fat-fish-girl#40fd7fe14cc03074fce4d30f32bde709791e7f36
+  version: 0.8.1
+  commit: 40fd7fe14cc03074fce4d30f32bde709791e7f36
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -53,20 +53,20 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: cd82c2e956746985365637dc2b3f2c987cc22663
-    packageVersion: 0.8.0
+    commit: 40fd7fe14cc03074fce4d30f32bde709791e7f36
+    packageVersion: 0.8.1
     scannerVersion: static-v2
     dshVersion: 0.2.0-rc.2 || 0.2.0-rc.2.md
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:45:56.858Z
+    checkedAt: 2026-12-03T15:01:20.400Z
     findings: []
 license:
   code: Unlicense
   commercialUse: true
 featuredRank: 1460
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-15T20:46:03.857Z
-metadataUpdatedAt: 2026-11-15T20:46:03.857Z
+releaseUpdatedAt: 2026-12-03T15:01:24.784Z
+metadataUpdatedAt: 2026-12-03T15:01:24.784Z
 starsUpdatedAt: 2026-11-19T20:19:47.913Z
-updatedAt: 2026-11-19T20:19:47.913Z
+updatedAt: 2026-12-03T15:01:24.784Z

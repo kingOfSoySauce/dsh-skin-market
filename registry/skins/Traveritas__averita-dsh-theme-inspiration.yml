@@ -28,8 +28,6 @@ compatibility:
   dsh: 0.2.1-rc.3
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/Traveritas__averita-dsh-theme-inspiration/4d8ad076ed1d538af73c965d9cc064eb29ad6628/averita.gif
 screenshots:
   - https://raw.githubusercontent.com/Traveritas/averita-dsh-theme-inspiration/4d8ad076ed1d538af73c965d9cc064eb29ad6628/preview/palette-themes.png
   - https://raw.githubusercontent.com/Traveritas/averita-dsh-theme-inspiration/4d8ad076ed1d538af73c965d9cc064eb29ad6628/preview/shots-new/a-l.png
@@ -64,9 +62,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1270
 starsSnapshot: 1
+marketScreenshots:
+  - skin-screenshots/Traveritas__averita-dsh-theme-inspiration/4d8ad076ed1d538af73c965d9cc064eb29ad6628/averita.gif
+featuredRank: 1270
 releaseUpdatedAt: 2026-11-14T23:48:49.021Z
-metadataUpdatedAt: 2026-12-02T23:25:33.942Z
+metadataUpdatedAt: 2026-12-03T14:59:01.226Z
 starsUpdatedAt: 2026-11-14T07:57:16.245Z
-updatedAt: 2026-12-02T23:25:33.942Z
+updatedAt: 2026-12-03T14:59:01.226Z

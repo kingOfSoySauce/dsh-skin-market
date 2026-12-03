@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:webkubor/dsh-bloom-theme#c858421e99a4913148d224ba6af86b27e608dcff
-  version: 0.30.4
-  commit: c858421e99a4913148d224ba6af86b27e608dcff
+  target: github:webkubor/dsh-bloom-theme#52b10a758317cad86fbfafe945819800e6c4812c
+  version: 0.30.5
+  commit: 52b10a758317cad86fbfafe945819800e6c4812c
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-bloom-theme
-    packageVersion: 0.30.4
-    integrity: sha512-bZnNKb7NCxQDvgGNkeOMFpdzSCRHRbVWvzTXw/VzRfumUeIhBy40ynvvn3bgADx6i6xyY3ae30StKAR5PxAL7w==
+    packageVersion: 0.30.5
+    integrity: sha512-VNLqu2yJzdlQB+p5d9xY2bWTg4YnpWEBT03RsbPxuG7e8TXSSK979QNj8WkLNOViCGAUzOEsUE5R6IwNvfEqTg==
   npm:
     name: dsh-bloom-theme
-    version: 0.30.4
-    integrity: sha512-bZnNKb7NCxQDvgGNkeOMFpdzSCRHRbVWvzTXw/VzRfumUeIhBy40ynvvn3bgADx6i6xyY3ae30StKAR5PxAL7w==
+    version: 0.30.5
+    integrity: sha512-VNLqu2yJzdlQB+p5d9xY2bWTg4YnpWEBT03RsbPxuG7e8TXSSK979QNj8WkLNOViCGAUzOEsUE5R6IwNvfEqTg==
     repository: https://github.com/webkubor/dsh-bloom-theme
-    gitHead: c858421e99a4913148d224ba6af86b27e608dcff
+    gitHead: 52b10a758317cad86fbfafe945819800e6c4812c
 compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
@@ -56,20 +56,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: c858421e99a4913148d224ba6af86b27e608dcff
-    packageVersion: 0.30.4
+    commit: 52b10a758317cad86fbfafe945819800e6c4812c
+    packageVersion: 0.30.5
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-02T10:37:16.649Z
+    checkedAt: 2026-12-03T14:59:07.309Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 334
 featuredRank: 193
-releaseUpdatedAt: 2026-12-02T10:37:19.042Z
-metadataUpdatedAt: 2026-12-02T10:37:19.042Z
-starsUpdatedAt: 2026-12-02T23:22:34.681Z
-updatedAt: 2026-12-02T23:22:34.681Z
+starsSnapshot: 338
+releaseUpdatedAt: 2026-12-03T14:59:09.844Z
+metadataUpdatedAt: 2026-12-03T14:59:09.844Z
+starsUpdatedAt: 2026-12-03T14:59:09.844Z
+updatedAt: 2026-12-03T14:59:09.844Z

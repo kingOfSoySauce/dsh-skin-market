@@ -26,8 +26,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/brunozhang416__dsh-eva-unit-01-skin/79967ddb5d697da7e21cdb0a6f8a6bcc33d84ead/home.gif
 screenshots:
   - https://raw.githubusercontent.com/brunozhang416/dsh-eva-unit-01-skin/79967ddb5d697da7e21cdb0a6f8a6bcc33d84ead/docs/v1.10.1/angel.jpg
   - https://raw.githubusercontent.com/brunozhang416/dsh-eva-unit-01-skin/79967ddb5d697da7e21cdb0a6f8a6bcc33d84ead/docs/v1.10.1/cockpit-panel.jpg
@@ -63,9 +61,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1305
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/brunozhang416__dsh-eva-unit-01-skin/79967ddb5d697da7e21cdb0a6f8a6bcc33d84ead/home.gif
+featuredRank: 1305
 releaseUpdatedAt: 2026-11-25T21:28:40.788Z
-metadataUpdatedAt: 2026-12-02T23:26:15.753Z
+metadataUpdatedAt: 2026-12-03T14:59:01.226Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-12-02T23:26:15.753Z
+updatedAt: 2026-12-03T14:59:01.226Z
