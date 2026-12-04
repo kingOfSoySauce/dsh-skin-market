@@ -1,9 +1,12 @@
-url: https://github.com/ZzxX0423/dsh-jarvis-skin
+id: zzxx0423.dsh.jarvis.skin
 name:
   zh: JARVIS 全息皮肤
   en: JARVIS skin
 author: ZzxX0423
-description: "钢铁侠 JARVIS 风格深色全息皮肤：冰蓝令牌层、悬浮切角侧栏与工作区窗格、顶栏数据条与徽标、HUD 网格/扫描/四角括线，可用开关关闭。Iron-Man style dark holographic theme with floating chamfered panels, a telemetry top rail and HUD overlays."
+description: 钢铁侠 JARVIS 风格深色全息皮肤：冰蓝令牌层、悬浮切角侧栏与工作区窗格、顶栏数据条与徽标、HUD 网格/扫描/四角括线，可用开关关闭。Iron-Man style dark holographic theme with floating chamfered panels, a telemetry top rail and HUD overlays.
+repo: https://github.com/ZzxX0423/dsh-jarvis-skin
+package: dsh-jarvis-skin
+rowId: jarvis-skin
 category: skin
 tags:
   - appearance
@@ -12,7 +15,37 @@ tags:
   - sci-fi
 modes:
   - dark
+install:
+  target: github:ZzxX0423/dsh-jarvis-skin#68bb925c4fcd0b35186c513138dba8fa6c51f13a
+  version: 0.2.0
+  commit: 68bb925c4fcd0b35186c513138dba8fa6c51f13a
+compatibility:
+  dsh: ">=0.2.0"
+  platform:
+    - web
 screenshots:
   - https://raw.githubusercontent.com/ZzxX0423/dsh-jarvis-skin/main/screenshots/home.png
   - https://raw.githubusercontent.com/ZzxX0423/dsh-jarvis-skin/main/screenshots/sidebar.png
   - https://raw.githubusercontent.com/ZzxX0423/dsh-jarvis-skin/main/screenshots/concept.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: healthy
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions: []
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1000
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-04T06:26:32.580Z
+metadataUpdatedAt: 2026-12-04T06:26:32.580Z
+starsUpdatedAt: 2026-12-04T06:26:32.580Z
+updatedAt: 2026-12-04T06:26:32.580Z
