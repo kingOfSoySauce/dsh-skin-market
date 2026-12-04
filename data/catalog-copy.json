@@ -20119,6 +20119,78 @@
       },
       "override": true,
       "nameSource": "pinned README + maintainer copy review"
+    },
+    "ephoreal.my.skin.for.deepseek.harness": {
+      "name": {
+        "zh": "My Skin · 五色",
+        "en": "My Skin · Five Tones"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "五套预设皮肤——紫夜、深海、午夜、樱花与纸张，各配浅色与深色两版；可从壁纸自动取色生成配色，再用透明度、模糊、噪点与全局饱和度微调，主色也能自选。",
+        "en": "Five presets — Violet, Ocean, Midnight, Sakura and Paper — each in light and dark. Drop in a wallpaper to derive a matching palette automatically, then fine-tune opacity, blur, grain and global saturation, with a custom primary colour of your own."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "2d5cb35d2cc7955692309e13bd54398f5d069150e2e1ccdebf29116da2a9dc51",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "juliiiiiiiu.my.cozy.dsh": {
+      "name": {
+        "zh": "暖屋",
+        "en": "Cozy Corner"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "把工作区变成一间暖色插画小屋：可调的台灯、绿植与俏皮宠物；新会话里有一只打盹的西高地白梗，工作时橘猫常伴左右。",
+        "en": "Turns the workspace into a warm illustrated room — an adjustable desk lamp, leafy plants and playful pets; a sleeping Westie greets each new session while an orange cat keeps you company as you work."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "00c2fbb5e7abaa962f580a9f3b38dd948bfb96801123452284c326474dd4b601",
+        "approvedAt": "2026-11-13"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "applepinea.dsh.gemini.widget": {
+      "name": {
+        "zh": "Gemini娘挂件",
+        "en": "DSH Gemini Widget"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "挂在 DSH 界面里的 Gemini 娘挂件：五帧表情跟随会话状态切换（待机、思考、待确认、回合结束、点击彩蛋），左键依次弹出额度气泡、台词和收起；气泡显示上下文占用、本轮 Token、缓存命中率和 DeepSeek 余额，每轮结束时自动播报本轮花费。右键打开遥测详情卡和设置面板，可调挂件尺寸 64–180px、透明度、音效组和音量，四个统计/提醒开关独立控制，支持四角停靠。",
+        "en": "A Gemini-girl desktop widget for the DSH interface: five expression frames follow the session state (idle, thinking, waiting for approval, turn finished, click easter egg). Left clicks cycle a quota bubble, a voice line and collapse; the bubble shows context usage, tokens per turn, cache hit rate and DeepSeek balance, and each finished turn reports its own cost. Right click opens a telemetry card and a settings panel with 64–180 px sizing, opacity, sound sets and volume, four independent toggles and four-corner docking."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "7e19a0d876948b1bd237991d49e9cb9d738d0407726ad9db0995388edd4873bd",
+        "approvedAt": "2026-12-04"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "kleinklein0824.dsh.deepsea.intro": {
+      "name": {
+        "zh": "深海鲸鱼开机动画",
+        "en": "DSH Deep-sea Intro"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "把官方冷启动加载面板换成 12 段鲸鱼粒子开场：4 段经典、4 段 Signature 加强编排、4 段原创模式（黑洞、水墨、极光织机、熔炉），全部是真实渲染器而不是视频，会跟随窗口、指针和机器性能变化。侧栏画廊可预览并设为默认，开关控制下次冷启动是否播放；开场会完整播完再淡出，支持 Esc/点击跳过、减少动态和 0.4×–2× 粒子密度。",
+        "en": "Replaces the official cold-start loading panel with twelve particle whale openings: four classics, four Signature editions with upgraded choreography and four Origin modes (black hole, sumi-e ink, aurora loom, ember forge). Every mode is a real renderer rather than a video and adapts to the window, the pointer and the machine. A sidebar gallery previews and sets the default mode, a switch enables the curtain on the next cold start, and the sequence always plays to completion before fading; Esc, a click or the skip pill cancels it, with reduced-motion and 0.4×–2× particle density controls."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "8caa62928297845cc875a1f0e0a4e37e8610d933f7120965f7306bf8f5e43fcc",
+        "approvedAt": "2026-12-04"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
     }
   }
 }
