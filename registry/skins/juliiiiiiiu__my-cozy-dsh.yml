@@ -5,8 +5,8 @@ name:
 author: juliiiiiiiu
 description: 把工作区变成一间暖色插画小屋：可调的台灯、绿植与俏皮宠物；新会话里有一只打盹的西高地白梗，工作时橘猫常伴左右。
 repo: https://github.com/juliiiiiiiu/my-cozy-dsh
-package: "@local/desk-scene-ui"
-rowId: desk-scene-ui
+package: my-cozy-dsh
+rowId: my-cozy-dsh
 category: skin
 tags:
   - appearance
@@ -14,15 +14,28 @@ modes:
   - light
   - dark
 install:
-  target: github:juliiiiiiiu/my-cozy-dsh#69fa96b36ea85a22961848524a818aaf4b0dfb3a
-  version: 1.0.3
-  commit: 69fa96b36ea85a22961848524a818aaf4b0dfb3a
+  target: github:juliiiiiiiu/my-cozy-dsh#441641d9762f6350abe55387489d4b368b69cdc2
+  version: 1.0.12
+  commit: 441641d9762f6350abe55387489d4b368b69cdc2
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: my-cozy-dsh
+    packageVersion: 1.0.12
+    integrity: sha512-cG35SyNGGyxSDrTlPRHLzrRw9QRppiXJPQi4kewHOP0sumqGMW5koWA+oFCPDZkQh/+Y/FzCk8bL5BTZLPxrQg==
+  npm:
+    name: my-cozy-dsh
+    version: 1.0.12
+    integrity: sha512-cG35SyNGGyxSDrTlPRHLzrRw9QRppiXJPQi4kewHOP0sumqGMW5koWA+oFCPDZkQh/+Y/FzCk8bL5BTZLPxrQg==
+    repository: https://github.com/juliiiiiiiu/my-cozy-dsh
+    gitHead: 441641d9762f6350abe55387489d4b368b69cdc2
 compatibility:
   dsh: unverified
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/juliiiiiiiu/my-cozy-dsh/69fa96b36ea85a22961848524a818aaf4b0dfb3a/cover.png
+listScreenshot: https://raw.githubusercontent.com/juliiiiiiiu/my-cozy-dsh/69fa96b36ea85a22961848524a818aaf4b0dfb3a/cover.png
 review:
   compatibility: unverified
   preview: verified
@@ -36,15 +49,22 @@ health:
     installCommand: improve
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: 441641d9762f6350abe55387489d4b368b69cdc2
+    packageVersion: 1.0.12
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-01T01:33:55.998Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 15
 featuredRank: 1649
-starsSnapshot: 13
-releaseUpdatedAt: 2026-12-03T23:39:01.671Z
-metadataUpdatedAt: 2026-12-03T23:39:01.671Z
-starsUpdatedAt: 2026-12-03T23:39:01.671Z
-updatedAt: 2026-12-03T23:39:01.671Z
-listScreenshot: https://raw.githubusercontent.com/juliiiiiiiu/my-cozy-dsh/69fa96b36ea85a22961848524a818aaf4b0dfb3a/cover.png
+releaseUpdatedAt: 2026-12-05T00:16:21.930Z
+metadataUpdatedAt: 2026-12-05T00:16:21.930Z
+starsUpdatedAt: 2026-12-05T00:16:21.930Z
+updatedAt: 2026-12-05T00:16:21.930Z

@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:lyh9712/dsh-bg-image#3de5438980eee8a10844edfa0ac7b9fd7ef7a9d3
+  target: github:lyh9712/dsh-bg-image#b43fc5704d886732821a5f92040ea932ef00c972
   version: 2.0.0
-  commit: 3de5438980eee8a10844edfa0ac7b9fd7ef7a9d3
+  commit: b43fc5704d886732821a5f92040ea932ef00c972
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -45,20 +45,20 @@ health:
   suggestions:
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 3de5438980eee8a10844edfa0ac7b9fd7ef7a9d3
+    commit: b43fc5704d886732821a5f92040ea932ef00c972
     packageVersion: 2.0.0
     scannerVersion: static-v2
     dshVersion: ^0.1.0-rc.6
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:45:00.041Z
+    checkedAt: 2026-12-04T23:20:07.821Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 3
 featuredRank: 1047
-releaseUpdatedAt: 2026-09-07T21:58:26.052Z
-metadataUpdatedAt: 2026-11-14T23:45:00.431Z
+releaseUpdatedAt: 2026-12-05T00:16:21.930Z
+metadataUpdatedAt: 2026-12-05T00:16:21.930Z
 starsUpdatedAt: 2026-10-02T10:30:00.601Z
-updatedAt: 2026-11-14T23:45:00.431Z
+updatedAt: 2026-12-05T00:16:21.930Z

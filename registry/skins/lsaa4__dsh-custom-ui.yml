@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:lsaa4/dsh-custom-ui#0ebc6ed82fe436602c64a894f4a990b35bcab749
+  target: github:lsaa4/dsh-custom-ui#83711ec27e81511b16cf60f84bccfb21fcd547ee
   version: 0.1.1
-  commit: 0ebc6ed82fe436602c64a894f4a990b35bcab749
+  commit: 83711ec27e81511b16cf60f84bccfb21fcd547ee
   desktop:
     mode: manual-only
     reason: npm-repository-mismatch
@@ -45,20 +45,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 0ebc6ed82fe436602c64a894f4a990b35bcab749
+    commit: 83711ec27e81511b16cf60f84bccfb21fcd547ee
     packageVersion: 0.1.1
     scannerVersion: static-v2
     dshVersion: ^0.1.0-rc.6
     mode: static
     result: pass
-    checkedAt: 2026-10-18T09:45:56.170Z
+    checkedAt: 2026-12-04T23:19:48.562Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 6
 featuredRank: 1039
-releaseUpdatedAt: 2026-10-18T09:45:56.681Z
-metadataUpdatedAt: 2026-10-18T09:45:56.681Z
+releaseUpdatedAt: 2026-12-05T00:16:21.930Z
+metadataUpdatedAt: 2026-12-05T00:16:21.930Z
 starsUpdatedAt: 2026-11-07T05:33:51.682Z
-updatedAt: 2026-11-07T05:33:51.682Z
+updatedAt: 2026-12-05T00:16:21.930Z

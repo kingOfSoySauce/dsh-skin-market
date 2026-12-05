@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:weilifox/dsh-Rill-industrial-skin#75cbfe2f84a8ca13dee4c89df81cee3d5289ded6
-  version: 1.4.5
-  commit: 75cbfe2f84a8ca13dee4c89df81cee3d5289ded6
+  target: github:weilifox/dsh-Rill-industrial-skin#bcaeb1edbd75335a82c9686d91d128c6e7e4faaf
+  version: 1.5.0
+  commit: bcaeb1edbd75335a82c9686d91d128c6e7e4faaf
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -49,19 +49,19 @@ health:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 75cbfe2f84a8ca13dee4c89df81cee3d5289ded6
-    packageVersion: 1.4.5
+    commit: bcaeb1edbd75335a82c9686d91d128c6e7e4faaf
+    packageVersion: 1.5.0
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-28T23:25:38.939Z
+    checkedAt: 2026-12-04T23:21:19.433Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 1
 featuredRank: 1590
-releaseUpdatedAt: 2026-11-28T23:25:39.716Z
-metadataUpdatedAt: 2026-11-28T23:25:39.716Z
+releaseUpdatedAt: 2026-12-05T00:16:21.930Z
+metadataUpdatedAt: 2026-12-05T00:16:21.930Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-11-28T23:25:39.716Z
+updatedAt: 2026-12-05T00:16:21.930Z
