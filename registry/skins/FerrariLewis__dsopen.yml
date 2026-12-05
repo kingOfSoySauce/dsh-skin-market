@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:FerrariLewis/dsopen#712798b26683605424982499d1cd0262eec515ad
-  version: 1.4.3
-  commit: 712798b26683605424982499d1cd0262eec515ad
+  target: github:FerrariLewis/dsopen#710270ec7c385a5682c778ad21cec2bc017cdd71
+  version: 1.4.4
+  commit: 710270ec7c385a5682c778ad21cec2bc017cdd71
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -52,13 +52,13 @@ health:
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: 712798b26683605424982499d1cd0262eec515ad
-    packageVersion: 1.4.3
+    commit: 710270ec7c385a5682c778ad21cec2bc017cdd71
+    packageVersion: 1.4.4
     scannerVersion: static-v2
     dshVersion: 0.2.1-rc.2
     mode: static
     result: unknown
-    checkedAt: 2026-12-02T10:41:12.606Z
+    checkedAt: 2026-12-05T20:16:07.915Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -67,7 +67,7 @@ license:
   commercialUse: true
 featuredRank: 1559
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-02T10:41:14.120Z
-metadataUpdatedAt: 2026-12-02T10:41:14.120Z
+releaseUpdatedAt: 2026-12-05T20:16:09.790Z
+metadataUpdatedAt: 2026-12-05T20:16:09.790Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-02T10:41:14.120Z
+updatedAt: 2026-12-05T20:16:09.790Z

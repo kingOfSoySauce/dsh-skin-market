@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:webkubor/dsh-bloom-theme#ede259209339a9d2dfc1fbbfacf98f8149a18620
-  version: 0.30.7
-  commit: ede259209339a9d2dfc1fbbfacf98f8149a18620
+  target: github:webkubor/dsh-bloom-theme#debcc9ecc5b784b09a7e301bef127d4e57315a4e
+  version: 0.31.0
+  commit: debcc9ecc5b784b09a7e301bef127d4e57315a4e
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-bloom-theme
-    packageVersion: 0.30.7
-    integrity: sha512-tUrR7xRLREiFfNX99jBOnpirht0M+cKHaTmTa+sRw8fARY7RYfakmC0fsGshgJAtn2jVh974Tguw2cwTkXFIfg==
+    packageVersion: 0.31.0
+    integrity: sha512-Pm99v9MTneFV0ZTSHqZZGidQHSJ69AqLnpVzXm9eBxsRzUVGGy9N5Qh+5LOVW66hivIpoXw/CFCqzTroWpq9Ig==
   npm:
     name: dsh-bloom-theme
-    version: 0.30.7
-    integrity: sha512-tUrR7xRLREiFfNX99jBOnpirht0M+cKHaTmTa+sRw8fARY7RYfakmC0fsGshgJAtn2jVh974Tguw2cwTkXFIfg==
+    version: 0.31.0
+    integrity: sha512-Pm99v9MTneFV0ZTSHqZZGidQHSJ69AqLnpVzXm9eBxsRzUVGGy9N5Qh+5LOVW66hivIpoXw/CFCqzTroWpq9Ig==
     repository: https://github.com/webkubor/dsh-bloom-theme
-    gitHead: ede259209339a9d2dfc1fbbfacf98f8149a18620
+    gitHead: debcc9ecc5b784b09a7e301bef127d4e57315a4e
 compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
@@ -56,20 +56,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: ede259209339a9d2dfc1fbbfacf98f8149a18620
-    packageVersion: 0.30.7
+    commit: debcc9ecc5b784b09a7e301bef127d4e57315a4e
+    packageVersion: 0.31.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-04T23:19:19.062Z
+    checkedAt: 2026-12-05T20:13:58.786Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 344
 featuredRank: 193
-releaseUpdatedAt: 2026-12-05T00:16:21.930Z
-metadataUpdatedAt: 2026-12-05T00:16:21.930Z
+starsSnapshot: 344
+releaseUpdatedAt: 2026-12-05T20:14:01.254Z
+metadataUpdatedAt: 2026-12-05T20:14:01.254Z
 starsUpdatedAt: 2026-12-05T00:16:21.930Z
-updatedAt: 2026-12-05T00:16:21.930Z
+updatedAt: 2026-12-05T20:14:01.254Z

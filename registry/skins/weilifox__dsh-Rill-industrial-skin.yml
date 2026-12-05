@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:weilifox/dsh-Rill-industrial-skin#bcaeb1edbd75335a82c9686d91d128c6e7e4faaf
-  version: 1.5.0
-  commit: bcaeb1edbd75335a82c9686d91d128c6e7e4faaf
+  target: github:weilifox/dsh-Rill-industrial-skin#589d4216651088ed9ac44d30a8754f4557a3e24f
+  version: 1.5.1
+  commit: 589d4216651088ed9ac44d30a8754f4557a3e24f
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -43,25 +43,24 @@ health:
     compatibility: improve
     installation: pass
     installCommand: improve
-    topic: improve
+    topic: pass
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: bcaeb1edbd75335a82c9686d91d128c6e7e4faaf
-    packageVersion: 1.5.0
+    commit: 589d4216651088ed9ac44d30a8754f4557a3e24f
+    packageVersion: 1.5.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-04T23:21:19.433Z
+    checkedAt: 2026-12-05T20:15:42.137Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1590
-releaseUpdatedAt: 2026-12-05T00:16:21.930Z
-metadataUpdatedAt: 2026-12-05T00:16:21.930Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-05T20:15:43.475Z
+metadataUpdatedAt: 2026-12-05T20:15:43.475Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-12-05T00:16:21.930Z
+updatedAt: 2026-12-05T20:15:43.475Z
