@@ -14,9 +14,12 @@ modes:
   - light
   - dark
 install:
-  target: github:EphoReal/my-skin-for-DeepSeek-Harness#341cba2d7c6b094cd62ce0970fcfc0ae50d0af61
-  version: 1.0.0
-  commit: 341cba2d7c6b094cd62ce0970fcfc0ae50d0af61
+  target: github:EphoReal/my-skin-for-DeepSeek-Harness#60b82053947305bf1d9a47fb63c55375d8ed2af7
+  version: 2.0.1
+  commit: 60b82053947305bf1d9a47fb63c55375d8ed2af7
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
@@ -24,6 +27,7 @@ compatibility:
 screenshots:
   - https://raw.githubusercontent.com/EphoReal/my-skin-for-DeepSeek-Harness/341cba2d7c6b094cd62ce0970fcfc0ae50d0af61/screenshots/screenshot1.png
   - https://raw.githubusercontent.com/EphoReal/my-skin-for-DeepSeek-Harness/341cba2d7c6b094cd62ce0970fcfc0ae50d0af61/screenshots/screenshot2.png
+listScreenshot: https://raw.githubusercontent.com/EphoReal/my-skin-for-DeepSeek-Harness/341cba2d7c6b094cd62ce0970fcfc0ae50d0af61/screenshots/screenshot1.png
 review:
   compatibility: unverified
   preview: verified
@@ -37,14 +41,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 60b82053947305bf1d9a47fb63c55375d8ed2af7
+    packageVersion: 2.0.1
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-04T23:20:49.687Z
+    findings: []
 license:
   code: GPL-3.0
   commercialUse: true
-featuredRank: 1648
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-03T23:39:01.671Z
-metadataUpdatedAt: 2026-12-03T23:39:01.671Z
+featuredRank: 1648
+releaseUpdatedAt: 2026-12-05T00:16:21.930Z
+metadataUpdatedAt: 2026-12-05T00:16:21.930Z
 starsUpdatedAt: 2026-12-03T23:39:01.671Z
-updatedAt: 2026-12-03T23:39:01.671Z
-listScreenshot: https://raw.githubusercontent.com/EphoReal/my-skin-for-DeepSeek-Harness/341cba2d7c6b094cd62ce0970fcfc0ae50d0af61/screenshots/screenshot1.png
+updatedAt: 2026-12-05T00:16:21.930Z

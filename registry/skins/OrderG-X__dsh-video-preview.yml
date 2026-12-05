@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:OrderG-X/dsh-video-preview#a87a7788713f9c0cbddd074c7068c769c7cf4ef4
-  version: 0.5.7
-  commit: a87a7788713f9c0cbddd074c7068c769c7cf4ef4
+  target: github:OrderG-X/dsh-video-preview#69947032d8df1908da28c3f4f6f04fdec2e2ea18
+  version: 0.6.0
+  commit: 69947032d8df1908da28c3f4f6f04fdec2e2ea18
   desktop:
     mode: managed
     registry: npm
     packageName: "@orderg-x/dsh-video-preview"
-    packageVersion: 0.5.7
-    integrity: sha512-KAlYgO2rOZgHiZ5EO2L6XyfFuC4fGjFRrP2xBqaaCGLgDMCnU5QQkQv6ZPmr6zAGR2TJMvk7eNB8b1H8+U+AYA==
+    packageVersion: 0.6.0
+    integrity: sha512-MEzjyEV8RY9SIZKA+QHgaXeyVni2Tw35fDE3WSgHjgcQu1J/hmuuf9odl68qCNs0+CqfVWdvEnQpjnHYHReMaA==
   npm:
     name: "@orderg-x/dsh-video-preview"
-    version: 0.5.7
-    integrity: sha512-KAlYgO2rOZgHiZ5EO2L6XyfFuC4fGjFRrP2xBqaaCGLgDMCnU5QQkQv6ZPmr6zAGR2TJMvk7eNB8b1H8+U+AYA==
+    version: 0.6.0
+    integrity: sha512-MEzjyEV8RY9SIZKA+QHgaXeyVni2Tw35fDE3WSgHjgcQu1J/hmuuf9odl68qCNs0+CqfVWdvEnQpjnHYHReMaA==
     repository: https://github.com/OrderG-X/dsh-video-preview
-    gitHead: a87a7788713f9c0cbddd074c7068c769c7cf4ef4
+    gitHead: 69947032d8df1908da28c3f4f6f04fdec2e2ea18
 compatibility:
   dsh: ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
   platform:
@@ -52,20 +52,20 @@ health:
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: a87a7788713f9c0cbddd074c7068c769c7cf4ef4
-    packageVersion: 0.5.7
+    commit: 69947032d8df1908da28c3f4f6f04fdec2e2ea18
+    packageVersion: 0.6.0
     scannerVersion: static-v2
     dshVersion: ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-24T22:17:47.238Z
+    checkedAt: 2026-12-04T23:19:58.496Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 4
 featuredRank: 0
-releaseUpdatedAt: 2026-11-25T21:28:40.788Z
-metadataUpdatedAt: 2026-11-25T21:28:40.788Z
+releaseUpdatedAt: 2026-12-05T00:16:21.930Z
+metadataUpdatedAt: 2026-12-05T00:16:21.930Z
 starsUpdatedAt: 2026-11-30T09:21:51.525Z
-updatedAt: 2026-11-30T09:21:51.525Z
+updatedAt: 2026-12-05T00:16:21.930Z

@@ -27,6 +27,7 @@ screenshots:
   - https://raw.githubusercontent.com/ZzxX0423/dsh-jarvis-skin/main/screenshots/home.png
   - https://raw.githubusercontent.com/ZzxX0423/dsh-jarvis-skin/main/screenshots/sidebar.png
   - https://raw.githubusercontent.com/ZzxX0423/dsh-jarvis-skin/main/screenshots/concept.png
+listScreenshot: https://raw.githubusercontent.com/ZzxX0423/dsh-jarvis-skin/68bb925c4fcd0b35186c513138dba8fa6c51f13a/screenshots/home.png
 review:
   compatibility: verified
   preview: verified
@@ -40,12 +41,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions: []
+  scan:
+    commit: 68bb925c4fcd0b35186c513138dba8fa6c51f13a
+    packageVersion: 0.2.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.0"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-04T23:22:51.988Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1000
 starsSnapshot: 0
+featuredRank: 1000
 releaseUpdatedAt: 2026-12-04T06:26:32.580Z
-metadataUpdatedAt: 2026-12-04T06:26:32.580Z
+metadataUpdatedAt: 2026-12-05T00:16:21.930Z
 starsUpdatedAt: 2026-12-04T06:26:32.580Z
-updatedAt: 2026-12-04T06:26:32.580Z
+updatedAt: 2026-12-05T00:16:21.930Z

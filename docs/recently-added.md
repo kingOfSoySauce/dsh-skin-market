@@ -8838,8 +8838,41 @@ GitHub：[CAPTAIN1275/dsh-ui-web](https://github.com/CAPTAIN1275/dsh-ui-web)
 <!-- DSH_SKIN_MARKET_AUTO_RECENT:START -->
 ## 自动同步更新
 
+<!-- dsh-auto-entry:ephoreal.my.skin.for.deepseek.harness -->
+### 2026-12-05 · My Skin · 五色
+
+作者：EphoReal
+
+五套预设皮肤——紫夜、深海、午夜、樱花与纸张，各配浅色与深色两版；可从壁纸自动取色生成配色，再用透明度、模糊、噪点与全局饱和度微调，主色也能自选。
+
+GitHub：[EphoReal/my-skin-for-DeepSeek-Harness](https://github.com/EphoReal/my-skin-for-DeepSeek-Harness)
+
+<img src="https://raw.githubusercontent.com/EphoReal/my-skin-for-DeepSeek-Harness/341cba2d7c6b094cd62ce0970fcfc0ae50d0af61/screenshots/screenshot1.png" width="60%" alt="My Skin · 五色">
+
+<!-- dsh-auto-entry:johnnyting.dsh-official-homepage-theme -->
+### 2026-12-05 · dsh-official-homepage-theme
+
+作者：JohnnyTing
+
+dsh-official-homepage-theme 是一个面向DSH Web的DeepSeek Harness官方首页主题插件，在不改变DSH页面结构与交互的前提下，提供流体背景、鼠标弹性网格和双小鱼动态效果。
+
+GitHub：[JohnnyTing/dsh-official-homepage-theme](https://github.com/JohnnyTing/dsh-official-homepage-theme)
+
+<img src="https://raw.githubusercontent.com/JohnnyTing/dsh-official-homepage-theme/3dc1ee72510db857257ff292d7f3aca1d3f46bb8/static/preview.gif" width="60%" alt="dsh-official-homepage-theme">
+
+<!-- dsh-auto-entry:juliiiiiiiu.my.cozy.dsh -->
+### 2026-12-05 · 暖屋
+
+作者：juliiiiiiiu
+
+把工作区变成一间暖色插画小屋：可调的台灯、绿植与俏皮宠物；新会话里有一只打盹的西高地白梗，工作时橘猫常伴左右。
+
+GitHub：[juliiiiiiiu/my-cozy-dsh](https://github.com/juliiiiiiiu/my-cozy-dsh)
+
+<img src="https://raw.githubusercontent.com/juliiiiiiiu/my-cozy-dsh/69fa96b36ea85a22961848524a818aaf4b0dfb3a/cover.png" width="60%" alt="暖屋">
+
 <!-- dsh-auto-entry:la-sandrone.packages-dsh-sandrone-ui-patches -->
-### 2026-12-03 · dsh-sandrone-ui-patches
+### 2026-12-05 · dsh-sandrone-ui-patches
 
 作者：la-sandrone
 
@@ -8849,8 +8882,52 @@ GitHub：[la-sandrone/dsh-taller-y-relojeria-de-sandrone](https://github.com/la-
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/la-sandrone__dsh-taller-y-relojeria-de-sandrone--packages--dsh-sandrone-ui-patches/5cd447a084902e62e639d62497a1a075f4dec2fd/home.png" width="60%" alt="dsh-sandrone-ui-patches">
 
+<!-- dsh-auto-entry:le.overdue.dsh.theme -->
+### 2026-12-05 · Overdue 暖色主题
+
+作者：Le-Overdue
+
+Overdue 暖色主题：一层配色令牌而非独立主题条目，浅色是奶油底配墨黑主按钮与柔和紫强调，深色是暖炭底配琥珀强调；后续新增令牌不覆盖、无设置项也不联网，另加一条鼠标悬停时的图标缩放样式。
+
+GitHub：[Le-Overdue/DSH-theme](https://github.com/Le-Overdue/DSH-theme)
+
+<img src="https://raw.githubusercontent.com/Le-Overdue/DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/assets/screenshot-1.png" width="60%" alt="Overdue 暖色主题">
+
+<!-- dsh-auto-entry:louke6572.dsh-whale-widget-plus -->
+### 2026-12-05 · dsh-whale-widget-plus
+
+作者：louke6572
+
+DSH Web 界面右下角的 DeepSeek 余额小鲸鱼挂件（基于官方 v0.4.2）：余额/今日已用/峰谷定价（峰谷时段外置常驻徽标）、33 厂商额度模板、自定义泡泡框、多版本表情素材包、台词自定义与表情/台词手动切换、火山 coding plan 额度查询、音效与每轮消耗统计
+
+GitHub：[louke6572/dsh-whale-widget-plus](https://github.com/louke6572/dsh-whale-widget-plus)
+
+<img src="https://raw.githubusercontent.com/louke6572/dsh-whale-widget-plus/cfe274aa7e59590501592d28825ff487035666aa/assets/DSH2.png" width="60%" alt="dsh-whale-widget-plus">
+
+<!-- dsh-auto-entry:lsaa4.dsh-custom-ui-lsaa4 -->
+### 2026-12-05 · dsh-custom-ui-lsaa4
+
+作者：lsaa4
+
+为 DeepSeek Harness (DSH) Web 打造的毛玻璃 UI 主题插件：整体布局保持原样，风格替换为透明毛玻璃；在 设置 → 自定义UI设计 中可实时调节。
+
+GitHub：[lsaa4/dsh-custom-ui](https://github.com/lsaa4/dsh-custom-ui)
+
+<img src="https://raw.githubusercontent.com/lsaa4/dsh-custom-ui/786b70a5d1133c9daad1009849e63d32fc4981f0/docs/screenshot.png" width="60%" alt="dsh-custom-ui-lsaa4">
+
+<!-- dsh-auto-entry:lyh9712.dsh-bg-image -->
+### 2026-12-05 · dsh-bg-image
+
+作者：lyh9712
+
+dsh-bg-image — DSH Web 背景图插件
+
+GitHub：[lyh9712/dsh-bg-image](https://github.com/lyh9712/dsh-bg-image)
+
+<img src="https://raw.githubusercontent.com/lyh9712/dsh-bg-image/3de5438980eee8a10844edfa0ac7b9fd7ef7a9d3/docs/screenshot.png" width="60%" alt="dsh-bg-image">
+
 <!-- dsh-auto-entry:mrmolabs.dsh-yorha-ui -->
-### 2026-12-03 · dsh-yorha-ui
+### 2026-12-05 · dsh-yorha-ui
 
 作者：MrmoLabs
 
@@ -8859,6 +8936,61 @@ NieR:Automata (YoRHa) industrial terminal theme plugin for the DeepSeek Harness 
 GitHub：[MrmoLabs/dsh-yorha-ui](https://github.com/MrmoLabs/dsh-yorha-ui)
 
 <img src="https://raw.githubusercontent.com/MrmoLabs/dsh-yorha-ui/53767b28cb1a839a7798586f19f6c27717a71c2b/docs/previews/yorha-startup.gif" width="60%" alt="dsh-yorha-ui">
+
+<!-- dsh-auto-entry:orderg-x.dsh-video-preview -->
+### 2026-12-05 · dsh-video-preview
+
+作者：OrderG-X
+
+让 DSH（DeepSeek Harness）的对话流里直接播放本地视频 / 音频：模型录屏、转码、配音生成的文件，回合结束时播放器自动出现在回复正下方——Claude 桌面端 / Codex 同款位置，不用点任何东西，也不用模型专门调工具。说一句「播一下 /Movies/a.mp4」也行。
+
+GitHub：[OrderG-X/dsh-video-preview](https://github.com/OrderG-X/dsh-video-preview)
+
+<img src="https://raw.githubusercontent.com/OrderG-X/dsh-video-preview/7351b414ce84e296c6d8b1a0b0cfd18906f7b3e1/assets/demo.gif" width="60%" alt="dsh-video-preview">
+
+<!-- dsh-auto-entry:raheemmi.dsh.theme.palette -->
+### 2026-12-05 · 调色盘
+
+作者：raheemmi
+
+调色盘选择器：在 设置 → 通用 增加一行 9 套配色（含 Obsidian 近黑与 Cyberpunk 霓虹 HUD——自带 44px 网格、扫描线与渐变品牌标记），叠在当前明暗外观之上；选择写入插件配置并跨重启保留。
+
+GitHub：[raheemmi/dsh-theme-palette](https://github.com/raheemmi/dsh-theme-palette)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/home.png" width="60%" alt="调色盘">
+
+<!-- dsh-auto-entry:webkubor.dsh-bloom-theme -->
+### 2026-12-05 · dsh-bloom-theme
+
+作者：webkubor
+
+DeepSeek Harness (DSH) 主题插件：Bloom 莫兰迪配色 4 变体，OKLCH 调色，明暗双主题，顶栏一键切换，全部达 WCAG AA
+
+GitHub：[webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme)
+
+<img src="https://raw.githubusercontent.com/webkubor/dsh-bloom-theme/b356a6819bcf810755bc29fc0c2256b11f711f82/assets/screenshots/ui-sage-light.png" width="60%" alt="dsh-bloom-theme">
+
+<!-- dsh-auto-entry:x9wd09ncc.dsh-x9-theme -->
+### 2026-12-05 · dsh-x9-theme
+
+作者：X9wd09ncc
+
+一个dsh的主题修改插件
+
+GitHub：[X9wd09ncc/dsh-x9-theme](https://github.com/X9wd09ncc/dsh-x9-theme)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/X9wd09ncc__dsh-x9-theme/9af49294ab82a3ca1e6c5ab9df46179a5bd9489b/home.png" width="60%" alt="dsh-x9-theme">
+
+<!-- dsh-auto-entry:zzxx0423.dsh.jarvis.skin -->
+### 2026-12-05 · JARVIS 全息皮肤
+
+作者：ZzxX0423
+
+钢铁侠 JARVIS 风格深色全息皮肤：冰蓝令牌层、悬浮切角侧栏与工作区窗格、顶栏数据条与徽标、HUD 网格/扫描/四角括线，可用开关关闭。Iron-Man style dark holographic theme with floating chamfered panels, a telemetry top rail and HUD overlays.
+
+GitHub：[ZzxX0423/dsh-jarvis-skin](https://github.com/ZzxX0423/dsh-jarvis-skin)
+
+<img src="https://raw.githubusercontent.com/ZzxX0423/dsh-jarvis-skin/68bb925c4fcd0b35186c513138dba8fa6c51f13a/screenshots/home.png" width="60%" alt="JARVIS 全息皮肤">
 
 <!-- dsh-auto-entry:alexpeng07.dsh-custom-plugin -->
 ### 2026-12-03 · dsh-custom-plugin
@@ -8870,28 +9002,6 @@ GitHub：[MrmoLabs/dsh-yorha-ui](https://github.com/MrmoLabs/dsh-yorha-ui)
 GitHub：[AlexPeng07/dsh-custom-plugin](https://github.com/AlexPeng07/dsh-custom-plugin)
 
 <img src="https://raw.githubusercontent.com/AlexPeng07/dsh-custom-plugin/1d470dfd6c7d48f1269f80650c473d0e70c769d7/docs/overview.png" width="60%" alt="dsh-custom-plugin">
-
-<!-- dsh-auto-entry:johnnyting.dsh-official-homepage-theme -->
-### 2026-12-03 · dsh-official-homepage-theme
-
-作者：JohnnyTing
-
-dsh-official-homepage-theme 是一个面向DSH Web的DeepSeek Harness官方首页主题插件，在不改变DSH页面结构与交互的前提下，提供流体背景、鼠标弹性网格和双小鱼动态效果。
-
-GitHub：[JohnnyTing/dsh-official-homepage-theme](https://github.com/JohnnyTing/dsh-official-homepage-theme)
-
-<img src="https://raw.githubusercontent.com/JohnnyTing/dsh-official-homepage-theme/3dc1ee72510db857257ff292d7f3aca1d3f46bb8/static/preview.gif" width="60%" alt="dsh-official-homepage-theme">
-
-<!-- dsh-auto-entry:webkubor.dsh-bloom-theme -->
-### 2026-12-03 · dsh-bloom-theme
-
-作者：webkubor
-
-DeepSeek Harness (DSH) 主题插件：Bloom 莫兰迪配色 4 变体，OKLCH 调色，明暗双主题，顶栏一键切换，全部达 WCAG AA
-
-GitHub：[webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme)
-
-<img src="https://raw.githubusercontent.com/webkubor/dsh-bloom-theme/b356a6819bcf810755bc29fc0c2256b11f711f82/assets/screenshots/ui-sage-light.png" width="60%" alt="dsh-bloom-theme">
 
 <!-- dsh-auto-entry:nwflower.dsh-claude-style -->
 ### 2026-12-03 · dsh-claude-style
@@ -9927,17 +10037,6 @@ GitHub：[licheng-ma/dsh-wechat-skin](https://github.com/licheng-ma/dsh-wechat-s
 
 <img src="https://raw.githubusercontent.com/licheng-ma/dsh-wechat-skin/9528966105ab074631a9b3f7bdf8e2c0a13e3297/docs/preview.png" width="60%" alt="dsh-wechat-skin">
 
-<!-- dsh-auto-entry:x9wd09ncc.dsh-x9-theme -->
-### 2026-12-03 · dsh-x9-theme
-
-作者：X9wd09ncc
-
-一个dsh的主题修改插件
-
-GitHub：[X9wd09ncc/dsh-x9-theme](https://github.com/X9wd09ncc/dsh-x9-theme)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/X9wd09ncc__dsh-x9-theme/9af49294ab82a3ca1e6c5ab9df46179a5bd9489b/home.png" width="60%" alt="dsh-x9-theme">
-
 <!-- dsh-auto-entry:lisongxuan.ds-hentai -->
 ### 2026-12-03 · ds-hentai
 
@@ -10256,17 +10355,6 @@ DeepSeek Harness 政务办公皮肤：宣纸底色、墨色正文、朱砂强调
 GitHub：[seaflynowing/dsh-skin-zhengwu](https://github.com/seaflynowing/dsh-skin-zhengwu)
 
 <img src="https://raw.githubusercontent.com/seaflynowing/dsh-skin-zhengwu/50af2104c287d88e7ad6b3d5d50bcce44dc30d1e/docs/hero-new-session.png" width="60%" alt="政务皮肤">
-
-<!-- dsh-auto-entry:raheemmi.dsh.theme.palette -->
-### 2026-12-02 · 调色盘
-
-作者：raheemmi
-
-调色盘选择器：在 设置 → 通用 增加一行 9 套配色（含 Obsidian 近黑与 Cyberpunk 霓虹 HUD——自带 44px 网格、扫描线与渐变品牌标记），叠在当前明暗外观之上；选择写入插件配置并跨重启保留。
-
-GitHub：[raheemmi/dsh-theme-palette](https://github.com/raheemmi/dsh-theme-palette)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/home.png" width="60%" alt="调色盘">
 
 <!-- dsh-auto-entry:chencujinlin.dsh.whale.startup -->
 ### 2026-12-02 · 鲸鱼娘开场
@@ -11126,17 +11214,6 @@ GitHub：[LAN-TINA-WS/dsh-gui-customization](https://github.com/LAN-TINA-WS/dsh-
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/LAN-TINA-WS__dsh-gui-customization--packages--dsh-gui-customization/ddfa614695b4b5d5eb49dbb832134048162318c1/home.gif" width="60%" alt="dsh-gui-customization">
 
-<!-- dsh-auto-entry:le.overdue.dsh.theme -->
-### 2026-12-02 · Overdue 暖色主题
-
-作者：Le-Overdue
-
-Overdue 暖色主题：一层配色令牌而非独立主题条目，浅色是奶油底配墨黑主按钮与柔和紫强调，深色是暖炭底配琥珀强调；后续新增令牌不覆盖、无设置项也不联网，另加一条鼠标悬停时的图标缩放样式。
-
-GitHub：[Le-Overdue/DSH-theme](https://github.com/Le-Overdue/DSH-theme)
-
-<img src="https://raw.githubusercontent.com/Le-Overdue/DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/assets/screenshot-1.png" width="60%" alt="Overdue 暖色主题">
-
 <!-- dsh-auto-entry:lingqi.07.std.dsh.ui.theme -->
 ### 2026-12-02 · 阿罗娜主题
 
@@ -11169,17 +11246,6 @@ GitHub：[Lmf-ynu/dsh-aurora-glass](https://github.com/Lmf-ynu/dsh-aurora-glass)
 GitHub：[longyu065/dsh-theme-ti](https://github.com/longyu065/dsh-theme-ti)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/longyu065__dsh-theme-ti/62ae2e761f045387617e28828e4b533626b3156e/home.png" width="60%" alt="dsh-theme-ti">
-
-<!-- dsh-auto-entry:louke6572.dsh-whale-widget-plus -->
-### 2026-12-02 · dsh-whale-widget-plus
-
-作者：louke6572
-
-DSH Web 界面右下角的 DeepSeek 余额小鲸鱼挂件（基于官方 v0.4.2）：余额/今日已用/峰谷定价（峰谷时段外置常驻徽标）、33 厂商额度模板、自定义泡泡框、多版本表情素材包、台词自定义与表情/台词手动切换、火山 coding plan 额度查询、音效与每轮消耗统计
-
-GitHub：[louke6572/dsh-whale-widget-plus](https://github.com/louke6572/dsh-whale-widget-plus)
-
-<img src="https://raw.githubusercontent.com/louke6572/dsh-whale-widget-plus/cfe274aa7e59590501592d28825ff487035666aa/assets/DSH2.png" width="60%" alt="dsh-whale-widget-plus">
 
 <!-- dsh-auto-entry:lucasli2018.totoro-pet -->
 ### 2026-12-02 · totoro-pet
@@ -12061,17 +12127,6 @@ GitHub：[LeoLee0097/dsh-desktop-acrylic](https://github.com/LeoLee0097/dsh-desk
 
 <img src="https://raw.githubusercontent.com/LeoLee0097/dsh-desktop-acrylic/b4c075446c2d6588f1e4fc6d4ddd9926cb904002/snapdark.png" width="60%" alt="dsh-desktop-acrylic">
 
-<!-- dsh-auto-entry:orderg-x.dsh-video-preview -->
-### 2026-11-26 · dsh-video-preview
-
-作者：OrderG-X
-
-让 DSH（DeepSeek Harness）的对话流里直接播放本地视频 / 音频：模型录屏、转码、配音生成的文件，回合结束时播放器自动出现在回复正下方——Claude 桌面端 / Codex 同款位置，不用点任何东西，也不用模型专门调工具。说一句「播一下 /Movies/a.mp4」也行。
-
-GitHub：[OrderG-X/dsh-video-preview](https://github.com/OrderG-X/dsh-video-preview)
-
-<img src="https://raw.githubusercontent.com/OrderG-X/dsh-video-preview/7351b414ce84e296c6d8b1a0b0cfd18906f7b3e1/assets/demo.gif" width="60%" alt="dsh-video-preview">
-
 <!-- dsh-auto-entry:yasneg616.marathon-like-deepseek-harness-skin -->
 ### 2026-11-26 · Marathon 工业酸
 
@@ -12760,17 +12815,6 @@ DeepSeek Harness（dsh）的本地音乐播放器插件。
 GitHub：[heshuren371/dsh-music-player](https://github.com/heshuren371/dsh-music-player)
 
 <img src="https://raw.githubusercontent.com/heshuren371/dsh-music-player/6b110f97649158486383b26cd17eb94a73f1a3a6/assets/icon-180.png" width="60%" alt="dsh-music-player">
-
-<!-- dsh-auto-entry:lyh9712.dsh-bg-image -->
-### 2026-11-15 · dsh-bg-image
-
-作者：lyh9712
-
-dsh-bg-image — DSH Web 背景图插件
-
-GitHub：[lyh9712/dsh-bg-image](https://github.com/lyh9712/dsh-bg-image)
-
-<img src="https://raw.githubusercontent.com/lyh9712/dsh-bg-image/3de5438980eee8a10844edfa0ac7b9fd7ef7a9d3/docs/screenshot.png" width="60%" alt="dsh-bg-image">
 
 <!-- dsh-auto-entry:jinxlux.xiao-theme-dsh-ui-plugin -->
 ### 2026-11-15 · xiao-theme-dsh-ui-plugin
@@ -15361,17 +15405,6 @@ Skin Lab（皮肤实验室） — 面向 DSH 皮肤作者的浏览器内开发�
 GitHub：[soarGuo/dsh-skin-lab](https://github.com/soarGuo/dsh-skin-lab)
 
 <img src="https://cdn.jsdelivr.net/npm/dsh-skin-lab@1.0.2/docs/screenshots/skin1.png" width="60%" alt="dsh-skin-lab">
-
-<!-- dsh-auto-entry:lsaa4.dsh-custom-ui-lsaa4 -->
-### 2026-11-07 · dsh-custom-ui-lsaa4
-
-作者：lsaa4
-
-为 DeepSeek Harness (DSH) Web 打造的毛玻璃 UI 主题插件：整体布局保持原样，风格替换为透明毛玻璃；在 设置 → 自定义UI设计 中可实时调节。
-
-GitHub：[lsaa4/dsh-custom-ui](https://github.com/lsaa4/dsh-custom-ui)
-
-<img src="https://raw.githubusercontent.com/lsaa4/dsh-custom-ui/786b70a5d1133c9daad1009849e63d32fc4981f0/docs/screenshot.png" width="60%" alt="dsh-custom-ui-lsaa4">
 
 <!-- dsh-auto-entry:featherhunter.dsh-opencode-palette -->
 ### 2026-11-05 · dsh-opencode-palette

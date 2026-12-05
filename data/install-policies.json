@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T15:03:19.083Z",
+  "generatedAt": "2026-12-05T00:18:43.362Z",
   "policies": {
     "01virex.dsh-deepshub": {
       "schema": "install-policy-v1",
@@ -416,8 +416,8 @@
       "package": "dsh-think-bounce-pet",
       "resolved": {
         "version": "0.1.1",
-        "commit": "d6879459be2914a8c40ea1cf1387fa22d71190eb",
-        "observedAt": "2026-12-02T23:28:53.757Z"
+        "commit": "04f205a2d5f4bcc125eb9708e460ab3914dd3ff2",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "a-bigdog.gandalf": {
@@ -1172,6 +1172,16 @@
         "integrity": "sha512-aAZrSeW3+W8uqqpDQwxjrpwySauUEt52e+Wq6KCis/mkG085SqINmJ3LSYO9vZ6dUFwfcz3Nhf7BfskaHPrpRg==",
         "gitHead": "7bdb43d3ce20e45a25640234da51c49f23930943",
         "observedAt": "2026-11-14T13:40:24.422Z"
+      }
+    },
+    "bai111111.dsh.pet.luotianyi": {
+      "schema": "install-policy-v1",
+      "mode": "github",
+      "package": "dsh-pet-luotianyi",
+      "resolved": {
+        "version": "1.4.2",
+        "commit": "34c394d225158f99ff0579afae04c7fa372c55a7",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "baihejiangnan.dsh-custom-wallpaper": {
@@ -2683,11 +2693,11 @@
       "mode": "npm",
       "package": "dsh-workbuddy-theme",
       "resolved": {
-        "version": "1.5.0",
-        "commit": "5d47be3950d6a0f58c55b8ff793ecb691fa3c737",
-        "integrity": "sha512-UKgQWRMTs0ZlKOoiogCSWf25juQlg3NeoFVfjm1x+8tk4czqjX+Wxh1VHE6OHPLeO1OLDaxF14D7oJYhoFFWEw==",
-        "gitHead": "5d47be3950d6a0f58c55b8ff793ecb691fa3c737",
-        "observedAt": "2026-12-03T15:03:19.083Z"
+        "version": "2.0.0",
+        "commit": "38c4425a16ac3984912292069357cc1dcb5876f4",
+        "integrity": "sha512-Gx8W34JinX+JATtpDP/ZI2AcXY4H8bbDbXUqUhpJgj/lnd5SW3fpCJDq4vm+AjEzF7z1xPznObpGQkcSkulizw==",
+        "gitHead": "38c4425a16ac3984912292069357cc1dcb5876f4",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "elong16.dsh-skin-xuyuanwu": {
@@ -2752,6 +2762,16 @@
         "version": "0.0.1",
         "commit": "fac6911fcfc870dbab861fcd1c9005facf9c1fa0",
         "observedAt": "2026-11-14T23:50:15.754Z"
+      }
+    },
+    "ephoreal.my.skin.for.deepseek.harness": {
+      "schema": "install-policy-v1",
+      "mode": "github",
+      "package": "my-skin",
+      "resolved": {
+        "version": "2.0.1",
+        "commit": "60b82053947305bf1d9a47fb63c55375d8ed2af7",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "eraerkni.dsh.mornye.theme": {
@@ -4626,6 +4646,18 @@
         "observedAt": "2026-11-14T23:50:15.754Z"
       }
     },
+    "juliiiiiiiu.my.cozy.dsh": {
+      "schema": "install-policy-v1",
+      "mode": "npm",
+      "package": "my-cozy-dsh",
+      "resolved": {
+        "version": "1.0.12",
+        "commit": "441641d9762f6350abe55387489d4b368b69cdc2",
+        "integrity": "sha512-cG35SyNGGyxSDrTlPRHLzrRw9QRppiXJPQi4kewHOP0sumqGMW5koWA+oFCPDZkQh/+Y/FzCk8bL5BTZLPxrQg==",
+        "gitHead": "441641d9762f6350abe55387489d4b368b69cdc2",
+        "observedAt": "2026-12-05T00:18:43.362Z"
+      }
+    },
     "juliye2025.dsh-butler-atelier": {
       "schema": "install-policy-v1",
       "mode": "github",
@@ -4690,12 +4722,14 @@
     },
     "jx70.dsh.cloudmusic.player": {
       "schema": "install-policy-v1",
-      "mode": "github",
+      "mode": "npm",
       "package": "dsh-cloudmusic-player",
       "resolved": {
-        "version": "0.7.23",
-        "commit": "bedfc6fbd1faa759a796adbfc5b92682e0c6f70c",
-        "observedAt": "2026-11-28T23:27:15.977Z"
+        "version": "0.6.0",
+        "commit": "f9417bdedbf00de3f935f8b375bad06168ed9d9b",
+        "integrity": "sha512-FQyRIjmQ3avHG2j/yuL/TD09KsT5u1rIKMUn2PKXTZXbbajkWvat8taX+JMkRGxM4ymr0a4Rbfp59eb1RHPSBw==",
+        "gitHead": "f9417bdedbf00de3f935f8b375bad06168ed9d9b",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "jxboop.dsh-plugin-xiaowu": {
@@ -5086,8 +5120,8 @@
       "package": "dsh-sandrone-ui-patches",
       "resolved": {
         "version": "0.1.0",
-        "commit": "438af7b02d82a66a9ddff0dced3d94fd1414ff47",
-        "observedAt": "2026-12-03T15:03:19.083Z"
+        "commit": "d1c372434d94f9fd5f0667b008fabf0a2d019604",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "lan-tina-ws.dsh-gui-customization": {
@@ -5180,8 +5214,8 @@
       "package": "dsh-overdue-theme",
       "resolved": {
         "version": "1.0.0",
-        "commit": "91c54d1f84b7a476dd76de4996965f432c3a2057",
-        "observedAt": "2026-11-30T09:25:10.912Z"
+        "commit": "67e1675cc1abe695b739b2a5c05e0562895022f1",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "leamonac0823.dsh-cornell-classic-theme": {
@@ -5781,9 +5815,9 @@
       "mode": "github",
       "package": "dsh-dfy",
       "resolved": {
-        "version": "0.7.12",
-        "commit": "98762b74314cc650c910c8cbc656ad65a582bb8c",
-        "observedAt": "2026-11-28T23:27:15.977Z"
+        "version": "0.7.14",
+        "commit": "7164da0476fc2420586c6b90cbaaf1f7056f13f0",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "loveirishcoffee.dsh-effort-ultra-skin": {
@@ -5846,8 +5880,8 @@
       "package": "dsh-glass-ui",
       "resolved": {
         "version": "0.1.1",
-        "commit": "0ebc6ed82fe436602c64a894f4a990b35bcab749",
-        "observedAt": "2026-11-14T23:50:15.754Z"
+        "commit": "83711ec27e81511b16cf60f84bccfb21fcd547ee",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "lsjspl.dsh-reel": {
@@ -6054,8 +6088,8 @@
       "package": "@local/dsh-bg-image",
       "resolved": {
         "version": "2.0.0",
-        "commit": "3de5438980eee8a10844edfa0ac7b9fd7ef7a9d3",
-        "observedAt": "2026-11-14T23:50:15.754Z"
+        "commit": "b43fc5704d886732821a5f92040ea932ef00c972",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "lyingice.dsh.client.ui.mc.skin": {
@@ -7105,11 +7139,11 @@
       "mode": "npm",
       "package": "@orderg-x/dsh-video-preview",
       "resolved": {
-        "version": "0.5.7",
-        "commit": "a87a7788713f9c0cbddd074c7068c769c7cf4ef4",
-        "integrity": "sha512-KAlYgO2rOZgHiZ5EO2L6XyfFuC4fGjFRrP2xBqaaCGLgDMCnU5QQkQv6ZPmr6zAGR2TJMvk7eNB8b1H8+U+AYA==",
-        "gitHead": "a87a7788713f9c0cbddd074c7068c769c7cf4ef4",
-        "observedAt": "2026-11-25T21:33:05.946Z"
+        "version": "0.6.0",
+        "commit": "69947032d8df1908da28c3f4f6f04fdec2e2ea18",
+        "integrity": "sha512-MEzjyEV8RY9SIZKA+QHgaXeyVni2Tw35fDE3WSgHjgcQu1J/hmuuf9odl68qCNs0+CqfVWdvEnQpjnHYHReMaA==",
+        "gitHead": "69947032d8df1908da28c3f4f6f04fdec2e2ea18",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "orxz.deepseek-harness-pets": {
@@ -8464,14 +8498,12 @@
     },
     "sparrived.dsh.custom.theme": {
       "schema": "install-policy-v1",
-      "mode": "npm",
+      "mode": "github",
       "package": "dsh-custom-theme",
       "resolved": {
-        "version": "0.10.0",
-        "commit": "c8ebee7d46fb55d2016531f635191b86f8140f28",
-        "integrity": "sha512-wH417Va0Olth/uEKwLjFIkknwoHthCKiedPTf6SWl0f7NrT+OawMKrpEXQaCgTZng/5edqaHZ9H2QWjmrs/C8g==",
-        "gitHead": "c8ebee7d46fb55d2016531f635191b86f8140f28",
-        "observedAt": "2026-11-22T23:27:05.626Z"
+        "version": "0.11.0",
+        "commit": "83d901fc0d169e1046ca684aa1c2f9e3cebcc4b6",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "spookywaste.dsh-ohjingjing-team": {
@@ -8499,9 +8531,9 @@
       "mode": "github",
       "package": "@ssamurias/dsh-fish",
       "resolved": {
-        "version": "1.1.8",
-        "commit": "6fbd4ef584b409c86977f2e771a50d8338080f42",
-        "observedAt": "2026-12-03T15:03:19.083Z"
+        "version": "1.1.9",
+        "commit": "e4f99d3f59e9ab1fb1ea60d1363a168efa7201f2",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "st21a1.dsh.bili.wallpaper": {
@@ -9669,11 +9701,11 @@
       "mode": "npm",
       "package": "dsh-bloom-theme",
       "resolved": {
-        "version": "0.30.5",
-        "commit": "52b10a758317cad86fbfafe945819800e6c4812c",
-        "integrity": "sha512-VNLqu2yJzdlQB+p5d9xY2bWTg4YnpWEBT03RsbPxuG7e8TXSSK979QNj8WkLNOViCGAUzOEsUE5R6IwNvfEqTg==",
-        "gitHead": "52b10a758317cad86fbfafe945819800e6c4812c",
-        "observedAt": "2026-12-03T15:03:19.083Z"
+        "version": "0.30.7",
+        "commit": "ede259209339a9d2dfc1fbbfacf98f8149a18620",
+        "integrity": "sha512-tUrR7xRLREiFfNX99jBOnpirht0M+cKHaTmTa+sRw8fARY7RYfakmC0fsGshgJAtn2jVh974Tguw2cwTkXFIfg==",
+        "gitHead": "ede259209339a9d2dfc1fbbfacf98f8149a18620",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "wedomizing.dsh.genshin.nicole.skin": {
@@ -9745,9 +9777,9 @@
       "mode": "github",
       "package": "dsh-rill-industrial-skin",
       "resolved": {
-        "version": "1.4.5",
-        "commit": "75cbfe2f84a8ca13dee4c89df81cee3d5289ded6",
-        "observedAt": "2026-11-28T23:27:15.977Z"
+        "version": "1.5.0",
+        "commit": "bcaeb1edbd75335a82c9686d91d128c6e7e4faaf",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "weixiurui.dsh.firefly.forest": {
@@ -10813,9 +10845,9 @@
       "mode": "github",
       "package": "dsh-columbina-pet",
       "resolved": {
-        "version": "1.2.8",
-        "commit": "016a1c2e5039ef7cff2580e05972af7706c16166",
-        "observedAt": "2026-12-02T10:43:37.401Z"
+        "version": "1.2.9",
+        "commit": "4882a803eb00fa8e66c443e3c68f6e91ddc9aa57",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "yuanlang3.dsh.netease.music": {
@@ -11696,6 +11728,16 @@
         "version": "1.0.1",
         "commit": "0ed565b9203da89a369e34ec58cbf8fda6c0392e",
         "observedAt": "2026-11-14T23:50:15.754Z"
+      }
+    },
+    "zzxx0423.dsh.jarvis.skin": {
+      "schema": "install-policy-v1",
+      "mode": "github",
+      "package": "dsh-jarvis-skin",
+      "resolved": {
+        "version": "0.2.0",
+        "commit": "68bb925c4fcd0b35186c513138dba8fa6c51f13a",
+        "observedAt": "2026-12-05T00:18:43.362Z"
       }
     },
     "zzzhengqi.dsh.firefly.skin": {
