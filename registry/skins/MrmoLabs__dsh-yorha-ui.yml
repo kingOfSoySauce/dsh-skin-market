@@ -14,25 +14,29 @@ modes:
   - light
   - dark
 install:
-  target: github:MrmoLabs/dsh-yorha-ui#53767b28cb1a839a7798586f19f6c27717a71c2b
-  version: 0.2.0
-  commit: 53767b28cb1a839a7798586f19f6c27717a71c2b
+  target: github:MrmoLabs/dsh-yorha-ui#f5c6eda145766e7818e0ced42be5eb0af1cf316d
+  version: 0.3.0
+  commit: f5c6eda145766e7818e0ced42be5eb0af1cf316d
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-yorha-ui
-    packageVersion: 0.2.0
-    integrity: sha512-BOeZOwp4dFrJWEk7DiE8wPH13wliHefAWuXlUpKT8KRM1rZaTRXoioIPnId7mD9W2w23ExN62XtXw7jQB3d/rQ==
+    packageVersion: 0.3.0
+    integrity: sha512-Azgcm9TcklUnnvDXLNEq+ayly5zJnV5swV1Cx/EIjTS0pOsciWi08D1WlxHTQGTDbxwpsNUdsCqobmojXGXnLw==
   npm:
     name: dsh-yorha-ui
-    version: 0.2.0
-    integrity: sha512-BOeZOwp4dFrJWEk7DiE8wPH13wliHefAWuXlUpKT8KRM1rZaTRXoioIPnId7mD9W2w23ExN62XtXw7jQB3d/rQ==
+    version: 0.3.0
+    integrity: sha512-Azgcm9TcklUnnvDXLNEq+ayly5zJnV5swV1Cx/EIjTS0pOsciWi08D1WlxHTQGTDbxwpsNUdsCqobmojXGXnLw==
     repository: https://github.com/MrmoLabs/dsh-yorha-ui
-    gitHead: 53767b28cb1a839a7798586f19f6c27717a71c2b
+    gitHead: f5c6eda145766e7818e0ced42be5eb0af1cf316d
 compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/MrmoLabs__dsh-yorha-ui/6497a671620d101951c2e68dbb6c2084b55db40e/home.png
+  - skin-screenshots/MrmoLabs__dsh-yorha-ui/6497a671620d101951c2e68dbb6c2084b55db40e/conversation.png
+  - skin-screenshots/MrmoLabs__dsh-yorha-ui/6497a671620d101951c2e68dbb6c2084b55db40e/settings.png
 screenshots:
   - https://raw.githubusercontent.com/MrmoLabs/dsh-yorha-ui/53767b28cb1a839a7798586f19f6c27717a71c2b/docs/screenshots/yorha-web-light.png
   - https://raw.githubusercontent.com/MrmoLabs/dsh-yorha-ui/53767b28cb1a839a7798586f19f6c27717a71c2b/docs/previews/yorha-startup.gif
@@ -52,23 +56,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 53767b28cb1a839a7798586f19f6c27717a71c2b
-    packageVersion: 0.2.0
+    commit: f5c6eda145766e7818e0ced42be5eb0af1cf316d
+    packageVersion: 0.3.0
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-03T14:59:58.645Z
+    checkedAt: 2026-12-05T20:14:40.523Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 3
-marketScreenshots:
-  - skin-screenshots/MrmoLabs__dsh-yorha-ui/6497a671620d101951c2e68dbb6c2084b55db40e/home.png
-  - skin-screenshots/MrmoLabs__dsh-yorha-ui/6497a671620d101951c2e68dbb6c2084b55db40e/conversation.png
-  - skin-screenshots/MrmoLabs__dsh-yorha-ui/6497a671620d101951c2e68dbb6c2084b55db40e/settings.png
 featuredRank: 997
-releaseUpdatedAt: 2026-12-03T14:59:58.974Z
-metadataUpdatedAt: 2026-12-05T00:16:21.930Z
+starsSnapshot: 3
+releaseUpdatedAt: 2026-12-05T20:14:41.215Z
+metadataUpdatedAt: 2026-12-05T20:14:41.215Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-05T00:16:21.930Z
+updatedAt: 2026-12-05T20:14:41.215Z

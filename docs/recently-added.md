@@ -8838,6 +8838,116 @@ GitHub：[CAPTAIN1275/dsh-ui-web](https://github.com/CAPTAIN1275/dsh-ui-web)
 <!-- DSH_SKIN_MARKET_AUTO_RECENT:START -->
 ## 自动同步更新
 
+<!-- dsh-auto-entry:xkxkiscoder.dsh.ui.zzz.sunna -->
+### 2026-12-06 · 千夏 · 绝区零外观主题
+
+作者：xkxkiscoder
+
+绝区零「千夏」主题皮肤：两套主题（立绘/影画）、五个可调图层、可拖动 Q 版挂件与右下角调色画板，支持浅色/深色。
+
+GitHub：[xkxkiscoder/dsh-ui-zzz-sunna](https://github.com/xkxkiscoder/dsh-ui-zzz-sunna)
+
+<img src="https://raw.githubusercontent.com/xkxkiscoder/dsh-ui-zzz-sunna/5e98100379b9527df5928b797131734d724e614f/docs/preview-portrait-light.webp" width="60%" alt="千夏 · 绝区零外观主题">
+
+<!-- dsh-auto-entry:tonyous.dsh-amp-radio -->
+### 2026-12-06 · DSH-AMP-Radio
+
+作者：tonyous
+
+AMP radio player with live visualizer, station search, and favourites for DeepSeek Harness.
+
+GitHub：[tonyous/DSH-AMP-Radio](https://github.com/tonyous/DSH-AMP-Radio)
+
+<img src="https://cdn.jsdelivr.net/gh/tonyous/DSH-AMP-Radio@master/screenshot.png" width="60%" alt="DSH-AMP-Radio">
+
+<!-- dsh-auto-entry:lengduan.dsh-815-skin -->
+### 2026-12-06 · dsh-815-skin
+
+作者：lengduan
+
+1945-08-15 世界名画 dsh皮肤
+
+GitHub：[lengduan/dsh-815-skin](https://github.com/lengduan/dsh-815-skin)
+
+<img src="https://raw.githubusercontent.com/lengduan/dsh-815-skin/761e3942738a0d1e3cdd4e974aef39b70570ffeb/assets/nanjing-surrender-chen-jian.jpg" width="60%" alt="dsh-815-skin">
+
+<!-- dsh-auto-entry:eh-tools.dsh-plugin-ehtools -->
+### 2026-12-06 · dsh-plugin-ehtools
+
+作者：eh-tools
+
+DeepSeek Harness 主题 —— 复刻 https://www.deepseek.com/harness/en/ 的粒子鲸鱼背景，跑在自有插件上。
+
+GitHub：[eh-tools/dsh-plugin](https://github.com/eh-tools/dsh-plugin)
+
+<img src="https://raw.githubusercontent.com/eh-tools/dsh-plugin/91057764c150cc3bd4c783099be4e663ac98d74d/png/%E9%A1%B5%E9%9D%A2%E5%85%A8%E8%A7%88(%E6%96%87%E4%BB%B6%E6%A0%91+git%E6%A0%91+%E4%BD%99%E9%A2%9D+%E7%B2%92%E5%AD%90%E9%B2%B8%E9%B1%BC+%E6%95%B0%E6%8D%AE%E5%BA%93tag+%E6%89%B9%E9%87%8F%E5%BD%92%E6%A1%A3%E6%8C%89%E9%92%AE%E4%BD%8D%E7%BD%AE).png" width="60%" alt="dsh-plugin-ehtools">
+
+<!-- dsh-auto-entry:mrmolabs.dsh-yorha-ui -->
+### 2026-12-06 · dsh-yorha-ui
+
+作者：MrmoLabs
+
+NieR:Automata (YoRHa) industrial terminal theme plugin for the DeepSeek Harness Web GUI
+
+GitHub：[MrmoLabs/dsh-yorha-ui](https://github.com/MrmoLabs/dsh-yorha-ui)
+
+<img src="https://raw.githubusercontent.com/MrmoLabs/dsh-yorha-ui/53767b28cb1a839a7798586f19f6c27717a71c2b/docs/previews/yorha-startup.gif" width="60%" alt="dsh-yorha-ui">
+
+<!-- dsh-auto-entry:orderg-x.dsh-video-preview -->
+### 2026-12-06 · dsh-video-preview
+
+作者：OrderG-X
+
+让 DSH（DeepSeek Harness）的对话流里直接播放本地视频 / 音频：模型录屏、转码、配音生成的文件，回合结束时播放器自动出现在回复正下方——Claude 桌面端 / Codex 同款位置，不用点任何东西，也不用模型专门调工具。说一句「播一下 /Movies/a.mp4」也行。
+
+GitHub：[OrderG-X/dsh-video-preview](https://github.com/OrderG-X/dsh-video-preview)
+
+<img src="https://raw.githubusercontent.com/OrderG-X/dsh-video-preview/7351b414ce84e296c6d8b1a0b0cfd18906f7b3e1/assets/demo.gif" width="60%" alt="dsh-video-preview">
+
+<!-- dsh-auto-entry:alexpeng07.dsh-custom-plugin -->
+### 2026-12-06 · dsh-custom-plugin
+
+作者：AlexPeng07
+
+[](https://www.npmjs.com/package/@alexpeng/dsh-custom-plugin) [](LICENSE) [](#安装) [](https://www.typescriptlang.org) [](https://github.com/AlexPeng07/dsh-custom-plugin/actions/workflows/ci.yml) [](https://awesome-dsh-plugin.com)
+
+GitHub：[AlexPeng07/dsh-custom-plugin](https://github.com/AlexPeng07/dsh-custom-plugin)
+
+<img src="https://raw.githubusercontent.com/AlexPeng07/dsh-custom-plugin/1d470dfd6c7d48f1269f80650c473d0e70c769d7/docs/overview.png" width="60%" alt="dsh-custom-plugin">
+
+<!-- dsh-auto-entry:webkubor.dsh-bloom-theme -->
+### 2026-12-06 · dsh-bloom-theme
+
+作者：webkubor
+
+DeepSeek Harness (DSH) 主题插件：Bloom 莫兰迪配色 4 变体，OKLCH 调色，明暗双主题，顶栏一键切换，全部达 WCAG AA
+
+GitHub：[webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme)
+
+<img src="https://raw.githubusercontent.com/webkubor/dsh-bloom-theme/b356a6819bcf810755bc29fc0c2256b11f711f82/assets/screenshots/ui-sage-light.png" width="60%" alt="dsh-bloom-theme">
+
+<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
+### 2026-12-06 · dsh-claude-style
+
+作者：Nwflower
+
+Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
+
+GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
+
+<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
+
+<!-- dsh-auto-entry:elysia395.dsh-wallpaper-engine -->
+### 2026-12-06 · dsh-wallpaper-engine
+
+作者：elysia395
+
+一个 DSH bundle，把你电脑上的 Wallpaper Engine 壁纸变成 DSH 网页界面（dsh web）的背景。
+
+GitHub：[elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)
+
+<img src="https://raw.githubusercontent.com/elysia395/dsh-wallpaper-engine/ae734a2c80ca04099b793f8ce8a182bcb5ad8f79/docs/images/main-interface.gif" width="60%" alt="dsh-wallpaper-engine">
+
 <!-- dsh-auto-entry:ephoreal.my.skin.for.deepseek.harness -->
 ### 2026-12-05 · My Skin · 五色
 
@@ -8926,28 +9036,6 @@ GitHub：[lyh9712/dsh-bg-image](https://github.com/lyh9712/dsh-bg-image)
 
 <img src="https://raw.githubusercontent.com/lyh9712/dsh-bg-image/3de5438980eee8a10844edfa0ac7b9fd7ef7a9d3/docs/screenshot.png" width="60%" alt="dsh-bg-image">
 
-<!-- dsh-auto-entry:mrmolabs.dsh-yorha-ui -->
-### 2026-12-05 · dsh-yorha-ui
-
-作者：MrmoLabs
-
-NieR:Automata (YoRHa) industrial terminal theme plugin for the DeepSeek Harness Web GUI
-
-GitHub：[MrmoLabs/dsh-yorha-ui](https://github.com/MrmoLabs/dsh-yorha-ui)
-
-<img src="https://raw.githubusercontent.com/MrmoLabs/dsh-yorha-ui/53767b28cb1a839a7798586f19f6c27717a71c2b/docs/previews/yorha-startup.gif" width="60%" alt="dsh-yorha-ui">
-
-<!-- dsh-auto-entry:orderg-x.dsh-video-preview -->
-### 2026-12-05 · dsh-video-preview
-
-作者：OrderG-X
-
-让 DSH（DeepSeek Harness）的对话流里直接播放本地视频 / 音频：模型录屏、转码、配音生成的文件，回合结束时播放器自动出现在回复正下方——Claude 桌面端 / Codex 同款位置，不用点任何东西，也不用模型专门调工具。说一句「播一下 /Movies/a.mp4」也行。
-
-GitHub：[OrderG-X/dsh-video-preview](https://github.com/OrderG-X/dsh-video-preview)
-
-<img src="https://raw.githubusercontent.com/OrderG-X/dsh-video-preview/7351b414ce84e296c6d8b1a0b0cfd18906f7b3e1/assets/demo.gif" width="60%" alt="dsh-video-preview">
-
 <!-- dsh-auto-entry:raheemmi.dsh.theme.palette -->
 ### 2026-12-05 · 调色盘
 
@@ -8958,17 +9046,6 @@ GitHub：[OrderG-X/dsh-video-preview](https://github.com/OrderG-X/dsh-video-prev
 GitHub：[raheemmi/dsh-theme-palette](https://github.com/raheemmi/dsh-theme-palette)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/home.png" width="60%" alt="调色盘">
-
-<!-- dsh-auto-entry:webkubor.dsh-bloom-theme -->
-### 2026-12-05 · dsh-bloom-theme
-
-作者：webkubor
-
-DeepSeek Harness (DSH) 主题插件：Bloom 莫兰迪配色 4 变体，OKLCH 调色，明暗双主题，顶栏一键切换，全部达 WCAG AA
-
-GitHub：[webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme)
-
-<img src="https://raw.githubusercontent.com/webkubor/dsh-bloom-theme/b356a6819bcf810755bc29fc0c2256b11f711f82/assets/screenshots/ui-sage-light.png" width="60%" alt="dsh-bloom-theme">
 
 <!-- dsh-auto-entry:x9wd09ncc.dsh-x9-theme -->
 ### 2026-12-05 · dsh-x9-theme
@@ -8991,39 +9068,6 @@ GitHub：[X9wd09ncc/dsh-x9-theme](https://github.com/X9wd09ncc/dsh-x9-theme)
 GitHub：[ZzxX0423/dsh-jarvis-skin](https://github.com/ZzxX0423/dsh-jarvis-skin)
 
 <img src="https://raw.githubusercontent.com/ZzxX0423/dsh-jarvis-skin/68bb925c4fcd0b35186c513138dba8fa6c51f13a/screenshots/home.png" width="60%" alt="JARVIS 全息皮肤">
-
-<!-- dsh-auto-entry:alexpeng07.dsh-custom-plugin -->
-### 2026-12-03 · dsh-custom-plugin
-
-作者：AlexPeng07
-
-[](https://www.npmjs.com/package/@alexpeng/dsh-custom-plugin) [](LICENSE) [](#安装) [](https://www.typescriptlang.org) [](https://github.com/AlexPeng07/dsh-custom-plugin/actions/workflows/ci.yml) [](https://awesome-dsh-plugin.com)
-
-GitHub：[AlexPeng07/dsh-custom-plugin](https://github.com/AlexPeng07/dsh-custom-plugin)
-
-<img src="https://raw.githubusercontent.com/AlexPeng07/dsh-custom-plugin/1d470dfd6c7d48f1269f80650c473d0e70c769d7/docs/overview.png" width="60%" alt="dsh-custom-plugin">
-
-<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
-### 2026-12-03 · dsh-claude-style
-
-作者：Nwflower
-
-Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
-
-GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
-
-<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
-
-<!-- dsh-auto-entry:elysia395.dsh-wallpaper-engine -->
-### 2026-12-03 · dsh-wallpaper-engine
-
-作者：elysia395
-
-一个 DSH bundle，把你电脑上的 Wallpaper Engine 壁纸变成 DSH 网页界面（dsh web）的背景。
-
-GitHub：[elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)
-
-<img src="https://raw.githubusercontent.com/elysia395/dsh-wallpaper-engine/ae734a2c80ca04099b793f8ce8a182bcb5ad8f79/docs/images/main-interface.gif" width="60%" alt="dsh-wallpaper-engine">
 
 <!-- dsh-auto-entry:01virex.dsh-deepshub -->
 ### 2026-12-03 · dsh-deepshub
@@ -12072,17 +12116,6 @@ GitHub：[QIFANAI/dsh-startup-screen](https://github.com/QIFANAI/dsh-startup-scr
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/QIFANAI__dsh-startup-screen--package/8499f9df21c6cb27bef8ed7bb1ba29da654fc795/preset-dark.gif" width="60%" alt="dsh-startup-screen">
 
-<!-- dsh-auto-entry:lengduan.dsh-815-skin -->
-### 2026-11-26 · dsh-815-skin
-
-作者：lengduan
-
-1945-08-15 世界名画 dsh皮肤
-
-GitHub：[lengduan/dsh-815-skin](https://github.com/lengduan/dsh-815-skin)
-
-<img src="https://raw.githubusercontent.com/lengduan/dsh-815-skin/761e3942738a0d1e3cdd4e974aef39b70570ffeb/assets/nanjing-surrender-chen-jian.jpg" width="60%" alt="dsh-815-skin">
-
 <!-- dsh-auto-entry:ash-qw.dsh-theme-prts -->
 ### 2026-11-26 · dsh-theme-prts
 
@@ -12148,17 +12181,6 @@ GitHub：[yasneg616/marathon-like-deepseek-harness-skin](https://github.com/yasn
 GitHub：[Yyyyyylor/dsh-asuka-school-theme](https://github.com/Yyyyyylor/dsh-asuka-school-theme)
 
 <img src="https://raw.githubusercontent.com/Yyyyyylor/dsh-asuka-school-theme/905423054241cd3c5200b23387f9f7d4b7314d9d/docs/images/theme-asuka-preview.png" width="60%" alt="dsh-asuka-school-theme">
-
-<!-- dsh-auto-entry:tonyous.dsh-amp-radio -->
-### 2026-11-23 · DSH-AMP-Radio
-
-作者：tonyous
-
-AMP radio player with live visualizer, station search, and favourites for DeepSeek Harness.
-
-GitHub：[tonyous/DSH-AMP-Radio](https://github.com/tonyous/DSH-AMP-Radio)
-
-<img src="https://cdn.jsdelivr.net/gh/tonyous/DSH-AMP-Radio@master/screenshot.png" width="60%" alt="DSH-AMP-Radio">
 
 <!-- dsh-auto-entry:ethanchen669.dsh-plugin-fly-skins -->
 ### 2026-11-23 · dsh-plugin-fly-skins
@@ -13121,17 +13143,6 @@ DeepSeek Harness 轻量级外观皮肤：自定义壁纸、玻璃质感面板与
 GitHub：[mumuer1024/dsh-ui-liteglass](https://github.com/mumuer1024/dsh-ui-liteglass)
 
 <img src="https://raw.githubusercontent.com/mumuer1024/dsh-ui-liteglass/586943c25e559409d202ab1e572d4f7f848eb7a6/docs/screenshots/preview-light.webp" width="60%" alt="LiteGlass">
-
-<!-- dsh-auto-entry:eh-tools.dsh-plugin-ehtools -->
-### 2026-11-14 · dsh-plugin-ehtools
-
-作者：eh-tools
-
-DeepSeek Harness 主题 —— 复刻 https://www.deepseek.com/harness/en/ 的粒子鲸鱼背景，跑在自有插件上。
-
-GitHub：[eh-tools/dsh-plugin](https://github.com/eh-tools/dsh-plugin)
-
-<img src="https://raw.githubusercontent.com/eh-tools/dsh-plugin/91057764c150cc3bd4c783099be4e663ac98d74d/png/%E9%A1%B5%E9%9D%A2%E5%85%A8%E8%A7%88(%E6%96%87%E4%BB%B6%E6%A0%91+git%E6%A0%91+%E4%BD%99%E9%A2%9D+%E7%B2%92%E5%AD%90%E9%B2%B8%E9%B1%BC+%E6%95%B0%E6%8D%AE%E5%BA%93tag+%E6%89%B9%E9%87%8F%E5%BD%92%E6%A1%A3%E6%8C%89%E9%92%AE%E4%BD%8D%E7%BD%AE).png" width="60%" alt="dsh-plugin-ehtools">
 
 <!-- dsh-auto-entry:aks1st.dock-media -->
 ### 2026-11-13 · dock-media
@@ -15383,17 +15394,6 @@ dsh-arcaea-theme 是面向 DeepSeek Harness Web UI 的原创高曝光棱镜记�
 GitHub：[a1swg1159-pixel/dsh-arcaea-theme](https://github.com/a1swg1159-pixel/dsh-arcaea-theme)
 
 <img src="https://raw.githubusercontent.com/a1swg1159-pixel/dsh-arcaea-theme/7cbd4a03df2430ac39c32470cf0e4c7e93dc5918/assets/repository-banner.png" width="60%" alt="dsh-arcaea-theme">
-
-<!-- dsh-auto-entry:xkxkiscoder.dsh.ui.zzz.sunna -->
-### 2026-10-18 · 千夏 · 绝区零外观主题
-
-作者：xkxkiscoder
-
-绝区零「千夏」主题皮肤：两套主题（立绘/影画）、五个可调图层、可拖动 Q 版挂件与右下角调色画板，支持浅色/深色。
-
-GitHub：[xkxkiscoder/dsh-ui-zzz-sunna](https://github.com/xkxkiscoder/dsh-ui-zzz-sunna)
-
-<img src="https://raw.githubusercontent.com/xkxkiscoder/dsh-ui-zzz-sunna/5e98100379b9527df5928b797131734d724e614f/docs/preview-portrait-light.webp" width="60%" alt="千夏 · 绝区零外观主题">
 
 <!-- dsh-auto-entry:soarguo.dsh-skin-lab -->
 ### 2026-10-18 · dsh-skin-lab

@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:xkxkiscoder/dsh-ui-zzz-sunna#5e98100379b9527df5928b797131734d724e614f
-  version: 0.1.6
-  commit: 5e98100379b9527df5928b797131734d724e614f
+  target: github:xkxkiscoder/dsh-ui-zzz-sunna#ff1010ec0939a4e46da176366706f93a01bbcaae
+  version: 0.2.0
+  commit: ff1010ec0939a4e46da176366706f93a01bbcaae
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-ui-zzz-sunna
-    packageVersion: 0.1.6
-    integrity: sha512-07xj2/4kiBV0cAcSRaRjiBc3DlBe0CIDTg2LECbKrBHB8kGnzhvxmnxBov6WwUvTvVhKQ5zdzvXvistDT0crMw==
+    packageVersion: 0.2.0
+    integrity: sha512-XQUfHwPvdNaW7iox8o3msgPXR7SaMJnHq4gevRj1iZEoqNbfNqycbqqMzKgYzR58HFUqD2VSl8ukDtgQIWtKkQ==
   npm:
     name: dsh-ui-zzz-sunna
-    version: 0.1.6
-    integrity: sha512-07xj2/4kiBV0cAcSRaRjiBc3DlBe0CIDTg2LECbKrBHB8kGnzhvxmnxBov6WwUvTvVhKQ5zdzvXvistDT0crMw==
+    version: 0.2.0
+    integrity: sha512-XQUfHwPvdNaW7iox8o3msgPXR7SaMJnHq4gevRj1iZEoqNbfNqycbqqMzKgYzR58HFUqD2VSl8ukDtgQIWtKkQ==
     repository: https://github.com/xkxkiscoder/dsh-ui-zzz-sunna
-    gitHead: 5e98100379b9527df5928b797131734d724e614f
+    gitHead: ff1010ec0939a4e46da176366706f93a01bbcaae
 compatibility:
   dsh: 0.1.5-alpha.2
   platform:
@@ -50,19 +50,20 @@ health:
     readmeScreenshots: pass
     compatibility: pass
     installation: improve
-    installCommand: pass
+    installCommand: improve
     topic: pass
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: 5e98100379b9527df5928b797131734d724e614f
-    packageVersion: 0.1.6
+    commit: ff1010ec0939a4e46da176366706f93a01bbcaae
+    packageVersion: 0.2.0
     scannerVersion: static-v2
     dshVersion: 0.1.5-alpha.2
     mode: static
     result: unknown
-    checkedAt: 2026-10-06T00:47:25.630Z
+    checkedAt: 2026-12-05T20:17:00.455Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -71,7 +72,7 @@ license:
   commercialUse: false
 featuredRank: 1000
 starsSnapshot: 0
-releaseUpdatedAt: 2026-10-18T09:49:13.413Z
-metadataUpdatedAt: 2026-10-06T00:47:26.294Z
+releaseUpdatedAt: 2026-12-05T20:17:01.726Z
+metadataUpdatedAt: 2026-12-05T20:17:01.726Z
 starsUpdatedAt: 2026-10-05T06:03:46.430Z
-updatedAt: 2026-10-18T09:49:13.413Z
+updatedAt: 2026-12-05T20:17:01.726Z
