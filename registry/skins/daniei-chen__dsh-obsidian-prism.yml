@@ -1,0 +1,15 @@
+url: https://github.com/daniei-chen/dsh-obsidian-prism
+name:
+  zh: Obsidian Prism（Harness 原生适配版）
+  en: Obsidian Prism (Native Harness Adaptation)
+author: daniei-chen
+description: Obsidian Prism 主题适配，为 DeepSeek Harness 提供浅色与深色界面、动画地平线背景、上下文水瓶和可配置的主题设置。
+category: skin
+tags:
+  - prism
+  - theme
+  - obsidian
+  - context
+modes:
+  - light
+  - dark
