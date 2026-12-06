@@ -17,22 +17,22 @@ modes:
   - light
   - dark
 install:
-  target: github:AlexPeng07/dsh-custom-plugin#e64b3ea0b51a567039ffaa3d771a37038076452c
-  version: 0.12.0
-  commit: e64b3ea0b51a567039ffaa3d771a37038076452c
+  target: github:AlexPeng07/dsh-custom-plugin#52225d4f04ef50ced6566d6eb80a8f8f27963bc9
+  version: 0.13.1
+  commit: 52225d4f04ef50ced6566d6eb80a8f8f27963bc9
   desktop:
     mode: managed
     registry: npm
     packageName: "@alexpeng/dsh-custom-plugin"
-    packageVersion: 0.12.0
-    integrity: sha512-qdLDlqsNHmVq09Gdd5oPVkk7MDV3Q8WaU188oSNOuQWQA4lL7xp/EnKbtjeko01Cub6VuFNUqG+Kz6uhAWf+6Q==
-  allowBuild: "@alexpeng/dsh-custom-plugin@https://codeload.github.com/AlexPeng07/dsh-custom-plugin/tar.gz/e64b3ea0b51a567039ffaa3d771a37038076452c"
+    packageVersion: 0.13.1
+    integrity: sha512-BtBCQhdOtlwS7kUNGws7r1tpt+L+UUYdQPLePbpzlCmEpaJmJ4I0v5h2h0FFUv2F2Ymkl2YOpvv9UQYNU0NmyA==
+  allowBuild: "@alexpeng/dsh-custom-plugin@https://codeload.github.com/AlexPeng07/dsh-custom-plugin/tar.gz/52225d4f04ef50ced6566d6eb80a8f8f27963bc9"
   npm:
     name: "@alexpeng/dsh-custom-plugin"
-    version: 0.12.0
-    integrity: sha512-qdLDlqsNHmVq09Gdd5oPVkk7MDV3Q8WaU188oSNOuQWQA4lL7xp/EnKbtjeko01Cub6VuFNUqG+Kz6uhAWf+6Q==
+    version: 0.13.1
+    integrity: sha512-BtBCQhdOtlwS7kUNGws7r1tpt+L+UUYdQPLePbpzlCmEpaJmJ4I0v5h2h0FFUv2F2Ymkl2YOpvv9UQYNU0NmyA==
     repository: https://github.com/AlexPeng07/dsh-custom-plugin
-    gitHead: e64b3ea0b51a567039ffaa3d771a37038076452c
+    gitHead: 52225d4f04ef50ced6566d6eb80a8f8f27963bc9
 compatibility:
   dsh: ^0.1.1-rc.1
   platform:
@@ -56,15 +56,15 @@ health:
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 ^0.1.1-rc.1 未被本次检测范围 >=0.1.7-rc.2 完全覆盖（固定版本 e64b3ea0b51a567039ffaa3d771a37038076452c）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 ^0.1.1-rc.1 未被本次检测范围 >=0.1.7-rc.2 完全覆盖（固定版本 52225d4f04ef50ced6566d6eb80a8f8f27963bc9）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: e64b3ea0b51a567039ffaa3d771a37038076452c
-    packageVersion: 0.12.0
+    commit: 52225d4f04ef50ced6566d6eb80a8f8f27963bc9
+    packageVersion: 0.13.1
     scannerVersion: static-v2
     dshVersion: ">=0.1.7-rc.2"
     mode: static
     result: unknown
-    checkedAt: 2026-12-05T20:14:17.227Z
+    checkedAt: 2026-12-06T20:12:52.650Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -73,7 +73,7 @@ license:
   commercialUse: true
 featuredRank: 1038
 starsSnapshot: 9
-releaseUpdatedAt: 2026-12-05T20:14:20.666Z
-metadataUpdatedAt: 2026-12-05T20:14:20.666Z
+releaseUpdatedAt: 2026-12-06T20:12:54.697Z
+metadataUpdatedAt: 2026-12-06T20:12:54.697Z
 starsUpdatedAt: 2026-10-30T03:53:30.746Z
-updatedAt: 2026-12-05T20:14:20.666Z
+updatedAt: 2026-12-06T20:12:54.697Z

@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:AumiSatori/dsh-ui-beautify#def62d87541b716624eb9de5278d854dbb0ea2f6
+  target: github:AumiSatori/dsh-ui-beautify#d1e85d06720add99ed74e7bda091ec8bbd11ac4f
   version: 0.6.8
-  commit: def62d87541b716624eb9de5278d854dbb0ea2f6
+  commit: d1e85d06720add99ed74e7bda091ec8bbd11ac4f
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证 npm 安装包，请使用项目说明中的安装方式。
@@ -28,6 +28,10 @@ compatibility:
   dsh: ">=0.2.1-rc.2 <0.3.0-0"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png
+  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/conversation.png
+  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/settings.png
 screenshots:
   - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png
   - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/conversation.png
@@ -47,24 +51,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: def62d87541b716624eb9de5278d854dbb0ea2f6
+    commit: d1e85d06720add99ed74e7bda091ec8bbd11ac4f
     packageVersion: 0.6.8
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.2 <0.3.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-25T21:29:10.621Z
+    checkedAt: 2026-12-06T20:12:47.408Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 18
-marketScreenshots:
-  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png
-  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/conversation.png
-  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/settings.png
 featuredRank: 1000
-releaseUpdatedAt: 2026-11-25T21:29:11.500Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+starsSnapshot: 18
+releaseUpdatedAt: 2026-12-06T20:12:47.834Z
+metadataUpdatedAt: 2026-12-06T20:12:47.834Z
 starsUpdatedAt: 2026-12-02T10:37:08.792Z
-updatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-06T20:12:47.834Z
