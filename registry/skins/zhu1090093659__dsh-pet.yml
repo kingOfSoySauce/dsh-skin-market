@@ -16,19 +16,19 @@ modes:
   - light
   - dark
 install:
-  target: github:zhu1090093659/dsh-pet#503d6d6e20f86faa277f3344c77864bad0039733
-  version: 0.4.22
-  commit: 503d6d6e20f86faa277f3344c77864bad0039733
+  target: github:zhu1090093659/dsh-pet#d43675cfe2eab557b10f406174fd5af6866136bc
+  version: 0.4.23
+  commit: d43675cfe2eab557b10f406174fd5af6866136bc
   desktop:
     mode: manual-only
     reason: 当前仅完成固定版本的公开展示/DSH Web 隔离验收；Desktop 安装路径尚未单独核验。
-  allowBuild: "@linxin666/dsh-pet@https://codeload.github.com/zhu1090093659/dsh-pet/tar.gz/503d6d6e20f86faa277f3344c77864bad0039733"
+  allowBuild: "@linxin666/dsh-pet@https://codeload.github.com/zhu1090093659/dsh-pet/tar.gz/d43675cfe2eab557b10f406174fd5af6866136bc"
   npm:
     name: "@linxin666/dsh-pet"
-    version: 0.4.22
-    integrity: sha512-g0JIJTIV+CZ0iWd7W34gDrPWWf//NWb0N/uYxfasei/3Lj0IN4D3aMdNF37L4xtbHEXseU/KB8uDM3j0S10xqg==
+    version: 0.4.23
+    integrity: sha512-Hz6f8rv81TLAhk8csy7wDqZufte8ty2Ps2v5dOHGGPXHCv/6ZHA+qrKKJz4aztG3uvTdT+0H0QiIWEIW69P3Jg==
     repository: https://github.com/zhu1090093659/dsh-pet
-    gitHead: 503d6d6e20f86faa277f3344c77864bad0039733
+    gitHead: d43675cfe2eab557b10f406174fd5af6866136bc
 compatibility:
   dsh: ">=0.2.1-rc.3"
   platform:
@@ -53,15 +53,15 @@ health:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 >=0.2.1-rc.3 未被本次检测范围 ^0.2.2-rc.2 完全覆盖（固定版本 503d6d6e20f86faa277f3344c77864bad0039733）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.1-rc.3 未被本次检测范围 ^0.2.3-alpha.4 完全覆盖（固定版本 d43675cfe2eab557b10f406174fd5af6866136bc）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 503d6d6e20f86faa277f3344c77864bad0039733
-    packageVersion: 0.4.22
+    commit: d43675cfe2eab557b10f406174fd5af6866136bc
+    packageVersion: 0.4.23
     scannerVersion: static-v2
-    dshVersion: ^0.2.2-rc.2
+    dshVersion: ^0.2.3-alpha.4
     mode: static
     result: unknown
-    checkedAt: 2026-11-25T21:28:53.775Z
+    checkedAt: 2026-12-06T20:12:36.918Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -70,7 +70,7 @@ license:
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 77
-releaseUpdatedAt: 2026-11-25T21:28:55.355Z
-metadataUpdatedAt: 2026-11-25T21:28:55.355Z
+releaseUpdatedAt: 2026-12-06T20:12:37.960Z
+metadataUpdatedAt: 2026-12-06T20:12:37.960Z
 starsUpdatedAt: 2026-11-28T23:23:56.517Z
-updatedAt: 2026-11-28T23:23:56.517Z
+updatedAt: 2026-12-06T20:12:37.960Z

@@ -8838,6 +8838,127 @@ GitHub：[CAPTAIN1275/dsh-ui-web](https://github.com/CAPTAIN1275/dsh-ui-web)
 <!-- DSH_SKIN_MARKET_AUTO_RECENT:START -->
 ## 自动同步更新
 
+<!-- dsh-auto-entry:songwenhao.onedark.dsh.theme -->
+### 2026-12-07 · One Dark Pro 三变体
+
+作者：songwenhao
+
+One Dark Pro 主题：把 Atom 的 One Dark Pro 配色移植成三个深色变体（经典、Darker、Night Flat），注册为可切换主题并在设置里选；代码块用悬浮面板观感、圆角与语言胶囊，另带终端（TUI）主题。
+
+GitHub：[songwenhao/onedark-dsh-theme](https://github.com/songwenhao/onedark-dsh-theme)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/home.png" width="60%" alt="One Dark Pro 三变体">
+
+<!-- dsh-auto-entry:x9wd09ncc.dsh-x9-theme -->
+### 2026-12-07 · dsh-x9-theme
+
+作者：X9wd09ncc
+
+一个dsh的主题修改插件
+
+GitHub：[X9wd09ncc/dsh-x9-theme](https://github.com/X9wd09ncc/dsh-x9-theme)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/X9wd09ncc__dsh-x9-theme/9af49294ab82a3ca1e6c5ab9df46179a5bd9489b/home.png" width="60%" alt="dsh-x9-theme">
+
+<!-- dsh-auto-entry:alexpeng07.dsh-custom-plugin -->
+### 2026-12-07 · dsh-custom-plugin
+
+作者：AlexPeng07
+
+[](https://www.npmjs.com/package/@alexpeng/dsh-custom-plugin) [](LICENSE) [](#安装) [](https://www.typescriptlang.org) [](https://github.com/AlexPeng07/dsh-custom-plugin/actions/workflows/ci.yml) [](https://awesome-dsh-plugin.com)
+
+GitHub：[AlexPeng07/dsh-custom-plugin](https://github.com/AlexPeng07/dsh-custom-plugin)
+
+<img src="https://raw.githubusercontent.com/AlexPeng07/dsh-custom-plugin/1d470dfd6c7d48f1269f80650c473d0e70c769d7/docs/overview.png" width="60%" alt="dsh-custom-plugin">
+
+<!-- dsh-auto-entry:yannicksong0106.dsh-550c-skin -->
+### 2026-12-07 · 550C
+
+作者：yannicksong0106
+
+把 DSH 界面换成 550C 控制台：四套磷光配色、扫描线、等宽字体和机器读数栏。与 dsh-550c-boot 是一套视觉、两个独立插件。
+
+GitHub：[yannicksong0106/dsh-550c-skin](https://github.com/yannicksong0106/dsh-550c-skin)
+
+<img src="https://raw.githubusercontent.com/yannicksong0106/dsh-550c-skin/b568ad529cceda4ae57be6f07b722a2d4cd82e20/docs/preview-amber.png" width="60%" alt="550C">
+
+<!-- dsh-auto-entry:aumisatori.dsh-ui-beautify -->
+### 2026-12-07 · dsh-UI美化
+
+作者：AumiSatori
+
+dsh-UI美化
+
+GitHub：[AumiSatori/dsh-ui-beautify](https://github.com/AumiSatori/dsh-ui-beautify)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png" width="60%" alt="dsh-UI美化">
+
+<!-- dsh-auto-entry:yasneg616.marathon-like-deepseek-harness-skin -->
+### 2026-12-07 · Marathon 工业酸
+
+作者：yasneg616
+
+Marathon 风格的工业风 DSH 皮肤：调色板驱动的动效、随机 Max 效果，以及紧凑的工作区切换。
+
+GitHub：[yasneg616/marathon-like-deepseek-harness-skin](https://github.com/yasneg616/marathon-like-deepseek-harness-skin)
+
+<img src="https://raw.githubusercontent.com/yasneg616/marathon-like-deepseek-harness-skin/d95c5e344d223bd7f7a1cef04b8e42202764a1b2/docs/media/overview.jpg" width="60%" alt="Marathon 工业酸">
+
+<!-- dsh-auto-entry:zhu1090093659.dsh-pet -->
+### 2026-12-07 · dsh-pet
+
+作者：zhu1090093659
+
+Multi-pet companion plugin for the DSH Web GUI：registry 驱动的浮层桌宠，支持状态反应、命名、投喂、互动和亲密度。
+
+GitHub：[zhu1090093659/dsh-pet](https://github.com/zhu1090093659/dsh-pet)
+
+<img src="https://raw.githubusercontent.com/zhu1090093659/dsh-pet/d19284a539618e5eadb6c263d842008a2b600bb0/assets/whale-refined/previews/idle.gif" width="60%" alt="dsh-pet">
+
+<!-- dsh-auto-entry:yannicksong0106.dsh-550c-boot -->
+### 2026-12-07 · dsh-550c-boot
+
+作者：yannicksong0106
+
+550C 开机动画 + 登录授权界面：启动时播放 550C 片头，之后可走一段可交互的访问授权（UEG 联合政府 / 550C 控制终端两套主题），点击或 Enter 推进、Esc 跳过；通用设置里可切换或关闭。
+
+GitHub：[yannicksong0106/dsh-550c-boot](https://github.com/yannicksong0106/dsh-550c-boot)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/yannicksong0106__dsh-550c-boot/df7d202f62088897f476961ef87f408fb525b1ac/home.gif" width="60%" alt="dsh-550c-boot">
+
+<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
+### 2026-12-07 · dsh-claude-style
+
+作者：Nwflower
+
+Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
+
+GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
+
+<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
+
+<!-- dsh-auto-entry:elysia395.dsh-wallpaper-engine -->
+### 2026-12-07 · dsh-wallpaper-engine
+
+作者：elysia395
+
+一个 DSH bundle，把你电脑上的 Wallpaper Engine 壁纸变成 DSH 网页界面（dsh web）的背景。
+
+GitHub：[elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)
+
+<img src="https://raw.githubusercontent.com/elysia395/dsh-wallpaper-engine/ae734a2c80ca04099b793f8ce8a182bcb5ad8f79/docs/images/main-interface.gif" width="60%" alt="dsh-wallpaper-engine">
+
+<!-- dsh-auto-entry:mrmolabs.dsh-yorha-ui -->
+### 2026-12-07 · dsh-yorha-ui
+
+作者：MrmoLabs
+
+NieR:Automata (YoRHa) industrial terminal theme plugin for the DeepSeek Harness Web GUI
+
+GitHub：[MrmoLabs/dsh-yorha-ui](https://github.com/MrmoLabs/dsh-yorha-ui)
+
+<img src="https://raw.githubusercontent.com/MrmoLabs/dsh-yorha-ui/53767b28cb1a839a7798586f19f6c27717a71c2b/docs/previews/yorha-startup.gif" width="60%" alt="dsh-yorha-ui">
+
 <!-- dsh-auto-entry:xkxkiscoder.dsh.ui.zzz.sunna -->
 ### 2026-12-06 · 千夏 · 绝区零外观主题
 
@@ -8882,17 +9003,6 @@ GitHub：[eh-tools/dsh-plugin](https://github.com/eh-tools/dsh-plugin)
 
 <img src="https://raw.githubusercontent.com/eh-tools/dsh-plugin/91057764c150cc3bd4c783099be4e663ac98d74d/png/%E9%A1%B5%E9%9D%A2%E5%85%A8%E8%A7%88(%E6%96%87%E4%BB%B6%E6%A0%91+git%E6%A0%91+%E4%BD%99%E9%A2%9D+%E7%B2%92%E5%AD%90%E9%B2%B8%E9%B1%BC+%E6%95%B0%E6%8D%AE%E5%BA%93tag+%E6%89%B9%E9%87%8F%E5%BD%92%E6%A1%A3%E6%8C%89%E9%92%AE%E4%BD%8D%E7%BD%AE).png" width="60%" alt="dsh-plugin-ehtools">
 
-<!-- dsh-auto-entry:mrmolabs.dsh-yorha-ui -->
-### 2026-12-06 · dsh-yorha-ui
-
-作者：MrmoLabs
-
-NieR:Automata (YoRHa) industrial terminal theme plugin for the DeepSeek Harness Web GUI
-
-GitHub：[MrmoLabs/dsh-yorha-ui](https://github.com/MrmoLabs/dsh-yorha-ui)
-
-<img src="https://raw.githubusercontent.com/MrmoLabs/dsh-yorha-ui/53767b28cb1a839a7798586f19f6c27717a71c2b/docs/previews/yorha-startup.gif" width="60%" alt="dsh-yorha-ui">
-
 <!-- dsh-auto-entry:orderg-x.dsh-video-preview -->
 ### 2026-12-06 · dsh-video-preview
 
@@ -8904,17 +9014,6 @@ GitHub：[OrderG-X/dsh-video-preview](https://github.com/OrderG-X/dsh-video-prev
 
 <img src="https://raw.githubusercontent.com/OrderG-X/dsh-video-preview/7351b414ce84e296c6d8b1a0b0cfd18906f7b3e1/assets/demo.gif" width="60%" alt="dsh-video-preview">
 
-<!-- dsh-auto-entry:alexpeng07.dsh-custom-plugin -->
-### 2026-12-06 · dsh-custom-plugin
-
-作者：AlexPeng07
-
-[](https://www.npmjs.com/package/@alexpeng/dsh-custom-plugin) [](LICENSE) [](#安装) [](https://www.typescriptlang.org) [](https://github.com/AlexPeng07/dsh-custom-plugin/actions/workflows/ci.yml) [](https://awesome-dsh-plugin.com)
-
-GitHub：[AlexPeng07/dsh-custom-plugin](https://github.com/AlexPeng07/dsh-custom-plugin)
-
-<img src="https://raw.githubusercontent.com/AlexPeng07/dsh-custom-plugin/1d470dfd6c7d48f1269f80650c473d0e70c769d7/docs/overview.png" width="60%" alt="dsh-custom-plugin">
-
 <!-- dsh-auto-entry:webkubor.dsh-bloom-theme -->
 ### 2026-12-06 · dsh-bloom-theme
 
@@ -8925,28 +9024,6 @@ DeepSeek Harness (DSH) 主题插件：Bloom 莫兰迪配色 4 变体，OKLCH 调
 GitHub：[webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme)
 
 <img src="https://raw.githubusercontent.com/webkubor/dsh-bloom-theme/b356a6819bcf810755bc29fc0c2256b11f711f82/assets/screenshots/ui-sage-light.png" width="60%" alt="dsh-bloom-theme">
-
-<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
-### 2026-12-06 · dsh-claude-style
-
-作者：Nwflower
-
-Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
-
-GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
-
-<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
-
-<!-- dsh-auto-entry:elysia395.dsh-wallpaper-engine -->
-### 2026-12-06 · dsh-wallpaper-engine
-
-作者：elysia395
-
-一个 DSH bundle，把你电脑上的 Wallpaper Engine 壁纸变成 DSH 网页界面（dsh web）的背景。
-
-GitHub：[elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)
-
-<img src="https://raw.githubusercontent.com/elysia395/dsh-wallpaper-engine/ae734a2c80ca04099b793f8ce8a182bcb5ad8f79/docs/images/main-interface.gif" width="60%" alt="dsh-wallpaper-engine">
 
 <!-- dsh-auto-entry:ephoreal.my.skin.for.deepseek.harness -->
 ### 2026-12-05 · My Skin · 五色
@@ -9046,17 +9123,6 @@ GitHub：[lyh9712/dsh-bg-image](https://github.com/lyh9712/dsh-bg-image)
 GitHub：[raheemmi/dsh-theme-palette](https://github.com/raheemmi/dsh-theme-palette)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/home.png" width="60%" alt="调色盘">
-
-<!-- dsh-auto-entry:x9wd09ncc.dsh-x9-theme -->
-### 2026-12-05 · dsh-x9-theme
-
-作者：X9wd09ncc
-
-一个dsh的主题修改插件
-
-GitHub：[X9wd09ncc/dsh-x9-theme](https://github.com/X9wd09ncc/dsh-x9-theme)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/X9wd09ncc__dsh-x9-theme/9af49294ab82a3ca1e6c5ab9df46179a5bd9489b/home.png" width="60%" alt="dsh-x9-theme">
 
 <!-- dsh-auto-entry:zzxx0423.dsh.jarvis.skin -->
 ### 2026-12-05 · JARVIS 全息皮肤
@@ -10257,17 +10323,6 @@ GitHub：[Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-dee
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Small-tailqwq__dsh-deep-whale--orca-link/b693d2c224a0a6fb5b621e7cc1284f20d9849c1c/preset-orca-link-dark.gif" width="60%" alt="虎鲸链路">
 
-<!-- dsh-auto-entry:songwenhao.onedark.dsh.theme -->
-### 2026-12-03 · One Dark Pro 三变体
-
-作者：songwenhao
-
-One Dark Pro 主题：把 Atom 的 One Dark Pro 配色移植成三个深色变体（经典、Darker、Night Flat），注册为可切换主题并在设置里选；代码块用悬浮面板观感、圆角与语言胶囊，另带终端（TUI）主题。
-
-GitHub：[songwenhao/onedark-dsh-theme](https://github.com/songwenhao/onedark-dsh-theme)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/home.png" width="60%" alt="One Dark Pro 三变体">
-
 <!-- dsh-auto-entry:soslowsnail.dsh.scenery.background -->
 ### 2026-12-03 · 山海背景
 
@@ -10674,17 +10729,6 @@ GitHub：[AsILAnn/ds-whale-send-button](https://github.com/AsILAnn/ds-whale-send
 GitHub：[AssassinVIX/fairy-zzz-plugin](https://github.com/AssassinVIX/fairy-zzz-plugin)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/AssassinVIX__fairy-zzz-plugin/0c72cb22736a62fbcc85dedb62149b57f2e502af/home.gif" width="60%" alt="Fairy Ⅲ · 绝区零 H.D.D">
-
-<!-- dsh-auto-entry:aumisatori.dsh-ui-beautify -->
-### 2026-12-02 · dsh-UI美化
-
-作者：AumiSatori
-
-dsh-UI美化
-
-GitHub：[AumiSatori/dsh-ui-beautify](https://github.com/AumiSatori/dsh-ui-beautify)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png" width="60%" alt="dsh-UI美化">
 
 <!-- dsh-auto-entry:ayase34.wallpaper.plugin -->
 ### 2026-12-02 · 预设墙与壁纸工作室
@@ -12138,17 +12182,6 @@ GitHub：[luweiyabo/dsh-whale-pet](https://github.com/luweiyabo/dsh-whale-pet)
 
 <img src="https://raw.githubusercontent.com/luweiyabo/dsh-whale-pet/b61b445e6be05a732fc6738b825240aeffdf6769/docs/images/screenshots/action-browser.png" width="60%" alt="dsh-whale-pet">
 
-<!-- dsh-auto-entry:zhu1090093659.dsh-pet -->
-### 2026-11-26 · dsh-pet
-
-作者：zhu1090093659
-
-Multi-pet companion plugin for the DSH Web GUI：registry 驱动的浮层桌宠，支持状态反应、命名、投喂、互动和亲密度。
-
-GitHub：[zhu1090093659/dsh-pet](https://github.com/zhu1090093659/dsh-pet)
-
-<img src="https://raw.githubusercontent.com/zhu1090093659/dsh-pet/d19284a539618e5eadb6c263d842008a2b600bb0/assets/whale-refined/previews/idle.gif" width="60%" alt="dsh-pet">
-
 <!-- dsh-auto-entry:leolee0097.dsh-desktop-acrylic -->
 ### 2026-11-26 · dsh-desktop-acrylic
 
@@ -12159,17 +12192,6 @@ Tokyo Night dark & light themes for DeepSeek Harness (DSH) Desktop — real them
 GitHub：[LeoLee0097/dsh-desktop-acrylic](https://github.com/LeoLee0097/dsh-desktop-acrylic)
 
 <img src="https://raw.githubusercontent.com/LeoLee0097/dsh-desktop-acrylic/b4c075446c2d6588f1e4fc6d4ddd9926cb904002/snapdark.png" width="60%" alt="dsh-desktop-acrylic">
-
-<!-- dsh-auto-entry:yasneg616.marathon-like-deepseek-harness-skin -->
-### 2026-11-26 · Marathon 工业酸
-
-作者：yasneg616
-
-Marathon 风格的工业风 DSH 皮肤：调色板驱动的动效、随机 Max 效果，以及紧凑的工作区切换。
-
-GitHub：[yasneg616/marathon-like-deepseek-harness-skin](https://github.com/yasneg616/marathon-like-deepseek-harness-skin)
-
-<img src="https://raw.githubusercontent.com/yasneg616/marathon-like-deepseek-harness-skin/d95c5e344d223bd7f7a1cef04b8e42202764a1b2/docs/media/overview.jpg" width="60%" alt="Marathon 工业酸">
 
 <!-- dsh-auto-entry:yyyyyylor.dsh-asuka-school-theme -->
 ### 2026-11-23 · dsh-asuka-school-theme
@@ -13033,17 +13055,6 @@ GitHub：[Rainpomelo/deepseek-harness-liquid-glass-theme](https://github.com/Rai
 📌 本插件已收录于 dshfind 插件超市（GitHub 仓库打 dsh-better-sidebar / dsh-plugin topic 后自动收录），点击上方徽章直达主页。
 
 GitHub：[zemul/dsh-video-preview](https://github.com/zemul/dsh-video-preview)
-
-<!-- dsh-auto-entry:yannicksong0106.dsh-550c-skin -->
-### 2026-11-15 · 550C
-
-作者：yannicksong0106
-
-把 DSH 界面换成 550C 控制台：四套磷光配色、扫描线、等宽字体和机器读数栏。与 dsh-550c-boot 是一套视觉、两个独立插件。
-
-GitHub：[yannicksong0106/dsh-550c-skin](https://github.com/yannicksong0106/dsh-550c-skin)
-
-<img src="https://raw.githubusercontent.com/yannicksong0106/dsh-550c-skin/b568ad529cceda4ae57be6f07b722a2d4cd82e20/docs/preview-amber.png" width="60%" alt="550C">
 
 <!-- dsh-auto-entry:haoyueqin.deepseek-harness-background -->
 ### 2026-11-15 · deepseek-harness-background
@@ -14903,17 +14914,6 @@ DSH Web UI 鲸鱼女仆纸面主题：亮暗配色、海洋插画、手绘边框
 GitHub：[yunxiiQwQ/dsh-maid-whale-webUI](https://github.com/yunxiiQwQ/dsh-maid-whale-webUI)
 
 <img src="https://raw.githubusercontent.com/yunxiiQwQ/dsh-maid-whale-webUI/5162a73c2b1e066a095c4bf218a1c305ee467cfb/maid-whale-webui/preview/theme-light.png" width="60%" alt="maid-whale-webui">
-
-<!-- dsh-auto-entry:yannicksong0106.dsh-550c-boot -->
-### 2026-11-09 · dsh-550c-boot
-
-作者：yannicksong0106
-
-550C 开机动画 + 登录授权界面：启动时播放 550C 片头，之后可走一段可交互的访问授权（UEG 联合政府 / 550C 控制终端两套主题），点击或 Enter 推进、Esc 跳过；通用设置里可切换或关闭。
-
-GitHub：[yannicksong0106/dsh-550c-boot](https://github.com/yannicksong0106/dsh-550c-boot)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/yannicksong0106__dsh-550c-boot/df7d202f62088897f476961ef87f408fb525b1ac/home.gif" width="60%" alt="dsh-550c-boot">
 
 <!-- dsh-auto-entry:ayase34.gal-view -->
 ### 2026-11-09 · gal-view

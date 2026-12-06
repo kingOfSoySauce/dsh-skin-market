@@ -23,8 +23,11 @@ install:
   version: 0.2.234
   commit: cd38ac908577f45d51fdd8a02770fcf67707e0e4
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-plugin-whale-soulmate
+    packageVersion: 0.2.234
+    integrity: sha512-/bxW9iIgJAdxsNkjXhKoy5fX/TNtOOEI4VcaJaJh/8GHuMoR/A+ABdeEADBpCmfUaKd0lGcZELLtrZOoScT4dQ==
   allowBuild: dsh-plugin-whale-soulmate@https://codeload.github.com/JasperGuWP/dsh-plugin-whale-soulmate/tar.gz/cd38ac908577f45d51fdd8a02770fcf67707e0e4
   npm:
     name: dsh-plugin-whale-soulmate
@@ -75,7 +78,7 @@ license:
   commercialUse: true
 featuredRank: 1567
 starsSnapshot: 3
-releaseUpdatedAt: 2026-12-05T20:13:53.659Z
+releaseUpdatedAt: 2026-12-06T20:13:14.063Z
 metadataUpdatedAt: 2026-12-02T23:23:51.569Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-05T20:13:53.659Z
+updatedAt: 2026-12-06T20:13:14.063Z

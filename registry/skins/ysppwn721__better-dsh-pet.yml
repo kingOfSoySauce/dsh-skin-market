@@ -18,12 +18,12 @@ modes:
   - light
   - dark
 install:
-  target: github:ysppwn721/better-dsh-pet#7ec29084817ce71605af68ffd32ee2d46f695c83
-  version: 0.4.0
-  commit: 7ec29084817ce71605af68ffd32ee2d46f695c83
+  target: github:ysppwn721/better-dsh-pet#079732826a612f4d277f5059d275201bd52ea576
+  version: 0.4.1
+  commit: 079732826a612f4d277f5059d275201bd52ea576
   desktop:
     mode: manual-only
-    reason: npm-lifecycle-scripts:prepack
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.1.0-rc.6"
   platform:
@@ -53,24 +53,24 @@ health:
   suggestions:
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
     - 固定版本静态扫描发现已知兼容风险，市场已暂停该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 >=0.1.0-rc.6 未被本次检测范围 >=0.1.0-rc.6 <0.3.0 完全覆盖（固定版本 7ec29084817ce71605af68ffd32ee2d46f695c83）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.1.0-rc.6 未被本次检测范围 >=0.1.0-rc.6 <0.3.0 完全覆盖（固定版本 079732826a612f4d277f5059d275201bd52ea576）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 7ec29084817ce71605af68ffd32ee2d46f695c83
-    packageVersion: 0.4.0
+    commit: 079732826a612f4d277f5059d275201bd52ea576
+    packageVersion: 0.4.1
     scannerVersion: static-v2
     dshVersion: ">=0.1.0-rc.6 <0.3.0"
     mode: static
     result: fail
-    checkedAt: 2026-12-03T14:59:27.479Z
+    checkedAt: 2026-12-06T20:12:48.922Z
     findings:
       - code: keyed-slot-missing-key
         message: settings.plugin.item 注册缺少 key。
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 12
 featuredRank: 1123
-releaseUpdatedAt: 2026-12-03T14:59:31.581Z
-metadataUpdatedAt: 2026-12-03T14:59:31.581Z
+starsSnapshot: 12
+releaseUpdatedAt: 2026-12-06T20:12:51.673Z
+metadataUpdatedAt: 2026-12-06T20:12:51.673Z
 starsUpdatedAt: 2026-11-13T00:28:13.548Z
-updatedAt: 2026-12-03T14:59:31.581Z
+updatedAt: 2026-12-06T20:12:51.673Z
