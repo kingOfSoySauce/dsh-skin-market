@@ -1,9 +1,12 @@
-url: https://github.com/daniei-chen/dsh-obsidian-prism
+id: daniei.chen.dsh.obsidian.prism
 name:
   zh: Obsidian Prism（Harness 原生适配版）
   en: Obsidian Prism (Native Harness Adaptation)
 author: daniei-chen
 description: Obsidian Prism 主题适配，为 DeepSeek Harness 提供浅色与深色界面、动画地平线背景、上下文水瓶和可配置的主题设置。
+repo: https://github.com/daniei-chen/dsh-obsidian-prism
+package: dsh-obsidian-prism
+rowId: ui-prism
 category: skin
 tags:
   - prism
@@ -13,3 +16,44 @@ tags:
 modes:
   - light
   - dark
+install:
+  target: github:daniei-chen/dsh-obsidian-prism#a4e5819d6820f77a61c561c8811c548638a00433
+  version: 0.0.7
+  commit: a4e5819d6820f77a61c561c8811c548638a00433
+compatibility:
+  dsh: 0.1.2-alpha.2
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/HEAD/docs/images/prism-home.jpg
+  - https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/HEAD/docs/images/prism-chat.jpg
+  - https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/HEAD/docs/images/prism-models.jpg
+  - https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/HEAD/docs/images/prism-context-bottle.png
+  - https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/HEAD/docs/images/settings.png
+  - https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/v0.0.7/docs/images/prism-home.jpg
+  - https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/v0.0.7/docs/images/prism-chat.jpg
+  - https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/v0.0.7/docs/images/prism-models.jpg
+review:
+  compatibility: verified
+  preview: verified
+  installation: manual-only
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: improve
+    installCommand: improve
+    topic: pass
+  suggestions:
+    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+license:
+  code: GPL-3.0-only
+  commercialUse: true
+featuredRank: 1000
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-06T22:58:04.943Z
+metadataUpdatedAt: 2026-12-06T22:58:04.943Z
+starsUpdatedAt: 2026-12-06T22:58:04.943Z
+updatedAt: 2026-12-06T22:58:04.943Z
