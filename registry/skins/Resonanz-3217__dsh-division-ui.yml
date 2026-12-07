@@ -1,9 +1,12 @@
-url: https://github.com/Resonanz-3217/dsh-division-ui
+id: resonanz.3217.dsh.division.ui
 name:
   zh: 全境封锁
   en: The Division
 author: Resonanz-3217
 description: 把 DSH 界面换成 SHD 仪表风：曼哈顿街道图铺在对话背后、可切换 25 座城市，准星与骷髅标记随图移动，启动时播放一段 SHD 开机序列。
+repo: https://github.com/Resonanz-3217/dsh-division-ui
+package: dsh-division-ui
+rowId: dsh-division-ui
 category: skin
 tags:
   - the-division
@@ -14,3 +17,39 @@ tags:
 modes:
   - light
   - dark
+install:
+  target: github:Resonanz-3217/dsh-division-ui#d93866252ca5cee33aacf8e090c73626e9050be1
+  version: 1.0.1
+  commit: d93866252ca5cee33aacf8e090c73626e9050be1
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/Resonanz-3217/dsh-division-ui/HEAD/screenshots/session.png
+  - https://raw.githubusercontent.com/Resonanz-3217/dsh-division-ui/HEAD/screenshots/startup.png
+  - https://raw.githubusercontent.com/Resonanz-3217/dsh-division-ui/HEAD/screenshots/settings.png
+  - https://raw.githubusercontent.com/Resonanz-3217/dsh-division-ui/HEAD/screenshots/home.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1000
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-07T22:54:25.835Z
+metadataUpdatedAt: 2026-12-07T22:54:25.835Z
+starsUpdatedAt: 2026-12-07T22:54:25.835Z
+updatedAt: 2026-12-07T22:54:25.835Z
