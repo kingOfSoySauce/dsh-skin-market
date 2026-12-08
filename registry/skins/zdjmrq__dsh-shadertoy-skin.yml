@@ -34,6 +34,10 @@ compatibility:
   dsh: 0.2.2-rc.1
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/home.png
+  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/conversation.png
+  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/settings.png
 screenshots:
   - https://raw.githubusercontent.com/zdjmrq/dsh-shadertoy-skin/02b919c8bbd74b6422d01bff3ee251a9a963b1c7/docs/market/01-rain-window.png
   - https://raw.githubusercontent.com/zdjmrq/dsh-shadertoy-skin/02b919c8bbd74b6422d01bff3ee251a9a963b1c7/docs/market/02-take-on-me.png
@@ -68,13 +72,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 4
-marketScreenshots:
-  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/home.png
-  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/conversation.png
-  - skin-screenshots/zdjmrq__dsh-shadertoy-skin/11e4c90091c5af724ed98d96aca84487ecccf539/settings.png
 featuredRank: 1640
+starsSnapshot: 4
 releaseUpdatedAt: 2026-11-30T09:21:58.251Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+metadataUpdatedAt: 2026-12-08T23:32:50.936Z
 starsUpdatedAt: 2026-11-30T09:21:58.251Z
-updatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-08T23:32:50.936Z

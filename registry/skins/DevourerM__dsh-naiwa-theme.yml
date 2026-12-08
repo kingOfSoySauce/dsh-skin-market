@@ -27,6 +27,9 @@ compatibility:
   dsh: 0.1.0-rc.5
   platform:
     - web
+marketScreenshots:
+  - https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/DevourerM__dsh-naiwa-theme/e25421d9247aceecdc97852091991708a5897df0/home.png
+  - https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/DevourerM__dsh-naiwa-theme/e25421d9247aceecdc97852091991708a5897df0/conversation.png
 screenshots: []
 review:
   compatibility: verified
@@ -55,12 +58,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 5
-marketScreenshots:
-  - https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/DevourerM__dsh-naiwa-theme/e25421d9247aceecdc97852091991708a5897df0/home.png
-  - https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/DevourerM__dsh-naiwa-theme/e25421d9247aceecdc97852091991708a5897df0/conversation.png
 featuredRank: 62
+starsSnapshot: 5
 releaseUpdatedAt: 2026-08-23T05:28:58.249Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+metadataUpdatedAt: 2026-12-08T23:32:19.238Z
 starsUpdatedAt: 2026-09-09T21:39:14.683Z
-updatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-08T23:32:19.238Z

@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Anime2Real/Chobits-Chii-DSH#c2202b7c41597014b1a732c4f99b7509ab29a073
+  target: github:Anime2Real/Chobits-Chii-DSH#74e36ef3e3b3a42740b38970c5f0bd05c12e6dff
   version: 1.0.2
-  commit: c2202b7c41597014b1a732c4f99b7509ab29a073
+  commit: 74e36ef3e3b3a42740b38970c5f0bd05c12e6dff
   desktop:
     mode: managed
     registry: npm
@@ -30,6 +30,8 @@ compatibility:
   dsh: ">=0.2.1-rc.5 <0.3.0"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Anime2Real__Chobits-Chii-DSH/e32dfef487903a8f377293ca49d2b347eb704ebd/home.gif
 screenshots:
   - https://raw.githubusercontent.com/Anime2Real/Chobits-Chii-DSH/e32dfef487903a8f377293ca49d2b347eb704ebd/docs/preview-light.png
   - https://raw.githubusercontent.com/Anime2Real/Chobits-Chii-DSH/e32dfef487903a8f377293ca49d2b347eb704ebd/docs/preview-dark.png
@@ -48,22 +50,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: c2202b7c41597014b1a732c4f99b7509ab29a073
+    commit: 74e36ef3e3b3a42740b38970c5f0bd05c12e6dff
     packageVersion: 1.0.2
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.5 <0.3.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-01T01:35:53.130Z
+    checkedAt: 2026-12-08T23:34:43.478Z
     findings: []
 license:
   code: PolyForm-Noncommercial-1.0.0
   commercialUse: false
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/Anime2Real__Chobits-Chii-DSH/e32dfef487903a8f377293ca49d2b347eb704ebd/home.gif
 featuredRank: 1294
-releaseUpdatedAt: 2026-12-01T01:35:53.521Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-08T23:34:44.043Z
+metadataUpdatedAt: 2026-12-08T23:34:44.043Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-08T23:34:44.043Z

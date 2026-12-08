@@ -27,6 +27,8 @@ compatibility:
   dsh: 0.2.2-rc.1 || 0.1.7-rc.2
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/haohaozi328-arch__dsh-skin-luoxiaohei/910723bb10bfd790dd8680b2a9be63d5b00f0a2d/home.gif
 screenshots:
   - https://raw.githubusercontent.com/haohaozi328-arch/dsh-skin-luoxiaohei/910723bb10bfd790dd8680b2a9be63d5b00f0a2d/img/1.jpg
   - https://raw.githubusercontent.com/haohaozi328-arch/dsh-skin-luoxiaohei/910723bb10bfd790dd8680b2a9be63d5b00f0a2d/img/2.jpg
@@ -59,11 +61,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 5
-marketScreenshots:
-  - skin-screenshots/haohaozi328-arch__dsh-skin-luoxiaohei/910723bb10bfd790dd8680b2a9be63d5b00f0a2d/home.gif
 featuredRank: 1225
+starsSnapshot: 5
 releaseUpdatedAt: 2026-11-14T23:44:53.857Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+metadataUpdatedAt: 2026-12-08T23:32:21.511Z
 starsUpdatedAt: 2026-12-08T01:43:26.572Z
-updatedAt: 2026-12-08T01:43:26.572Z
+updatedAt: 2026-12-08T23:32:21.511Z

@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:GXinnnnnn/dsh-SAO#855f880cfe172f812e61c2908b80a46e66ed2cda
+  target: github:GXinnnnnn/dsh-SAO#4eaf0a74427ded61a0a80e984139ce36b1d1b865
   version: 1.0.7
-  commit: 855f880cfe172f812e61c2908b80a46e66ed2cda
+  commit: 4eaf0a74427ded61a0a80e984139ce36b1d1b865
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -46,19 +46,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 855f880cfe172f812e61c2908b80a46e66ed2cda
+    commit: 4eaf0a74427ded61a0a80e984139ce36b1d1b865
     packageVersion: 1.0.7
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-02T10:38:02.896Z
+    checkedAt: 2026-12-08T23:32:09.911Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
-starsSnapshot: 6
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-02T10:38:06.255Z
-metadataUpdatedAt: 2026-12-02T10:38:06.255Z
+starsSnapshot: 6
+releaseUpdatedAt: 2026-12-08T23:32:12.792Z
+metadataUpdatedAt: 2026-12-08T23:32:12.792Z
 starsUpdatedAt: 2026-12-06T20:12:29.391Z
-updatedAt: 2026-12-06T20:12:29.391Z
+updatedAt: 2026-12-08T23:32:12.792Z

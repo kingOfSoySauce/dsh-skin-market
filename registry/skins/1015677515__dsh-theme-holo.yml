@@ -37,6 +37,8 @@ compatibility:
   dsh: 0.2.0--rc.1 || >=0.2.0-rc.1 <0.3.0-0 || 0.2.1-rc.2
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/1015677515__dsh-theme-holo/578325dcc8d8d5e23844a526eeab4ceb2d027cc6/launch.gif
 screenshots:
   - https://raw.githubusercontent.com/1015677515/dsh-theme-holo/7f6080d88d3149af613d6a6ae0dad0299eaba864/assets/cover.webp
   - https://raw.githubusercontent.com/1015677515/dsh-theme-holo/7f6080d88d3149af613d6a6ae0dad0299eaba864/docs/intro-final.webp
@@ -71,11 +73,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 18
-marketScreenshots:
-  - skin-screenshots/1015677515__dsh-theme-holo/578325dcc8d8d5e23844a526eeab4ceb2d027cc6/launch.gif
 featuredRank: 1199
+starsSnapshot: 18
 releaseUpdatedAt: 2026-12-05T20:14:12.832Z
-metadataUpdatedAt: 2026-12-06T20:12:29.391Z
+metadataUpdatedAt: 2026-12-08T23:31:28.261Z
 starsUpdatedAt: 2026-12-05T00:16:21.930Z
-updatedAt: 2026-12-06T20:12:29.391Z
+updatedAt: 2026-12-08T23:31:28.261Z

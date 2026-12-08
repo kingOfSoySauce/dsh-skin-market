@@ -25,6 +25,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/home.png
+  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/conversation.png
+  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/settings.png
 screenshots:
   - https://raw.githubusercontent.com/Le-Overdue/DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/assets/screenshot-1.png
 listScreenshot: https://raw.githubusercontent.com/Le-Overdue/DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/assets/screenshot-1.png
@@ -54,13 +58,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/home.png
-  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/conversation.png
-  - skin-screenshots/Le-Overdue__DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/settings.png
 featuredRank: 1612
+starsSnapshot: 1
 releaseUpdatedAt: 2026-12-05T00:16:21.930Z
-metadataUpdatedAt: 2026-12-05T00:16:21.930Z
+metadataUpdatedAt: 2026-12-08T23:35:40.304Z
 starsUpdatedAt: 2026-11-30T09:24:06.963Z
-updatedAt: 2026-12-05T00:16:21.930Z
+updatedAt: 2026-12-08T23:35:40.304Z

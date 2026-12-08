@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Shirolin/dsh-theme-animal-island-ui#ea40b248aedeff5ff95c6665bb9dd14967279587
+  target: github:Shirolin/dsh-theme-animal-island-ui#164902662521d0e9a89798f8d70eb519635d365d
   version: 0.3.39
-  commit: ea40b248aedeff5ff95c6665bb9dd14967279587
+  commit: 164902662521d0e9a89798f8d70eb519635d365d
   desktop:
     mode: managed
     registry: npm
@@ -32,7 +32,7 @@ install:
     version: 0.3.39
     integrity: sha512-Wh85EOFRXUIaaj/qE847YevLfN44UwnhVtn4uqd2VQfj9lP/jVLGNH03CfXMg8c17+cWMnmAhrRZKAagyaEvJA==
     repository: https://github.com/Shirolin/dsh-theme-animal-island-ui
-    gitHead: ea40b248aedeff5ff95c6665bb9dd14967279587
+    gitHead: 164902662521d0e9a89798f8d70eb519635d365d
 compatibility:
   dsh: 0.1.5-rc.3
   platform:
@@ -59,20 +59,20 @@ health:
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: ea40b248aedeff5ff95c6665bb9dd14967279587
+    commit: 164902662521d0e9a89798f8d70eb519635d365d
     packageVersion: 0.3.39
     scannerVersion: static-v2
     dshVersion: 0.1.5-rc.3
     mode: static
     result: pass
-    checkedAt: 2026-11-21T19:03:24.741Z
+    checkedAt: 2026-12-08T23:33:15.629Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 3
 featuredRank: 1437
-releaseUpdatedAt: 2026-11-21T19:03:26.754Z
-metadataUpdatedAt: 2026-11-21T19:03:26.754Z
+starsSnapshot: 3
+releaseUpdatedAt: 2026-12-08T23:33:17.204Z
+metadataUpdatedAt: 2026-12-08T23:33:17.204Z
 starsUpdatedAt: 2026-11-15T20:40:53.617Z
-updatedAt: 2026-11-21T19:03:26.754Z
+updatedAt: 2026-12-08T23:33:17.204Z

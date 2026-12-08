@@ -21,6 +21,12 @@ install:
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
+  npm:
+    name: dsh-claude-slider
+    version: 2.25.0
+    integrity: sha512-E7q0djJOGWmqif9imvvTg/dSucvUIhp1ACzfkjWeEsZefNaJIc/a/E3YTsWZsSzZjPMNRIybS89AdvpG9wtQEA==
+    repository: https://github.com/yicun0316/dsh-claude-slider
+    gitHead: 8daf4f379a35b7759d1245fea39d6b688939ec61
 compatibility:
   dsh: unverified
   platform:
@@ -54,9 +60,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 7
 featuredRank: 998
-releaseUpdatedAt: 2026-12-02T23:23:29.673Z
+starsSnapshot: 7
+releaseUpdatedAt: 2026-12-08T23:32:06.653Z
 metadataUpdatedAt: 2026-12-02T23:23:29.673Z
 starsUpdatedAt: 2026-12-03T14:59:01.226Z
-updatedAt: 2026-12-03T14:59:01.226Z
+updatedAt: 2026-12-08T23:32:06.653Z

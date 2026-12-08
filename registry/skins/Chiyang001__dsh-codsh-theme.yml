@@ -27,6 +27,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/home.png
+  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/conversation.png
+  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -55,13 +59,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 12
-marketScreenshots:
-  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/home.png
-  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/conversation.png
-  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/settings.png
 featuredRank: 1532
+starsSnapshot: 12
 releaseUpdatedAt: 2026-12-02T10:37:46.115Z
-metadataUpdatedAt: 2026-12-02T23:22:34.681Z
+metadataUpdatedAt: 2026-12-08T23:31:34.452Z
 starsUpdatedAt: 2026-12-05T00:16:21.930Z
-updatedAt: 2026-12-05T00:16:21.930Z
+updatedAt: 2026-12-08T23:31:34.452Z

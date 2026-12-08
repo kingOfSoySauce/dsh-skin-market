@@ -39,17 +39,19 @@ listScreenshot: https://raw.githubusercontent.com/muzapar00/united_nation_skin_d
 review:
   compatibility: verified
   preview: verified
-  installation: verified
+  installation: manual-only
 health:
   status: improvements
   checks:
-    readmeScreenshots: pass
+    readmeScreenshots: improve
     compatibility: improve
-    installation: pass
+    installation: improve
     installCommand: pass
     topic: pass
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - README 图片未通过文件、尺寸或图片 hash 检查，请补充可核验的运行截图。
   scan:
     commit: 284075c612c6faee7aa4c19655efe3038107c40f
     packageVersion: 0.3.0
@@ -62,9 +64,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1244
+starsSnapshot: 1
 releaseUpdatedAt: 2026-11-14T23:48:18.727Z
-metadataUpdatedAt: 2026-11-14T23:48:18.727Z
+metadataUpdatedAt: 2026-12-08T23:36:02.524Z
 starsUpdatedAt: 2026-11-14T07:56:31.671Z
-updatedAt: 2026-11-14T23:48:18.727Z
+updatedAt: 2026-12-08T23:36:02.524Z
