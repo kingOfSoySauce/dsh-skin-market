@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:nzlov/dsh-bing-wallpaper#23b6ced8cb7a32b6087241925233e82caaf96786
-  version: 1.12.1
-  commit: 23b6ced8cb7a32b6087241925233e82caaf96786
+  target: github:nzlov/dsh-bing-wallpaper#2c12cdb5dfe3b08be1239b04b673bbc27b9bd11b
+  version: 1.12.2
+  commit: 2c12cdb5dfe3b08be1239b04b673bbc27b9bd11b
   desktop:
     mode: managed
     registry: npm
     packageName: "@nzlov/dsh-bing-wallpaper"
-    packageVersion: 1.12.1
-    integrity: sha512-njFVJlZPcoa210OEN1JrTN3XKdp1tssWXgy7K+EsZe68lpyCLwza12c4T+rA9Hgtn8sAKObZbDLVKzOaANdLmQ==
+    packageVersion: 1.12.2
+    integrity: sha512-MnQoXxXFnl9iIFmzXGZ05xXq+48zfjF4HOziZFYAbLDwUuwwAaFS7wT7JCkZfCbINzCh5pSK3FlFFDYgr+VbiA==
   npm:
     name: "@nzlov/dsh-bing-wallpaper"
-    version: 1.12.1
-    integrity: sha512-njFVJlZPcoa210OEN1JrTN3XKdp1tssWXgy7K+EsZe68lpyCLwza12c4T+rA9Hgtn8sAKObZbDLVKzOaANdLmQ==
+    version: 1.12.2
+    integrity: sha512-MnQoXxXFnl9iIFmzXGZ05xXq+48zfjF4HOziZFYAbLDwUuwwAaFS7wT7JCkZfCbINzCh5pSK3FlFFDYgr+VbiA==
     repository: https://github.com/nzlov/dsh-bing-wallpaper
-    gitHead: 23b6ced8cb7a32b6087241925233e82caaf96786
+    gitHead: 2c12cdb5dfe3b08be1239b04b673bbc27b9bd11b
 compatibility:
   dsh: ">=0.2.2-rc.4 <0.3.0"
   platform:
@@ -56,13 +56,13 @@ health:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: 23b6ced8cb7a32b6087241925233e82caaf96786
-    packageVersion: 1.12.1
+    commit: 2c12cdb5dfe3b08be1239b04b673bbc27b9bd11b
+    packageVersion: 1.12.2
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.4 <0.3.0"
     mode: static
     result: unknown
-    checkedAt: 2026-12-05T20:16:34.438Z
+    checkedAt: 2026-12-08T01:46:33.461Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -70,8 +70,8 @@ license:
   code: MIT
   commercialUse: true
 featuredRank: 1577
-starsSnapshot: 0
-releaseUpdatedAt: 2026-12-05T20:16:35.214Z
-metadataUpdatedAt: 2026-12-05T20:16:35.214Z
-starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-12-05T20:16:35.214Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-08T01:46:34.066Z
+metadataUpdatedAt: 2026-12-08T01:46:34.066Z
+starsUpdatedAt: 2026-12-08T01:46:34.066Z
+updatedAt: 2026-12-08T01:46:34.066Z

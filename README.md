@@ -23,7 +23,7 @@
 
 ### 近期收录
 
-- **2026-12-01**：[Gemini娘挂件](https://github.com/Applepinea/dsh-gemini-widget)（Applepinea）——常驻 DSH 界面右下角的 Gemini娘人物挂件，五帧表情跟随会话状态切换——待机、思考时「吃大米」、等你确认授权时鼓嘴、点她时 >。详见[收录日志](./docs/recently-added.md#recent-2026-12-01-applepinea-dsh-gemini-widget)。
+- **2026-12-08**：[Obsidian Prism（Harness 原生适配版）](https://github.com/daniei-chen/dsh-obsidian-prism)（daniei-chen）——Obsidian Prism 主题适配，为 DeepSeek Harness 提供浅色与深色界面、动画地平线背景、上下文水瓶和可配置的主题设置。详见[收录日志](./docs/recently-added.md#recent-2026-12-08-daniei-chen-dsh-obsidian-prism)。
 
 最新收录见[收录日志](./docs/recently-added.md)。
 

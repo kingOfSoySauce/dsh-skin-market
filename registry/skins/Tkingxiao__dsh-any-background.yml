@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Tkingxiao/dsh-any-background#0249591fc96a3e83f224640f8f4a61f8e1e63c20
-  version: 0.5.2
-  commit: 0249591fc96a3e83f224640f8f4a61f8e1e63c20
+  target: github:Tkingxiao/dsh-any-background#240a2d716166ba686cec206b0007867f0d87dff8
+  version: 0.5.3
+  commit: 240a2d716166ba686cec206b0007867f0d87dff8
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-any-background
-    packageVersion: 0.5.2
-    integrity: sha512-l4BDSOnlPaU655Ur0w8eDqHU1wzswdB/lGgag0IpHzwwa9mwfUXXEEdvpx/pYMXEm9ep1qgKEMg+mhTzuIzfGQ==
+    packageVersion: 0.5.3
+    integrity: sha512-3wAae6Xa5stiw3z8NGqncJGmlO5ln0TuVvPcgBpeKlcCqxXb9SOMy+DGd3/1sxU+q6kH9dcPj2epVXnj4OttFw==
   npm:
     name: dsh-any-background
-    version: 0.5.2
-    integrity: sha512-l4BDSOnlPaU655Ur0w8eDqHU1wzswdB/lGgag0IpHzwwa9mwfUXXEEdvpx/pYMXEm9ep1qgKEMg+mhTzuIzfGQ==
+    version: 0.5.3
+    integrity: sha512-3wAae6Xa5stiw3z8NGqncJGmlO5ln0TuVvPcgBpeKlcCqxXb9SOMy+DGd3/1sxU+q6kH9dcPj2epVXnj4OttFw==
     repository: https://github.com/Tkingxiao/dsh-any-background
-    gitHead: 0249591fc96a3e83f224640f8f4a61f8e1e63c20
+    gitHead: 240a2d716166ba686cec206b0007867f0d87dff8
 compatibility:
   dsh: 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || >=0.2.0-rc.1
   platform:
@@ -58,22 +58,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || >=0.2.0-rc.1 未被本次检测范围 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.1 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || >=0.2.1-alpha.1 完全覆盖（固定版本 0249591fc96a3e83f224640f8f4a61f8e1e63c20）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || >=0.2.0-rc.1 未被本次检测范围 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.1 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.2.3-alpha.4 || >=0.2.1-alpha.1 完全覆盖（固定版本 240a2d716166ba686cec206b0007867f0d87dff8）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 0249591fc96a3e83f224640f8f4a61f8e1e63c20
-    packageVersion: 0.5.2
+    commit: 240a2d716166ba686cec206b0007867f0d87dff8
+    packageVersion: 0.5.3
     scannerVersion: static-v2
-    dshVersion: 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.1 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || >=0.2.1-alpha.1
+    dshVersion: 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.1 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.2.3-alpha.4 || >=0.2.1-alpha.1
     mode: static
     result: pass
-    checkedAt: 2026-12-02T23:22:49.786Z
+    checkedAt: 2026-12-08T01:43:38.490Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 64
 featuredRank: 1538
-releaseUpdatedAt: 2026-12-02T23:22:53.535Z
-metadataUpdatedAt: 2026-12-02T23:22:53.535Z
-starsUpdatedAt: 2026-12-05T00:16:21.930Z
-updatedAt: 2026-12-05T00:16:21.930Z
+starsSnapshot: 65
+releaseUpdatedAt: 2026-12-08T01:43:41.217Z
+metadataUpdatedAt: 2026-12-08T01:43:41.217Z
+starsUpdatedAt: 2026-12-08T01:43:41.217Z
+updatedAt: 2026-12-08T01:43:41.217Z

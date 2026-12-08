@@ -23,10 +23,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/home.png
-  - skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/conversation.png
-  - skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -54,9 +50,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1621
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/home.png
+  - skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/conversation.png
+  - skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/settings.png
+featuredRank: 1621
 releaseUpdatedAt: 2026-12-02T10:42:43.711Z
-metadataUpdatedAt: 2026-12-06T20:15:02.307Z
+metadataUpdatedAt: 2026-12-08T01:43:26.572Z
 starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-12-06T20:15:02.307Z
+updatedAt: 2026-12-08T01:43:26.572Z
