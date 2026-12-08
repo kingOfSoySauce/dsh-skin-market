@@ -23,7 +23,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-12-01**: [Gemini Girl Widget](https://github.com/Applepinea/dsh-gemini-widget) (Applepinea). See the [recent additions log](./docs/recently-added.md#recent-2026-12-01-applepinea-dsh-gemini-widget).
+- **2026-12-08**: [Obsidian Prism (Native Harness Adaptation)](https://github.com/daniei-chen/dsh-obsidian-prism) (daniei-chen). See the [recent additions log](./docs/recently-added.md#recent-2026-12-08-daniei-chen-dsh-obsidian-prism).
 
 See the [recent additions log](./recently-added.md).
 

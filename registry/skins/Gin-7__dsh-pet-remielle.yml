@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Gin-7/dsh-pet-remielle#b502cf886707647fef2ac27320ae03b80d75223f
-  version: 0.4.7
-  commit: b502cf886707647fef2ac27320ae03b80d75223f
+  target: github:Gin-7/dsh-pet-remielle#dcfa4742d869f97302e8628f5166ba85fb52dca9
+  version: 0.4.8
+  commit: dcfa4742d869f97302e8628f5166ba85fb52dca9
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-pet-remielle
-    packageVersion: 0.4.7
-    integrity: sha512-N/kg1a2IwxllUBhFsKtSzb9FT/W7MZCLuQ7GIzNCa2WIMqY+hrpPGFr4RRYYTywhKpdQdWNmvMAQLGDMF6tDQA==
+    packageVersion: 0.4.8
+    integrity: sha512-pmoliwiVVgHBbY/o7I903W9Hogagkf2c+RrNjmmeoG8sItcZcC1D8dOy9imAArijwPgYszB3YO4sO7SEY0DyOQ==
   npm:
     name: dsh-pet-remielle
-    version: 0.4.7
-    integrity: sha512-N/kg1a2IwxllUBhFsKtSzb9FT/W7MZCLuQ7GIzNCa2WIMqY+hrpPGFr4RRYYTywhKpdQdWNmvMAQLGDMF6tDQA==
+    version: 0.4.8
+    integrity: sha512-pmoliwiVVgHBbY/o7I903W9Hogagkf2c+RrNjmmeoG8sItcZcC1D8dOy9imAArijwPgYszB3YO4sO7SEY0DyOQ==
     repository: https://github.com/Gin-7/dsh-pet-remielle
-    gitHead: b502cf886707647fef2ac27320ae03b80d75223f
+    gitHead: dcfa4742d869f97302e8628f5166ba85fb52dca9
 compatibility:
   dsh: ">=0.1.2-alpha.1 <0.3.0-0"
   platform:
@@ -44,33 +44,34 @@ screenshots:
   - https://raw.githubusercontent.com/Gin-7/dsh-pet-remielle/b502cf886707647fef2ac27320ae03b80d75223f/assets/pets/remielle/06.gif
 listScreenshot: https://raw.githubusercontent.com/Gin-7/dsh-pet-remielle/b502cf886707647fef2ac27320ae03b80d75223f/assets/pets/remielle/01.gif
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 >=0.1.2-alpha.1 <0.3.0-0 未被本次检测范围 >0.2.0 <0.3.0-0 完全覆盖（固定版本 dcfa4742d869f97302e8628f5166ba85fb52dca9）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: b502cf886707647fef2ac27320ae03b80d75223f
-    packageVersion: 0.4.7
+    commit: dcfa4742d869f97302e8628f5166ba85fb52dca9
+    packageVersion: 0.4.8
     scannerVersion: static-v2
-    dshVersion: ">=0.1.2-alpha.1 <0.3.0-0"
+    dshVersion: ">0.2.0 <0.3.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:42:10.365Z
+    checkedAt: 2026-12-08T01:43:38.280Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 66
 featuredRank: 1112
-releaseUpdatedAt: 2026-11-10T18:11:15.809Z
-metadataUpdatedAt: 2026-11-14T23:42:12.195Z
+starsSnapshot: 66
+releaseUpdatedAt: 2026-12-08T01:43:41.890Z
+metadataUpdatedAt: 2026-12-08T01:43:41.890Z
 starsUpdatedAt: 2026-11-20T19:56:33.985Z
-updatedAt: 2026-11-20T19:56:33.985Z
+updatedAt: 2026-12-08T01:43:41.890Z

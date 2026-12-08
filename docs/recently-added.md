@@ -1,5 +1,35 @@
 # 近期收录
 
+<!-- dsh-admission:daniei.chen.dsh.obsidian.prism -->
+<a id="recent-2026-12-08-daniei-chen-dsh-obsidian-prism"></a>
+
+## 2026-12-08 · Obsidian Prism（Harness 原生适配版）
+
+作者：daniei-chen
+
+Obsidian Prism 主题适配，为 DeepSeek Harness 提供浅色与深色界面、动画地平线背景、上下文水瓶和可配置的主题设置。
+
+GitHub：[daniei-chen/dsh-obsidian-prism](https://github.com/daniei-chen/dsh-obsidian-prism)
+
+<img src="https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/97644b4da76efb4325b53e49908747f9acff1e3e/docs/images/prism-home.jpg" width="60%" alt="Obsidian Prism（Harness 原生适配版）">
+
+<!-- /dsh-admission:daniei.chen.dsh.obsidian.prism -->
+
+<!-- dsh-admission:resonanz.3217.dsh.division.ui -->
+<a id="recent-2026-12-08-resonanz-3217-dsh-division-ui"></a>
+
+## 2026-12-08 · 全境封锁
+
+作者：Resonanz-3217
+
+把 DSH 界面换成 SHD 仪表风：曼哈顿街道图铺在对话背后、可切换 25 座城市，准星与骷髅标记随图移动，启动时播放一段 SHD 开机序列。
+
+GitHub：[Resonanz-3217/dsh-division-ui](https://github.com/Resonanz-3217/dsh-division-ui)
+
+<img src="https://raw.githubusercontent.com/Resonanz-3217/dsh-division-ui/d93866252ca5cee33aacf8e090c73626e9050be1/screenshots/session.png" width="60%" alt="全境封锁">
+
+<!-- /dsh-admission:resonanz.3217.dsh.division.ui -->
+
 <!-- dsh-admission:applepinea.dsh.gemini.widget -->
 <a id="recent-2026-12-01-applepinea-dsh-gemini-widget"></a>
 
@@ -8838,8 +8868,140 @@ GitHub：[CAPTAIN1275/dsh-ui-web](https://github.com/CAPTAIN1275/dsh-ui-web)
 <!-- DSH_SKIN_MARKET_AUTO_RECENT:START -->
 ## 自动同步更新
 
+<!-- dsh-auto-entry:yyyyyylor.dsh-asuka-school-theme -->
+### 2026-12-08 · dsh-asuka-school-theme
+
+作者：Yyyyyylor
+
+明日香学园 // 02
+
+GitHub：[Yyyyyylor/dsh-asuka-school-theme](https://github.com/Yyyyyylor/dsh-asuka-school-theme)
+
+<img src="https://raw.githubusercontent.com/Yyyyyylor/dsh-asuka-school-theme/905423054241cd3c5200b23387f9f7d4b7314d9d/docs/images/theme-asuka-preview.png" width="60%" alt="dsh-asuka-school-theme">
+
+<!-- dsh-auto-entry:vb2250158.dsh-theme-blue -->
+### 2026-12-08 · dsh-theme-blue
+
+作者：vb2250158
+
+Private blue theme foundation for the DeepSeek Harness web client
+
+GitHub：[vb2250158/dsh-theme-blue](https://github.com/vb2250158/dsh-theme-blue)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/vb2250158__dsh-theme-blue/8c99978daf6ba97314652350802dc3445c265efc/home.png" width="60%" alt="dsh-theme-blue">
+
+<!-- dsh-auto-entry:lengduan.dsh-815-skin -->
+### 2026-12-08 · dsh-815-skin
+
+作者：lengduan
+
+1945-08-15 世界名画 dsh皮肤
+
+GitHub：[lengduan/dsh-815-skin](https://github.com/lengduan/dsh-815-skin)
+
+<img src="https://raw.githubusercontent.com/lengduan/dsh-815-skin/761e3942738a0d1e3cdd4e974aef39b70570ffeb/assets/nanjing-surrender-chen-jian.jpg" width="60%" alt="dsh-815-skin">
+
+<!-- dsh-auto-entry:sovero.dsh-ocean-theme -->
+### 2026-12-08 · dsh-ocean-theme
+
+作者：Sovero
+
+Тема «Океан» для DSH / Ocean theme for DSH: animated ocean under the interface, fish schools, whales, sharks, jellyfish, kelp and a wrecked ship; pointer movement disturbs the water surface.
+
+GitHub：[Sovero/dsh_plugins](https://github.com/Sovero/dsh_plugins)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Sovero__dsh_plugins--dsh-ocean-theme/cf4864c10da496272b483e10d51839372c65713d/home.png" width="60%" alt="dsh-ocean-theme">
+
+<!-- dsh-auto-entry:ethanhannn.dsh-theme -->
+### 2026-12-08 · dsh-theme
+
+作者：EthanHannn
+
+DeepSeek Harness theme pack：一个插件提供多组主题与 light/dark/system 模式。
+
+GitHub：[EthanHannn/dsh-theme](https://github.com/EthanHannn/dsh-theme)
+
+<img src="https://raw.githubusercontent.com/EthanHannn/dsh-theme/4a0152debaa11f75466f92587993513c69b5857b/docs/screenshots/141-oshi-backstage-starlight-light.webp" width="60%" alt="dsh-theme">
+
+<!-- dsh-auto-entry:linhut.dsh-stock-terminal -->
+### 2026-12-08 · dsh-stock-terminal
+
+作者：linhut
+
+📈 dsh-stock-terminal · 股市行情皮肤 + 功能插件
+
+GitHub：[linhut/dsh-stock-terminal](https://github.com/linhut/dsh-stock-terminal)
+
+<img src="https://raw.githubusercontent.com/linhut/dsh-stock-terminal/a11b6b5d78edb2d1ad59da7cb598d25c94acae6a/assets/screenshot.png" width="60%" alt="dsh-stock-terminal">
+
+<!-- dsh-auto-entry:harmlessfunny.dsh-background-by-model -->
+### 2026-12-08 · dsh-background-by-model
+
+作者：HarmlessFunny
+
+派生自 Tkingxiao/dsh-any-background，并重命名为 dsh-background-by-model。
+
+GitHub：[HarmlessFunny/dsh-background-by-model](https://github.com/HarmlessFunny/dsh-background-by-model)
+
+<img src="https://cdn.jsdelivr.net/gh/HarmlessFunny/assets@v0.1.0/dsh-background-by-model/wallpaper-deepseek.webp" width="60%" alt="dsh-background-by-model">
+
+<!-- dsh-auto-entry:zkforge.dsh-claude-desktop-theme -->
+### 2026-12-08 · dsh-claude-desktop-theme
+
+作者：zkforge
+
+为 DeepSeek Harness（DSH）Desktop 换上 Claude Code Desktop 外观
+
+GitHub：[zkforge/dsh-claude-desktop-theme](https://github.com/zkforge/dsh-claude-desktop-theme)
+
+<img src="https://raw.githubusercontent.com/zkforge/dsh-claude-desktop-theme/e6131a700142a3d003e1539219a2b6193220b476/assets/screenshots/fullscreen-light.webp" width="60%" alt="dsh-claude-desktop-theme">
+
+<!-- dsh-auto-entry:tkingxiao.dsh.any.background -->
+### 2026-12-08 · 主题色与壁纸
+
+作者：Tkingxiao
+
+用 PS 式色轮或取色器定主题色，实时生成 30+ 个设计令牌；背景可放图片、视频（磁盘持久化 + HTTP Range）或网格渐变/Shader/几何生成图，六套预设之外还能逐面调不透明度与模糊，壁纸池按刷新/时/日/周轮换并支持昼夜切换。
+
+GitHub：[Tkingxiao/dsh-any-background](https://github.com/Tkingxiao/dsh-any-background)
+
+<img src="https://raw.githubusercontent.com/Tkingxiao/dsh-any-background/8a50d6576ab4727ea4654a6fb65821465e5ec60a/example_img/image.png" width="60%" alt="主题色与壁纸">
+
+<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
+### 2026-12-08 · dsh-claude-style
+
+作者：Nwflower
+
+Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
+
+GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
+
+<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
+
+<!-- dsh-auto-entry:elysia395.dsh-wallpaper-engine -->
+### 2026-12-08 · dsh-wallpaper-engine
+
+作者：elysia395
+
+一个 DSH bundle，把你电脑上的 Wallpaper Engine 壁纸变成 DSH 网页界面（dsh web）的背景。
+
+GitHub：[elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)
+
+<img src="https://raw.githubusercontent.com/elysia395/dsh-wallpaper-engine/ae734a2c80ca04099b793f8ce8a182bcb5ad8f79/docs/images/main-interface.gif" width="60%" alt="dsh-wallpaper-engine">
+
+<!-- dsh-auto-entry:aumisatori.dsh-ui-beautify -->
+### 2026-12-08 · dsh-UI美化
+
+作者：AumiSatori
+
+dsh-UI美化
+
+GitHub：[AumiSatori/dsh-ui-beautify](https://github.com/AumiSatori/dsh-ui-beautify)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png" width="60%" alt="dsh-UI美化">
+
 <!-- dsh-auto-entry:songwenhao.onedark.dsh.theme -->
-### 2026-12-07 · One Dark Pro 三变体
+### 2026-12-08 · One Dark Pro 三变体
 
 作者：songwenhao
 
@@ -8850,7 +9012,7 @@ GitHub：[songwenhao/onedark-dsh-theme](https://github.com/songwenhao/onedark-ds
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/songwenhao__onedark-dsh-theme/3bcff00ebc8d8500268fd8ca1afe62ed187b9357/home.png" width="60%" alt="One Dark Pro 三变体">
 
 <!-- dsh-auto-entry:x9wd09ncc.dsh-x9-theme -->
-### 2026-12-07 · dsh-x9-theme
+### 2026-12-08 · dsh-x9-theme
 
 作者：X9wd09ncc
 
@@ -8881,17 +9043,6 @@ GitHub：[AlexPeng07/dsh-custom-plugin](https://github.com/AlexPeng07/dsh-custom
 GitHub：[yannicksong0106/dsh-550c-skin](https://github.com/yannicksong0106/dsh-550c-skin)
 
 <img src="https://raw.githubusercontent.com/yannicksong0106/dsh-550c-skin/b568ad529cceda4ae57be6f07b722a2d4cd82e20/docs/preview-amber.png" width="60%" alt="550C">
-
-<!-- dsh-auto-entry:aumisatori.dsh-ui-beautify -->
-### 2026-12-07 · dsh-UI美化
-
-作者：AumiSatori
-
-dsh-UI美化
-
-GitHub：[AumiSatori/dsh-ui-beautify](https://github.com/AumiSatori/dsh-ui-beautify)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png" width="60%" alt="dsh-UI美化">
 
 <!-- dsh-auto-entry:yasneg616.marathon-like-deepseek-harness-skin -->
 ### 2026-12-07 · Marathon 工业酸
@@ -8926,28 +9077,6 @@ GitHub：[yannicksong0106/dsh-550c-boot](https://github.com/yannicksong0106/dsh-
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/yannicksong0106__dsh-550c-boot/df7d202f62088897f476961ef87f408fb525b1ac/home.gif" width="60%" alt="dsh-550c-boot">
 
-<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
-### 2026-12-07 · dsh-claude-style
-
-作者：Nwflower
-
-Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
-
-GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
-
-<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
-
-<!-- dsh-auto-entry:elysia395.dsh-wallpaper-engine -->
-### 2026-12-07 · dsh-wallpaper-engine
-
-作者：elysia395
-
-一个 DSH bundle，把你电脑上的 Wallpaper Engine 壁纸变成 DSH 网页界面（dsh web）的背景。
-
-GitHub：[elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)
-
-<img src="https://raw.githubusercontent.com/elysia395/dsh-wallpaper-engine/ae734a2c80ca04099b793f8ce8a182bcb5ad8f79/docs/images/main-interface.gif" width="60%" alt="dsh-wallpaper-engine">
-
 <!-- dsh-auto-entry:mrmolabs.dsh-yorha-ui -->
 ### 2026-12-07 · dsh-yorha-ui
 
@@ -8980,17 +9109,6 @@ AMP radio player with live visualizer, station search, and favourites for DeepSe
 GitHub：[tonyous/DSH-AMP-Radio](https://github.com/tonyous/DSH-AMP-Radio)
 
 <img src="https://cdn.jsdelivr.net/gh/tonyous/DSH-AMP-Radio@master/screenshot.png" width="60%" alt="DSH-AMP-Radio">
-
-<!-- dsh-auto-entry:lengduan.dsh-815-skin -->
-### 2026-12-06 · dsh-815-skin
-
-作者：lengduan
-
-1945-08-15 世界名画 dsh皮肤
-
-GitHub：[lengduan/dsh-815-skin](https://github.com/lengduan/dsh-815-skin)
-
-<img src="https://raw.githubusercontent.com/lengduan/dsh-815-skin/761e3942738a0d1e3cdd4e974aef39b70570ffeb/assets/nanjing-surrender-chen-jian.jpg" width="60%" alt="dsh-815-skin">
 
 <!-- dsh-auto-entry:eh-tools.dsh-plugin-ehtools -->
 ### 2026-12-06 · dsh-plugin-ehtools
@@ -9762,17 +9880,6 @@ GitHub：[sorry123maker/dsh-salary-cat](https://github.com/sorry123maker/dsh-sal
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/sorry123maker__dsh-salary-cat/072e1f9574868dc15c9abc077f6f3f6e1b2a7da2/home.png" width="60%" alt="dsh-salary-cat">
 
-<!-- dsh-auto-entry:sovero.dsh-ocean-theme -->
-### 2026-12-03 · dsh-ocean-theme
-
-作者：Sovero
-
-Тема «Океан» для DSH / Ocean theme for DSH: animated ocean under the interface, fish schools, whales, sharks, jellyfish, kelp and a wrecked ship; pointer movement disturbs the water surface.
-
-GitHub：[Sovero/dsh_plugins](https://github.com/Sovero/dsh_plugins)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Sovero__dsh_plugins--dsh-ocean-theme/cf4864c10da496272b483e10d51839372c65713d/home.png" width="60%" alt="dsh-ocean-theme">
-
 <!-- dsh-auto-entry:sundusk.dsh-yu-pet -->
 ### 2026-12-03 · dsh-yu-pet
 
@@ -10191,17 +10298,6 @@ GitHub：[CLICGGER-TYPES/dsh-piggy](https://github.com/CLICGGER-TYPES/dsh-piggy)
 
 <img src="https://raw.githubusercontent.com/CLICGGER-TYPES/dsh-piggy/dfc01353c7769ba3bfc1015a7db4ecf330ee4f0c/assets/pigs/base/piglet/idle.png" width="60%" alt="dsh-piggy">
 
-<!-- dsh-auto-entry:tkingxiao.dsh.any.background -->
-### 2026-12-03 · 主题色与壁纸
-
-作者：Tkingxiao
-
-用 PS 式色轮或取色器定主题色，实时生成 30+ 个设计令牌；背景可放图片、视频（磁盘持久化 + HTTP Range）或网格渐变/Shader/几何生成图，六套预设之外还能逐面调不透明度与模糊，壁纸池按刷新/时/日/周轮换并支持昼夜切换。
-
-GitHub：[Tkingxiao/dsh-any-background](https://github.com/Tkingxiao/dsh-any-background)
-
-<img src="https://raw.githubusercontent.com/Tkingxiao/dsh-any-background/8a50d6576ab4727ea4654a6fb65821465e5ec60a/example_img/image.png" width="60%" alt="主题色与壁纸">
-
 <!-- dsh-auto-entry:nonamelego.dsh-catppuccin -->
 ### 2026-12-03 · dsh-catppuccin
 
@@ -10356,17 +10452,6 @@ GitHub：[ugolnikov/dsh-gothic-theme](https://github.com/ugolnikov/dsh-gothic-th
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/ugolnikov__dsh-gothic-theme/0f4778b6945eaf290ac5ef92c271ea90d4bd102c/home.png" width="60%" alt="哥特主题">
 
-<!-- dsh-auto-entry:vb2250158.dsh-theme-blue -->
-### 2026-12-03 · dsh-theme-blue
-
-作者：vb2250158
-
-Private blue theme foundation for the DeepSeek Harness web client
-
-GitHub：[vb2250158/dsh-theme-blue](https://github.com/vb2250158/dsh-theme-blue)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/vb2250158__dsh-theme-blue/8c99978daf6ba97314652350802dc3445c265efc/home.png" width="60%" alt="dsh-theme-blue">
-
 <!-- dsh-auto-entry:wha7ev9r.dsh.firefly.theme -->
 ### 2026-12-03 · 薄荷萤火
 
@@ -10466,17 +10551,6 @@ GitHub：[chencujinlin/dsh-whale-startup](https://github.com/chencujinlin/dsh-wh
 
 <img src="https://raw.githubusercontent.com/chencujinlin/dsh-whale-startup/2e29ac1ef194cf302a3b2b9de2bc91302dd908a8/docs/preview.png" width="60%" alt="鲸鱼娘开场">
 
-<!-- dsh-auto-entry:ethanhannn.dsh-theme -->
-### 2026-12-02 · dsh-theme
-
-作者：EthanHannn
-
-DeepSeek Harness theme pack：一个插件提供多组主题与 light/dark/system 模式。
-
-GitHub：[EthanHannn/dsh-theme](https://github.com/EthanHannn/dsh-theme)
-
-<img src="https://raw.githubusercontent.com/EthanHannn/dsh-theme/4a0152debaa11f75466f92587993513c69b5857b/docs/screenshots/141-oshi-backstage-starlight-light.webp" width="60%" alt="dsh-theme">
-
 <!-- dsh-auto-entry:gxinnnnnn.dsh.sao -->
 ### 2026-12-02 · dsh-SAO
 
@@ -10498,17 +10572,6 @@ GitHub：[GXinnnnnn/dsh-SAO](https://github.com/GXinnnnnn/dsh-SAO)
 GitHub：[nishuoyang/dsh-wallpaper-bg](https://github.com/nishuoyang/dsh-wallpaper-bg)
 
 <img src="https://raw.githubusercontent.com/nishuoyang/dsh-wallpaper-bg/ea350232fbbe01be97bb7fdfe23705bb317eb4e1/docs/screenshots/preview-hero.jpg" width="60%" alt="dsh-wallpaper-bg">
-
-<!-- dsh-auto-entry:linhut.dsh-stock-terminal -->
-### 2026-12-02 · dsh-stock-terminal
-
-作者：linhut
-
-📈 dsh-stock-terminal · 股市行情皮肤 + 功能插件
-
-GitHub：[linhut/dsh-stock-terminal](https://github.com/linhut/dsh-stock-terminal)
-
-<img src="https://raw.githubusercontent.com/linhut/dsh-stock-terminal/a11b6b5d78edb2d1ad59da7cb598d25c94acae6a/assets/screenshot.png" width="60%" alt="dsh-stock-terminal">
 
 <!-- dsh-auto-entry:small-tailqwq.maid-atelier -->
 ### 2026-12-02 · 深海女仆工坊
@@ -12061,17 +12124,6 @@ GitHub：[zhijun-dai/Catppuccin-dsh-theme](https://github.com/zhijun-dai/Catppuc
 
 <img src="https://raw.githubusercontent.com/zhijun-dai/Catppuccin-dsh-theme/140ed3c3133ecb31761845224f4ec91d45ba747e/assets/preview.webp" width="60%" alt="Catppuccin 四味主题">
 
-<!-- dsh-auto-entry:zkforge.dsh-claude-desktop-theme -->
-### 2026-11-30 · dsh-claude-desktop-theme
-
-作者：zkforge
-
-为 DeepSeek Harness（DSH）Desktop 换上 Claude Code Desktop 外观
-
-GitHub：[zkforge/dsh-claude-desktop-theme](https://github.com/zkforge/dsh-claude-desktop-theme)
-
-<img src="https://raw.githubusercontent.com/zkforge/dsh-claude-desktop-theme/e6131a700142a3d003e1539219a2b6193220b476/assets/screenshots/fullscreen-light.webp" width="60%" alt="dsh-claude-desktop-theme">
-
 <!-- dsh-auto-entry:zuoyunlai.dsh-theme-palette -->
 ### 2026-11-29 · dsh-theme-palette
 
@@ -12193,17 +12245,6 @@ GitHub：[LeoLee0097/dsh-desktop-acrylic](https://github.com/LeoLee0097/dsh-desk
 
 <img src="https://raw.githubusercontent.com/LeoLee0097/dsh-desktop-acrylic/b4c075446c2d6588f1e4fc6d4ddd9926cb904002/snapdark.png" width="60%" alt="dsh-desktop-acrylic">
 
-<!-- dsh-auto-entry:yyyyyylor.dsh-asuka-school-theme -->
-### 2026-11-23 · dsh-asuka-school-theme
-
-作者：Yyyyyylor
-
-明日香学园 // 02
-
-GitHub：[Yyyyyylor/dsh-asuka-school-theme](https://github.com/Yyyyyylor/dsh-asuka-school-theme)
-
-<img src="https://raw.githubusercontent.com/Yyyyyylor/dsh-asuka-school-theme/905423054241cd3c5200b23387f9f7d4b7314d9d/docs/images/theme-asuka-preview.png" width="60%" alt="dsh-asuka-school-theme">
-
 <!-- dsh-auto-entry:ethanchen669.dsh-plugin-fly-skins -->
 ### 2026-11-23 · dsh-plugin-fly-skins
 
@@ -12214,17 +12255,6 @@ DSH Fly skins: the four Fly palettes (solid / glass / volume / neon) as a standa
 GitHub：[ethanchen669/dsh-plugin-fly-skins](https://github.com/ethanchen669/dsh-plugin-fly-skins)
 
 <img src="https://raw.githubusercontent.com/ethanchen669/dsh-plugin-fly-skins/2887c4844399c7bd389c9eb90920e82cba04b711/docs/shots/preview-neon-dark.jpg" width="60%" alt="dsh-plugin-fly-skins">
-
-<!-- dsh-auto-entry:harmlessfunny.dsh-background-by-model -->
-### 2026-11-23 · dsh-background-by-model
-
-作者：HarmlessFunny
-
-派生自 Tkingxiao/dsh-any-background，并重命名为 dsh-background-by-model。
-
-GitHub：[HarmlessFunny/dsh-background-by-model](https://github.com/HarmlessFunny/dsh-background-by-model)
-
-<img src="https://cdn.jsdelivr.net/gh/HarmlessFunny/assets@v0.1.0/dsh-background-by-model/wallpaper-deepseek.webp" width="60%" alt="dsh-background-by-model">
 
 <!-- dsh-auto-entry:king-of-soy-sauce.liang-intensity -->
 ### 2026-11-23 · 滑动变祖
