@@ -22,8 +22,17 @@ install:
   version: 1.0.1
   commit: d93866252ca5cee33aacf8e090c73626e9050be1
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-division-ui
+    packageVersion: 1.0.1
+    integrity: sha512-Z0HNs8kMVMPrTCjGzgp/hAGtQOVCoHfKvSkESk5Eao6JKsBCnlXG2IMA0Q16cNsO+VNNTmNkWcXdBIgb5xt0jg==
+  npm:
+    name: dsh-division-ui
+    version: 1.0.1
+    integrity: sha512-Z0HNs8kMVMPrTCjGzgp/hAGtQOVCoHfKvSkESk5Eao6JKsBCnlXG2IMA0Q16cNsO+VNNTmNkWcXdBIgb5xt0jg==
+    repository: https://github.com/Resonanz-3217/dsh-division-ui
+    gitHead: d93866252ca5cee33aacf8e090c73626e9050be1
 compatibility:
   dsh: unverified
   platform:
