@@ -27,6 +27,10 @@ compatibility:
   dsh: 0.2.1-rc.2
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Columbla__dsh-columbina-theme-sn/7bb98839a4a3c0ae78d69824c2282ffbc3fa3cea/home.png
+  - skin-screenshots/Columbla__dsh-columbina-theme-sn/7bb98839a4a3c0ae78d69824c2282ffbc3fa3cea/conversation.png
+  - skin-screenshots/Columbla__dsh-columbina-theme-sn/7bb98839a4a3c0ae78d69824c2282ffbc3fa3cea/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -55,13 +59,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
-marketScreenshots:
-  - skin-screenshots/Columbla__dsh-columbina-theme-sn/7bb98839a4a3c0ae78d69824c2282ffbc3fa3cea/home.png
-  - skin-screenshots/Columbla__dsh-columbina-theme-sn/7bb98839a4a3c0ae78d69824c2282ffbc3fa3cea/conversation.png
-  - skin-screenshots/Columbla__dsh-columbina-theme-sn/7bb98839a4a3c0ae78d69824c2282ffbc3fa3cea/settings.png
 featuredRank: 1188
+starsSnapshot: 2
 releaseUpdatedAt: 2026-11-14T23:47:08.074Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+metadataUpdatedAt: 2026-12-08T23:33:34.863Z
 starsUpdatedAt: 2026-11-30T09:22:36.479Z
-updatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-08T23:33:34.863Z

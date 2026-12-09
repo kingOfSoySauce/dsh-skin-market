@@ -25,6 +25,10 @@ compatibility:
   dsh: 0.1.0-rc.6
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Cocowwy__dsh-plugin-eyecare-theme/fe51bbbceab78d1d480725fff7bfe87fcbc6da54/home.png
+  - skin-screenshots/Cocowwy__dsh-plugin-eyecare-theme/fe51bbbceab78d1d480725fff7bfe87fcbc6da54/conversation.png
+  - skin-screenshots/Cocowwy__dsh-plugin-eyecare-theme/fe51bbbceab78d1d480725fff7bfe87fcbc6da54/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -54,13 +58,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
-marketScreenshots:
-  - skin-screenshots/Cocowwy__dsh-plugin-eyecare-theme/fe51bbbceab78d1d480725fff7bfe87fcbc6da54/home.png
-  - skin-screenshots/Cocowwy__dsh-plugin-eyecare-theme/fe51bbbceab78d1d480725fff7bfe87fcbc6da54/conversation.png
-  - skin-screenshots/Cocowwy__dsh-plugin-eyecare-theme/fe51bbbceab78d1d480725fff7bfe87fcbc6da54/settings.png
 featuredRank: 1600
+starsSnapshot: 2
 releaseUpdatedAt: 2026-11-30T09:22:36.564Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+metadataUpdatedAt: 2026-12-08T23:33:34.271Z
 starsUpdatedAt: 2026-11-30T09:22:36.564Z
-updatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-08T23:33:34.271Z

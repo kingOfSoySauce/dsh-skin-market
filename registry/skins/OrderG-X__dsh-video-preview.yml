@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:OrderG-X/dsh-video-preview#5de9399fc7abe877ab9f0a61fca119de06a741b7
-  version: 0.6.1
-  commit: 5de9399fc7abe877ab9f0a61fca119de06a741b7
+  target: github:OrderG-X/dsh-video-preview#a09e07a7c4e8246d9fef12d2f526aa32ea7c27c7
+  version: 0.7.0
+  commit: a09e07a7c4e8246d9fef12d2f526aa32ea7c27c7
   desktop:
     mode: managed
     registry: npm
     packageName: "@orderg-x/dsh-video-preview"
-    packageVersion: 0.6.1
-    integrity: sha512-Ghqpcezc1M9gCxrPt0Z5nHuxrbOWNQ4sTJNpBNl0mh5Epe1hqFZVYSMbfn33QHaP/AjLb4oVNfw+Z4ysoHu47Q==
+    packageVersion: 0.7.0
+    integrity: sha512-l/wp1wQqz3bCVaojaHlVMiqtrDe+jDhaAg/HG0KkBKoYNVYAa2BIm2tNpaTNqZqjbv8vIrxS1QxmuvYMRI2hWg==
   npm:
     name: "@orderg-x/dsh-video-preview"
-    version: 0.6.1
-    integrity: sha512-Ghqpcezc1M9gCxrPt0Z5nHuxrbOWNQ4sTJNpBNl0mh5Epe1hqFZVYSMbfn33QHaP/AjLb4oVNfw+Z4ysoHu47Q==
+    version: 0.7.0
+    integrity: sha512-l/wp1wQqz3bCVaojaHlVMiqtrDe+jDhaAg/HG0KkBKoYNVYAa2BIm2tNpaTNqZqjbv8vIrxS1QxmuvYMRI2hWg==
     repository: https://github.com/OrderG-X/dsh-video-preview
-    gitHead: 5de9399fc7abe877ab9f0a61fca119de06a741b7
+    gitHead: a09e07a7c4e8246d9fef12d2f526aa32ea7c27c7
 compatibility:
   dsh: ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
   platform:
@@ -52,20 +52,20 @@ health:
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 5de9399fc7abe877ab9f0a61fca119de06a741b7
-    packageVersion: 0.6.1
+    commit: a09e07a7c4e8246d9fef12d2f526aa32ea7c27c7
+    packageVersion: 0.7.0
     scannerVersion: static-v2
     dshVersion: ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-05T20:14:33.169Z
+    checkedAt: 2026-12-08T23:32:26.869Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 5
 featuredRank: 0
-releaseUpdatedAt: 2026-12-05T20:14:34.372Z
-metadataUpdatedAt: 2026-12-05T20:14:34.372Z
+starsSnapshot: 5
+releaseUpdatedAt: 2026-12-08T23:32:27.768Z
+metadataUpdatedAt: 2026-12-08T23:32:27.768Z
 starsUpdatedAt: 2026-12-08T01:43:26.572Z
-updatedAt: 2026-12-08T01:43:26.572Z
+updatedAt: 2026-12-08T23:32:27.768Z

@@ -24,6 +24,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/aLterofficial__dsh-theme-sakura-mist/f5ca5db6c6cacc415889873763b1515c4716ea4e/home.png
+  - skin-screenshots/aLterofficial__dsh-theme-sakura-mist/f5ca5db6c6cacc415889873763b1515c4716ea4e/conversation.png
+  - skin-screenshots/aLterofficial__dsh-theme-sakura-mist/f5ca5db6c6cacc415889873763b1515c4716ea4e/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -53,13 +57,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
-marketScreenshots:
-  - skin-screenshots/aLterofficial__dsh-theme-sakura-mist/f5ca5db6c6cacc415889873763b1515c4716ea4e/home.png
-  - skin-screenshots/aLterofficial__dsh-theme-sakura-mist/f5ca5db6c6cacc415889873763b1515c4716ea4e/conversation.png
-  - skin-screenshots/aLterofficial__dsh-theme-sakura-mist/f5ca5db6c6cacc415889873763b1515c4716ea4e/settings.png
 featuredRank: 1596
+starsSnapshot: 2
 releaseUpdatedAt: 2026-11-30T09:22:31.484Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+metadataUpdatedAt: 2026-12-08T23:33:29.010Z
 starsUpdatedAt: 2026-11-30T09:22:31.484Z
-updatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-08T23:33:29.010Z

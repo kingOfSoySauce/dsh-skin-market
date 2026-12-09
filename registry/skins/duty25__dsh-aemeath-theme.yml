@@ -27,6 +27,8 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/duty25__dsh-aemeath-theme/872408b84287ed44be2ae8ea9a601ea54704fdc7/home.gif
 screenshots:
   - https://raw.githubusercontent.com/duty25/dsh-aemeath-theme/872408b84287ed44be2ae8ea9a601ea54704fdc7/docs/desktop-chat.webp
   - https://raw.githubusercontent.com/duty25/dsh-aemeath-theme/872408b84287ed44be2ae8ea9a601ea54704fdc7/docs/desktop-settings-system.webp
@@ -60,11 +62,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/duty25__dsh-aemeath-theme/872408b84287ed44be2ae8ea9a601ea54704fdc7/home.gif
 featuredRank: 1146
+starsSnapshot: 1
 releaseUpdatedAt: 2026-12-05T20:15:16.400Z
-metadataUpdatedAt: 2026-12-06T20:12:29.391Z
+metadataUpdatedAt: 2026-12-08T23:35:07.995Z
 starsUpdatedAt: 2026-11-13T04:37:09.826Z
-updatedAt: 2026-12-06T20:12:29.391Z
+updatedAt: 2026-12-08T23:35:07.995Z

@@ -38,6 +38,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/berhbro__dsh-cyrene-theme/7dfe9637cb0bfa65712d1ec435292a365b499753/home.png
+  - skin-screenshots/berhbro__dsh-cyrene-theme/7dfe9637cb0bfa65712d1ec435292a365b499753/conversation.png
+  - skin-screenshots/berhbro__dsh-cyrene-theme/7dfe9637cb0bfa65712d1ec435292a365b499753/settings.png
 screenshots:
   - https://raw.githubusercontent.com/berhbro/dsh-cyrene-theme/6f2e3ad4b4a28379b1d1932feb330f79213273cd/docs/screenshots/DarkTheme.png
   - https://raw.githubusercontent.com/berhbro/dsh-cyrene-theme/6f2e3ad4b4a28379b1d1932feb330f79213273cd/docs/screenshots/LightTheme.png
@@ -70,13 +74,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 63
-marketScreenshots:
-  - skin-screenshots/berhbro__dsh-cyrene-theme/7dfe9637cb0bfa65712d1ec435292a365b499753/home.png
-  - skin-screenshots/berhbro__dsh-cyrene-theme/7dfe9637cb0bfa65712d1ec435292a365b499753/conversation.png
-  - skin-screenshots/berhbro__dsh-cyrene-theme/7dfe9637cb0bfa65712d1ec435292a365b499753/settings.png
 featuredRank: 1109
+starsSnapshot: 64
 releaseUpdatedAt: 2026-11-28T23:23:58.347Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
-starsUpdatedAt: 2026-11-25T21:28:40.788Z
-updatedAt: 2026-12-02T10:37:08.792Z
+metadataUpdatedAt: 2026-12-08T23:30:49.514Z
+starsUpdatedAt: 2026-12-08T23:30:49.514Z
+updatedAt: 2026-12-08T23:30:49.514Z

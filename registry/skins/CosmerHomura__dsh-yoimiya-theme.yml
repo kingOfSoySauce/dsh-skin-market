@@ -28,6 +28,8 @@ compatibility:
   dsh: ">=0.8.1"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/CosmerHomura__dsh-yoimiya-theme/f21ac657a5666667026397b2e1b73792294ec086/home.gif
 screenshots:
   - https://raw.githubusercontent.com/CosmerHomura/dsh-yoimiya-theme/f21ac657a5666667026397b2e1b73792294ec086/docs/screenshots/dark-home.webp
   - https://raw.githubusercontent.com/CosmerHomura/dsh-yoimiya-theme/f21ac657a5666667026397b2e1b73792294ec086/docs/screenshots/dark-chat.webp
@@ -59,11 +61,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 6
-marketScreenshots:
-  - skin-screenshots/CosmerHomura__dsh-yoimiya-theme/f21ac657a5666667026397b2e1b73792294ec086/home.gif
 featuredRank: 1314
+starsSnapshot: 6
 releaseUpdatedAt: 2026-11-14T23:43:44.188Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+metadataUpdatedAt: 2026-12-08T23:32:07.684Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-08T23:32:07.684Z

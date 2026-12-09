@@ -36,6 +36,9 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/ymh0000123__dsh-theme-endfield/ada9396a957633a40bdad89ff084b0136b9515b4/home.png
+  - skin-screenshots/ymh0000123__dsh-theme-endfield/ada9396a957633a40bdad89ff084b0136b9515b4/conversation.png
 screenshots:
   - https://raw.githubusercontent.com/ymh0000123/dsh-theme-endfield/8659518c38e629505d9769e5cb3c9493d5a3e1fb/assets/screenshots1.webp
   - https://raw.githubusercontent.com/ymh0000123/dsh-theme-endfield/8659518c38e629505d9769e5cb3c9493d5a3e1fb/assets/screenshots2.webp
@@ -66,12 +69,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 183
-marketScreenshots:
-  - skin-screenshots/ymh0000123__dsh-theme-endfield/ada9396a957633a40bdad89ff084b0136b9515b4/home.png
-  - skin-screenshots/ymh0000123__dsh-theme-endfield/ada9396a957633a40bdad89ff084b0136b9515b4/conversation.png
 featuredRank: 154
+starsSnapshot: 186
 releaseUpdatedAt: 2026-11-27T21:02:51.103Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
-starsUpdatedAt: 2026-12-02T10:37:08.792Z
-updatedAt: 2026-12-02T10:37:08.792Z
+metadataUpdatedAt: 2026-12-08T23:30:39.914Z
+starsUpdatedAt: 2026-12-08T23:30:39.914Z
+updatedAt: 2026-12-08T23:30:39.914Z

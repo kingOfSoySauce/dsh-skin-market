@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:9livewolf/dsh-think-bounce-pet#04f205a2d5f4bcc125eb9708e460ab3914dd3ff2
+  target: github:9livewolf/dsh-think-bounce-pet#8a67a02c6e73f85258193527e0544c333c366c68
   version: 0.1.1
-  commit: 04f205a2d5f4bcc125eb9708e460ab3914dd3ff2
+  commit: 8a67a02c6e73f85258193527e0544c333c366c68
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -46,19 +46,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 04f205a2d5f4bcc125eb9708e460ab3914dd3ff2
+    commit: 8a67a02c6e73f85258193527e0544c333c366c68
     packageVersion: 0.1.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-04T23:19:35.265Z
+    checkedAt: 2026-12-08T23:31:24.992Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 19
 featuredRank: 1130
-releaseUpdatedAt: 2026-12-05T00:16:21.930Z
-metadataUpdatedAt: 2026-12-05T00:16:21.930Z
+starsSnapshot: 19
+releaseUpdatedAt: 2026-12-08T23:31:25.138Z
+metadataUpdatedAt: 2026-12-08T23:31:25.138Z
 starsUpdatedAt: 2026-12-05T00:16:21.930Z
-updatedAt: 2026-12-05T00:16:21.930Z
+updatedAt: 2026-12-08T23:31:25.138Z

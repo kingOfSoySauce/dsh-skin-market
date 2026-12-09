@@ -27,6 +27,8 @@ compatibility:
   dsh: 0.2.1-rc.2
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/BEIDAOU__dsh-boot-animation-custom/81ac4076747133e14982e4dbd1d75bd5562d8de7/launch.gif
 screenshots:
   - https://raw.githubusercontent.com/BEIDAOU/dsh-boot-animation-custom/81ac4076747133e14982e4dbd1d75bd5562d8de7/docs/images/preview-01.jpg
   - https://raw.githubusercontent.com/BEIDAOU/dsh-boot-animation-custom/81ac4076747133e14982e4dbd1d75bd5562d8de7/docs/images/preview-02.jpg
@@ -58,11 +60,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
-marketScreenshots:
-  - skin-screenshots/BEIDAOU__dsh-boot-animation-custom/81ac4076747133e14982e4dbd1d75bd5562d8de7/launch.gif
 featuredRank: 1214
+starsSnapshot: 2
 releaseUpdatedAt: 2026-11-14T23:45:26.662Z
-metadataUpdatedAt: 2026-12-02T10:37:08.792Z
+metadataUpdatedAt: 2026-12-08T23:33:31.939Z
 starsUpdatedAt: 2026-11-14T07:53:29.580Z
-updatedAt: 2026-12-02T10:37:08.792Z
+updatedAt: 2026-12-08T23:33:31.939Z
