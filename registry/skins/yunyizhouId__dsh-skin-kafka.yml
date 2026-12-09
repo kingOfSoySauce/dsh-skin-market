@@ -1,0 +1,23 @@
+# dsh-skin-market 薄条目（thin entry）
+#
+# 只写作者负责的字段：url + 展示信息。package / rowId / install / license /
+# compatibility 由市场 CI 从仓库读取，写进来会被 schema 拒绝。
+#
+# 使用前替换两处占位：
+#   1. 文件名为 <你的 GitHub owner>__dsh-skin-kafka.yml
+#   2. url 改成本仓库的公开地址
+url: https://github.com/yunyizhouId/dsh-skin-kafka
+name:
+  zh: 卡芙卡主题
+  en: Kafka Skin
+author: yunyizhouId
+description: 星穹铁道卡芙卡的紫黑金 token 主题：15 张官方立绘轮播、烬火粒子与开屏标题卡，左下角面板可调粒子 / 开屏 / 轮播与画面亮度。
+category: skin
+tags:
+  - appearance
+  - wallpaper
+  - token-theme
+  - particles
+modes:
+  - dark
+# screenshots 省略：市场 CI 会从仓库的 screenshots.json 推导顺序与封面。
