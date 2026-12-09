@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Resonanz-3217/dsh-division-ui#d93866252ca5cee33aacf8e090c73626e9050be1
-  version: 1.0.1
-  commit: d93866252ca5cee33aacf8e090c73626e9050be1
+  target: github:Resonanz-3217/dsh-division-ui#010a1953601b92337fe70f1bc4fe406a829e5827
+  version: 1.1.8
+  commit: 010a1953601b92337fe70f1bc4fe406a829e5827
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-division-ui
-    packageVersion: 1.0.1
-    integrity: sha512-Z0HNs8kMVMPrTCjGzgp/hAGtQOVCoHfKvSkESk5Eao6JKsBCnlXG2IMA0Q16cNsO+VNNTmNkWcXdBIgb5xt0jg==
+    packageVersion: 1.1.8
+    integrity: sha512-jQBAYYpEWKZ/ONxZ1H4pXcyegncpdijF93zTaANvdRr4yKya6/BgO8RtDOQ2vgbUudRykdYkxshnp09oU217FQ==
   npm:
     name: dsh-division-ui
-    version: 1.0.1
-    integrity: sha512-Z0HNs8kMVMPrTCjGzgp/hAGtQOVCoHfKvSkESk5Eao6JKsBCnlXG2IMA0Q16cNsO+VNNTmNkWcXdBIgb5xt0jg==
+    version: 1.1.8
+    integrity: sha512-jQBAYYpEWKZ/ONxZ1H4pXcyegncpdijF93zTaANvdRr4yKya6/BgO8RtDOQ2vgbUudRykdYkxshnp09oU217FQ==
     repository: https://github.com/Resonanz-3217/dsh-division-ui
-    gitHead: d93866252ca5cee33aacf8e090c73626e9050be1
+    gitHead: 010a1953601b92337fe70f1bc4fe406a829e5827
 compatibility:
   dsh: unverified
   platform:
@@ -58,19 +58,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: d93866252ca5cee33aacf8e090c73626e9050be1
-    packageVersion: 1.0.1
+    commit: 010a1953601b92337fe70f1bc4fe406a829e5827
+    packageVersion: 1.1.8
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-08T01:46:41.634Z
+    checkedAt: 2026-12-09T23:24:53.576Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-08T01:46:42.982Z
-metadataUpdatedAt: 2026-12-08T01:46:42.982Z
+releaseUpdatedAt: 2026-12-09T23:24:54.980Z
+metadataUpdatedAt: 2026-12-09T23:24:54.980Z
 starsUpdatedAt: 2026-12-07T22:54:25.835Z
-updatedAt: 2026-12-08T01:46:42.982Z
+updatedAt: 2026-12-09T23:24:54.980Z

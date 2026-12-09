@@ -28,8 +28,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/eraerkni__dsh-mornye-theme/55b61c75655848038e8b86b04dd3a43f5e8783cf/home.gif
 screenshots:
   - https://raw.githubusercontent.com/eraerkni/dsh-mornye-theme/55b61c75655848038e8b86b04dd3a43f5e8783cf/docs/preview.jpg
 listScreenshot: skin-screenshots/eraerkni__dsh-mornye-theme/55b61c75655848038e8b86b04dd3a43f5e8783cf/home.gif
@@ -60,9 +58,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1327
 starsSnapshot: 3
+marketScreenshots:
+  - skin-screenshots/eraerkni__dsh-mornye-theme/55b61c75655848038e8b86b04dd3a43f5e8783cf/home.gif
+featuredRank: 1327
 releaseUpdatedAt: 2026-11-14T23:45:33.130Z
-metadataUpdatedAt: 2026-12-08T23:32:57.759Z
+metadataUpdatedAt: 2026-12-09T23:20:29.890Z
 starsUpdatedAt: 2026-11-21T19:02:03.961Z
-updatedAt: 2026-12-08T23:32:57.759Z
+updatedAt: 2026-12-09T23:20:29.890Z

@@ -37,10 +37,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/niiang__dsh-kimino-theme/dfd97996162474bc904659e22b1044b01a514815/home.png
-  - skin-screenshots/niiang__dsh-kimino-theme/dfd97996162474bc904659e22b1044b01a514815/conversation.png
-  - skin-screenshots/niiang__dsh-kimino-theme/dfd97996162474bc904659e22b1044b01a514815/settings.png
 screenshots:
   - https://raw.githubusercontent.com/niiang/dsh-kimino-theme/0d066fe583be48341fcf8064fd6dfc4ea760bc8a/docs/screenshots/home-hero.png
   - https://raw.githubusercontent.com/niiang/dsh-kimino-theme/0d066fe583be48341fcf8064fd6dfc4ea760bc8a/docs/screenshots/sidebar.png
@@ -76,9 +72,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 145
 starsSnapshot: 46
+marketScreenshots:
+  - skin-screenshots/niiang__dsh-kimino-theme/dfd97996162474bc904659e22b1044b01a514815/home.png
+  - skin-screenshots/niiang__dsh-kimino-theme/dfd97996162474bc904659e22b1044b01a514815/conversation.png
+  - skin-screenshots/niiang__dsh-kimino-theme/dfd97996162474bc904659e22b1044b01a514815/settings.png
+featuredRank: 145
 releaseUpdatedAt: 2026-11-09T00:12:54.914Z
-metadataUpdatedAt: 2026-12-08T23:31:00.241Z
+metadataUpdatedAt: 2026-12-09T23:20:29.890Z
 starsUpdatedAt: 2026-11-30T09:20:40.677Z
-updatedAt: 2026-12-08T23:31:00.241Z
+updatedAt: 2026-12-09T23:20:29.890Z

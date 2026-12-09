@@ -14,18 +14,12 @@ modes:
   - light
   - dark
 install:
-  target: github:xchannel1987/dsh-mobile-xc#088d5cf9353a88d0e66b90f6c7e2d4a500a56455
-  version: 0.6.16
-  commit: 088d5cf9353a88d0e66b90f6c7e2d4a500a56455
+  target: github:xchannel1987/dsh-mobile-xc#b96b1b691d37e5f3985685ce4b018bc1a390d24a
+  version: 0.6.17
+  commit: b96b1b691d37e5f3985685ce4b018bc1a390d24a
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
-  npm:
-    name: dsh-mobile-xc
-    version: 0.6.16
-    integrity: sha512-vb3XPeCDdWK6lAItuooj8FOuGWe82yke3sA4ol+stXVD5HCwtWTdnexrrEIi2YFO+5pRgt5BkFqCACXCIMP+fA==
-    repository: https://github.com/xchannel1987/dsh-mobile-xc
-    gitHead: 088d5cf9353a88d0e66b90f6c7e2d4a500a56455
 compatibility:
   dsh: ">=0.1.7-rc.1"
   platform:
@@ -49,20 +43,20 @@ health:
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
   scan:
-    commit: 088d5cf9353a88d0e66b90f6c7e2d4a500a56455
-    packageVersion: 0.6.16
+    commit: b96b1b691d37e5f3985685ce4b018bc1a390d24a
+    packageVersion: 0.6.17
     scannerVersion: static-v2
     dshVersion: ">=0.1.7-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-11-18T20:23:14.862Z
+    checkedAt: 2026-12-09T23:21:27.075Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 999
 starsSnapshot: 3
-releaseUpdatedAt: 2026-11-18T20:23:14.888Z
-metadataUpdatedAt: 2026-12-08T23:33:22.415Z
+releaseUpdatedAt: 2026-12-09T23:21:27.076Z
+metadataUpdatedAt: 2026-12-09T23:21:27.076Z
 starsUpdatedAt: 2026-10-30T03:54:03.224Z
-updatedAt: 2026-12-08T23:33:22.415Z
+updatedAt: 2026-12-09T23:21:27.076Z

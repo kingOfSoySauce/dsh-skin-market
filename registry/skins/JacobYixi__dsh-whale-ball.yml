@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:JacobYixi/dsh-whale-ball#ee9089867f1406bf11e6098d8c16db5901d3eb55
+  target: github:JacobYixi/dsh-whale-ball#53091de3f8d5169138ada0a1f30ff4f789d425a3
   version: 1.1.0
-  commit: ee9089867f1406bf11e6098d8c16db5901d3eb55
+  commit: 53091de3f8d5169138ada0a1f30ff4f789d425a3
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -48,20 +48,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: ee9089867f1406bf11e6098d8c16db5901d3eb55
+    commit: 53091de3f8d5169138ada0a1f30ff4f789d425a3
     packageVersion: 1.1.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.2 <0.3.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-08T01:46:11.815Z
+    checkedAt: 2026-12-09T23:23:59.565Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1565
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-08T01:46:13.593Z
-metadataUpdatedAt: 2026-12-08T01:46:13.593Z
+releaseUpdatedAt: 2026-12-09T23:24:01.522Z
+metadataUpdatedAt: 2026-12-09T23:24:01.522Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-08T01:46:13.593Z
+updatedAt: 2026-12-09T23:24:01.522Z

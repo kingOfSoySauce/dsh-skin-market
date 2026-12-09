@@ -23,7 +23,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-12-08**: [Obsidian Prism (Native Harness Adaptation)](https://github.com/daniei-chen/dsh-obsidian-prism) (daniei-chen). See the [recent additions log](./docs/recently-added.md#recent-2026-12-08-daniei-chen-dsh-obsidian-prism).
+- **2026-12-10**: [Luo Tianyi Desktop Pet](https://github.com/bai111111/dsh-pet-luotianyi) (bai111111). See the [recent additions log](./docs/recently-added.md#recent-2026-12-10-bai111111-dsh-pet-luotianyi).
 
 See the [recent additions log](./recently-added.md).
 

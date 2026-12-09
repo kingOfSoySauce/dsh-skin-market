@@ -15,21 +15,21 @@ modes:
   - light
   - dark
 install:
-  target: github:CosmoSail/dsh-bloomglass#c3191b49620dc591c6b8b2484a1845de9a6e4f3c
-  version: 1.0.9
-  commit: c3191b49620dc591c6b8b2484a1845de9a6e4f3c
+  target: github:CosmoSail/dsh-bloomglass#359f768262fb5c693eec200b9bc07b5f450aa429
+  version: 1.0.10
+  commit: 359f768262fb5c693eec200b9bc07b5f450aa429
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-bloomglass
-    packageVersion: 1.0.9
-    integrity: sha512-pFi+o9VdtBdC8yUTbJrbIp2MWozfbz+hCVlMAEZ4gNVsuM5RjOfoSO5fa4di7hk3PF26N2SI8FdjM/V6B8lSsQ==
+    packageVersion: 1.0.10
+    integrity: sha512-8SGqXSZOCV21ZwDGF/4y/5QZXG3JblzfirVsQFL5r/8Tg8C/PCbThgbMZQUS9n3aYc4Uq0X4j08l19MuD9UGgw==
   npm:
     name: dsh-bloomglass
-    version: 1.0.9
-    integrity: sha512-pFi+o9VdtBdC8yUTbJrbIp2MWozfbz+hCVlMAEZ4gNVsuM5RjOfoSO5fa4di7hk3PF26N2SI8FdjM/V6B8lSsQ==
+    version: 1.0.10
+    integrity: sha512-8SGqXSZOCV21ZwDGF/4y/5QZXG3JblzfirVsQFL5r/8Tg8C/PCbThgbMZQUS9n3aYc4Uq0X4j08l19MuD9UGgw==
     repository: https://github.com/CosmoSail/dsh-bloomglass
-    gitHead: c3191b49620dc591c6b8b2484a1845de9a6e4f3c
+    gitHead: 359f768262fb5c693eec200b9bc07b5f450aa429
 compatibility:
   dsh: unverified
   platform:
@@ -53,19 +53,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: c3191b49620dc591c6b8b2484a1845de9a6e4f3c
-    packageVersion: 1.0.9
+    commit: 359f768262fb5c693eec200b9bc07b5f450aa429
+    packageVersion: 1.0.10
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-27T21:04:08.901Z
+    checkedAt: 2026-12-09T23:21:31.444Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 999
 starsSnapshot: 2
-releaseUpdatedAt: 2026-11-27T21:04:10.537Z
-metadataUpdatedAt: 2026-11-27T21:04:10.537Z
+releaseUpdatedAt: 2026-12-09T23:21:32.545Z
+metadataUpdatedAt: 2026-12-09T23:21:32.545Z
 starsUpdatedAt: 2026-11-09T07:14:36.576Z
-updatedAt: 2026-11-27T21:04:10.537Z
+updatedAt: 2026-12-09T23:21:32.545Z

@@ -28,10 +28,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/HerTa-st__dsh-theme-herta/9fa4112e97f2b118cae6c8d780daca3241807978/home.png
-  - skin-screenshots/HerTa-st__dsh-theme-herta/9fa4112e97f2b118cae6c8d780daca3241807978/conversation.png
-  - skin-screenshots/HerTa-st__dsh-theme-herta/9fa4112e97f2b118cae6c8d780daca3241807978/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -60,9 +56,13 @@ health:
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 2
+marketScreenshots:
+  - skin-screenshots/HerTa-st__dsh-theme-herta/9fa4112e97f2b118cae6c8d780daca3241807978/home.png
+  - skin-screenshots/HerTa-st__dsh-theme-herta/9fa4112e97f2b118cae6c8d780daca3241807978/conversation.png
+  - skin-screenshots/HerTa-st__dsh-theme-herta/9fa4112e97f2b118cae6c8d780daca3241807978/settings.png
 featuredRank: 1606
-starsSnapshot: 3
 releaseUpdatedAt: 2026-11-30T09:22:05.119Z
-metadataUpdatedAt: 2026-12-08T23:32:59.510Z
-starsUpdatedAt: 2026-11-30T09:22:05.119Z
-updatedAt: 2026-12-08T23:32:59.510Z
+metadataUpdatedAt: 2026-12-09T23:20:29.890Z
+starsUpdatedAt: 2026-12-09T23:20:29.890Z
+updatedAt: 2026-12-09T23:20:29.890Z
