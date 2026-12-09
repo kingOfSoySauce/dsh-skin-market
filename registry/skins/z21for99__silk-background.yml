@@ -27,10 +27,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/z21for99__silk-background/ea244cda7a70ec7e8a42bae51ae02e74ace1d287/home.gif
-  - skin-screenshots/z21for99__silk-background/ea244cda7a70ec7e8a42bae51ae02e74ace1d287/home.png
-  - skin-screenshots/z21for99__silk-background/ea244cda7a70ec7e8a42bae51ae02e74ace1d287/conversation.png
 screenshots:
   - https://raw.githubusercontent.com/z21for99/silk-background/ea244cda7a70ec7e8a42bae51ae02e74ace1d287/screenshots/screenshot-1.png
   - https://raw.githubusercontent.com/z21for99/silk-background/ea244cda7a70ec7e8a42bae51ae02e74ace1d287/screenshots/screenshot-2.png
@@ -60,9 +56,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1541
 starsSnapshot: 4
+marketScreenshots:
+  - skin-screenshots/z21for99__silk-background/ea244cda7a70ec7e8a42bae51ae02e74ace1d287/home.gif
+  - skin-screenshots/z21for99__silk-background/ea244cda7a70ec7e8a42bae51ae02e74ace1d287/home.png
+  - skin-screenshots/z21for99__silk-background/ea244cda7a70ec7e8a42bae51ae02e74ace1d287/conversation.png
+featuredRank: 1541
 releaseUpdatedAt: 2026-11-30T09:21:57.043Z
-metadataUpdatedAt: 2026-12-08T23:32:49.548Z
+metadataUpdatedAt: 2026-12-09T23:20:29.890Z
 starsUpdatedAt: 2026-11-15T16:38:24.792Z
-updatedAt: 2026-12-08T23:32:49.548Z
+updatedAt: 2026-12-09T23:20:29.890Z

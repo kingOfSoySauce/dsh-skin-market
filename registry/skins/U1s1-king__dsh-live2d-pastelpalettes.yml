@@ -25,10 +25,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/home.png
-  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/conversation.png
-  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -56,9 +52,13 @@ health:
 license:
   code: CC-BY-NC-SA-4.0
   commercialUse: false
-featuredRank: 1627
 starsSnapshot: 2
+marketScreenshots:
+  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/home.png
+  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/conversation.png
+  - skin-screenshots/U1s1-king__dsh-live2d-pastelpalettes/56c4ed0ceb7b4e1cd93fe7cfad422e432f336e09/settings.png
+featuredRank: 1627
 releaseUpdatedAt: 2026-11-30T09:23:07.310Z
-metadataUpdatedAt: 2026-12-08T23:34:17.294Z
+metadataUpdatedAt: 2026-12-09T23:20:29.890Z
 starsUpdatedAt: 2026-11-30T09:23:07.310Z
-updatedAt: 2026-12-08T23:34:17.294Z
+updatedAt: 2026-12-09T23:20:29.890Z

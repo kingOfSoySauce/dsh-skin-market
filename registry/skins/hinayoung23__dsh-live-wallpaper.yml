@@ -36,10 +36,6 @@ compatibility:
   dsh: 0.1.2-rc.1
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/home.gif
-  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/home.png
-  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/conversation.png
 screenshots: []
 review:
   compatibility: verified
@@ -68,9 +64,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1525
 starsSnapshot: 2
+marketScreenshots:
+  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/home.gif
+  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/home.png
+  - skin-screenshots/hinayoung23__dsh-live-wallpaper/05f499deb93fce1da896accbc342ef2a0f50d403/conversation.png
+featuredRank: 1525
 releaseUpdatedAt: 2026-11-30T09:22:43.184Z
-metadataUpdatedAt: 2026-12-08T23:33:44.267Z
+metadataUpdatedAt: 2026-12-09T23:20:29.890Z
 starsUpdatedAt: 2026-11-15T16:38:24.792Z
-updatedAt: 2026-12-08T23:33:44.267Z
+updatedAt: 2026-12-09T23:20:29.890Z

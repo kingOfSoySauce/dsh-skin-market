@@ -35,8 +35,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/nerv-base__dsh-theme-eva/63ab370cd573c220e710537ced4feb4dd26af439/home.gif
 screenshots:
   - https://raw.githubusercontent.com/nerv-base/dsh-theme-eva/63ab370cd573c220e710537ced4feb4dd26af439/docs/screenshots/entry-plug.png
   - https://raw.githubusercontent.com/nerv-base/dsh-theme-eva/63ab370cd573c220e710537ced4feb4dd26af439/docs/screenshots/nerve-link.png
@@ -68,9 +66,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1246
 starsSnapshot: 11
+marketScreenshots:
+  - skin-screenshots/nerv-base__dsh-theme-eva/63ab370cd573c220e710537ced4feb4dd26af439/home.gif
+featuredRank: 1246
 releaseUpdatedAt: 2026-11-14T23:45:03.932Z
-metadataUpdatedAt: 2026-12-08T23:31:41.969Z
+metadataUpdatedAt: 2026-12-09T23:20:29.890Z
 starsUpdatedAt: 2026-12-06T20:12:29.391Z
-updatedAt: 2026-12-08T23:31:41.969Z
+updatedAt: 2026-12-09T23:20:29.890Z

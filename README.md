@@ -23,7 +23,7 @@
 
 ### 近期收录
 
-- **2026-12-08**：[Obsidian Prism（Harness 原生适配版）](https://github.com/daniei-chen/dsh-obsidian-prism)（daniei-chen）——Obsidian Prism 主题适配，为 DeepSeek Harness 提供浅色与深色界面、动画地平线背景、上下文水瓶和可配置的主题设置。详见[收录日志](./docs/recently-added.md#recent-2026-12-08-daniei-chen-dsh-obsidian-prism)。
+- **2026-12-10**：[洛天依桌宠](https://github.com/bai111111/dsh-pet-luotianyi)（bai111111）——洛天依桌宠：悬浮可拖动，抚摸、喂食、睡觉、换图等预设动作配台词气泡，台词可选预设或 AI 实时生成；支持 AI 自动抠图换形象，并带 token 用量与费用统计栏。详见[收录日志](./docs/recently-added.md#recent-2026-12-10-bai111111-dsh-pet-luotianyi)。
 
 最新收录见[收录日志](./docs/recently-added.md)。
 

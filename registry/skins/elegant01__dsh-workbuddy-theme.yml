@@ -16,21 +16,21 @@ tags:
 modes:
   - light
 install:
-  target: github:elegant01/dsh-workbuddy-theme#b481129345dc18dfec84510f07e451804252cafe
-  version: 2.0.2
-  commit: b481129345dc18dfec84510f07e451804252cafe
+  target: github:elegant01/dsh-workbuddy-theme#ed5cdbe84c642562f0c633b0358d02527451c2da
+  version: 2.2.0
+  commit: ed5cdbe84c642562f0c633b0358d02527451c2da
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-workbuddy-theme
-    packageVersion: 2.0.2
-    integrity: sha512-aJzSzQAPHzE/s6C7nLgdkIyr2wd4FreOaNUiWQWZYXuKXa1bNQGZ3A+OyUlNATwvNkddr0gsy600d83PYFd6mw==
+    packageVersion: 2.2.0
+    integrity: sha512-WzXaxNdaf/I8uHOv4EvcobJA4aT/wRlaeKQG9Srti6UaD6WGLg5qpxzSs2SxLew+Nc0Cty0vAiGpQnJM+V4tQQ==
   npm:
     name: dsh-workbuddy-theme
-    version: 2.0.2
-    integrity: sha512-aJzSzQAPHzE/s6C7nLgdkIyr2wd4FreOaNUiWQWZYXuKXa1bNQGZ3A+OyUlNATwvNkddr0gsy600d83PYFd6mw==
+    version: 2.2.0
+    integrity: sha512-WzXaxNdaf/I8uHOv4EvcobJA4aT/wRlaeKQG9Srti6UaD6WGLg5qpxzSs2SxLew+Nc0Cty0vAiGpQnJM+V4tQQ==
     repository: https://github.com/elegant01/dsh-workbuddy-theme
-    gitHead: b481129345dc18dfec84510f07e451804252cafe
+    gitHead: ed5cdbe84c642562f0c633b0358d02527451c2da
 compatibility:
   dsh: unverified
   platform:
@@ -53,19 +53,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: b481129345dc18dfec84510f07e451804252cafe
-    packageVersion: 2.0.2
+    commit: ed5cdbe84c642562f0c633b0358d02527451c2da
+    packageVersion: 2.2.0
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-08T01:46:01.015Z
+    checkedAt: 2026-12-09T23:23:37.494Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1556
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-08T01:46:01.252Z
-metadataUpdatedAt: 2026-12-08T01:46:01.252Z
+releaseUpdatedAt: 2026-12-09T23:23:37.790Z
+metadataUpdatedAt: 2026-12-09T23:23:37.790Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-08T01:46:01.252Z
+updatedAt: 2026-12-09T23:23:37.790Z

@@ -24,10 +24,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/U1s1-king__dsh-live2d-mygo/ff1072895d1ea52ed39271a1ed982d305a9188a6/home.png
-  - skin-screenshots/U1s1-king__dsh-live2d-mygo/ff1072895d1ea52ed39271a1ed982d305a9188a6/conversation.png
-  - skin-screenshots/U1s1-king__dsh-live2d-mygo/ff1072895d1ea52ed39271a1ed982d305a9188a6/settings.png
 screenshots: []
 listScreenshot: skin-screenshots/U1s1-king__dsh-live2d-mygo/ff1072895d1ea52ed39271a1ed982d305a9188a6/home.png
 review:
@@ -56,9 +52,13 @@ health:
 license:
   code: CC-BY-NC-SA-4.0
   commercialUse: false
-featuredRank: 1129
 starsSnapshot: 13
+marketScreenshots:
+  - skin-screenshots/U1s1-king__dsh-live2d-mygo/ff1072895d1ea52ed39271a1ed982d305a9188a6/home.png
+  - skin-screenshots/U1s1-king__dsh-live2d-mygo/ff1072895d1ea52ed39271a1ed982d305a9188a6/conversation.png
+  - skin-screenshots/U1s1-king__dsh-live2d-mygo/ff1072895d1ea52ed39271a1ed982d305a9188a6/settings.png
+featuredRank: 1129
 releaseUpdatedAt: 2026-11-10T18:11:15.809Z
-metadataUpdatedAt: 2026-12-08T23:31:33.674Z
+metadataUpdatedAt: 2026-12-09T23:20:29.890Z
 starsUpdatedAt: 2026-11-23T23:19:54.997Z
-updatedAt: 2026-12-08T23:31:33.674Z
+updatedAt: 2026-12-09T23:20:29.890Z

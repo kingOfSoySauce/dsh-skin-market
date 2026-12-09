@@ -27,10 +27,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/KasouHoshino__DSH-Custom-Background-and-Liquid-Glass-Theme/a4e354b405bdc3eee63ac2d8b9a06f37958f157a/home.png
-  - skin-screenshots/KasouHoshino__DSH-Custom-Background-and-Liquid-Glass-Theme/a4e354b405bdc3eee63ac2d8b9a06f37958f157a/conversation.png
-  - skin-screenshots/KasouHoshino__DSH-Custom-Background-and-Liquid-Glass-Theme/a4e354b405bdc3eee63ac2d8b9a06f37958f157a/settings.png
 screenshots:
   - https://github.com/user-attachments/assets/f8cfd90d-974f-429f-82b4-cf408cbe0454
   - https://github.com/user-attachments/assets/4e0fb8c6-70ac-45e3-ad0b-27b4d753b2a6
@@ -62,9 +58,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1375
 starsSnapshot: 2
+marketScreenshots:
+  - skin-screenshots/KasouHoshino__DSH-Custom-Background-and-Liquid-Glass-Theme/a4e354b405bdc3eee63ac2d8b9a06f37958f157a/home.png
+  - skin-screenshots/KasouHoshino__DSH-Custom-Background-and-Liquid-Glass-Theme/a4e354b405bdc3eee63ac2d8b9a06f37958f157a/conversation.png
+  - skin-screenshots/KasouHoshino__DSH-Custom-Background-and-Liquid-Glass-Theme/a4e354b405bdc3eee63ac2d8b9a06f37958f157a/settings.png
+featuredRank: 1375
 releaseUpdatedAt: 2026-11-28T23:24:47.940Z
-metadataUpdatedAt: 2026-12-08T23:33:52.885Z
+metadataUpdatedAt: 2026-12-09T23:20:29.890Z
 starsUpdatedAt: 2026-11-23T23:21:24.425Z
-updatedAt: 2026-12-08T23:33:52.885Z
+updatedAt: 2026-12-09T23:20:29.890Z
