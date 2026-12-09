@@ -1,17 +1,12 @@
-# dsh-skin-market 薄条目（thin entry）
-#
-# 只写作者负责的字段：url + 展示信息。package / rowId / install / license /
-# compatibility 由市场 CI 从仓库读取，写进来会被 schema 拒绝。
-#
-# 使用前替换两处占位：
-#   1. 文件名为 <你的 GitHub owner>__dsh-skin-kafka.yml
-#   2. url 改成本仓库的公开地址
-url: https://github.com/yunyizhouId/dsh-skin-kafka
+id: yunyizhouid.dsh.skin.kafka
 name:
   zh: 卡芙卡主题
   en: Kafka Skin
 author: yunyizhouId
 description: 星穹铁道卡芙卡的紫黑金 token 主题：15 张官方立绘轮播、烬火粒子与开屏标题卡，左下角面板可调粒子 / 开屏 / 轮播与画面亮度。
+repo: https://github.com/yunyizhouId/dsh-skin-kafka
+package: dsh-skin-kafka
+rowId: kafka-skin
 category: skin
 tags:
   - appearance
@@ -20,4 +15,38 @@ tags:
   - particles
 modes:
   - dark
-# screenshots 省略：市场 CI 会从仓库的 screenshots.json 推导顺序与封面。
+install:
+  target: github:yunyizhouId/dsh-skin-kafka#c1db5ca4de11d64aeeef9a5bc701d9adf5a58a8e
+  version: 1.1.0
+  commit: c1db5ca4de11d64aeeef9a5bc701d9adf5a58a8e
+compatibility:
+  dsh: ">=0.2.0-rc.1"
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/yunyizhouId/dsh-skin-kafka/HEAD/screenshots/01-key-art.png
+  - https://raw.githubusercontent.com/yunyizhouId/dsh-skin-kafka/HEAD/screenshots/02-umbrellas.png
+  - https://raw.githubusercontent.com/yunyizhouId/dsh-skin-kafka/HEAD/screenshots/03-monochrome.png
+  - https://raw.githubusercontent.com/yunyizhouId/dsh-skin-kafka/HEAD/screenshots/04-light-cone.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: healthy
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions: []
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1000
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-09T22:57:50.662Z
+metadataUpdatedAt: 2026-12-09T22:57:50.662Z
+starsUpdatedAt: 2026-12-09T22:57:50.662Z
+updatedAt: 2026-12-09T22:57:50.662Z
