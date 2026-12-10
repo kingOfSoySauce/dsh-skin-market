@@ -28,8 +28,6 @@ compatibility:
   dsh: 0.1.6-alpha.2
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/zfwoo__dsh-splash/13515fc004ce15c40eb2b62f4447b1872a056fe5/launch.gif
 screenshots:
   - https://raw.githubusercontent.com/zfwoo/dsh-splash/13515fc004ce15c40eb2b62f4447b1872a056fe5/docs/screenshot.png
 listScreenshot: skin-screenshots/zfwoo__dsh-splash/13515fc004ce15c40eb2b62f4447b1872a056fe5/launch.gif
@@ -59,9 +57,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1502
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/zfwoo__dsh-splash/13515fc004ce15c40eb2b62f4447b1872a056fe5/launch.gif
+featuredRank: 1502
 releaseUpdatedAt: 2026-11-15T20:46:35.456Z
-metadataUpdatedAt: 2026-12-10T02:52:03.037Z
+metadataUpdatedAt: 2026-12-10T23:18:57.871Z
 starsUpdatedAt: 2026-11-14T12:00:04.493Z
-updatedAt: 2026-12-10T02:52:03.037Z
+updatedAt: 2026-12-10T23:18:57.871Z

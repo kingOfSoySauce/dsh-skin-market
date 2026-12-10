@@ -16,9 +16,9 @@ modes:
   - light
   - dark
 install:
-  target: github:yasneg616/marathon-like-deepseek-harness-skin#8716b7b6f2c01e47c2659156ba2f16e247b28c28
-  version: 3.2.0
-  commit: 8716b7b6f2c01e47c2659156ba2f16e247b28c28
+  target: github:yasneg616/marathon-like-deepseek-harness-skin#b61aa2c72074fd7bc920ec525f93c833b44d4e99
+  version: 3.3.0
+  commit: b61aa2c72074fd7bc920ec525f93c833b44d4e99
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -45,20 +45,20 @@ health:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 8716b7b6f2c01e47c2659156ba2f16e247b28c28
-    packageVersion: 3.2.0
+    commit: b61aa2c72074fd7bc920ec525f93c833b44d4e99
+    packageVersion: 3.3.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.0-rc.2 <0.2.2-0 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5"
     mode: static
     result: pass
-    checkedAt: 2026-12-06T20:12:40.745Z
+    checkedAt: 2026-12-10T23:19:10.405Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 38
 featuredRank: 1106
-releaseUpdatedAt: 2026-12-06T20:12:43.112Z
-metadataUpdatedAt: 2026-12-06T20:12:43.112Z
-starsUpdatedAt: 2026-12-08T23:31:06.510Z
-updatedAt: 2026-12-08T23:31:06.510Z
+starsSnapshot: 39
+releaseUpdatedAt: 2026-12-10T23:19:12.563Z
+metadataUpdatedAt: 2026-12-10T23:19:12.563Z
+starsUpdatedAt: 2026-12-10T23:19:12.563Z
+updatedAt: 2026-12-10T23:19:12.563Z

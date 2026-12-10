@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:ywleeo/dsh-image-preview#39b33a849c2597a2c6be72970e2d711de2be8a5a
-  version: 0.2.2
-  commit: 39b33a849c2597a2c6be72970e2d711de2be8a5a
+  target: github:ywleeo/dsh-image-preview#c1653ffe7b62571edf2e893f584677d42d13f5e1
+  version: 0.2.3
+  commit: c1653ffe7b62571edf2e893f584677d42d13f5e1
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -44,19 +44,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 39b33a849c2597a2c6be72970e2d711de2be8a5a
-    packageVersion: 0.2.2
+    commit: c1653ffe7b62571edf2e893f584677d42d13f5e1
+    packageVersion: 0.2.3
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-13T00:13:02.230Z
+    checkedAt: 2026-12-10T23:21:00.917Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 0
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-13T00:28:13.548Z
-metadataUpdatedAt: 2026-11-13T00:28:13.548Z
+releaseUpdatedAt: 2026-12-10T23:21:01.419Z
+metadataUpdatedAt: 2026-12-10T23:21:01.419Z
 starsUpdatedAt: 2026-10-27T05:10:00.000Z
-updatedAt: 2026-11-13T00:28:13.548Z
+updatedAt: 2026-12-10T23:21:01.419Z

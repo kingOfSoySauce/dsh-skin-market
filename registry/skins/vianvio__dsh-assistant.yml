@@ -18,23 +18,23 @@ modes:
   - light
   - dark
 install:
-  target: github:vianvio/dsh-assistant#f1272566a01ab4674d101ccd8f2700e5ef0c75b1
-  version: 0.2.3
-  commit: f1272566a01ab4674d101ccd8f2700e5ef0c75b1
+  target: github:vianvio/dsh-assistant#8fc1b0f3c0d0cab77f8de9e6b100acbdc9399c72
+  version: 0.5.0
+  commit: 8fc1b0f3c0d0cab77f8de9e6b100acbdc9399c72
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-assistant
-    packageVersion: 0.2.3
-    integrity: sha512-8NWjkPhSvvLTFr53oAphUPETuBuGBQVYXuQ9dpyH9ZBuTwsU+e8Yw7+7OgaNJ0xmkeH9OVpwgyBLc6A5TIE+FA==
+    packageVersion: 0.5.0
+    integrity: sha512-vQjmKg+XoN0/CxUdDWFgKpFl13KHRQox+D/FnSk3jB8Ma8YdSMp1gQp1qvH/QC4AGFgAjgbaYg/oFSHShAaUQg==
   npm:
     name: dsh-assistant
-    version: 0.2.3
-    integrity: sha512-8NWjkPhSvvLTFr53oAphUPETuBuGBQVYXuQ9dpyH9ZBuTwsU+e8Yw7+7OgaNJ0xmkeH9OVpwgyBLc6A5TIE+FA==
+    version: 0.5.0
+    integrity: sha512-vQjmKg+XoN0/CxUdDWFgKpFl13KHRQox+D/FnSk3jB8Ma8YdSMp1gQp1qvH/QC4AGFgAjgbaYg/oFSHShAaUQg==
     repository: https://github.com/vianvio/dsh-assistant
-    gitHead: f1272566a01ab4674d101ccd8f2700e5ef0c75b1
+    gitHead: 8fc1b0f3c0d0cab77f8de9e6b100acbdc9399c72
 compatibility:
-  dsh: unverified
+  dsh: ">=0.2.2-rc.1"
   platform:
     - web
 screenshots:
@@ -46,33 +46,33 @@ screenshots:
   - https://raw.githubusercontent.com/vianvio/dsh-assistant/f1272566a01ab4674d101ccd8f2700e5ef0c75b1/assets/readme/status-error.png
 listScreenshot: https://raw.githubusercontent.com/vianvio/dsh-assistant/f1272566a01ab4674d101ccd8f2700e5ef0c75b1/assets/readme/status-idle.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
-  status: improvements
+  status: healthy
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  suggestions: []
   scan:
-    commit: f1272566a01ab4674d101ccd8f2700e5ef0c75b1
-    packageVersion: 0.2.3
+    commit: 8fc1b0f3c0d0cab77f8de9e6b100acbdc9399c72
+    packageVersion: 0.5.0
     scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:48:48.731Z
+    checkedAt: 2026-12-10T23:20:53.746Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1272
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-14T23:48:51.040Z
-metadataUpdatedAt: 2026-11-14T23:48:51.040Z
+releaseUpdatedAt: 2026-12-10T23:20:55.722Z
+metadataUpdatedAt: 2026-12-10T23:20:55.722Z
 starsUpdatedAt: 2026-11-14T07:57:16.245Z
-updatedAt: 2026-11-14T23:48:51.040Z
+updatedAt: 2026-12-10T23:20:55.722Z

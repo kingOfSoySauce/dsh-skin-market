@@ -28,8 +28,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/Wang341223__dsh-umbrella-startup/1e57b4c74cba94929d85c6c1ad4621f783fc588f/home.gif
 screenshots:
   - https://raw.githubusercontent.com/Wang341223/dsh-umbrella-startup/1e57b4c74cba94929d85c6c1ad4621f783fc588f/docs/screenshots/theme-dark.png
   - https://raw.githubusercontent.com/Wang341223/dsh-umbrella-startup/1e57b4c74cba94929d85c6c1ad4621f783fc588f/docs/screenshots/theme-light.png
@@ -60,9 +58,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1274
 starsSnapshot: 1
+marketScreenshots:
+  - skin-screenshots/Wang341223__dsh-umbrella-startup/1e57b4c74cba94929d85c6c1ad4621f783fc588f/home.gif
+featuredRank: 1274
 releaseUpdatedAt: 2026-11-14T23:48:50.059Z
-metadataUpdatedAt: 2026-12-10T02:50:15.319Z
+metadataUpdatedAt: 2026-12-10T23:18:57.871Z
 starsUpdatedAt: 2026-11-14T07:57:16.245Z
-updatedAt: 2026-12-10T02:50:15.319Z
+updatedAt: 2026-12-10T23:18:57.871Z

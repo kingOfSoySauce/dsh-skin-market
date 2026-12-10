@@ -25,10 +25,6 @@ compatibility:
   dsh: ">=0.2.2-rc.3 <0.3.0 || 0.2.2-rc.3 || 0.1.0-rc.5"
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/home.png
-  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/conversation.png
-  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -57,9 +53,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1636
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/home.png
+  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/conversation.png
+  - skin-screenshots/xenwithcode__xen-theme/7d6718bd0295a8c6b13b8d6fb8dfa25d6216a553/settings.png
+featuredRank: 1636
 releaseUpdatedAt: 2026-12-02T10:43:16.514Z
-metadataUpdatedAt: 2026-12-10T02:51:52.957Z
+metadataUpdatedAt: 2026-12-10T23:18:57.871Z
 starsUpdatedAt: 2026-11-29T05:29:39.477Z
-updatedAt: 2026-12-10T02:51:52.957Z
+updatedAt: 2026-12-10T23:18:57.871Z

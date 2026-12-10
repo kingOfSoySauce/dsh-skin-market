@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:JacobYixi/dsh-whale-ball#53091de3f8d5169138ada0a1f30ff4f789d425a3
-  version: 1.1.0
-  commit: 53091de3f8d5169138ada0a1f30ff4f789d425a3
+  target: github:JacobYixi/dsh-whale-ball#fe5c1aa4a9840aa76d681fd0f3eca96b73947d31
+  version: 1.1.1
+  commit: fe5c1aa4a9840aa76d681fd0f3eca96b73947d31
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -39,29 +39,30 @@ review:
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
     compatibility: pass
     installation: pass
-    installCommand: pass
+    installCommand: improve
     topic: pass
-  suggestions: []
+  suggestions:
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 53091de3f8d5169138ada0a1f30ff4f789d425a3
-    packageVersion: 1.1.0
+    commit: fe5c1aa4a9840aa76d681fd0f3eca96b73947d31
+    packageVersion: 1.1.1
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.2 <0.3.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-09T23:23:59.565Z
+    checkedAt: 2026-12-10T23:21:33.752Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1565
-releaseUpdatedAt: 2026-12-09T23:24:01.522Z
-metadataUpdatedAt: 2026-12-09T23:24:01.522Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-10T23:21:34.783Z
+metadataUpdatedAt: 2026-12-10T23:21:34.783Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-09T23:24:01.522Z
+updatedAt: 2026-12-10T23:21:34.783Z

@@ -24,10 +24,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/dzy1571315598__dsh-fritia-pet/7f800eb0952cbad949769117ef734efbd5e55499/home.png
-  - skin-screenshots/dzy1571315598__dsh-fritia-pet/7f800eb0952cbad949769117ef734efbd5e55499/conversation.png
-  - skin-screenshots/dzy1571315598__dsh-fritia-pet/7f800eb0952cbad949769117ef734efbd5e55499/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -56,9 +52,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1000
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/dzy1571315598__dsh-fritia-pet/7f800eb0952cbad949769117ef734efbd5e55499/home.png
+  - skin-screenshots/dzy1571315598__dsh-fritia-pet/7f800eb0952cbad949769117ef734efbd5e55499/conversation.png
+  - skin-screenshots/dzy1571315598__dsh-fritia-pet/7f800eb0952cbad949769117ef734efbd5e55499/settings.png
+featuredRank: 1000
 releaseUpdatedAt: 2026-10-25T18:22:32.727Z
-metadataUpdatedAt: 2026-12-10T02:50:46.732Z
+metadataUpdatedAt: 2026-12-10T23:18:57.871Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-10T02:50:46.732Z
+updatedAt: 2026-12-10T23:18:57.871Z

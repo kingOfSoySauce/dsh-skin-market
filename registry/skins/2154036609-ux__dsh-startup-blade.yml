@@ -27,8 +27,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/2154036609-ux__dsh-startup-blade/36fdf4809aa849622685f88347a048ac9c69c1bb/home.gif
 screenshots:
   - https://raw.githubusercontent.com/2154036609-ux/dsh-startup-blade/36fdf4809aa849622685f88347a048ac9c69c1bb/docs/preview.png
 listScreenshot: skin-screenshots/2154036609-ux__dsh-startup-blade/36fdf4809aa849622685f88347a048ac9c69c1bb/home.gif
@@ -57,9 +55,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1204
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/2154036609-ux__dsh-startup-blade/36fdf4809aa849622685f88347a048ac9c69c1bb/home.gif
+featuredRank: 1204
 releaseUpdatedAt: 2026-11-15T20:43:38.955Z
-metadataUpdatedAt: 2026-12-10T02:50:27.865Z
+metadataUpdatedAt: 2026-12-10T23:18:57.871Z
 starsUpdatedAt: 2026-11-14T07:53:29.580Z
-updatedAt: 2026-12-10T02:50:27.865Z
+updatedAt: 2026-12-10T23:18:57.871Z

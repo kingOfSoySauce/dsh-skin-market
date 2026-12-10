@@ -28,8 +28,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/aeonsscope__dsh-fellowmoon-theme/313880563bcb89e4fdca779a1f302465297dc74f/home.gif
 screenshots:
   - https://raw.githubusercontent.com/aeonsscope/dsh-fellowmoon-theme/313880563bcb89e4fdca779a1f302465297dc74f/docs/screenshots/preview-window.png
   - https://raw.githubusercontent.com/aeonsscope/dsh-fellowmoon-theme/313880563bcb89e4fdca779a1f302465297dc74f/docs/screenshots/preview-startup.png
@@ -61,9 +59,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1211
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/aeonsscope__dsh-fellowmoon-theme/313880563bcb89e4fdca779a1f302465297dc74f/home.gif
+featuredRank: 1211
 releaseUpdatedAt: 2026-11-15T20:43:45.516Z
-metadataUpdatedAt: 2026-12-10T02:50:31.392Z
+metadataUpdatedAt: 2026-12-10T23:18:57.871Z
 starsUpdatedAt: 2026-11-14T07:53:29.580Z
-updatedAt: 2026-12-10T02:50:31.392Z
+updatedAt: 2026-12-10T23:18:57.871Z

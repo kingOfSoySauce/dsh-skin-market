@@ -14,9 +14,9 @@ tags:
 modes:
   - dark
 install:
-  target: github:la-sandrone/dsh-taller-y-relojeria-de-sandrone#d1c372434d94f9fd5f0667b008fabf0a2d019604&path:/packages/dsh-sandrone-ui-patches
+  target: github:la-sandrone/dsh-taller-y-relojeria-de-sandrone#bef2c92b92ed30aef2e9a59275e474a4e344f583&path:/packages/dsh-sandrone-ui-patches
   version: 0.1.0
-  commit: d1c372434d94f9fd5f0667b008fabf0a2d019604
+  commit: bef2c92b92ed30aef2e9a59275e474a4e344f583
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -45,13 +45,13 @@ health:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: d1c372434d94f9fd5f0667b008fabf0a2d019604
+    commit: bef2c92b92ed30aef2e9a59275e474a4e344f583
     packageVersion: 0.1.0
     scannerVersion: static-v2
     dshVersion: ">=0.1.1-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-04T23:22:00.686Z
+    checkedAt: 2026-12-10T23:21:39.435Z
     findings: []
 license:
   code: MIT
@@ -59,7 +59,7 @@ license:
   notice: 代码MIT；文档CC BY-SA 4.0；Source Serif 4字体OFL，须保留各自许可与署名。
 featuredRank: 1000
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-05T00:16:21.930Z
-metadataUpdatedAt: 2026-12-10T02:51:07.213Z
+releaseUpdatedAt: 2026-12-10T23:21:39.436Z
+metadataUpdatedAt: 2026-12-10T23:21:39.436Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-10T02:51:07.213Z
+updatedAt: 2026-12-10T23:21:39.436Z

@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:mantonlove/dsh-prism-plugin#4d047e9ef5f968f97a84f49ce4baed070d9f7b01
-  version: 3.0.2
-  commit: 4d047e9ef5f968f97a84f49ce4baed070d9f7b01
+  target: github:mantonlove/dsh-prism-plugin#1b4c80bb41fd157184129d6c5da6077c70b52ab7
+  version: 3.0.3
+  commit: 1b4c80bb41fd157184129d6c5da6077c70b52ab7
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-prism-plugin
-    packageVersion: 3.0.2
-    integrity: sha512-MH6DmquYtT6G7Q7msN31IlUVBxiSRGQYqfbWO28h6+RNCIXDqK8B4cYklTlaq0rnefoxah1F7VB2FbycI4A3Ig==
+    packageVersion: 3.0.3
+    integrity: sha512-w6Y7fk0UkhouDygArpNf0cEqBUF0fFhLirCg4oSkQBMW7bzQJrJv84D6ty6jK1dyXEOrF7KZyzaYTXsn52PvgA==
   npm:
     name: dsh-prism-plugin
-    version: 3.0.2
-    integrity: sha512-MH6DmquYtT6G7Q7msN31IlUVBxiSRGQYqfbWO28h6+RNCIXDqK8B4cYklTlaq0rnefoxah1F7VB2FbycI4A3Ig==
+    version: 3.0.3
+    integrity: sha512-w6Y7fk0UkhouDygArpNf0cEqBUF0fFhLirCg4oSkQBMW7bzQJrJv84D6ty6jK1dyXEOrF7KZyzaYTXsn52PvgA==
     repository: https://github.com/mantonlove/dsh-prism-plugin
-    gitHead: 4d047e9ef5f968f97a84f49ce4baed070d9f7b01
+    gitHead: 1b4c80bb41fd157184129d6c5da6077c70b52ab7
 compatibility:
   dsh: ^0.2.2-rc.1
   platform:
@@ -54,20 +54,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 4d047e9ef5f968f97a84f49ce4baed070d9f7b01
-    packageVersion: 3.0.2
+    commit: 1b4c80bb41fd157184129d6c5da6077c70b52ab7
+    packageVersion: 3.0.3
     scannerVersion: static-v2
     dshVersion: ^0.2.2-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-11-27T21:03:58.743Z
+    checkedAt: 2026-12-10T23:19:44.965Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 3
 featuredRank: 1048
-releaseUpdatedAt: 2026-11-27T21:03:59.947Z
-metadataUpdatedAt: 2026-11-27T21:03:59.947Z
+starsSnapshot: 3
+releaseUpdatedAt: 2026-12-10T23:19:45.672Z
+metadataUpdatedAt: 2026-12-10T23:19:45.672Z
 starsUpdatedAt: 2026-10-30T03:53:41.067Z
-updatedAt: 2026-11-27T21:03:59.947Z
+updatedAt: 2026-12-10T23:19:45.672Z
