@@ -1172,16 +1172,6 @@
         "observedAt": "2026-11-14T13:40:24.422Z"
       }
     },
-    "bai111111.dsh.pet.luotianyi": {
-      "schema": "install-policy-v1",
-      "mode": "github",
-      "package": "dsh-pet-luotianyi",
-      "resolved": {
-        "version": "1.4.2",
-        "commit": "34c394d225158f99ff0579afae04c7fa372c55a7",
-        "observedAt": "2026-12-09T23:25:48.654Z"
-      }
-    },
     "baihejiangnan.dsh-custom-wallpaper": {
       "schema": "install-policy-v1",
       "mode": "github",
