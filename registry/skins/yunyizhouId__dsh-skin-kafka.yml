@@ -19,6 +19,9 @@ install:
   target: github:yunyizhouId/dsh-skin-kafka#c1db5ca4de11d64aeeef9a5bc701d9adf5a58a8e
   version: 1.1.0
   commit: c1db5ca4de11d64aeeef9a5bc701d9adf5a58a8e
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.0-rc.1"
   platform:
@@ -28,6 +31,7 @@ screenshots:
   - https://raw.githubusercontent.com/yunyizhouId/dsh-skin-kafka/HEAD/screenshots/02-umbrellas.png
   - https://raw.githubusercontent.com/yunyizhouId/dsh-skin-kafka/HEAD/screenshots/03-monochrome.png
   - https://raw.githubusercontent.com/yunyizhouId/dsh-skin-kafka/HEAD/screenshots/04-light-cone.png
+listScreenshot: https://raw.githubusercontent.com/yunyizhouId/dsh-skin-kafka/c1db5ca4de11d64aeeef9a5bc701d9adf5a58a8e/screenshots/01-key-art.png
 review:
   compatibility: verified
   preview: verified
@@ -41,12 +45,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions: []
+  scan:
+    commit: c1db5ca4de11d64aeeef9a5bc701d9adf5a58a8e
+    packageVersion: 1.1.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.0-rc.1"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-10T23:22:24.717Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-09T22:57:50.662Z
-metadataUpdatedAt: 2026-12-09T22:57:50.662Z
+releaseUpdatedAt: 2026-12-10T23:22:25.619Z
+metadataUpdatedAt: 2026-12-10T23:22:25.619Z
 starsUpdatedAt: 2026-12-09T22:57:50.662Z
-updatedAt: 2026-12-09T22:57:50.662Z
+updatedAt: 2026-12-10T23:22:25.619Z

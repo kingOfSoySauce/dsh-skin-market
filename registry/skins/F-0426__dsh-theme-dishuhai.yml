@@ -28,8 +28,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/F-0426__dsh-theme-dishuhai/7b6c2ea19553a96808177b32907c7875089b3d12/home.gif
 screenshots:
   - https://raw.githubusercontent.com/F-0426/dsh-theme-dishuhai/7b6c2ea19553a96808177b32907c7875089b3d12/assets/screenshot-compare.png
   - https://raw.githubusercontent.com/F-0426/dsh-theme-dishuhai/7b6c2ea19553a96808177b32907c7875089b3d12/assets/screenshot-splash-dark.png
@@ -63,9 +61,11 @@ health:
 license:
   code: SEE LICENSE IN LICENSE (MIT for code, CC BY-NC 4.0 for content)
   commercialUse: false
-featuredRank: 1331
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/F-0426__dsh-theme-dishuhai/7b6c2ea19553a96808177b32907c7875089b3d12/home.gif
+featuredRank: 1331
 releaseUpdatedAt: 2026-11-15T20:44:20.036Z
-metadataUpdatedAt: 2026-12-10T02:50:48.913Z
+metadataUpdatedAt: 2026-12-10T23:18:57.871Z
 starsUpdatedAt: 2026-12-03T14:59:01.226Z
-updatedAt: 2026-12-10T02:50:48.913Z
+updatedAt: 2026-12-10T23:18:57.871Z

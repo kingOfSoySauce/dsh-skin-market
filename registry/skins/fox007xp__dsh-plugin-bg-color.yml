@@ -25,10 +25,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/fox007xp__dsh-plugin-bg-color/66571f91111bfff00615d9b8c80778d66bced690/home.png
-  - skin-screenshots/fox007xp__dsh-plugin-bg-color/66571f91111bfff00615d9b8c80778d66bced690/conversation.png
-  - skin-screenshots/fox007xp__dsh-plugin-bg-color/66571f91111bfff00615d9b8c80778d66bced690/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -57,9 +53,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1605
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/fox007xp__dsh-plugin-bg-color/66571f91111bfff00615d9b8c80778d66bced690/home.png
+  - skin-screenshots/fox007xp__dsh-plugin-bg-color/66571f91111bfff00615d9b8c80778d66bced690/conversation.png
+  - skin-screenshots/fox007xp__dsh-plugin-bg-color/66571f91111bfff00615d9b8c80778d66bced690/settings.png
+featuredRank: 1605
 releaseUpdatedAt: 2026-12-02T10:41:14.532Z
-metadataUpdatedAt: 2026-12-10T02:50:50.737Z
+metadataUpdatedAt: 2026-12-10T23:18:57.871Z
 starsUpdatedAt: 2026-11-29T05:29:07.095Z
-updatedAt: 2026-12-10T02:50:50.737Z
+updatedAt: 2026-12-10T23:18:57.871Z

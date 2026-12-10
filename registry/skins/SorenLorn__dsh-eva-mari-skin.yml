@@ -28,8 +28,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/SorenLorn__dsh-eva-mari-skin/e633a440e6e5e8fe6bf88ef5704439e97ffb4d6d/home.gif
 screenshots:
   - https://raw.githubusercontent.com/SorenLorn/dsh-eva-mari-skin/e633a440e6e5e8fe6bf88ef5704439e97ffb4d6d/assets/bg.jpg
 listScreenshot: skin-screenshots/SorenLorn__dsh-eva-mari-skin/e633a440e6e5e8fe6bf88ef5704439e97ffb4d6d/home.gif
@@ -59,9 +57,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1261
 starsSnapshot: 1
+marketScreenshots:
+  - skin-screenshots/SorenLorn__dsh-eva-mari-skin/e633a440e6e5e8fe6bf88ef5704439e97ffb4d6d/home.gif
+featuredRank: 1261
 releaseUpdatedAt: 2026-11-14T23:48:41.382Z
-metadataUpdatedAt: 2026-12-10T02:50:10.541Z
+metadataUpdatedAt: 2026-12-10T23:18:57.871Z
 starsUpdatedAt: 2026-11-14T07:56:31.671Z
-updatedAt: 2026-12-10T02:50:10.541Z
+updatedAt: 2026-12-10T23:18:57.871Z

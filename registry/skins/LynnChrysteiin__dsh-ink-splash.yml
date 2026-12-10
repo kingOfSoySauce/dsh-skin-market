@@ -26,8 +26,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/LynnChrysteiin__dsh-ink-splash/09df1939ec5299f7c5bbc8c0d53391e745a2b728/moss.gif
 screenshots:
   - https://raw.githubusercontent.com/LynnChrysteiin/dsh-ink-splash/09df1939ec5299f7c5bbc8c0d53391e745a2b728/docs/splash-light.png
   - https://raw.githubusercontent.com/LynnChrysteiin/dsh-ink-splash/09df1939ec5299f7c5bbc8c0d53391e745a2b728/docs/splash-dark.png
@@ -63,9 +61,11 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1395
 starsSnapshot: 0
+marketScreenshots:
+  - skin-screenshots/LynnChrysteiin__dsh-ink-splash/09df1939ec5299f7c5bbc8c0d53391e745a2b728/moss.gif
+featuredRank: 1395
 releaseUpdatedAt: 2026-11-15T20:45:09.280Z
-metadataUpdatedAt: 2026-12-10T02:51:16.004Z
+metadataUpdatedAt: 2026-12-10T23:18:57.871Z
 starsUpdatedAt: 2026-11-14T11:57:59.992Z
-updatedAt: 2026-12-10T02:51:16.004Z
+updatedAt: 2026-12-10T23:18:57.871Z

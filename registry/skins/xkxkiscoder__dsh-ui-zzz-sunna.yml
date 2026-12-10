@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:xkxkiscoder/dsh-ui-zzz-sunna#ff1010ec0939a4e46da176366706f93a01bbcaae
-  version: 0.2.0
-  commit: ff1010ec0939a4e46da176366706f93a01bbcaae
+  target: github:xkxkiscoder/dsh-ui-zzz-sunna#d79ff6a7e11cd59a1a5906e233f34e0f9113dd5a
+  version: 0.2.1
+  commit: d79ff6a7e11cd59a1a5906e233f34e0f9113dd5a
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-ui-zzz-sunna
-    packageVersion: 0.2.0
-    integrity: sha512-XQUfHwPvdNaW7iox8o3msgPXR7SaMJnHq4gevRj1iZEoqNbfNqycbqqMzKgYzR58HFUqD2VSl8ukDtgQIWtKkQ==
+    packageVersion: 0.2.1
+    integrity: sha512-ZupCDxD0MDA4PxDbVECIf9OxhfyWnEn3cO26g4wOVWMlEeOJPYAcQ9p+rlXQzzeJVKMXAA2+zkVUABHMUoTZcg==
   npm:
     name: dsh-ui-zzz-sunna
-    version: 0.2.0
-    integrity: sha512-XQUfHwPvdNaW7iox8o3msgPXR7SaMJnHq4gevRj1iZEoqNbfNqycbqqMzKgYzR58HFUqD2VSl8ukDtgQIWtKkQ==
+    version: 0.2.1
+    integrity: sha512-ZupCDxD0MDA4PxDbVECIf9OxhfyWnEn3cO26g4wOVWMlEeOJPYAcQ9p+rlXQzzeJVKMXAA2+zkVUABHMUoTZcg==
     repository: https://github.com/xkxkiscoder/dsh-ui-zzz-sunna
-    gitHead: ff1010ec0939a4e46da176366706f93a01bbcaae
+    gitHead: d79ff6a7e11cd59a1a5906e233f34e0f9113dd5a
 compatibility:
   dsh: 0.1.5-alpha.2
   platform:
@@ -57,13 +57,13 @@ health:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: ff1010ec0939a4e46da176366706f93a01bbcaae
-    packageVersion: 0.2.0
+    commit: d79ff6a7e11cd59a1a5906e233f34e0f9113dd5a
+    packageVersion: 0.2.1
     scannerVersion: static-v2
     dshVersion: 0.1.5-alpha.2
     mode: static
     result: unknown
-    checkedAt: 2026-12-05T20:17:00.455Z
+    checkedAt: 2026-12-10T23:22:19.008Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -72,7 +72,7 @@ license:
   commercialUse: false
 featuredRank: 1000
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-05T20:17:01.726Z
-metadataUpdatedAt: 2026-12-05T20:17:01.726Z
+releaseUpdatedAt: 2026-12-10T23:22:20.055Z
+metadataUpdatedAt: 2026-12-10T23:22:20.055Z
 starsUpdatedAt: 2026-10-05T06:03:46.430Z
-updatedAt: 2026-12-05T20:17:01.726Z
+updatedAt: 2026-12-10T23:22:20.055Z

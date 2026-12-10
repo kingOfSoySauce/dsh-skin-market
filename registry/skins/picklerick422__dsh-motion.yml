@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:picklerick422/dsh-motion#abf2d744888cbd6e4b9864cfd0134efb6dcf5270
-  version: 1.0.0
-  commit: abf2d744888cbd6e4b9864cfd0134efb6dcf5270
+  target: github:picklerick422/dsh-motion#44aa534b017dc5f0f2e291bb778fb0cf10b2b162
+  version: 1.1.0
+  commit: 44aa534b017dc5f0f2e291bb778fb0cf10b2b162
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -47,20 +47,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: abf2d744888cbd6e4b9864cfd0134efb6dcf5270
-    packageVersion: 1.0.0
+    commit: 44aa534b017dc5f0f2e291bb778fb0cf10b2b162
+    packageVersion: 1.1.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:48:24.627Z
+    checkedAt: 2026-12-10T23:20:44.425Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1251
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-14T23:48:25.106Z
-metadataUpdatedAt: 2026-11-14T23:48:25.106Z
+releaseUpdatedAt: 2026-12-10T23:20:44.923Z
+metadataUpdatedAt: 2026-12-10T23:20:44.923Z
 starsUpdatedAt: 2026-11-14T07:56:31.671Z
-updatedAt: 2026-11-14T23:48:25.106Z
+updatedAt: 2026-12-10T23:20:44.923Z
