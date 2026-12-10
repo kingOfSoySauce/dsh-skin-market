@@ -24,6 +24,8 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/stevenfeifei__rain-ocean-skin/2d6ea273d54e656c862096f0edc2e8742bccf65b/home.gif
 screenshots: []
 listScreenshot: skin-screenshots/stevenfeifei__rain-ocean-skin/2d6ea273d54e656c862096f0edc2e8742bccf65b/home.gif
 review:
@@ -54,11 +56,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/stevenfeifei__rain-ocean-skin/2d6ea273d54e656c862096f0edc2e8742bccf65b/home.gif
 featuredRank: 1000
+starsSnapshot: 0
 releaseUpdatedAt: 2026-11-15T20:45:46.490Z
-metadataUpdatedAt: 2026-12-03T14:59:01.226Z
+metadataUpdatedAt: 2026-12-10T02:51:36.530Z
 starsUpdatedAt: 2026-11-14T21:10:03.131Z
-updatedAt: 2026-12-03T14:59:01.226Z
+updatedAt: 2026-12-10T02:51:36.530Z

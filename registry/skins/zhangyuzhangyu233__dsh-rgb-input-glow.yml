@@ -24,6 +24,9 @@ compatibility:
   dsh: ^1.0.0
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/zhangyuzhangyu233__dsh-rgb-input-glow/0c182b06f3f7e6b03d860dd8fb45e5544188e704/home.png
+  - skin-screenshots/zhangyuzhangyu233__dsh-rgb-input-glow/0c182b06f3f7e6b03d860dd8fb45e5544188e704/conversation.png
 screenshots: []
 review:
   compatibility: verified
@@ -52,12 +55,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/zhangyuzhangyu233__dsh-rgb-input-glow/0c182b06f3f7e6b03d860dd8fb45e5544188e704/home.png
-  - skin-screenshots/zhangyuzhangyu233__dsh-rgb-input-glow/0c182b06f3f7e6b03d860dd8fb45e5544188e704/conversation.png
 featuredRank: 1000
+starsSnapshot: 0
 releaseUpdatedAt: 2026-10-25T18:22:32.727Z
-metadataUpdatedAt: 2026-12-03T14:59:01.226Z
+metadataUpdatedAt: 2026-12-10T02:52:04.442Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-03T14:59:01.226Z
+updatedAt: 2026-12-10T02:52:04.442Z

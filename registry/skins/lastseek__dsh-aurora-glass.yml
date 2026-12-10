@@ -24,6 +24,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/lastseek__dsh-aurora-glass/3c037b90b1d6dcebef9558d4368cce392c490e0a/home.png
+  - skin-screenshots/lastseek__dsh-aurora-glass/3c037b90b1d6dcebef9558d4368cce392c490e0a/conversation.png
+  - skin-screenshots/lastseek__dsh-aurora-glass/3c037b90b1d6dcebef9558d4368cce392c490e0a/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -51,13 +55,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/lastseek__dsh-aurora-glass/3c037b90b1d6dcebef9558d4368cce392c490e0a/home.png
-  - skin-screenshots/lastseek__dsh-aurora-glass/3c037b90b1d6dcebef9558d4368cce392c490e0a/conversation.png
-  - skin-screenshots/lastseek__dsh-aurora-glass/3c037b90b1d6dcebef9558d4368cce392c490e0a/settings.png
 featuredRank: 1611
+starsSnapshot: 0
 releaseUpdatedAt: 2026-12-02T10:41:46.434Z
-metadataUpdatedAt: 2026-12-02T23:22:34.681Z
+metadataUpdatedAt: 2026-12-10T02:51:07.581Z
 starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-12-02T23:22:34.681Z
+updatedAt: 2026-12-10T02:51:07.581Z

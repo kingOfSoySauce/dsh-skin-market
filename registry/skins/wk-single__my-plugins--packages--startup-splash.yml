@@ -28,6 +28,8 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/wk-single__my-plugins--packages--startup-splash/c761b53e9e57519744036362ec2abf52db5860de/launch.gif
 screenshots:
   - https://raw.githubusercontent.com/wk-single/my-plugins/c761b53e9e57519744036362ec2abf52db5860de/docs/splash.webp
 listScreenshot: skin-screenshots/wk-single__my-plugins--packages--startup-splash/c761b53e9e57519744036362ec2abf52db5860de/launch.gif
@@ -57,11 +59,9 @@ health:
 license:
   code: Apache-2.0
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/wk-single__my-plugins--packages--startup-splash/c761b53e9e57519744036362ec2abf52db5860de/launch.gif
 featuredRank: 1153
+starsSnapshot: 0
 releaseUpdatedAt: 2026-11-14T00:24:54.981Z
-metadataUpdatedAt: 2026-12-03T14:59:01.226Z
+metadataUpdatedAt: 2026-12-10T02:51:49.903Z
 starsUpdatedAt: 2026-11-13T04:37:09.826Z
-updatedAt: 2026-12-03T14:59:01.226Z
+updatedAt: 2026-12-10T02:51:49.903Z

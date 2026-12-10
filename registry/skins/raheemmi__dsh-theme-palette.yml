@@ -25,6 +25,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/home.png
+  - skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/conversation.png
+  - skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -52,13 +56,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/home.png
-  - skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/conversation.png
-  - skin-screenshots/raheemmi__dsh-theme-palette/b0486fdea6f97fbe559414e044af42b50b5b9e47/settings.png
 featuredRank: 1619
+starsSnapshot: 0
 releaseUpdatedAt: 2026-12-02T10:42:28.008Z
-metadataUpdatedAt: 2026-12-05T00:16:21.930Z
+metadataUpdatedAt: 2026-12-10T02:51:27.587Z
 starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-12-05T00:16:21.930Z
+updatedAt: 2026-12-10T02:51:27.587Z

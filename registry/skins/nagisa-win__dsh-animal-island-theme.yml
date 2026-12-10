@@ -25,6 +25,10 @@ compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/home.png
+  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/conversation.png
+  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -54,13 +58,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/home.png
-  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/conversation.png
-  - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/settings.png
 featuredRank: 1617
+starsSnapshot: 1
 releaseUpdatedAt: 2026-12-02T10:42:12.206Z
-metadataUpdatedAt: 2026-12-02T23:22:34.681Z
+metadataUpdatedAt: 2026-12-10T02:49:59.704Z
 starsUpdatedAt: 2026-12-02T10:42:12.206Z
-updatedAt: 2026-12-02T23:22:34.681Z
+updatedAt: 2026-12-10T02:49:59.704Z

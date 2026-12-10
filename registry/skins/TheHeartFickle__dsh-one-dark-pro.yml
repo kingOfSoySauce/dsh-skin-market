@@ -25,6 +25,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/TheHeartFickle__dsh-one-dark-pro/0071f108f84eff24f3ba44c3eb7176dbfafadba7/home.png
+  - skin-screenshots/TheHeartFickle__dsh-one-dark-pro/0071f108f84eff24f3ba44c3eb7176dbfafadba7/conversation.png
+  - skin-screenshots/TheHeartFickle__dsh-one-dark-pro/0071f108f84eff24f3ba44c3eb7176dbfafadba7/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -53,13 +57,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/TheHeartFickle__dsh-one-dark-pro/0071f108f84eff24f3ba44c3eb7176dbfafadba7/home.png
-  - skin-screenshots/TheHeartFickle__dsh-one-dark-pro/0071f108f84eff24f3ba44c3eb7176dbfafadba7/conversation.png
-  - skin-screenshots/TheHeartFickle__dsh-one-dark-pro/0071f108f84eff24f3ba44c3eb7176dbfafadba7/settings.png
 featuredRank: 1623
+starsSnapshot: 0
 releaseUpdatedAt: 2026-12-02T10:42:53.353Z
-metadataUpdatedAt: 2026-12-02T23:22:34.681Z
+metadataUpdatedAt: 2026-12-10T02:51:39.457Z
 starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-12-02T23:22:34.681Z
+updatedAt: 2026-12-10T02:51:39.457Z

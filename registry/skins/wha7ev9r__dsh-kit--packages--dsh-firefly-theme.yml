@@ -35,6 +35,10 @@ compatibility:
   dsh: 0.1.7-rc.2
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/home.png
+  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/conversation.png
+  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -64,13 +68,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/home.png
-  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/conversation.png
-  - skin-screenshots/wha7ev9r__dsh-kit--packages--dsh-firefly-theme/b2cdab32b0e0b7cd01d5e3b29fa0329f4cc3e868/settings.png
 featuredRank: 1634
+starsSnapshot: 0
 releaseUpdatedAt: 2026-12-02T10:43:10.396Z
-metadataUpdatedAt: 2026-12-02T23:22:34.681Z
+metadataUpdatedAt: 2026-12-10T02:51:48.695Z
 starsUpdatedAt: 2026-11-29T05:29:39.477Z
-updatedAt: 2026-12-02T23:22:34.681Z
+updatedAt: 2026-12-10T02:51:48.695Z

@@ -25,6 +25,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/ugolnikov__dsh-gothic-theme/0f4778b6945eaf290ac5ef92c271ea90d4bd102c/home.png
+  - skin-screenshots/ugolnikov__dsh-gothic-theme/0f4778b6945eaf290ac5ef92c271ea90d4bd102c/conversation.png
+  - skin-screenshots/ugolnikov__dsh-gothic-theme/0f4778b6945eaf290ac5ef92c271ea90d4bd102c/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -52,13 +56,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/ugolnikov__dsh-gothic-theme/0f4778b6945eaf290ac5ef92c271ea90d4bd102c/home.png
-  - skin-screenshots/ugolnikov__dsh-gothic-theme/0f4778b6945eaf290ac5ef92c271ea90d4bd102c/conversation.png
-  - skin-screenshots/ugolnikov__dsh-gothic-theme/0f4778b6945eaf290ac5ef92c271ea90d4bd102c/settings.png
 featuredRank: 1629
+starsSnapshot: 0
 releaseUpdatedAt: 2026-12-02T10:43:02.408Z
-metadataUpdatedAt: 2026-12-02T23:22:34.681Z
+metadataUpdatedAt: 2026-12-10T02:51:44.230Z
 starsUpdatedAt: 2026-11-29T05:29:39.477Z
-updatedAt: 2026-12-02T23:22:34.681Z
+updatedAt: 2026-12-10T02:51:44.230Z

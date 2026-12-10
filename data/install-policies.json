@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T23:25:48.654Z",
+  "generatedAt": "2026-12-10T02:52:18.719Z",
   "policies": {
     "01virex.dsh-deepshub": {
       "schema": "install-policy-v1",
@@ -6962,8 +6962,8 @@
       "package": "@nonamelego/dsh-catppuccin",
       "resolved": {
         "version": "0.7.6-beta.1",
-        "commit": "3730b60dfb33ab7b3bed4c59ac56f77f04c51ce4",
-        "observedAt": "2026-12-02T23:28:53.757Z"
+        "commit": "c4e6a3e91062eb8281f5927e22d65b5b63db4130",
+        "observedAt": "2026-12-10T02:52:18.719Z"
       }
     },
     "nortr0m.dsh.dota2.pet": {
@@ -7037,11 +7037,11 @@
       "mode": "npm",
       "package": "@nzlov/dsh-bing-wallpaper",
       "resolved": {
-        "version": "1.12.2",
-        "commit": "2c12cdb5dfe3b08be1239b04b673bbc27b9bd11b",
-        "integrity": "sha512-MnQoXxXFnl9iIFmzXGZ05xXq+48zfjF4HOziZFYAbLDwUuwwAaFS7wT7JCkZfCbINzCh5pSK3FlFFDYgr+VbiA==",
-        "gitHead": "2c12cdb5dfe3b08be1239b04b673bbc27b9bd11b",
-        "observedAt": "2026-12-08T01:47:23.801Z"
+        "version": "1.13.2",
+        "commit": "9175c947b0f367a87ab49cbf6ce2a5b5a8ec5c7f",
+        "integrity": "sha512-zbaXTJ/AEciyauwfWVZ1XsNyd58UgG491VWIYelx1BN1nEdhbbn8GB7IL58hW5Eh+5NHJ9TMiCfdgX6FY/e4AQ==",
+        "gitHead": "9175c947b0f367a87ab49cbf6ce2a5b5a8ec5c7f",
+        "observedAt": "2026-12-10T02:52:18.719Z"
       }
     },
     "ob.labs.dsh.pet": {

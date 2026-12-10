@@ -25,6 +25,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/WPH666-py__ai-new-skin/2c14fe8637b5879716a4e6cba452c51084b7eebe/home.png
+  - skin-screenshots/WPH666-py__ai-new-skin/2c14fe8637b5879716a4e6cba452c51084b7eebe/conversation.png
+  - skin-screenshots/WPH666-py__ai-new-skin/2c14fe8637b5879716a4e6cba452c51084b7eebe/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -53,13 +57,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/WPH666-py__ai-new-skin/2c14fe8637b5879716a4e6cba452c51084b7eebe/home.png
-  - skin-screenshots/WPH666-py__ai-new-skin/2c14fe8637b5879716a4e6cba452c51084b7eebe/conversation.png
-  - skin-screenshots/WPH666-py__ai-new-skin/2c14fe8637b5879716a4e6cba452c51084b7eebe/settings.png
 featuredRank: 1633
+starsSnapshot: 1
 releaseUpdatedAt: 2026-12-02T10:43:13.852Z
-metadataUpdatedAt: 2026-12-02T23:22:34.681Z
+metadataUpdatedAt: 2026-12-10T02:50:17.130Z
 starsUpdatedAt: 2026-12-08T01:43:26.572Z
-updatedAt: 2026-12-08T01:43:26.572Z
+updatedAt: 2026-12-10T02:50:17.130Z

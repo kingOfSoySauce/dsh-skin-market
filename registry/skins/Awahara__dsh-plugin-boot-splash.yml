@@ -28,6 +28,8 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Awahara__dsh-plugin-boot-splash/bba4c684c048396cc5cfec26f0ca6d520f5c04dc/home.gif
 screenshots:
   - https://raw.githubusercontent.com/Awahara/dsh-plugin-boot-splash/bba4c684c048396cc5cfec26f0ca6d520f5c04dc/docs/screenshots/draw.png
   - https://raw.githubusercontent.com/Awahara/dsh-plugin-boot-splash/bba4c684c048396cc5cfec26f0ca6d520f5c04dc/docs/screenshots/run.png
@@ -58,11 +60,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/Awahara__dsh-plugin-boot-splash/bba4c684c048396cc5cfec26f0ca6d520f5c04dc/home.gif
 featuredRank: 1298
+starsSnapshot: 0
 releaseUpdatedAt: 2026-11-15T20:43:55.646Z
-metadataUpdatedAt: 2026-12-03T14:59:01.226Z
+metadataUpdatedAt: 2026-12-10T02:50:34.389Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-12-03T14:59:01.226Z
+updatedAt: 2026-12-10T02:50:34.389Z

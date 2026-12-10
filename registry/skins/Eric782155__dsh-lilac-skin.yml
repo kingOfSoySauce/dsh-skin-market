@@ -25,6 +25,10 @@ compatibility:
   dsh: ">=0.2.2-rc.5"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/home.png
+  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/conversation.png
+  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -53,13 +57,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/home.png
-  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/conversation.png
-  - skin-screenshots/Eric782155__dsh-lilac-skin/9a9fc44aebd0762991ae2329538bc6f83e6c1f9a/settings.png
 featuredRank: 1603
+starsSnapshot: 0
 releaseUpdatedAt: 2026-12-02T10:41:09.687Z
-metadataUpdatedAt: 2026-12-02T23:22:34.681Z
+metadataUpdatedAt: 2026-12-10T02:50:48.107Z
 starsUpdatedAt: 2026-11-29T05:29:07.095Z
-updatedAt: 2026-12-02T23:22:34.681Z
+updatedAt: 2026-12-10T02:50:48.107Z
