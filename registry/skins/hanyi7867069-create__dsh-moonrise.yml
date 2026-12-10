@@ -24,6 +24,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/hanyi7867069-create__dsh-moonrise/4e8029680754eafa5fa738fea3f03ac2c605c138/home.png
+  - skin-screenshots/hanyi7867069-create__dsh-moonrise/4e8029680754eafa5fa738fea3f03ac2c605c138/conversation.png
+  - skin-screenshots/hanyi7867069-create__dsh-moonrise/4e8029680754eafa5fa738fea3f03ac2c605c138/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -51,13 +55,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/hanyi7867069-create__dsh-moonrise/4e8029680754eafa5fa738fea3f03ac2c605c138/home.png
-  - skin-screenshots/hanyi7867069-create__dsh-moonrise/4e8029680754eafa5fa738fea3f03ac2c605c138/conversation.png
-  - skin-screenshots/hanyi7867069-create__dsh-moonrise/4e8029680754eafa5fa738fea3f03ac2c605c138/settings.png
 featuredRank: 178
+starsSnapshot: 0
 releaseUpdatedAt: 2026-08-23T05:33:41.338Z
-metadataUpdatedAt: 2026-12-03T14:59:01.226Z
+metadataUpdatedAt: 2026-12-10T02:50:54.989Z
 starsUpdatedAt: 2026-09-09T21:40:21.587Z
-updatedAt: 2026-12-03T14:59:01.226Z
+updatedAt: 2026-12-10T02:50:54.989Z

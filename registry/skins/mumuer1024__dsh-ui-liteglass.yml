@@ -45,19 +45,17 @@ listScreenshot: https://raw.githubusercontent.com/mumuer1024/dsh-ui-liteglass/58
 review:
   compatibility: verified
   preview: verified
-  installation: manual-only
+  installation: verified
 health:
   status: improvements
   checks:
-    readmeScreenshots: improve
+    readmeScreenshots: pass
     compatibility: improve
-    installation: improve
+    installation: pass
     installCommand: pass
     topic: pass
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
-    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
-    - README 图片未通过文件、尺寸或图片 hash 检查，请补充可核验的运行截图。
   scan:
     commit: f08c6a169b7bf965927bb0ec3f666a668db1d53e
     packageVersion: 0.2.5
@@ -73,6 +71,6 @@ license:
 featuredRank: 0
 starsSnapshot: 1
 releaseUpdatedAt: 2026-11-14T00:23:58.740Z
-metadataUpdatedAt: 2026-12-08T23:36:02.533Z
+metadataUpdatedAt: 2026-12-10T02:50:00.023Z
 starsUpdatedAt: 2026-08-29T03:15:03.801Z
-updatedAt: 2026-12-08T23:36:02.533Z
+updatedAt: 2026-12-10T02:50:00.023Z

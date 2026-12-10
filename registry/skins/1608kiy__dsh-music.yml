@@ -24,6 +24,10 @@ compatibility:
   dsh: ^0.1.0-rc.6
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/1608kiy__dsh-music/0c0bfe03e1b63a58ab99d605740e1833168802dd/home.png
+  - skin-screenshots/1608kiy__dsh-music/0c0bfe03e1b63a58ab99d605740e1833168802dd/conversation.png
+  - skin-screenshots/1608kiy__dsh-music/0c0bfe03e1b63a58ab99d605740e1833168802dd/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -51,13 +55,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/1608kiy__dsh-music/0c0bfe03e1b63a58ab99d605740e1833168802dd/home.png
-  - skin-screenshots/1608kiy__dsh-music/0c0bfe03e1b63a58ab99d605740e1833168802dd/conversation.png
-  - skin-screenshots/1608kiy__dsh-music/0c0bfe03e1b63a58ab99d605740e1833168802dd/settings.png
 featuredRank: 0
+starsSnapshot: 0
 releaseUpdatedAt: 2026-10-27T05:10:00.000Z
-metadataUpdatedAt: 2026-12-03T14:59:01.226Z
+metadataUpdatedAt: 2026-12-10T02:50:27.197Z
 starsUpdatedAt: 2026-10-27T05:10:00.000Z
-updatedAt: 2026-12-03T14:59:01.226Z
+updatedAt: 2026-12-10T02:50:27.197Z

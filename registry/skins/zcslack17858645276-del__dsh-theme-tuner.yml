@@ -25,6 +25,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/zcslack17858645276-del__dsh-theme-tuner/18f784cdec8337b449e82d6d7ee91573704b28a0/home.png
+  - skin-screenshots/zcslack17858645276-del__dsh-theme-tuner/18f784cdec8337b449e82d6d7ee91573704b28a0/conversation.png
+  - skin-screenshots/zcslack17858645276-del__dsh-theme-tuner/18f784cdec8337b449e82d6d7ee91573704b28a0/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -54,13 +58,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/zcslack17858645276-del__dsh-theme-tuner/18f784cdec8337b449e82d6d7ee91573704b28a0/home.png
-  - skin-screenshots/zcslack17858645276-del__dsh-theme-tuner/18f784cdec8337b449e82d6d7ee91573704b28a0/conversation.png
-  - skin-screenshots/zcslack17858645276-del__dsh-theme-tuner/18f784cdec8337b449e82d6d7ee91573704b28a0/settings.png
 featuredRank: 1639
+starsSnapshot: 0
 releaseUpdatedAt: 2026-12-02T23:28:29.587Z
-metadataUpdatedAt: 2026-12-03T14:59:01.226Z
+metadataUpdatedAt: 2026-12-10T02:52:02.337Z
 starsUpdatedAt: 2026-11-29T05:29:39.477Z
-updatedAt: 2026-12-03T14:59:01.226Z
+updatedAt: 2026-12-10T02:52:02.337Z

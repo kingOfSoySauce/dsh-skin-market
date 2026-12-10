@@ -26,6 +26,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Denghui1835__njau-ca-dsh--packages--brand/7f3203aad595db131a4b13054644347daeb191ef/home.png
+  - skin-screenshots/Denghui1835__njau-ca-dsh--packages--brand/7f3203aad595db131a4b13054644347daeb191ef/conversation.png
+  - skin-screenshots/Denghui1835__njau-ca-dsh--packages--brand/7f3203aad595db131a4b13054644347daeb191ef/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -55,13 +59,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/Denghui1835__njau-ca-dsh--packages--brand/7f3203aad595db131a4b13054644347daeb191ef/home.png
-  - skin-screenshots/Denghui1835__njau-ca-dsh--packages--brand/7f3203aad595db131a4b13054644347daeb191ef/conversation.png
-  - skin-screenshots/Denghui1835__njau-ca-dsh--packages--brand/7f3203aad595db131a4b13054644347daeb191ef/settings.png
 featuredRank: 1601
+starsSnapshot: 0
 releaseUpdatedAt: 2026-12-02T10:41:01.391Z
-metadataUpdatedAt: 2026-12-02T23:22:34.681Z
+metadataUpdatedAt: 2026-12-10T02:50:44.404Z
 starsUpdatedAt: 2026-11-29T05:29:07.095Z
-updatedAt: 2026-12-02T23:22:34.681Z
+updatedAt: 2026-12-10T02:50:44.404Z
