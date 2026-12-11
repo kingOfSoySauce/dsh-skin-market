@@ -9654,16 +9654,6 @@
         "observedAt": "2026-11-14T23:50:15.754Z"
       }
     },
-    "wangxuyang1221.dsh.skin.wuhu.traffic.agent": {
-      "schema": "install-policy-v1",
-      "mode": "github",
-      "package": "@wuhu-traffic/dsh-client-ui-skin",
-      "resolved": {
-        "version": "0.1.0",
-        "commit": "926f2cd1ca450ab44e1fc6cf108426a55c5cfed0",
-        "observedAt": "2026-11-14T23:50:15.754Z"
-      }
-    },
     "wanxi123w.dsh-theme-theresa": {
       "schema": "install-policy-v1",
       "mode": "github",
@@ -10160,18 +10150,6 @@
         "version": "0.1.0",
         "commit": "74ff7d05cd86425502176399c60ea7dbcad5333f",
         "observedAt": "2026-11-14T23:50:15.754Z"
-      }
-    },
-    "xiang9916.dsh.claude.skin": {
-      "schema": "install-policy-v1",
-      "mode": "npm",
-      "package": "dsh-claude-skin",
-      "resolved": {
-        "version": "0.2.2-rc.5",
-        "commit": "b21218554e97dbaa7e48c9d766441a7af031354a",
-        "integrity": "sha512-0OUgIbrlDmTwrSIq5ZxmJNO+mGhtdeCKl1MpaNsMXJtkQ+/AROOktj99fLl3rP+sLvxgkCMeV/gAU+/r7qSQ/w==",
-        "gitHead": "b21218554e97dbaa7e48c9d766441a7af031354a",
-        "observedAt": "2026-11-19T20:23:44.066Z"
       }
     },
     "xiao000xue.dsh.music.local": {
@@ -11104,16 +11082,6 @@
         "version": "1.4.0",
         "commit": "4e99debe139aa2bd28a39af29cb94cabb3e2b662",
         "observedAt": "2026-11-14T23:50:15.754Z"
-      }
-    },
-    "ywleeo.dsh-image-preview-ywleeo": {
-      "schema": "install-policy-v1",
-      "mode": "github",
-      "package": "dsh-image-preview",
-      "resolved": {
-        "version": "0.2.3",
-        "commit": "c1653ffe7b62571edf2e893f584677d42d13f5e1",
-        "observedAt": "2026-12-10T23:22:40.408Z"
       }
     },
     "ywxtxws.dsh.theme.redshift": {
