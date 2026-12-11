@@ -17,22 +17,22 @@ modes:
   - light
   - dark
 install:
-  target: github:hairyf/dsh-pet-lite#204993023854ca79987e1e8a535fd6dff779ba5a
-  version: 0.2.6
-  commit: 204993023854ca79987e1e8a535fd6dff779ba5a
+  target: github:hairyf/dsh-pet-lite#65b9dc0709fe28c2cef201995455fa917f66ad57
+  version: 0.2.7
+  commit: 65b9dc0709fe28c2cef201995455fa917f66ad57
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-pet-lite
-    packageVersion: 0.2.6
-    integrity: sha512-8qBZhLcihU0e2IviwD6mDWb8HyKBxyWmISkKbS0dsrGqOTfHQvGdAc78ZTzyy5rWgTXsst6PwJeNmfLhgO13Yg==
-  allowBuild: dsh-pet-lite@https://codeload.github.com/hairyf/dsh-pet-lite/tar.gz/204993023854ca79987e1e8a535fd6dff779ba5a
+    packageVersion: 0.2.7
+    integrity: sha512-ZWDMkzw35Qlw42AnnulQM6ec/FET/gdZEMKqKvsJMb/zFmYZKOJHU+99W7xuHM4+H4byDes+QdEfAGB55ApfVQ==
+  allowBuild: dsh-pet-lite@https://codeload.github.com/hairyf/dsh-pet-lite/tar.gz/65b9dc0709fe28c2cef201995455fa917f66ad57
   npm:
     name: dsh-pet-lite
-    version: 0.2.6
-    integrity: sha512-8qBZhLcihU0e2IviwD6mDWb8HyKBxyWmISkKbS0dsrGqOTfHQvGdAc78ZTzyy5rWgTXsst6PwJeNmfLhgO13Yg==
+    version: 0.2.7
+    integrity: sha512-ZWDMkzw35Qlw42AnnulQM6ec/FET/gdZEMKqKvsJMb/zFmYZKOJHU+99W7xuHM4+H4byDes+QdEfAGB55ApfVQ==
     repository: https://github.com/hairyf/dsh-pet-lite
-    gitHead: 204993023854ca79987e1e8a535fd6dff779ba5a
+    gitHead: 65b9dc0709fe28c2cef201995455fa917f66ad57
 compatibility:
   dsh: unverified
   platform:
@@ -56,19 +56,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 204993023854ca79987e1e8a535fd6dff779ba5a
-    packageVersion: 0.2.6
+    commit: 65b9dc0709fe28c2cef201995455fa917f66ad57
+    packageVersion: 0.2.7
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-02T10:39:28.887Z
+    checkedAt: 2026-12-11T05:43:34.455Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1223
-releaseUpdatedAt: 2026-12-02T10:39:29.528Z
-metadataUpdatedAt: 2026-12-02T10:39:29.528Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-11T05:43:34.812Z
+metadataUpdatedAt: 2026-12-11T05:43:34.812Z
 starsUpdatedAt: 2026-11-14T07:55:24.352Z
-updatedAt: 2026-12-02T10:39:29.528Z
+updatedAt: 2026-12-11T05:43:34.812Z

@@ -3705,21 +3705,6 @@ GitHub：[Wang341223/dsh-umbrella-startup](https://github.com/Wang341223/dsh-umb
 
 <!-- /dsh-admission:wang341223.dsh.umbrella.startup -->
 
-<!-- dsh-admission:wangxuyang1221.dsh.skin.wuhu.traffic.agent -->
-<a id="recent-2026-11-15-wangxuyang1221-dsh-skin-wuhu-traffic-agent"></a>
-
-## 2026-11-15 · 芜湖交管警用智能体皮肤
-
-作者：wangxuyang1221
-
-把品牌区、徽标和页面标题换成芜湖市公安交管标识，配深蓝配色、直线边框、装饰刻度与中文会话状态标签，空态欢迎语也一并替换；任务看板、SSH、插件市场、会话列表与消息发送等仍由原有界面提供，卸载时恢复 DOM、属性、标题、favicon 与样式变量。
-
-GitHub：[wangxuyang1221/dsh-skin-wuhu-traffic-agent](https://github.com/wangxuyang1221/dsh-skin-wuhu-traffic-agent)
-
-<img src="https://raw.githubusercontent.com/wangxuyang1221/dsh-skin-wuhu-traffic-agent/926f2cd1ca450ab44e1fc6cf108426a55c5cfed0/preview/dark.png" width="60%" alt="芜湖交管警用智能体皮肤">
-
-<!-- /dsh-admission:wangxuyang1221.dsh.skin.wuhu.traffic.agent -->
-
 <!-- dsh-admission:wsljc.dsh.skin.kit -->
 <a id="recent-2026-11-15-wsljc-dsh-skin-kit"></a>
 
@@ -6073,21 +6058,6 @@ GitHub：[xerxescom/dsh-theme-inkstone](https://github.com/xerxescom/dsh-theme-i
 <img src="https://raw.githubusercontent.com/xerxescom/dsh-theme-inkstone/6d354719010986ca0fbeebca3f5f0379b4319e46/preview.png" width="60%" alt="砚">
 
 <!-- /dsh-admission:xerxescom.dsh.theme.inkstone -->
-
-<!-- dsh-admission:xiang9916.dsh.claude.skin -->
-<a id="recent-2026-11-15-xiang9916-dsh-claude-skin"></a>
-
-## 2026-11-15 · Claude 风格皮肤
-
-作者：xiang9916
-
-Claude 风格界面皮肤：暖黑 #141413 画布配陶橙 #d97757 点缀，代码块、行内代码与菜单一起调暖，语法高亮用陶土、橄榄、琥珀与薰衣草色；内置 Anthropic 字体模式（Sans／Serif／Mono，中文另配思源宋体），亮暗跟随宿主切换。
-
-GitHub：[xiang9916/dsh-claude-skin](https://github.com/xiang9916/dsh-claude-skin)
-
-<img src="https://raw.githubusercontent.com/xiang9916/dsh-claude-skin/bf03c1c796280623cff566c1001ee530e8c13bbf/docs/dark.png" width="60%" alt="Claude 风格皮肤">
-
-<!-- /dsh-admission:xiang9916.dsh.claude.skin -->
 
 <!-- dsh-admission:xiaoli.asuna.dsh.theme.endfield.style -->
 <a id="recent-2026-11-15-xiaoli-asuna-dsh-theme-endfield-style"></a>
@@ -8898,17 +8868,6 @@ GitHub：[CAPTAIN1275/dsh-ui-web](https://github.com/CAPTAIN1275/dsh-ui-web)
 <!-- DSH_SKIN_MARKET_AUTO_RECENT:START -->
 ## 自动同步更新
 
-<!-- dsh-auto-entry:xkxkiscoder.dsh.ui.zzz.sunna -->
-### 2026-12-11 · 千夏 · 绝区零外观主题
-
-作者：xkxkiscoder
-
-绝区零「千夏」主题皮肤：两套主题（立绘/影画）、五个可调图层、可拖动 Q 版挂件与右下角调色画板，支持浅色/深色。
-
-GitHub：[xkxkiscoder/dsh-ui-zzz-sunna](https://github.com/xkxkiscoder/dsh-ui-zzz-sunna)
-
-<img src="https://raw.githubusercontent.com/xkxkiscoder/dsh-ui-zzz-sunna/5e98100379b9527df5928b797131734d724e614f/docs/preview-portrait-light.webp" width="60%" alt="千夏 · 绝区零外观主题">
-
 <!-- dsh-auto-entry:la-sandrone.packages-dsh-sandrone-ui-patches -->
 ### 2026-12-11 · dsh-sandrone-ui-patches
 
@@ -8919,6 +8878,17 @@ GitHub：[xkxkiscoder/dsh-ui-zzz-sunna](https://github.com/xkxkiscoder/dsh-ui-zz
 GitHub：[la-sandrone/dsh-taller-y-relojeria-de-sandrone](https://github.com/la-sandrone/dsh-taller-y-relojeria-de-sandrone)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/la-sandrone__dsh-taller-y-relojeria-de-sandrone--packages--dsh-sandrone-ui-patches/5cd447a084902e62e639d62497a1a075f4dec2fd/home.png" width="60%" alt="dsh-sandrone-ui-patches">
+
+<!-- dsh-auto-entry:xkxkiscoder.dsh.ui.zzz.sunna -->
+### 2026-12-11 · 千夏 · 绝区零外观主题
+
+作者：xkxkiscoder
+
+绝区零「千夏」主题皮肤：两套主题（立绘/影画）、五个可调图层、可拖动 Q 版挂件与右下角调色画板，支持浅色/深色。
+
+GitHub：[xkxkiscoder/dsh-ui-zzz-sunna](https://github.com/xkxkiscoder/dsh-ui-zzz-sunna)
+
+<img src="https://raw.githubusercontent.com/xkxkiscoder/dsh-ui-zzz-sunna/5e98100379b9527df5928b797131734d724e614f/docs/preview-portrait-light.webp" width="60%" alt="千夏 · 绝区零外观主题">
 
 <!-- dsh-auto-entry:ywleeo.dsh-image-preview-ywleeo -->
 ### 2026-12-11 · dsh-image-preview-ywleeo
