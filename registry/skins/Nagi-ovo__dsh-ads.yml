@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Nagi-ovo/dsh-ads#b201f76e3b4e6648f853079f97371ef77a52f9dd
-  version: 0.1.6
-  commit: b201f76e3b4e6648f853079f97371ef77a52f9dd
+  target: github:Nagi-ovo/dsh-ads#67ad06c0fc51a40a86f56088eb94dd7d49d2929c
+  version: 0.1.7
+  commit: 67ad06c0fc51a40a86f56088eb94dd7d49d2929c
   desktop:
     mode: managed
     registry: npm
     packageName: "@nagi-ovo/dsh-ads"
-    packageVersion: 0.1.6
-    integrity: sha512-1eB+zLfL/0xbS8H2hgM28q0sf35D9vMnPa/aQyOODjL57B51OHpH5HZk9faa8N0ampuNbLE02wlQfTRWv5+8Mw==
+    packageVersion: 0.1.7
+    integrity: sha512-MlQZTaNI7E/bho1vSlj+FsaI2e76HGOK/goOuFk71ax5eX59EsNMl6AqporMku0dZw3Ek9c3BbxEHh/pjVwngQ==
   npm:
     name: "@nagi-ovo/dsh-ads"
-    version: 0.1.6
-    integrity: sha512-1eB+zLfL/0xbS8H2hgM28q0sf35D9vMnPa/aQyOODjL57B51OHpH5HZk9faa8N0ampuNbLE02wlQfTRWv5+8Mw==
+    version: 0.1.7
+    integrity: sha512-MlQZTaNI7E/bho1vSlj+FsaI2e76HGOK/goOuFk71ax5eX59EsNMl6AqporMku0dZw3Ek9c3BbxEHh/pjVwngQ==
     repository: https://github.com/Nagi-ovo/dsh-ads
-    gitHead: b201f76e3b4e6648f853079f97371ef77a52f9dd
+    gitHead: 67ad06c0fc51a40a86f56088eb94dd7d49d2929c
 compatibility:
   dsh: ^0.1.0-rc.6
   platform:
@@ -59,20 +59,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: b201f76e3b4e6648f853079f97371ef77a52f9dd
-    packageVersion: 0.1.6
+    commit: 67ad06c0fc51a40a86f56088eb94dd7d49d2929c
+    packageVersion: 0.1.7
     scannerVersion: static-v2
-    dshVersion: ^0.1.0-rc.6 || ^0.2.0-rc.1 || ^0.2.1-0 || ^0.2.2-0
+    dshVersion: ^0.1.0-rc.6 || ^0.2.0-rc.1 || ^0.2.1-0 || ^0.2.2-0 || ^0.3.0-0
     mode: static
     result: pass
-    checkedAt: 2026-11-16T09:15:04.536Z
+    checkedAt: 2026-12-11T23:18:54.591Z
     findings: []
 license:
   code: BSD-3-Clause
   commercialUse: true
-starsSnapshot: 750
 featuredRank: 142
-releaseUpdatedAt: 2026-11-16T09:48:54.442Z
-metadataUpdatedAt: 2026-11-16T09:48:54.442Z
+starsSnapshot: 750
+releaseUpdatedAt: 2026-12-11T23:18:57.955Z
+metadataUpdatedAt: 2026-12-11T23:18:57.955Z
 starsUpdatedAt: 2026-12-11T05:41:57.619Z
-updatedAt: 2026-12-11T05:41:57.619Z
+updatedAt: 2026-12-11T23:18:57.955Z

@@ -14,15 +14,15 @@ modes:
   - light
   - dark
 install:
-  target: github:jungenius-stack/dsh-zcode-ui#97bfaa29520d9fe3f6c8abbc598a4fc280daf5a6
-  version: 2.3.14
-  commit: 97bfaa29520d9fe3f6c8abbc598a4fc280daf5a6
+  target: github:jungenius-stack/dsh-zcode-ui#aa7f07ddaa68c3dbb405f2bad9b1892873eb9dcf
+  version: 2.3.16
+  commit: aa7f07ddaa68c3dbb405f2bad9b1892873eb9dcf
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-zcode-ui
-    packageVersion: 2.3.14
-    integrity: sha512-nxKzQHbpVqTjrFhzwFCDWYhrGHtinVrUcD7JhsqI1Zeu+6Idbdg7bfOAtPKv/+wlIa3EsFjQHxvJLAEW5xdFig==
+    packageVersion: 2.3.16
+    integrity: sha512-aCBcfy18FRrFMh6D1ujC6b6A0IWBzE8KLrlJX/aCfcZUNL4nmPUn58X2Vkd8DXTsZp53/Mia1hg71wgH2FV9PQ==
 compatibility:
   dsh: ">=0.2.0-rc.2 <0.3.0-0"
   platform:
@@ -46,20 +46,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 97bfaa29520d9fe3f6c8abbc598a4fc280daf5a6
-    packageVersion: 2.3.14
+    commit: aa7f07ddaa68c3dbb405f2bad9b1892873eb9dcf
+    packageVersion: 2.3.16
     scannerVersion: static-v2
     dshVersion: ">=0.2.0-rc.2 <0.3.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-10T23:19:27.288Z
+    checkedAt: 2026-12-11T23:19:23.353Z
     findings: []
 license:
   code: Apache-2.0
   commercialUse: true
-starsSnapshot: 6
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-10T23:19:28.006Z
-metadataUpdatedAt: 2026-12-10T23:19:28.006Z
+starsSnapshot: 6
+releaseUpdatedAt: 2026-12-11T23:19:24.500Z
+metadataUpdatedAt: 2026-12-11T23:19:24.500Z
 starsUpdatedAt: 2026-11-27T21:02:40.588Z
-updatedAt: 2026-12-10T23:19:28.006Z
+updatedAt: 2026-12-11T23:19:24.500Z
