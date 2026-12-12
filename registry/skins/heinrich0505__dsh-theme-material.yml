@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:heinrich0505/dsh-theme-material#5e0534b486c11ed58a93185ff98937eb6793971e
-  version: 0.4.2
-  commit: 5e0534b486c11ed58a93185ff98937eb6793971e
+  target: github:heinrich0505/dsh-theme-material#c72d7085a6950833be0fe9276da6bd7d528a60cf
+  version: 0.4.3
+  commit: c72d7085a6950833be0fe9276da6bd7d528a60cf
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-theme-material
-    packageVersion: 0.4.2
-    integrity: sha512-c04D6akHOdRQqVZxjC5wvgiXl9glO0YrTei+BTF97L2COgcYSb4nys4TaF7WK29NHgZUJyNVGRfbXSdQkbAQJg==
+    packageVersion: 0.4.3
+    integrity: sha512-G3GfWtVp9VE+GNfzb7w10gMkjykuMJHGeEV09phYlyKet1NzkOVUwBbIctSBtZQquVwdFO7UGr+dEewVtq4INw==
   npm:
     name: dsh-theme-material
-    version: 0.4.2
-    integrity: sha512-c04D6akHOdRQqVZxjC5wvgiXl9glO0YrTei+BTF97L2COgcYSb4nys4TaF7WK29NHgZUJyNVGRfbXSdQkbAQJg==
+    version: 0.4.3
+    integrity: sha512-G3GfWtVp9VE+GNfzb7w10gMkjykuMJHGeEV09phYlyKet1NzkOVUwBbIctSBtZQquVwdFO7UGr+dEewVtq4INw==
     repository: https://github.com/heinrich0505/dsh-theme-material
-    gitHead: 5e0534b486c11ed58a93185ff98937eb6793971e
+    gitHead: c72d7085a6950833be0fe9276da6bd7d528a60cf
 compatibility:
   dsh: unverified
   platform:
@@ -61,19 +61,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 5e0534b486c11ed58a93185ff98937eb6793971e
-    packageVersion: 0.4.2
+    commit: c72d7085a6950833be0fe9276da6bd7d528a60cf
+    packageVersion: 0.4.3
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-17T20:54:11.438Z
+    checkedAt: 2026-12-12T05:36:56.759Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1350
-releaseUpdatedAt: 2026-11-17T20:54:15.891Z
-metadataUpdatedAt: 2026-11-17T20:54:15.891Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-12T05:37:00.326Z
+metadataUpdatedAt: 2026-12-12T05:37:00.326Z
 starsUpdatedAt: 2026-11-14T11:56:57.679Z
-updatedAt: 2026-11-17T20:54:15.891Z
+updatedAt: 2026-12-12T05:37:00.326Z
