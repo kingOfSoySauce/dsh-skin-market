@@ -17,25 +17,28 @@ tags:
 modes:
   - dark
 install:
-  target: github:ymh0000123/dsh-theme-endfield#b3358cd6777aa8ba79318e1d5aaadb335ccc2847
-  version: 1.2.9
-  commit: b3358cd6777aa8ba79318e1d5aaadb335ccc2847
+  target: github:ymh0000123/dsh-theme-endfield#c7868c2870f0677f743f0a1825ef5f5b5e2e55a5
+  version: 1.2.10
+  commit: c7868c2870f0677f743f0a1825ef5f5b5e2e55a5
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-theme-endfield
-    packageVersion: 1.2.9
-    integrity: sha512-Bs3bzuUwDWVDVwegm7n0/dk/zAIFWSTDYeKAvI3RXVeXzClsLZhm2iN7grpVUCry9GFYrZ2n/hWi3PXhiQTkBQ==
+    packageVersion: 1.2.10
+    integrity: sha512-GnqAY/fUqrFjUDaBSFTA2m6EdmLKXPS9MxVprKpl4Eo9I+y5QfCbQZuPK25TfMc+kVxVr5FJVXQ5dXghFTd1fg==
   npm:
     name: dsh-theme-endfield
-    version: 1.2.9
-    integrity: sha512-Bs3bzuUwDWVDVwegm7n0/dk/zAIFWSTDYeKAvI3RXVeXzClsLZhm2iN7grpVUCry9GFYrZ2n/hWi3PXhiQTkBQ==
+    version: 1.2.10
+    integrity: sha512-GnqAY/fUqrFjUDaBSFTA2m6EdmLKXPS9MxVprKpl4Eo9I+y5QfCbQZuPK25TfMc+kVxVr5FJVXQ5dXghFTd1fg==
     repository: https://github.com/ymh0000123/dsh-theme-endfield
-    gitHead: b3358cd6777aa8ba79318e1d5aaadb335ccc2847
+    gitHead: c7868c2870f0677f743f0a1825ef5f5b5e2e55a5
 compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/ymh0000123__dsh-theme-endfield/ada9396a957633a40bdad89ff084b0136b9515b4/home.png
+  - skin-screenshots/ymh0000123__dsh-theme-endfield/ada9396a957633a40bdad89ff084b0136b9515b4/conversation.png
 screenshots:
   - https://raw.githubusercontent.com/ymh0000123/dsh-theme-endfield/8659518c38e629505d9769e5cb3c9493d5a3e1fb/assets/screenshots1.webp
   - https://raw.githubusercontent.com/ymh0000123/dsh-theme-endfield/8659518c38e629505d9769e5cb3c9493d5a3e1fb/assets/screenshots2.webp
@@ -56,22 +59,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: b3358cd6777aa8ba79318e1d5aaadb335ccc2847
-    packageVersion: 1.2.9
+    commit: c7868c2870f0677f743f0a1825ef5f5b5e2e55a5
+    packageVersion: 1.2.10
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-27T21:02:50.441Z
+    checkedAt: 2026-12-12T23:16:48.568Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 187
-marketScreenshots:
-  - skin-screenshots/ymh0000123__dsh-theme-endfield/ada9396a957633a40bdad89ff084b0136b9515b4/home.png
-  - skin-screenshots/ymh0000123__dsh-theme-endfield/ada9396a957633a40bdad89ff084b0136b9515b4/conversation.png
 featuredRank: 154
-releaseUpdatedAt: 2026-11-27T21:02:51.103Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
-starsUpdatedAt: 2026-12-11T23:18:51.210Z
-updatedAt: 2026-12-11T23:18:51.210Z
+starsSnapshot: 189
+releaseUpdatedAt: 2026-12-12T23:16:49.253Z
+metadataUpdatedAt: 2026-12-12T23:16:49.253Z
+starsUpdatedAt: 2026-12-12T23:16:49.253Z
+updatedAt: 2026-12-12T23:16:49.253Z

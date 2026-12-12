@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:xinyang20/dsh-campus-seu#2af80e5dea7044c36f21fff5eb1e8a55291a7340
-  version: 0.3.4
-  commit: 2af80e5dea7044c36f21fff5eb1e8a55291a7340
+  target: github:xinyang20/dsh-campus-seu#f32ab9b0490a2d8dfa875eff0637557dc8a2da9e
+  version: 0.4.0
+  commit: f32ab9b0490a2d8dfa875eff0637557dc8a2da9e
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -45,22 +45,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.3-alpha.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.0-rc.2 未被本次检测范围 >=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || 0.2.3-alpha.2 完全覆盖（固定版本 2af80e5dea7044c36f21fff5eb1e8a55291a7340）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.3-alpha.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.0-rc.2 未被本次检测范围 >=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.2 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 完全覆盖（固定版本 f32ab9b0490a2d8dfa875eff0637557dc8a2da9e）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 2af80e5dea7044c36f21fff5eb1e8a55291a7340
-    packageVersion: 0.3.4
+    commit: f32ab9b0490a2d8dfa875eff0637557dc8a2da9e
+    packageVersion: 0.4.0
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || 0.2.3-alpha.2"
+    dshVersion: ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.2 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-23T23:22:31.482Z
+    checkedAt: 2026-12-12T23:18:39.567Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1589
-releaseUpdatedAt: 2026-12-02T23:25:40.982Z
-metadataUpdatedAt: 2026-11-28T23:23:46.648Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-12T23:18:41.001Z
+metadataUpdatedAt: 2026-12-12T23:18:41.001Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-12-02T23:25:40.982Z
+updatedAt: 2026-12-12T23:18:41.001Z

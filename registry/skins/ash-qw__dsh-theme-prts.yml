@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:ash-qw/dsh-theme-prts#74b7a200dfa51d53e25c803e0ee1f1750a688114
-  version: 4.4.0
-  commit: 74b7a200dfa51d53e25c803e0ee1f1750a688114
+  target: github:ash-qw/dsh-theme-prts#94cb266e84deed9934bc09130ddd485bd383d0a3
+  version: 4.5.0
+  commit: 94cb266e84deed9934bc09130ddd485bd383d0a3
   desktop:
     mode: managed
     registry: npm
     packageName: "@ash-qw/dsh-theme-prts"
-    packageVersion: 4.4.0
-    integrity: sha512-jivsk0KgXo/ITNBoAu5Oa0tx4pP2nPZyP6hQQSTm6MWivoFxkvUjk1/oR9Zf+DiFemw9Z+ylgH4K4wlxsgbrpQ==
+    packageVersion: 4.5.0
+    integrity: sha512-G7sK7+GP++Pyd3oBkgjTi9vI0iux22vTxqHrDNtS1AbSpGEWLEdX4RnKaSv5r68fIvKZFqRZCNa8IGLeycaJQA==
   npm:
     name: "@ash-qw/dsh-theme-prts"
-    version: 4.4.0
-    integrity: sha512-jivsk0KgXo/ITNBoAu5Oa0tx4pP2nPZyP6hQQSTm6MWivoFxkvUjk1/oR9Zf+DiFemw9Z+ylgH4K4wlxsgbrpQ==
+    version: 4.5.0
+    integrity: sha512-G7sK7+GP++Pyd3oBkgjTi9vI0iux22vTxqHrDNtS1AbSpGEWLEdX4RnKaSv5r68fIvKZFqRZCNa8IGLeycaJQA==
     repository: https://github.com/ash-qw/dsh-theme-prts
-    gitHead: 74b7a200dfa51d53e25c803e0ee1f1750a688114
+    gitHead: 94cb266e84deed9934bc09130ddd485bd383d0a3
 compatibility:
   dsh: 0.2.2-rc.2 || 0.2.2-rc.3
   platform:
@@ -54,20 +54,20 @@ health:
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
   scan:
-    commit: 74b7a200dfa51d53e25c803e0ee1f1750a688114
-    packageVersion: 4.4.0
+    commit: 94cb266e84deed9934bc09130ddd485bd383d0a3
+    packageVersion: 4.5.0
     scannerVersion: static-v2
-    dshVersion: 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5
+    dshVersion: 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-11-25T21:29:08.911Z
+    checkedAt: 2026-12-12T23:17:00.449Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
-starsSnapshot: 24
 featuredRank: 1090
-releaseUpdatedAt: 2026-11-25T21:29:10.651Z
-metadataUpdatedAt: 2026-11-25T21:29:10.651Z
+starsSnapshot: 24
+releaseUpdatedAt: 2026-12-12T23:17:02.268Z
+metadataUpdatedAt: 2026-12-12T23:17:02.268Z
 starsUpdatedAt: 2026-12-10T23:18:57.871Z
-updatedAt: 2026-12-10T23:18:57.871Z
+updatedAt: 2026-12-12T23:17:02.268Z

@@ -17,15 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:phoenixlucky/dsh-theme#9b7a575b0a1415e7c9c1b8f9c06d57a755ee92d8
-  version: 1.2.7
-  commit: 9b7a575b0a1415e7c9c1b8f9c06d57a755ee92d8
+  target: github:phoenixlucky/dsh-theme#13720ef09331852ec669b04f6ef7abd046394c42
+  version: 1.2.8
+  commit: 13720ef09331852ec669b04f6ef7abd046394c42
   desktop:
     mode: managed
     registry: npm
     packageName: "@tinyforge/dsh-theme"
-    packageVersion: 1.2.7
-    integrity: sha512-1b+GPyJtkN28RZymDZ0R3fSbA3IvWQgo046WshNDTCorExEfIA7uWdWlwNHpd20aaxUFZZeQLC0M5YOh4aPxSg==
+    packageVersion: 1.2.8
+    integrity: sha512-1MP4Ne/xzr0mIfy0YSV8OZp6TkIqupakOFtA8Jgg3Zz+Wr2z5PSrFYE5dUPBOWx5fK6kYq+5B9tsNpVljlK+MQ==
+  npm:
+    name: "@tinyforge/dsh-theme"
+    version: 1.2.8
+    integrity: sha512-1MP4Ne/xzr0mIfy0YSV8OZp6TkIqupakOFtA8Jgg3Zz+Wr2z5PSrFYE5dUPBOWx5fK6kYq+5B9tsNpVljlK+MQ==
+    repository: https://github.com/phoenixlucky/dsh-theme
+    gitHead: 13720ef09331852ec669b04f6ef7abd046394c42
 compatibility:
   dsh: 0.2.1-rc.3
   platform:
@@ -52,20 +58,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 9b7a575b0a1415e7c9c1b8f9c06d57a755ee92d8
-    packageVersion: 1.2.7
+    commit: 13720ef09331852ec669b04f6ef7abd046394c42
+    packageVersion: 1.2.8
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.3 <0.3.0 || =0.2.2-alpha.2"
+    dshVersion: ">=0.2.1-rc.3 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-21T19:06:13.119Z
+    checkedAt: 2026-12-12T23:19:35.454Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1183
-releaseUpdatedAt: 2026-11-21T19:06:16.762Z
-metadataUpdatedAt: 2026-11-21T19:06:16.762Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-12T23:19:39.575Z
+metadataUpdatedAt: 2026-12-12T23:19:39.575Z
 starsUpdatedAt: 2026-11-14T06:29:10.128Z
-updatedAt: 2026-11-21T19:06:16.762Z
+updatedAt: 2026-12-12T23:19:39.575Z
