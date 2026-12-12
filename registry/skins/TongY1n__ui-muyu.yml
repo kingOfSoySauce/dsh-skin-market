@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:TongY1n/ui-muyu#f81c75aa18185670215e851c0079862d8119336a
-  version: 0.1.6
-  commit: f81c75aa18185670215e851c0079862d8119336a
+  target: github:TongY1n/ui-muyu#d4ffdc764bc113a96c25a0854e1d9a49ca9dec2f
+  version: 0.1.7
+  commit: d4ffdc764bc113a96c25a0854e1d9a49ca9dec2f
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-ui-muyu
-    packageVersion: 0.1.6
-    integrity: sha512-JrOev80Qe8OHwIYKuCs1gXBAOMeGYVoJ4VLa2WFs6vz8YF5W9Cv6uUcLI66BdNcupzRh4dc2+dYdF3iInWcZXw==
+    packageVersion: 0.1.7
+    integrity: sha512-m3odRsqgoZ0xSc5ygJEUFo/ncfgZrDbMWACnoKefJJ7HoxIWN7aupu37MgaDH9mYDSgqNWqyQQNFQ4MXiR+ROw==
   npm:
     name: dsh-ui-muyu
-    version: 0.1.6
-    integrity: sha512-JrOev80Qe8OHwIYKuCs1gXBAOMeGYVoJ4VLa2WFs6vz8YF5W9Cv6uUcLI66BdNcupzRh4dc2+dYdF3iInWcZXw==
+    version: 0.1.7
+    integrity: sha512-m3odRsqgoZ0xSc5ygJEUFo/ncfgZrDbMWACnoKefJJ7HoxIWN7aupu37MgaDH9mYDSgqNWqyQQNFQ4MXiR+ROw==
     repository: https://github.com/TongY1n/ui-muyu
-    gitHead: f81c75aa18185670215e851c0079862d8119336a
+    gitHead: d4ffdc764bc113a96c25a0854e1d9a49ca9dec2f
 compatibility:
   dsh: ^0.2.0-rc.2 || ^0.2.1-alpha.2 || ^0.2.2-alpha.2
   platform:
@@ -54,22 +54,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 ^0.2.0-rc.2 || ^0.2.1-alpha.2 || ^0.2.2-alpha.2 未被本次检测范围 >=0.2.1-alpha.2 <0.3.0 完全覆盖（固定版本 f81c75aa18185670215e851c0079862d8119336a）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 ^0.2.0-rc.2 || ^0.2.1-alpha.2 || ^0.2.2-alpha.2 未被本次检测范围 ^0.3.0-alpha.1 完全覆盖（固定版本 d4ffdc764bc113a96c25a0854e1d9a49ca9dec2f）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: f81c75aa18185670215e851c0079862d8119336a
-    packageVersion: 0.1.6
+    commit: d4ffdc764bc113a96c25a0854e1d9a49ca9dec2f
+    packageVersion: 0.1.7
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-alpha.2 <0.3.0"
+    dshVersion: ^0.3.0-alpha.1
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:46:15.799Z
+    checkedAt: 2026-12-12T05:34:33.024Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
 featuredRank: 1458
-releaseUpdatedAt: 2026-11-14T23:46:16.520Z
-metadataUpdatedAt: 2026-11-14T23:46:16.520Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-12T05:34:34.155Z
+metadataUpdatedAt: 2026-12-12T05:34:34.155Z
 starsUpdatedAt: 2026-11-14T11:59:04.760Z
-updatedAt: 2026-11-14T23:46:16.520Z
+updatedAt: 2026-12-12T05:34:34.155Z
