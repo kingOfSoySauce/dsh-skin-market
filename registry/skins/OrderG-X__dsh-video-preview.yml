@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:OrderG-X/dsh-video-preview#a09e07a7c4e8246d9fef12d2f526aa32ea7c27c7
-  version: 0.7.0
-  commit: a09e07a7c4e8246d9fef12d2f526aa32ea7c27c7
+  target: github:OrderG-X/dsh-video-preview#9f75aa92c92d1d1afc01adc1dacd794a71e7a64c
+  version: 0.7.1
+  commit: 9f75aa92c92d1d1afc01adc1dacd794a71e7a64c
   desktop:
     mode: managed
     registry: npm
     packageName: "@orderg-x/dsh-video-preview"
-    packageVersion: 0.7.0
-    integrity: sha512-l/wp1wQqz3bCVaojaHlVMiqtrDe+jDhaAg/HG0KkBKoYNVYAa2BIm2tNpaTNqZqjbv8vIrxS1QxmuvYMRI2hWg==
+    packageVersion: 0.7.1
+    integrity: sha512-PKp+y2oro2DsGbAbHYMVowpfDtfgjfZlagIeWPkHOGI+PY6LqTw4ORQhdjaBQ4XulQwKZLGCeA+p1KIbSCA4Ng==
   npm:
     name: "@orderg-x/dsh-video-preview"
-    version: 0.7.0
-    integrity: sha512-l/wp1wQqz3bCVaojaHlVMiqtrDe+jDhaAg/HG0KkBKoYNVYAa2BIm2tNpaTNqZqjbv8vIrxS1QxmuvYMRI2hWg==
+    version: 0.7.1
+    integrity: sha512-PKp+y2oro2DsGbAbHYMVowpfDtfgjfZlagIeWPkHOGI+PY6LqTw4ORQhdjaBQ4XulQwKZLGCeA+p1KIbSCA4Ng==
     repository: https://github.com/OrderG-X/dsh-video-preview
-    gitHead: a09e07a7c4e8246d9fef12d2f526aa32ea7c27c7
+    gitHead: 9f75aa92c92d1d1afc01adc1dacd794a71e7a64c
 compatibility:
   dsh: ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
   platform:
@@ -52,20 +52,20 @@ health:
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: a09e07a7c4e8246d9fef12d2f526aa32ea7c27c7
-    packageVersion: 0.7.0
+    commit: 9f75aa92c92d1d1afc01adc1dacd794a71e7a64c
+    packageVersion: 0.7.1
     scannerVersion: static-v2
-    dshVersion: ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
+    dshVersion: ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || 0.3.0-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-08T23:32:26.869Z
+    checkedAt: 2026-12-12T23:17:20.754Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 5
 featuredRank: 0
-releaseUpdatedAt: 2026-12-08T23:32:27.768Z
-metadataUpdatedAt: 2026-12-08T23:32:27.768Z
+starsSnapshot: 5
+releaseUpdatedAt: 2026-12-12T23:17:21.811Z
+metadataUpdatedAt: 2026-12-12T23:17:21.811Z
 starsUpdatedAt: 2026-12-08T01:43:26.572Z
-updatedAt: 2026-12-08T23:32:27.768Z
+updatedAt: 2026-12-12T23:17:21.811Z

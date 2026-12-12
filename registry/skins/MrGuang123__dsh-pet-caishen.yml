@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:MrGuang123/dsh-pet-caishen#8cb0dbcc10ab4af8b927fc0f501d7d875dfd6f7b
+  target: github:MrGuang123/dsh-pet-caishen#b0b1b1af274bcd6b13d8c1d4575528c279173db3
   version: 0.2.0-rc.6
-  commit: 8cb0dbcc10ab4af8b927fc0f501d7d875dfd6f7b
+  commit: b0b1b1af274bcd6b13d8c1d4575528c279173db3
   desktop:
     mode: manual-only
     reason: npm-version-not-stable
@@ -44,22 +44,22 @@ health:
     topic: improve
   suggestions:
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
-    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 未被本次检测范围 >=0.2.1-rc.5 <0.3.0-0 完全覆盖（固定版本 8cb0dbcc10ab4af8b927fc0f501d7d875dfd6f7b）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 未被本次检测范围 >=0.2.1-rc.5 <0.3.0-0 完全覆盖（固定版本 b0b1b1af274bcd6b13d8c1d4575528c279173db3）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 8cb0dbcc10ab4af8b927fc0f501d7d875dfd6f7b
+    commit: b0b1b1af274bcd6b13d8c1d4575528c279173db3
     packageVersion: 0.2.0-rc.6
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.5 <0.3.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:45:57.337Z
+    checkedAt: 2026-12-12T23:17:49.355Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
 featuredRank: 1404
-releaseUpdatedAt: 2026-11-14T23:45:57.744Z
-metadataUpdatedAt: 2026-11-14T23:45:57.744Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-12T23:17:49.629Z
+metadataUpdatedAt: 2026-12-12T23:17:49.629Z
 starsUpdatedAt: 2026-11-14T11:57:59.992Z
-updatedAt: 2026-11-14T23:45:57.744Z
+updatedAt: 2026-12-12T23:17:49.629Z

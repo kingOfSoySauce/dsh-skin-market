@@ -17,22 +17,22 @@ modes:
   - light
   - dark
 install:
-  target: github:hairyf/dsh-pet-lite#a7609ac62af74a15c366a00fd94b32eb29a4c524
-  version: 0.3.1
-  commit: a7609ac62af74a15c366a00fd94b32eb29a4c524
+  target: github:hairyf/dsh-pet-lite#a74582f0a60ab956f0d9e1789202acba3581e87c
+  version: 0.3.2
+  commit: a74582f0a60ab956f0d9e1789202acba3581e87c
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-pet-lite
-    packageVersion: 0.3.1
-    integrity: sha512-H0y7r+0WG6eP9F/cVF8DAmRPNN/tq6suGYKu4hkbOq3t73APJURce6UJNTjrgWZz5d8xPYpHiKb2+fb0VqK6Ig==
-  allowBuild: dsh-pet-lite@https://codeload.github.com/hairyf/dsh-pet-lite/tar.gz/a7609ac62af74a15c366a00fd94b32eb29a4c524
+    packageVersion: 0.3.2
+    integrity: sha512-kmSH37K0iRr02gCJg9CkhnOA1MtBrZfDB5A5mNjNJxKzTs1jwH3e/0CbO8k4kpJflQP8hH9VlC//5Ws/U9/TfA==
+  allowBuild: dsh-pet-lite@https://codeload.github.com/hairyf/dsh-pet-lite/tar.gz/a74582f0a60ab956f0d9e1789202acba3581e87c
   npm:
     name: dsh-pet-lite
-    version: 0.3.1
-    integrity: sha512-H0y7r+0WG6eP9F/cVF8DAmRPNN/tq6suGYKu4hkbOq3t73APJURce6UJNTjrgWZz5d8xPYpHiKb2+fb0VqK6Ig==
+    version: 0.3.2
+    integrity: sha512-kmSH37K0iRr02gCJg9CkhnOA1MtBrZfDB5A5mNjNJxKzTs1jwH3e/0CbO8k4kpJflQP8hH9VlC//5Ws/U9/TfA==
     repository: https://github.com/hairyf/dsh-pet-lite
-    gitHead: a7609ac62af74a15c366a00fd94b32eb29a4c524
+    gitHead: a74582f0a60ab956f0d9e1789202acba3581e87c
 compatibility:
   dsh: ">=0.3.0-alpha.1 <0.4.0"
   platform:
@@ -55,20 +55,20 @@ health:
   suggestions:
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: a7609ac62af74a15c366a00fd94b32eb29a4c524
-    packageVersion: 0.3.1
+    commit: a74582f0a60ab956f0d9e1789202acba3581e87c
+    packageVersion: 0.3.2
     scannerVersion: static-v2
     dshVersion: ">=0.3.0-alpha.1 <0.4.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-12T05:35:15.742Z
+    checkedAt: 2026-12-12T23:18:12.966Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1223
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-12T05:35:16.177Z
-metadataUpdatedAt: 2026-12-12T05:35:16.177Z
+releaseUpdatedAt: 2026-12-12T23:18:13.241Z
+metadataUpdatedAt: 2026-12-12T23:18:13.241Z
 starsUpdatedAt: 2026-11-14T07:55:24.352Z
-updatedAt: 2026-12-12T05:35:16.177Z
+updatedAt: 2026-12-12T23:18:13.241Z

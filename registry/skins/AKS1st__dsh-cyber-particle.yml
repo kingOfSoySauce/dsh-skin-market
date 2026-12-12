@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:AKS1st/dsh-cyber-particle#e08111d59df009454d9de6b8384907f697e038f6
+  target: github:AKS1st/dsh-cyber-particle#215acb44abc9dbfa4055521e0b1755efd5a88df3
   version: 0.2.3
-  commit: e08111d59df009454d9de6b8384907f697e038f6
+  commit: 215acb44abc9dbfa4055521e0b1755efd5a88df3
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -28,6 +28,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/AKS1st__dsh-cyber-particle/e08111d59df009454d9de6b8384907f697e038f6/home.png
+  - skin-screenshots/AKS1st__dsh-cyber-particle/e08111d59df009454d9de6b8384907f697e038f6/conversation.png
+  - skin-screenshots/AKS1st__dsh-cyber-particle/e08111d59df009454d9de6b8384907f697e038f6/settings.png
 screenshots:
   - skin-screenshots/AKS1st__dsh-cyber-particle/e08111d59df009454d9de6b8384907f697e038f6/preset-dark.gif
   - skin-screenshots/AKS1st__dsh-cyber-particle/e08111d59df009454d9de6b8384907f697e038f6/preset-light.gif
@@ -49,23 +53,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: e08111d59df009454d9de6b8384907f697e038f6
+    commit: 215acb44abc9dbfa4055521e0b1755efd5a88df3
     packageVersion: 0.2.3
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-08-23T05:27:46.939Z
+    checkedAt: 2026-12-12T23:17:01.548Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 20
-marketScreenshots:
-  - skin-screenshots/AKS1st__dsh-cyber-particle/e08111d59df009454d9de6b8384907f697e038f6/home.png
-  - skin-screenshots/AKS1st__dsh-cyber-particle/e08111d59df009454d9de6b8384907f697e038f6/conversation.png
-  - skin-screenshots/AKS1st__dsh-cyber-particle/e08111d59df009454d9de6b8384907f697e038f6/settings.png
 featuredRank: 25
-releaseUpdatedAt: 2026-08-23T05:27:47.020Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
+starsSnapshot: 20
+releaseUpdatedAt: 2026-12-12T23:17:02.170Z
+metadataUpdatedAt: 2026-12-12T23:17:02.170Z
 starsUpdatedAt: 2026-10-21T22:17:11.475Z
-updatedAt: 2026-12-09T23:20:29.890Z
+updatedAt: 2026-12-12T23:17:02.170Z
