@@ -8868,6 +8868,50 @@ GitHub：[CAPTAIN1275/dsh-ui-web](https://github.com/CAPTAIN1275/dsh-ui-web)
 <!-- DSH_SKIN_MARKET_AUTO_RECENT:START -->
 ## 自动同步更新
 
+<!-- dsh-auto-entry:dingyi580.dsh-plugin-gemini-theme -->
+### 2026-12-12 · dsh-plugin-gemini-theme
+
+作者：dingyi580
+
+DeepSeek Harness Web 客户端的 Gemini 风格皮肤。
+
+GitHub：[dingyi580/dsh-plugin-gemini-theme](https://github.com/dingyi580/dsh-plugin-gemini-theme)
+
+<img src="https://raw.githubusercontent.com/dingyi580/dsh-plugin-gemini-theme/c7c22fe81945cfdd6da91f5175785761e2b086c1/assets/hero-dark.png" width="60%" alt="dsh-plugin-gemini-theme">
+
+<!-- dsh-auto-entry:tqsy114514.dsh-ui-appearance -->
+### 2026-12-12 · dsh-ui-appearance
+
+作者：TQSY114514
+
+DeepSeek Harness 外观自定义:主题调色、壁纸与视频背景、半透明与毛玻璃。
+
+GitHub：[TQSY114514/dsh-ui-appearance](https://github.com/TQSY114514/dsh-ui-appearance)
+
+<img src="https://raw.githubusercontent.com/TQSY114514/dsh-ui-appearance/bc18837c99741f76c5f96b426e2cfefa01e065fd/docs/screenshot-settings.png" width="60%" alt="dsh-ui-appearance">
+
+<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
+### 2026-12-12 · dsh-claude-style
+
+作者：Nwflower
+
+Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
+
+GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
+
+<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
+
+<!-- dsh-auto-entry:elysia395.dsh-wallpaper-engine -->
+### 2026-12-12 · dsh-wallpaper-engine
+
+作者：elysia395
+
+一个 DSH bundle，把你电脑上的 Wallpaper Engine 壁纸变成 DSH 网页界面（dsh web）的背景。
+
+GitHub：[elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)
+
+<img src="https://raw.githubusercontent.com/elysia395/dsh-wallpaper-engine/ae734a2c80ca04099b793f8ce8a182bcb5ad8f79/docs/images/main-interface.gif" width="60%" alt="dsh-wallpaper-engine">
+
 <!-- dsh-auto-entry:la-sandrone.packages-dsh-sandrone-ui-patches -->
 ### 2026-12-12 · dsh-sandrone-ui-patches
 
@@ -8933,28 +8977,6 @@ GitHub：[zhu1090093659/dsh-pet](https://github.com/zhu1090093659/dsh-pet)
 GitHub：[Nagi-ovo/dsh-ads](https://github.com/Nagi-ovo/dsh-ads)
 
 <img src="https://raw.githubusercontent.com/Nagi-ovo/dsh-ads/7cbc5e5c937a8eb22c6e0169b61ff3298ab0fb58/assets/social-preview.jpg" width="60%" alt="dsh-ads">
-
-<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
-### 2026-12-12 · dsh-claude-style
-
-作者：Nwflower
-
-Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
-
-GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
-
-<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
-
-<!-- dsh-auto-entry:elysia395.dsh-wallpaper-engine -->
-### 2026-12-12 · dsh-wallpaper-engine
-
-作者：elysia395
-
-一个 DSH bundle，把你电脑上的 Wallpaper Engine 壁纸变成 DSH 网页界面（dsh web）的背景。
-
-GitHub：[elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)
-
-<img src="https://raw.githubusercontent.com/elysia395/dsh-wallpaper-engine/ae734a2c80ca04099b793f8ce8a182bcb5ad8f79/docs/images/main-interface.gif" width="60%" alt="dsh-wallpaper-engine">
 
 <!-- dsh-auto-entry:xkxkiscoder.dsh.ui.zzz.sunna -->
 ### 2026-12-11 · 千夏 · 绝区零外观主题
@@ -12201,17 +12223,6 @@ GitHub：[zuoyunlai/dsh-theme-palette](https://github.com/zuoyunlai/dsh-theme-pa
 
 <img src="https://raw.githubusercontent.com/zuoyunlai/dsh-theme-palette/eaaa9900a8ed2b4c05850a9886991fbc7c3a6764/assets/screenshot-settings-light.png" width="60%" alt="dsh-theme-palette">
 
-<!-- dsh-auto-entry:tqsy114514.dsh-ui-appearance -->
-### 2026-11-29 · dsh-ui-appearance
-
-作者：TQSY114514
-
-DeepSeek Harness 外观自定义:主题调色、壁纸与视频背景、半透明与毛玻璃。
-
-GitHub：[TQSY114514/dsh-ui-appearance](https://github.com/TQSY114514/dsh-ui-appearance)
-
-<img src="https://raw.githubusercontent.com/TQSY114514/dsh-ui-appearance/bc18837c99741f76c5f96b426e2cfefa01e065fd/docs/screenshot-settings.png" width="60%" alt="dsh-ui-appearance">
-
 <!-- dsh-auto-entry:1mlightyears.dsh-theme-synthwave -->
 ### 2026-11-28 · dsh-theme-synthwave
 
@@ -14229,17 +14240,6 @@ Dracula dark theme for the DeepSeek Harness Web GUI — the VS Code vampire pale
 GitHub：[Erbsen16/dsh-client-ui-dracula](https://github.com/Erbsen16/dsh-client-ui-dracula)
 
 <img src="https://raw.githubusercontent.com/Erbsen16/dsh-client-ui-dracula/dde48b1d8038d35520acb4d1e5e5724985bb11cc/docs/00-chat.webp" width="60%" alt="dsh-client-ui-dracula">
-
-<!-- dsh-auto-entry:dingyi580.dsh-plugin-gemini-theme -->
-### 2026-11-09 · dsh-plugin-gemini-theme
-
-作者：dingyi580
-
-DeepSeek Harness Web 客户端的 Gemini 风格皮肤。
-
-GitHub：[dingyi580/dsh-plugin-gemini-theme](https://github.com/dingyi580/dsh-plugin-gemini-theme)
-
-<img src="https://raw.githubusercontent.com/dingyi580/dsh-plugin-gemini-theme/c7c22fe81945cfdd6da91f5175785761e2b086c1/assets/hero-dark.png" width="60%" alt="dsh-plugin-gemini-theme">
 
 <!-- dsh-auto-entry:dingdongji-hub.dsh-atom-commune-skin -->
 ### 2026-11-09 · dsh-atom-commune-skin

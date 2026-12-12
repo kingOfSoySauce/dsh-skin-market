@@ -17,58 +17,58 @@ modes:
   - light
   - dark
 install:
-  target: github:hairyf/dsh-pet-lite#2aa5e6f5b1491281349893d3f34e4ed5f1e1aaf1
-  version: 0.2.8
-  commit: 2aa5e6f5b1491281349893d3f34e4ed5f1e1aaf1
+  target: github:hairyf/dsh-pet-lite#a7609ac62af74a15c366a00fd94b32eb29a4c524
+  version: 0.3.1
+  commit: a7609ac62af74a15c366a00fd94b32eb29a4c524
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-pet-lite
-    packageVersion: 0.2.8
-    integrity: sha512-wp2edUa58YH62EziI2u50ZP4k8ZFe/l2siUpKvw1Zh5+dSPnlGNRnB/u+9VU+VSAVW37A1lwtmI0b+X8LNRGXQ==
-  allowBuild: dsh-pet-lite@https://codeload.github.com/hairyf/dsh-pet-lite/tar.gz/2aa5e6f5b1491281349893d3f34e4ed5f1e1aaf1
+    packageVersion: 0.3.1
+    integrity: sha512-H0y7r+0WG6eP9F/cVF8DAmRPNN/tq6suGYKu4hkbOq3t73APJURce6UJNTjrgWZz5d8xPYpHiKb2+fb0VqK6Ig==
+  allowBuild: dsh-pet-lite@https://codeload.github.com/hairyf/dsh-pet-lite/tar.gz/a7609ac62af74a15c366a00fd94b32eb29a4c524
   npm:
     name: dsh-pet-lite
-    version: 0.2.8
-    integrity: sha512-wp2edUa58YH62EziI2u50ZP4k8ZFe/l2siUpKvw1Zh5+dSPnlGNRnB/u+9VU+VSAVW37A1lwtmI0b+X8LNRGXQ==
+    version: 0.3.1
+    integrity: sha512-H0y7r+0WG6eP9F/cVF8DAmRPNN/tq6suGYKu4hkbOq3t73APJURce6UJNTjrgWZz5d8xPYpHiKb2+fb0VqK6Ig==
     repository: https://github.com/hairyf/dsh-pet-lite
-    gitHead: 2aa5e6f5b1491281349893d3f34e4ed5f1e1aaf1
+    gitHead: a7609ac62af74a15c366a00fd94b32eb29a4c524
 compatibility:
-  dsh: unverified
+  dsh: ">=0.3.0-alpha.1 <0.4.0"
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/hairyf/dsh-pet-lite/7114c6c748a952b017fee5c6fd1d7be85c2d0b76/docs/screenshots/pet-settings.png
 listScreenshot: https://raw.githubusercontent.com/hairyf/dsh-pet-lite/7114c6c748a952b017fee5c6fd1d7be85c2d0b76/docs/screenshots/pet-settings.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
     topic: improve
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 2aa5e6f5b1491281349893d3f34e4ed5f1e1aaf1
-    packageVersion: 0.2.8
+    commit: a7609ac62af74a15c366a00fd94b32eb29a4c524
+    packageVersion: 0.3.1
     scannerVersion: static-v2
+    dshVersion: ">=0.3.0-alpha.1 <0.4.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-11T23:20:21.581Z
+    checkedAt: 2026-12-12T05:35:15.742Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1223
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-11T23:20:21.897Z
-metadataUpdatedAt: 2026-12-11T23:20:21.897Z
+releaseUpdatedAt: 2026-12-12T05:35:16.177Z
+metadataUpdatedAt: 2026-12-12T05:35:16.177Z
 starsUpdatedAt: 2026-11-14T07:55:24.352Z
-updatedAt: 2026-12-11T23:20:21.897Z
+updatedAt: 2026-12-12T05:35:16.177Z
