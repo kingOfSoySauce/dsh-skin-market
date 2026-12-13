@@ -13,22 +13,26 @@ tags:
 modes:
   - dark
 install:
-  target: github:YrracOwl/dsh-theme-acid-noir#7a1a770e14438e9c5a5f43894e747a351a00bc39
-  version: 0.4.7
-  commit: 7a1a770e14438e9c5a5f43894e747a351a00bc39
+  target: github:YrracOwl/dsh-theme-acid-noir#70f8647faa2a2dc0a086c1029d2d5b5202c9b8c6
+  version: 0.4.8
+  commit: 70f8647faa2a2dc0a086c1029d2d5b5202c9b8c6
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
   npm:
     name: dsh-theme-acid-noir
-    version: 0.4.7
-    integrity: sha512-gUkRdfMaxmZmS1VmDBiDB5zKZual6DWzsVxbm+k+a9kgpoAR6305fj+XxyW3qjs7ViI/kJe3qfS3vnFiNfaQRA==
+    version: 0.4.8
+    integrity: sha512-kwzlOYo3Vq61t5epCpG58IquVXWyav5EjlkI2bxdt2ExgXOCpVlcnJMfan/VjyYAqpKqrAiOxCt1gLh6DO0MFg==
     repository: https://github.com/YrracOwl/dsh-theme-acid-noir
-    gitHead: 7a1a770e14438e9c5a5f43894e747a351a00bc39
+    gitHead: 70f8647faa2a2dc0a086c1029d2d5b5202c9b8c6
 compatibility:
   dsh: ">=0.1.2-rc.1 <0.3.0-0"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/YrracOwl__dsh-theme-acid-noir/7a1a770e14438e9c5a5f43894e747a351a00bc39/home.png
+  - skin-screenshots/YrracOwl__dsh-theme-acid-noir/7a1a770e14438e9c5a5f43894e747a351a00bc39/conversation.png
+  - skin-screenshots/YrracOwl__dsh-theme-acid-noir/7a1a770e14438e9c5a5f43894e747a351a00bc39/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -45,24 +49,20 @@ health:
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
   scan:
-    commit: 7a1a770e14438e9c5a5f43894e747a351a00bc39
-    packageVersion: 0.4.7
+    commit: 70f8647faa2a2dc0a086c1029d2d5b5202c9b8c6
+    packageVersion: 0.4.8
     scannerVersion: static-v2
-    dshVersion: ">=0.1.2-rc.1 <0.3.0-0"
+    dshVersion: ">=0.1.2-rc.1 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-16T09:18:58.116Z
+    checkedAt: 2026-12-13T23:19:19.652Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/YrracOwl__dsh-theme-acid-noir/7a1a770e14438e9c5a5f43894e747a351a00bc39/home.png
-  - skin-screenshots/YrracOwl__dsh-theme-acid-noir/7a1a770e14438e9c5a5f43894e747a351a00bc39/conversation.png
-  - skin-screenshots/YrracOwl__dsh-theme-acid-noir/7a1a770e14438e9c5a5f43894e747a351a00bc39/settings.png
 featuredRank: 1000
-releaseUpdatedAt: 2026-10-26T01:53:24.703Z
-metadataUpdatedAt: 2026-12-10T23:18:57.871Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-13T23:19:19.677Z
+metadataUpdatedAt: 2026-12-13T23:19:19.677Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-10T23:18:57.871Z
+updatedAt: 2026-12-13T23:19:19.677Z

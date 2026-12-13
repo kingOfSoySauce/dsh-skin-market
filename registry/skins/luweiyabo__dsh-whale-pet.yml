@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:luweiyabo/dsh-whale-pet#4521521abee773611b36d605e6b2dc9f0f65ad31
-  version: 0.2.2
-  commit: 4521521abee773611b36d605e6b2dc9f0f65ad31
+  target: github:luweiyabo/dsh-whale-pet#b1b2a5d5dde8bbb6bac267a9f23871b59c7c188a
+  version: 0.3.0
+  commit: b1b2a5d5dde8bbb6bac267a9f23871b59c7c188a
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -41,23 +41,23 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 >=0.1.0 <0.2.0-0||0.2.0-rc.2 未被本次检测范围 ^0.1.0-rc.6 || ^0.1.2-rc.1 || ^0.2.0-rc.2 || ^0.2.2-rc.1 完全覆盖（固定版本 4521521abee773611b36d605e6b2dc9f0f65ad31）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.1.0 <0.2.0-0||0.2.0-rc.2 未被本次检测范围 ^0.1.0-rc.6 || ^0.1.2-rc.1 || ^0.2.0-rc.2 || ^0.2.2-rc.1 || ^0.3.0-rc.1 完全覆盖（固定版本 b1b2a5d5dde8bbb6bac267a9f23871b59c7c188a）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 4521521abee773611b36d605e6b2dc9f0f65ad31
-    packageVersion: 0.2.2
+    commit: b1b2a5d5dde8bbb6bac267a9f23871b59c7c188a
+    packageVersion: 0.3.0
     scannerVersion: static-v2
-    dshVersion: ^0.1.0-rc.6 || ^0.1.2-rc.1 || ^0.2.0-rc.2 || ^0.2.2-rc.1
+    dshVersion: ^0.1.0-rc.6 || ^0.1.2-rc.1 || ^0.2.0-rc.2 || ^0.2.2-rc.1 || ^0.3.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-12-10T23:19:11.796Z
+    checkedAt: 2026-12-13T23:16:49.459Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
   notice: 代码MIT；默认动画来自PC2005-cloud，允许开源项目使用但禁止商业用途，须保留来源与资源声明。
-starsSnapshot: 33
 featuredRank: 978
-releaseUpdatedAt: 2026-12-10T23:19:14.013Z
-metadataUpdatedAt: 2026-12-10T23:19:14.013Z
+starsSnapshot: 33
+releaseUpdatedAt: 2026-12-13T23:16:51.735Z
+metadataUpdatedAt: 2026-12-13T23:16:51.735Z
 starsUpdatedAt: 2026-12-05T00:16:21.930Z
-updatedAt: 2026-12-10T23:19:14.013Z
+updatedAt: 2026-12-13T23:16:51.735Z

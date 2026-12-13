@@ -23,7 +23,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-12-10**: [Kafka Skin](https://github.com/yunyizhouId/dsh-skin-kafka) (yunyizhouId). See the [recent additions log](./docs/recently-added.md#recent-2026-12-10-yunyizhouid-dsh-skin-kafka).
+- **2026-12-14**: [Onyx Gold Whale Girl](https://github.com/yanling983/dsh-skin-onyx-gold) (yanling983). See the [recent additions log](./docs/recently-added.md#recent-2026-12-14-yanling983-dsh-skin-onyx-gold).
 
 See the [recent additions log](./recently-added.md).
 

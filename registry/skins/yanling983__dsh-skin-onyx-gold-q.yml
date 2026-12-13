@@ -19,6 +19,9 @@ install:
   target: github:yanling983/dsh-skin-onyx-gold-q#68199aea8807081cb4d2f34635a77fae6e24ed01
   version: 0.1.0
   commit: 68199aea8807081cb4d2f34635a77fae6e24ed01
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.2"
   platform:
@@ -26,6 +29,7 @@ compatibility:
 screenshots:
   - https://raw.githubusercontent.com/yanling983/dsh-skin-onyx-gold-q/main/assets/preview.jpg
   - https://raw.githubusercontent.com/yanling983/dsh-skin-onyx-gold-q/HEAD/assets/preview.jpg
+listScreenshot: https://raw.githubusercontent.com/yanling983/dsh-skin-onyx-gold-q/68199aea8807081cb4d2f34635a77fae6e24ed01/assets/preview.jpg
 review:
   compatibility: verified
   preview: verified
@@ -40,12 +44,21 @@ health:
     topic: improve
   suggestions:
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: 68199aea8807081cb4d2f34635a77fae6e24ed01
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-13T23:19:18.481Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-13T09:55:23.597Z
-metadataUpdatedAt: 2026-12-13T09:55:23.597Z
+releaseUpdatedAt: 2026-12-13T23:19:18.719Z
+metadataUpdatedAt: 2026-12-13T23:19:18.719Z
 starsUpdatedAt: 2026-12-13T09:55:23.597Z
-updatedAt: 2026-12-13T09:55:23.597Z
+updatedAt: 2026-12-13T23:19:18.719Z

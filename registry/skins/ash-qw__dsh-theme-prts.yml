@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:ash-qw/dsh-theme-prts#94cb266e84deed9934bc09130ddd485bd383d0a3
-  version: 4.5.0
-  commit: 94cb266e84deed9934bc09130ddd485bd383d0a3
+  target: github:ash-qw/dsh-theme-prts#af02d2703dca95c3d113be75f18a23597ba0a084
+  version: 4.5.1
+  commit: af02d2703dca95c3d113be75f18a23597ba0a084
   desktop:
     mode: managed
     registry: npm
     packageName: "@ash-qw/dsh-theme-prts"
-    packageVersion: 4.5.0
-    integrity: sha512-G7sK7+GP++Pyd3oBkgjTi9vI0iux22vTxqHrDNtS1AbSpGEWLEdX4RnKaSv5r68fIvKZFqRZCNa8IGLeycaJQA==
+    packageVersion: 4.5.1
+    integrity: sha512-iCMmLevKsdx/7lCyCnd9BIkZhBcu5AF3ueP3sRrFxKIWQyBLTrvzHm6BdKmcydV48AC806rLIt0yYRjLxWsXuA==
   npm:
     name: "@ash-qw/dsh-theme-prts"
-    version: 4.5.0
-    integrity: sha512-G7sK7+GP++Pyd3oBkgjTi9vI0iux22vTxqHrDNtS1AbSpGEWLEdX4RnKaSv5r68fIvKZFqRZCNa8IGLeycaJQA==
+    version: 4.5.1
+    integrity: sha512-iCMmLevKsdx/7lCyCnd9BIkZhBcu5AF3ueP3sRrFxKIWQyBLTrvzHm6BdKmcydV48AC806rLIt0yYRjLxWsXuA==
     repository: https://github.com/ash-qw/dsh-theme-prts
-    gitHead: 94cb266e84deed9934bc09130ddd485bd383d0a3
+    gitHead: af02d2703dca95c3d113be75f18a23597ba0a084
 compatibility:
   dsh: 0.2.2-rc.2 || 0.2.2-rc.3
   platform:
@@ -54,20 +54,20 @@ health:
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
   scan:
-    commit: 94cb266e84deed9934bc09130ddd485bd383d0a3
-    packageVersion: 4.5.0
+    commit: af02d2703dca95c3d113be75f18a23597ba0a084
+    packageVersion: 4.5.1
     scannerVersion: static-v2
     dshVersion: 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-12-12T23:17:00.449Z
+    checkedAt: 2026-12-13T23:16:50.892Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
-starsSnapshot: 25
 featuredRank: 1090
-releaseUpdatedAt: 2026-12-12T23:17:02.268Z
-metadataUpdatedAt: 2026-12-12T23:17:02.268Z
+starsSnapshot: 25
+releaseUpdatedAt: 2026-12-13T23:16:51.375Z
+metadataUpdatedAt: 2026-12-13T23:16:51.375Z
 starsUpdatedAt: 2026-12-13T04:13:55.564Z
-updatedAt: 2026-12-13T04:13:55.564Z
+updatedAt: 2026-12-13T23:16:51.375Z
