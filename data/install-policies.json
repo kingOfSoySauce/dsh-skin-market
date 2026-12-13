@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T23:20:21.522Z",
+  "generatedAt": "2026-12-13T04:17:10.376Z",
   "policies": {
     "01virex.dsh-deepshub": {
       "schema": "install-policy-v1",
@@ -1128,8 +1128,8 @@
       "package": "wallpaper-plugin",
       "resolved": {
         "version": "1.1.0",
-        "commit": "ed1cf6e1cd010e5a99f18d80a8a86fcbba050f9f",
-        "observedAt": "2026-11-16T09:51:48.703Z"
+        "commit": "cb0eb30f8bfe99779dffe533b732b94ee6b00c06",
+        "observedAt": "2026-12-13T04:17:10.376Z"
       }
     },
     "ayauta.dsh.music.player": {
@@ -2998,18 +2998,6 @@
         "integrity": "sha512-ApYAI/sGcAGxE7tWwAwL+zRZN6zP2q/HW0djH9KXPfH6IRE0bJUsbHjLhdR7tcJLvZV/i3Jm9dB+Zhb1Qdwmow==",
         "gitHead": "ef106032b13063d62143ff68d34aff505bb5379a",
         "observedAt": "2026-11-15T20:46:54.100Z"
-      }
-    },
-    "felixjiashengfu.dsh.preview.theme": {
-      "schema": "install-policy-v1",
-      "mode": "npm",
-      "package": "dsh-preview-theme",
-      "resolved": {
-        "version": "0.1.0",
-        "commit": "ae68fc9cebe6541b03d7f87c4d1fe459773138a7",
-        "integrity": "sha512-f++BeHdJZ7+uQIwogissi50OjTIrOusLzsxAEd+ioiorgIn4Rz3HN/EINInoSfShwWZI7NPIc/Dzh5xDdJqjqQ==",
-        "gitHead": "ae68fc9cebe6541b03d7f87c4d1fe459773138a7",
-        "observedAt": "2026-11-14T23:50:15.754Z"
       }
     },
     "feng78-boop.dsh-thirteen-bg": {
@@ -6577,9 +6565,9 @@
       "mode": "github",
       "package": "dsh-pet-caishen",
       "resolved": {
-        "version": "0.2.0-rc.6",
-        "commit": "b0b1b1af274bcd6b13d8c1d4575528c279173db3",
-        "observedAt": "2026-12-12T23:20:21.522Z"
+        "version": "0.3.0",
+        "commit": "4598d5c4c5d154e7c8c33f9477305162a94d9710",
+        "observedAt": "2026-12-13T04:17:10.376Z"
       }
     },
     "mrguang123.dsh.theme.caishen": {
@@ -6587,9 +6575,9 @@
       "mode": "github",
       "package": "dsh-theme-caishen",
       "resolved": {
-        "version": "0.2.5",
-        "commit": "562b4625b8040e755324f037c0087cdd746e4d8f",
-        "observedAt": "2026-11-14T23:50:15.754Z"
+        "version": "0.2.6",
+        "commit": "72e2b5f6c9cd45c29fa2a9460336b195fcd7e18e",
+        "observedAt": "2026-12-13T04:17:10.376Z"
       }
     },
     "mrmolabs.dsh-yorha-ui": {
@@ -9502,8 +9490,8 @@
       "package": "dsh-nord",
       "resolved": {
         "version": "0.4.4",
-        "commit": "91d9a2aa43d9455c6fddc9b02b821e1a90d92432",
-        "observedAt": "2026-11-19T20:23:44.066Z"
+        "commit": "25c05e2ff72de56bae42749c8bcc64c26787e309",
+        "observedAt": "2026-12-13T04:17:10.376Z"
       }
     },
     "vergil-long.dsh-custom-font": {
