@@ -2805,21 +2805,6 @@ GitHub：[EYEjunnnn/dsh-client-ui-solarized-grid](https://github.com/EYEjunnnn/d
 
 <!-- /dsh-admission:eyejunnnn.dsh.client.ui.solarized.grid -->
 
-<!-- dsh-admission:felixjiashengfu.dsh.preview.theme -->
-<a id="recent-2026-11-15-felixjiashengfu-dsh-preview-theme"></a>
-
-## 2026-11-15 · 文档预览配色
-
-作者：FelixJiashengFu
-
-给侧边栏里的 PDF、Word、PPT 和 Excel 预览换纸张底色：纯黑、墨黑、深灰、午夜蓝、墨绿、护眼米黄、豆沙绿、淡蓝、淡粉，或用取色器自选；深色方案带 70–120% 亮度滑杆，选择记在浏览器里，只改显示、不动文件。
-
-GitHub：[FelixJiashengFu/dsh-preview-theme](https://github.com/FelixJiashengFu/dsh-preview-theme)
-
-<img src="https://raw.githubusercontent.com/FelixJiashengFu/dsh-preview-theme/ae68fc9cebe6541b03d7f87c4d1fe459773138a7/docs/pdf-black.png" width="60%" alt="文档预览配色">
-
-<!-- /dsh-admission:felixjiashengfu.dsh.preview.theme -->
-
 <!-- dsh-admission:forget6610.dsh.pet.clove -->
 <a id="recent-2026-11-15-forget6610-dsh-pet-clove"></a>
 
@@ -8868,6 +8853,39 @@ GitHub：[CAPTAIN1275/dsh-ui-web](https://github.com/CAPTAIN1275/dsh-ui-web)
 <!-- DSH_SKIN_MARKET_AUTO_RECENT:START -->
 ## 自动同步更新
 
+<!-- dsh-auto-entry:verdana.dsh-nord -->
+### 2026-12-13 · dsh-nord
+
+作者：verdana
+
+Nord theme, a settings row, and a DeepSeek balance readout with a detail panel for the dsh Web GUI. Selectable font stacks on dsh before 0.2.1; newer hosts own their font settings and this plugin steps aside.
+
+GitHub：[verdana/dsh-nord](https://github.com/verdana/dsh-nord)
+
+<img src="https://raw.githubusercontent.com/verdana/dsh-nord/93d86e3c3b85a96bb48f72dd42809af3db11d251/assets/01-theme.png" width="60%" alt="dsh-nord">
+
+<!-- dsh-auto-entry:ayase34.wallpaper.plugin -->
+### 2026-12-13 · 预设墙与壁纸工作室
+
+作者：Ayase34
+
+预设墙加壁纸库的换肤工作室：出厂「默认」预设自带三张壁纸与封面（36 令牌），预设卡片可一键切换、收藏或换一个试试；27 个语义旋钮和 369 个令牌能逐项微调，改过的令牌会单独标出、不静默覆盖，也能把预设注册成原生主题。壁纸按聊天背景（16:9）、设置卡（1:1）、侧栏海报（1:5）三部件分别铺，支持本地上传按比例裁剪或明暗分开、图片链接、8 款内置渐变，以及 2–20 条链接每 5 分钟–7 天的定时轮换和图层合成（多 GIF 按时间轴合成真动图），分享码/链接与 ZIP 三件套可整包交给别人。
+
+GitHub：[Ayase34/wallpaper-plugin](https://github.com/Ayase34/wallpaper-plugin)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Ayase34__wallpaper-plugin/ed1cf6e1cd010e5a99f18d80a8a86fcbba050f9f/home.png" width="60%" alt="预设墙与壁纸工作室">
+
+<!-- dsh-auto-entry:aks1st.dsh-cyber-particle -->
+### 2026-12-13 · dsh-cyber-particle
+
+作者：AKS1st
+
+为 DSH Web 界面提供粒子网络动态背景：全屏覆盖、点击穿透、零运行时依赖。
+
+GitHub：[AKS1st/dsh-cyber-particle](https://github.com/AKS1st/dsh-cyber-particle)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/AKS1st__dsh-cyber-particle/e08111d59df009454d9de6b8384907f697e038f6/preset-dark.gif" width="60%" alt="dsh-cyber-particle">
+
 <!-- dsh-auto-entry:wanxi123w.dsh-theme-theresa -->
 ### 2026-12-13 · @local/dsh-theme-theresa
 
@@ -8878,6 +8896,17 @@ GitHub：[CAPTAIN1275/dsh-ui-web](https://github.com/CAPTAIN1275/dsh-ui-web)
 GitHub：[wanxi123w/dsh-theme-theresa](https://github.com/wanxi123w/dsh-theme-theresa)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/wanxi123w__dsh-theme-theresa/4c87cff277af144b3c53d52d6d2720c539c37e48/home.png" width="60%" alt="@local/dsh-theme-theresa">
+
+<!-- dsh-auto-entry:ymh0000123.dsh-theme-endfield -->
+### 2026-12-13 · dsh-theme-endfield
+
+作者：ymh0000123
+
+终末地官网风格的 DSH Web 主题：奶油纸底、墨黑文字、信号黄强调、全直角工业编辑风。
+
+GitHub：[ymh0000123/dsh-theme-endfield](https://github.com/ymh0000123/dsh-theme-endfield)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/ymh0000123__dsh-theme-endfield/ada9396a957633a40bdad89ff084b0136b9515b4/home.gif" width="60%" alt="dsh-theme-endfield">
 
 <!-- dsh-auto-entry:orderg-x.dsh-video-preview -->
 ### 2026-12-13 · dsh-video-preview
@@ -8912,17 +8941,6 @@ GitHub：[ash-qw/dsh-theme-prts](https://github.com/ash-qw/dsh-theme-prts)
 
 <img src="https://raw.githubusercontent.com/ash-qw/dsh-theme-prts/45daae7ff26f1d31111bc08f6d79c3224d74d5aa/docs/screenshots/prts-new-conversation-dark.png" width="60%" alt="dsh-theme-prts">
 
-<!-- dsh-auto-entry:aks1st.dsh-cyber-particle -->
-### 2026-12-13 · dsh-cyber-particle
-
-作者：AKS1st
-
-为 DSH Web 界面提供粒子网络动态背景：全屏覆盖、点击穿透、零运行时依赖。
-
-GitHub：[AKS1st/dsh-cyber-particle](https://github.com/AKS1st/dsh-cyber-particle)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/AKS1st__dsh-cyber-particle/e08111d59df009454d9de6b8384907f697e038f6/preset-dark.gif" width="60%" alt="dsh-cyber-particle">
-
 <!-- dsh-auto-entry:yasneg616.marathon-like-deepseek-harness-skin -->
 ### 2026-12-13 · Marathon 工业酸
 
@@ -8955,17 +8973,6 @@ DeepSeek Harness 的 Catppuccin 主题插件——一个包同时适配 Web GUI�
 GitHub：[NoNameLeGo/dsh-catppuccin](https://github.com/NoNameLeGo/dsh-catppuccin)
 
 <img src="https://raw.githubusercontent.com/NoNameLeGo/dsh-catppuccin/976d9065f517c2d111d24e67a48c2a5049445c05/assets/previews/combined.png" width="60%" alt="dsh-catppuccin">
-
-<!-- dsh-auto-entry:ymh0000123.dsh-theme-endfield -->
-### 2026-12-13 · dsh-theme-endfield
-
-作者：ymh0000123
-
-终末地官网风格的 DSH Web 主题：奶油纸底、墨黑文字、信号黄强调、全直角工业编辑风。
-
-GitHub：[ymh0000123/dsh-theme-endfield](https://github.com/ymh0000123/dsh-theme-endfield)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/ymh0000123__dsh-theme-endfield/ada9396a957633a40bdad89ff084b0136b9515b4/home.gif" width="60%" alt="dsh-theme-endfield">
 
 <!-- dsh-auto-entry:nwflower.dsh-claude-style -->
 ### 2026-12-13 · dsh-claude-style
@@ -10660,17 +10667,6 @@ dsh-UI美化
 GitHub：[AumiSatori/dsh-ui-beautify](https://github.com/AumiSatori/dsh-ui-beautify)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png" width="60%" alt="dsh-UI美化">
-
-<!-- dsh-auto-entry:ayase34.wallpaper.plugin -->
-### 2026-12-10 · 预设墙与壁纸工作室
-
-作者：Ayase34
-
-预设墙加壁纸库的换肤工作室：出厂「默认」预设自带三张壁纸与封面（36 令牌），预设卡片可一键切换、收藏或换一个试试；27 个语义旋钮和 369 个令牌能逐项微调，改过的令牌会单独标出、不静默覆盖，也能把预设注册成原生主题。壁纸按聊天背景（16:9）、设置卡（1:1）、侧栏海报（1:5）三部件分别铺，支持本地上传按比例裁剪或明暗分开、图片链接、8 款内置渐变，以及 2–20 条链接每 5 分钟–7 天的定时轮换和图层合成（多 GIF 按时间轴合成真动图），分享码/链接与 ZIP 三件套可整包交给别人。
-
-GitHub：[Ayase34/wallpaper-plugin](https://github.com/Ayase34/wallpaper-plugin)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Ayase34__wallpaper-plugin/ed1cf6e1cd010e5a99f18d80a8a86fcbba050f9f/home.png" width="60%" alt="预设墙与壁纸工作室">
 
 <!-- dsh-auto-entry:bauerelizabeth07139.dsh-pet-dafeiyu -->
 ### 2026-12-10 · dsh-pet-dafeiyu
@@ -12376,17 +12372,6 @@ DSH web 界面增强：Solarized 浅色主题 + Maple Mono 字体、紧凑对话
 GitHub：[jiangnanquan/dsh-ux](https://github.com/jiangnanquan/dsh-ux)
 
 <img src="https://raw.githubusercontent.com/jiangnanquan/dsh-ux/9a2a16c57e05b051fc05ceea26cbcef90af60546/screenshot.png" width="60%" alt="dsh-ux">
-
-<!-- dsh-auto-entry:verdana.dsh-nord -->
-### 2026-11-20 · dsh-nord
-
-作者：verdana
-
-Nord theme, a settings row, and a DeepSeek balance readout with a detail panel for the dsh Web GUI. Selectable font stacks on dsh before 0.2.1; newer hosts own their font settings and this plugin steps aside.
-
-GitHub：[verdana/dsh-nord](https://github.com/verdana/dsh-nord)
-
-<img src="https://raw.githubusercontent.com/verdana/dsh-nord/93d86e3c3b85a96bb48f72dd42809af3db11d251/assets/01-theme.png" width="60%" alt="dsh-nord">
 
 <!-- dsh-auto-entry:joeseesun.qiaomu-radio-dsh -->
 ### 2026-11-19 · qiaomu-radio-dsh
