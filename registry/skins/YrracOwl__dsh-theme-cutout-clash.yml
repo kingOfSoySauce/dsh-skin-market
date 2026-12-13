@@ -14,22 +14,26 @@ modes:
   - light
   - dark
 install:
-  target: github:YrracOwl/dsh-theme-cutout-clash#0bb0f15f6848fde5628c9712ac245e7d61b78643
-  version: 0.5.11
-  commit: 0bb0f15f6848fde5628c9712ac245e7d61b78643
+  target: github:YrracOwl/dsh-theme-cutout-clash#495cae3ee6f116e006d8bdcb39c19ba6bfc87b8b
+  version: 0.5.12
+  commit: 495cae3ee6f116e006d8bdcb39c19ba6bfc87b8b
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
   npm:
     name: dsh-theme-cutout-clash
-    version: 0.5.11
-    integrity: sha512-UO146ZmvKarePKDhD0WFi2tZShMUPj39NGLnQAqxfNJz15O+beI63EpRRvmXh02h4KLDtYiNZwXYJm1dzr9EwA==
+    version: 0.5.12
+    integrity: sha512-zOaITTTo7oc8SUby25vDgtL+jMiaL7U39hNAk3wOVXlPk3PLLS7Z6Lr979xeGDyAieYOn8ZAnbGaln2Kv2/bUw==
     repository: https://github.com/YrracOwl/dsh-theme-cutout-clash
-    gitHead: 0bb0f15f6848fde5628c9712ac245e7d61b78643
+    gitHead: 495cae3ee6f116e006d8bdcb39c19ba6bfc87b8b
 compatibility:
   dsh: ">=0.1.2-rc.1 <0.3.0-0"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/YrracOwl__dsh-theme-cutout-clash/0bb0f15f6848fde5628c9712ac245e7d61b78643/home.png
+  - skin-screenshots/YrracOwl__dsh-theme-cutout-clash/0bb0f15f6848fde5628c9712ac245e7d61b78643/conversation.png
+  - skin-screenshots/YrracOwl__dsh-theme-cutout-clash/0bb0f15f6848fde5628c9712ac245e7d61b78643/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -46,24 +50,20 @@ health:
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
   scan:
-    commit: 0bb0f15f6848fde5628c9712ac245e7d61b78643
-    packageVersion: 0.5.11
+    commit: 495cae3ee6f116e006d8bdcb39c19ba6bfc87b8b
+    packageVersion: 0.5.12
     scannerVersion: static-v2
-    dshVersion: ">=0.1.2-rc.1 <0.3.0-0"
+    dshVersion: ">=0.1.2-rc.1 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-16T09:18:58.310Z
+    checkedAt: 2026-12-13T23:19:19.654Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/YrracOwl__dsh-theme-cutout-clash/0bb0f15f6848fde5628c9712ac245e7d61b78643/home.png
-  - skin-screenshots/YrracOwl__dsh-theme-cutout-clash/0bb0f15f6848fde5628c9712ac245e7d61b78643/conversation.png
-  - skin-screenshots/YrracOwl__dsh-theme-cutout-clash/0bb0f15f6848fde5628c9712ac245e7d61b78643/settings.png
 featuredRank: 1000
-releaseUpdatedAt: 2026-10-26T01:53:24.744Z
-metadataUpdatedAt: 2026-12-10T23:18:57.871Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-13T23:19:19.669Z
+metadataUpdatedAt: 2026-12-13T23:19:19.669Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-10T23:18:57.871Z
+updatedAt: 2026-12-13T23:19:19.669Z

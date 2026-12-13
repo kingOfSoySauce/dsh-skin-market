@@ -18,50 +18,50 @@ modes:
   - light
   - dark
 install:
-  target: github:GA17-LHY/dsh-boot-splash#583e354532b85e8800ddc50282e4f21bd93f0a53
-  version: 0.6.2
-  commit: 583e354532b85e8800ddc50282e4f21bd93f0a53
+  target: github:GA17-LHY/dsh-boot-splash#ad3ac6d5aafbeb73545a1df255bf8e3c606962e5
+  version: 0.6.3
+  commit: ad3ac6d5aafbeb73545a1df255bf8e3c606962e5
   desktop:
     mode: manual-only
     reason: npm-package-not-found
 compatibility:
-  dsh: unverified
+  dsh: ^0.3.0-rc.1
   platform:
     - web
 screenshots:
   - skin-screenshots/GA17-LHY__dsh-boot-splash/6dd58cb072f3f5972dcc290c27af99ff5900f052/launch.gif
 listScreenshot: skin-screenshots/GA17-LHY__dsh-boot-splash/6dd58cb072f3f5972dcc290c27af99ff5900f052/launch.gif
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: improve
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: improve
     topic: improve
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 583e354532b85e8800ddc50282e4f21bd93f0a53
-    packageVersion: 0.6.2
+    commit: ad3ac6d5aafbeb73545a1df255bf8e3c606962e5
+    packageVersion: 0.6.3
     scannerVersion: static-v2
+    dshVersion: ^0.3.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-11-30T09:21:17.212Z
+    checkedAt: 2026-12-13T23:16:59.527Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 8
 featuredRank: 1128
-releaseUpdatedAt: 2026-11-30T09:21:17.213Z
-metadataUpdatedAt: 2026-11-30T09:21:17.213Z
+starsSnapshot: 8
+releaseUpdatedAt: 2026-12-13T23:16:59.528Z
+metadataUpdatedAt: 2026-12-13T23:16:59.528Z
 starsUpdatedAt: 2026-11-10T18:11:15.809Z
-updatedAt: 2026-11-30T09:21:17.213Z
+updatedAt: 2026-12-13T23:16:59.528Z

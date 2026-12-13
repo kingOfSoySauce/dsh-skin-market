@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:kleinklein0824/dsh-official-skin#fcb3d640561b329cd827c6935edc581db02f0320
-  version: 1.1.8
-  commit: fcb3d640561b329cd827c6935edc581db02f0320
+  target: github:kleinklein0824/dsh-official-skin#166d552872b9174443363fb78886a852eed7d3a7
+  version: 1.1.9
+  commit: 166d552872b9174443363fb78886a852eed7d3a7
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-official-skin
-    packageVersion: 1.1.8
-    integrity: sha512-Vfx+DuSGW3X//mWdnuPp4TKpo+3kVSF3dqSz+4ugG+PWvW0c93OfnI/XuFSZdlCVeSODSUcTgpJ2Wq8lnMD41g==
+    packageVersion: 1.1.9
+    integrity: sha512-5B4sct8S/AawxZCY6Fi+pRobOkp75TSHyHaRdFdUCZTfuigqmdH3GuJrfdbsSjDA2upEm/qMqsWRH0B1Xk9/5w==
   npm:
     name: dsh-official-skin
-    version: 1.1.8
-    integrity: sha512-Vfx+DuSGW3X//mWdnuPp4TKpo+3kVSF3dqSz+4ugG+PWvW0c93OfnI/XuFSZdlCVeSODSUcTgpJ2Wq8lnMD41g==
+    version: 1.1.9
+    integrity: sha512-5B4sct8S/AawxZCY6Fi+pRobOkp75TSHyHaRdFdUCZTfuigqmdH3GuJrfdbsSjDA2upEm/qMqsWRH0B1Xk9/5w==
     repository: https://github.com/kleinklein0824/dsh-official-skin
-    gitHead: fcb3d640561b329cd827c6935edc581db02f0320
+    gitHead: 166d552872b9174443363fb78886a852eed7d3a7
 compatibility:
   dsh: ^0.2.1-rc.5 || ^0.2.2-rc.1
   platform:
@@ -38,33 +38,34 @@ screenshots:
   - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/fcb3d640561b329cd827c6935edc581db02f0320/docs/preview-light.png
 listScreenshot: https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/fcb3d640561b329cd827c6935edc581db02f0320/docs/preview-dark.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 ^0.2.1-rc.5 || ^0.2.2-rc.1 未被本次检测范围 ^0.3.0-rc.1 完全覆盖（固定版本 166d552872b9174443363fb78886a852eed7d3a7）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: fcb3d640561b329cd827c6935edc581db02f0320
-    packageVersion: 1.1.8
+    commit: 166d552872b9174443363fb78886a852eed7d3a7
+    packageVersion: 1.1.9
     scannerVersion: static-v2
-    dshVersion: ^0.2.1-rc.5 || ^0.2.2-rc.1
+    dshVersion: ^0.3.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:44:52.503Z
+    checkedAt: 2026-12-13T23:18:44.111Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1000
-releaseUpdatedAt: 2026-11-08T00:17:53.173Z
-metadataUpdatedAt: 2026-11-15T20:44:52.942Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-13T23:18:44.617Z
+metadataUpdatedAt: 2026-12-13T23:18:44.617Z
 starsUpdatedAt: 2026-11-08T00:06:46.841Z
-updatedAt: 2026-11-15T20:44:52.942Z
+updatedAt: 2026-12-13T23:18:44.617Z

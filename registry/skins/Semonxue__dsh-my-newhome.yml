@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Semonxue/dsh-my-newhome#756a38c2bb6209a095a208f5c3e6df9b43f6f0c9
-  version: 0.5.0
-  commit: 756a38c2bb6209a095a208f5c3e6df9b43f6f0c9
+  target: github:Semonxue/dsh-my-newhome#428901e6e16ba5128cec79ffb34a8bca07fee992
+  version: 0.5.1
+  commit: 428901e6e16ba5128cec79ffb34a8bca07fee992
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -45,20 +45,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 756a38c2bb6209a095a208f5c3e6df9b43f6f0c9
-    packageVersion: 0.5.0
+    commit: 428901e6e16ba5128cec79ffb34a8bca07fee992
+    packageVersion: 0.5.1
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.1 <0.3.0-0"
+    dshVersion: ">=0.2.1-rc.1 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:45:39.935Z
+    checkedAt: 2026-12-13T23:19:02.171Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1434
-releaseUpdatedAt: 2026-11-15T20:45:40.071Z
-metadataUpdatedAt: 2026-11-15T20:45:40.071Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-13T23:19:02.462Z
+metadataUpdatedAt: 2026-12-13T23:19:02.462Z
 starsUpdatedAt: 2026-11-14T11:59:04.760Z
-updatedAt: 2026-11-15T20:45:40.071Z
+updatedAt: 2026-12-13T23:19:02.462Z

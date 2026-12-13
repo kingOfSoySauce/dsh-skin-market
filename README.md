@@ -23,7 +23,7 @@
 
 ### 近期收录
 
-- **2026-12-10**：[卡芙卡主题](https://github.com/yunyizhouId/dsh-skin-kafka)（yunyizhouId）——星穹铁道卡芙卡的紫黑金 token 主题：15 张官方立绘轮播、烬火粒子与开屏标题卡，左下角面板可调粒子 / 开屏 / 轮播与画面亮度。详见[收录日志](./docs/recently-added.md#recent-2026-12-10-yunyizhouid-dsh-skin-kafka)。
+- **2026-12-14**：[黑金·鲸鱼娘](https://github.com/yanling983/dsh-skin-onyx-gold)（yanling983）——深色黑金皮肤：近黑表面、暖白文字、金色强调，对话区右下角一枚很淡的写实鲸鱼娘水印；设置 → 通用 里可启用/停用。详见[收录日志](./docs/recently-added.md#recent-2026-12-14-yanling983-dsh-skin-onyx-gold)。
 
 最新收录见[收录日志](./docs/recently-added.md)。
 

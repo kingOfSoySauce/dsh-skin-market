@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio#9566aee377ada2cb862e8bfd194b2d33bb4fe23c
-  version: 0.1.0
-  commit: 9566aee377ada2cb862e8bfd194b2d33bb4fe23c
+  target: github:HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio#cdf9c616f7eb8d61c56ab15fced6e7eb2d07bd75
+  version: 0.1.1
+  commit: cdf9c616f7eb8d61c56ab15fced6e7eb2d07bd75
   desktop:
     mode: managed
     registry: npm
     packageName: "@huanlin/dsh-plugin-better-sidebar-plugin-audio"
-    packageVersion: 0.1.0
-    integrity: sha512-c7i3QlWljT+tb0I5VcU0DlmsL5WC6mo+6MSnnLudZF3h4MWe7jclcWXbSh09ZmqVXacaTqF396gfUtu9RLhIkg==
+    packageVersion: 0.1.1
+    integrity: sha512-M4efY8tC3XOJJ5Rh77gTyPZrJS1UUE03wKnEQFaA5bgrzbbQpBVDRw66BifVaIVvr+kXct6H+ZmHnMBeHTQ5Cg==
   npm:
     name: "@huanlin/dsh-plugin-better-sidebar-plugin-audio"
-    version: 0.1.0
-    integrity: sha512-c7i3QlWljT+tb0I5VcU0DlmsL5WC6mo+6MSnnLudZF3h4MWe7jclcWXbSh09ZmqVXacaTqF396gfUtu9RLhIkg==
+    version: 0.1.1
+    integrity: sha512-M4efY8tC3XOJJ5Rh77gTyPZrJS1UUE03wKnEQFaA5bgrzbbQpBVDRw66BifVaIVvr+kXct6H+ZmHnMBeHTQ5Cg==
     repository: https://github.com/HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio
-    gitHead: 9566aee377ada2cb862e8bfd194b2d33bb4fe23c
+    gitHead: cdf9c616f7eb8d61c56ab15fced6e7eb2d07bd75
 compatibility:
   dsh: unverified
   platform:
@@ -54,19 +54,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 9566aee377ada2cb862e8bfd194b2d33bb4fe23c
-    packageVersion: 0.1.0
+    commit: cdf9c616f7eb8d61c56ab15fced6e7eb2d07bd75
+    packageVersion: 0.1.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-08T00:17:44.231Z
+    checkedAt: 2026-12-13T23:17:05.780Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 5
 featuredRank: 0
-releaseUpdatedAt: 2026-11-09T00:14:11.133Z
-metadataUpdatedAt: 2026-11-08T00:17:45.052Z
+starsSnapshot: 5
+releaseUpdatedAt: 2026-12-13T23:17:06.665Z
+metadataUpdatedAt: 2026-12-13T23:17:06.665Z
 starsUpdatedAt: 2026-12-06T20:12:29.391Z
-updatedAt: 2026-12-06T20:12:29.391Z
+updatedAt: 2026-12-13T23:17:06.665Z
