@@ -23,7 +23,7 @@
 
 ### 近期收录
 
-- **2026-12-10**：[洛天依桌宠](https://github.com/bai111111/dsh-pet-luotianyi)（bai111111）——洛天依桌宠：悬浮可拖动，抚摸、喂食、睡觉、换图等预设动作配台词气泡，台词可选预设或 AI 实时生成；支持 AI 自动抠图换形象，并带 token 用量与费用统计栏。详见[收录日志](./docs/recently-added.md#recent-2026-12-10-bai111111-dsh-pet-luotianyi)。
+- **2026-12-10**：[卡芙卡主题](https://github.com/yunyizhouId/dsh-skin-kafka)（yunyizhouId）——星穹铁道卡芙卡的紫黑金 token 主题：15 张官方立绘轮播、烬火粒子与开屏标题卡，左下角面板可调粒子 / 开屏 / 轮播与画面亮度。详见[收录日志](./docs/recently-added.md#recent-2026-12-10-yunyizhouid-dsh-skin-kafka)。
 
 最新收录见[收录日志](./docs/recently-added.md)。
 

@@ -23,7 +23,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-12-10**: [Luo Tianyi Desktop Pet](https://github.com/bai111111/dsh-pet-luotianyi) (bai111111). See the [recent additions log](./docs/recently-added.md#recent-2026-12-10-bai111111-dsh-pet-luotianyi).
+- **2026-12-10**: [Kafka Skin](https://github.com/yunyizhouId/dsh-skin-kafka) (yunyizhouId). See the [recent additions log](./docs/recently-added.md#recent-2026-12-10-yunyizhouid-dsh-skin-kafka).
 
 See the [recent additions log](./recently-added.md).
 

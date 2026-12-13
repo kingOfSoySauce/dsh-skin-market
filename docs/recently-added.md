@@ -1,20 +1,5 @@
 # 近期收录
 
-<!-- dsh-admission:bai111111.dsh.pet.luotianyi -->
-<a id="recent-2026-12-10-bai111111-dsh-pet-luotianyi"></a>
-
-## 2026-12-10 · 洛天依桌宠
-
-作者：bai111111
-
-洛天依桌宠：悬浮可拖动，抚摸、喂食、睡觉、换图等预设动作配台词气泡，台词可选预设或 AI 实时生成；支持 AI 自动抠图换形象，并带 token 用量与费用统计栏。
-
-GitHub：[bai111111/dsh-pet-luotianyi](https://github.com/bai111111/dsh-pet-luotianyi)
-
-<img src="https://raw.githubusercontent.com/bai111111/dsh-pet-luotianyi/34c394d225158f99ff0579afae04c7fa372c55a7/assets/pet.png" width="60%" alt="洛天依桌宠">
-
-<!-- /dsh-admission:bai111111.dsh.pet.luotianyi -->
-
 <!-- dsh-admission:yunyizhouid.dsh.skin.kafka -->
 <a id="recent-2026-12-10-yunyizhouid-dsh-skin-kafka"></a>
 
