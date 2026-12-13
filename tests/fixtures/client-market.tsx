@@ -58,7 +58,6 @@ export function registerMarketTestDom(): void {
     // A failed test must not leak its fetch clipboard, URL or injected style into the next one.
     Reflect.deleteProperty(navigator, 'clipboard')
     window.history.replaceState(null, '', '/')
-    document.head.querySelector('style[data-dsh-skin-market-wide]')?.remove()
     vi.unstubAllGlobals()
   })
 }

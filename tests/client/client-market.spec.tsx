@@ -452,29 +452,30 @@ describe('client market catalog and updates', () => {
     market.remove()
     skinStyle.remove()
   })
-  it('keeps the market dialog sizing rule owned and restores it if a host prunes it', async () => {
+  it('puts the market styles after host styles when the section mounts', async () => {
     stubMarketFetch(async (url: string) => {
       if (url.endsWith('/catalog')) return { skins: [] }
       if (url.endsWith('/state')) return { hostKind: 'dsh', runtime: dshRuntime, skins: [] }
       return {}
     })
-    const view = render(<SkinMarketSection t={key => key} />)
-    const style = document.head.querySelector<HTMLStyleElement>('style[data-dsh-skin-market-wide]')
-    expect(style).toBeTruthy()
-    // An untagged rule gets claimed by a skin on older hosts; the owner makes
-    // the rule part of the market so a skin's prune cannot take it away.
-    expect(style!.dataset.plugin).toBe('dsh-skin-market')
-    const orderSkin = document.createElement('style')
-    orderSkin.dataset.plugin = 'late-skin'
-    document.head.append(orderSkin)
-    restoreMarketStyleOrder(document)
-    expect(document.head.lastElementChild).toBe(style)
-    orderSkin.remove()
+    const marketStyle = document.createElement('style')
+    marketStyle.dataset.plugin = 'dsh-skin-market'
+    marketStyle.textContent = '.market-owned{}'
+    const hostStyle = document.createElement('style')
+    hostStyle.dataset.plugin = '@deepseek-ai/dsh-client-ui-primitives'
+    hostStyle.setAttribute('data-path', 'src/client/Modal.module.css')
+    hostStyle.textContent = '.host-owned{}'
+    document.head.append(marketStyle, hostStyle)
 
-    style!.remove()
-    await waitFor(() => expect(style!.isConnected).toBe(true))
-    view.unmount()
+    const view = render(<SkinMarketSection t={key => key} />)
+    // The renderer installs library styles after this bundle. The mounted
+    // section moves its own sheets last so equal-specificity overrides hold,
+    // and the dialog no longer keeps a separate head-injected sizing rule.
+    expect(document.head.lastElementChild).toBe(marketStyle)
     expect(document.head.querySelector('style[data-dsh-skin-market-wide]')).toBeNull()
+    view.unmount()
+    marketStyle.remove()
+    hostStyle.remove()
   })
   it('hot-disables and re-enables an existing client skin entry', async () => {
     const update = vi.fn(async () => undefined)
