@@ -3000,18 +3000,6 @@
         "observedAt": "2026-11-15T20:46:54.100Z"
       }
     },
-    "felixjiashengfu.dsh.preview.theme": {
-      "schema": "install-policy-v1",
-      "mode": "npm",
-      "package": "dsh-preview-theme",
-      "resolved": {
-        "version": "0.1.0",
-        "commit": "ae68fc9cebe6541b03d7f87c4d1fe459773138a7",
-        "integrity": "sha512-f++BeHdJZ7+uQIwogissi50OjTIrOusLzsxAEd+ioiorgIn4Rz3HN/EINInoSfShwWZI7NPIc/Dzh5xDdJqjqQ==",
-        "gitHead": "ae68fc9cebe6541b03d7f87c4d1fe459773138a7",
-        "observedAt": "2026-11-14T23:50:15.754Z"
-      }
-    },
     "feng78-boop.dsh-thirteen-bg": {
       "schema": "install-policy-v1",
       "mode": "npm",
