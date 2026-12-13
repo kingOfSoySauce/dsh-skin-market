@@ -1,9 +1,12 @@
-url: https://github.com/yanling983/dsh-skin-onyx-gold
+id: yanling983.dsh.skin.onyx.gold
 name:
   zh: 黑金·鲸鱼娘
   en: Onyx Gold Whale Girl
 author: yanling983
-description: "深色黑金皮肤：近黑表面、暖白文字、金色强调，对话区右下角一枚很淡的写实鲸鱼娘水印；设置 → 通用 里可启用/停用。"
+description: 深色黑金皮肤：近黑表面、暖白文字、金色强调，对话区右下角一枚很淡的写实鲸鱼娘水印；设置 → 通用 里可启用/停用。
+repo: https://github.com/yanling983/dsh-skin-onyx-gold
+package: dsh-skin-onyx-gold
+rowId: onyx-gold-skin
 category: skin
 tags:
   - dark
@@ -11,5 +14,37 @@ tags:
   - whale
 modes:
   - dark
+install:
+  target: github:yanling983/dsh-skin-onyx-gold#d5872d8f22f2ea5234724edc32533f6113175045
+  version: 0.1.0
+  commit: d5872d8f22f2ea5234724edc32533f6113175045
+compatibility:
+  dsh: ">=0.2.2"
+  platform:
+    - web
 screenshots:
   - https://raw.githubusercontent.com/yanling983/dsh-skin-onyx-gold/main/assets/preview.jpg
+  - https://raw.githubusercontent.com/yanling983/dsh-skin-onyx-gold/HEAD/assets/preview.jpg
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1000
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-13T09:55:24.175Z
+metadataUpdatedAt: 2026-12-13T09:55:24.175Z
+starsUpdatedAt: 2026-12-13T09:55:24.175Z
+updatedAt: 2026-12-13T09:55:24.175Z

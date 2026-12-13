@@ -1,9 +1,12 @@
-url: https://github.com/yanling983/dsh-skin-onyx-gold-q
+id: yanling983.dsh.skin.onyx.gold.q
 name:
   zh: 黑金·鲸鱼娘 Q版
   en: Onyx Gold Whale Girl (Chibi)
 author: yanling983
-description: "Q 版黑金皮肤：近黑表面、暖白文字、金色强调，右下角换成 Q 版鲸鱼娘水印；设置 → 通用 里可启用/停用。"
+description: Q 版黑金皮肤：近黑表面、暖白文字、金色强调，右下角换成 Q 版鲸鱼娘水印；设置 → 通用 里可启用/停用。
+repo: https://github.com/yanling983/dsh-skin-onyx-gold-q
+package: dsh-skin-onyx-gold-q
+rowId: onyx-gold-q-skin
 category: skin
 tags:
   - dark
@@ -12,5 +15,37 @@ tags:
   - chibi
 modes:
   - dark
+install:
+  target: github:yanling983/dsh-skin-onyx-gold-q#68199aea8807081cb4d2f34635a77fae6e24ed01
+  version: 0.1.0
+  commit: 68199aea8807081cb4d2f34635a77fae6e24ed01
+compatibility:
+  dsh: ">=0.2.2"
+  platform:
+    - web
 screenshots:
   - https://raw.githubusercontent.com/yanling983/dsh-skin-onyx-gold-q/main/assets/preview.jpg
+  - https://raw.githubusercontent.com/yanling983/dsh-skin-onyx-gold-q/HEAD/assets/preview.jpg
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1000
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-13T09:55:23.597Z
+metadataUpdatedAt: 2026-12-13T09:55:23.597Z
+starsUpdatedAt: 2026-12-13T09:55:23.597Z
+updatedAt: 2026-12-13T09:55:23.597Z
