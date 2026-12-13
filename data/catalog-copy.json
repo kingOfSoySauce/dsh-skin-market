@@ -20202,6 +20202,60 @@
         "zh": "钢铁侠 JARVIS 风格深色全息皮肤：冰蓝令牌层、悬浮切角侧栏与工作区窗格、顶栏数据条与徽标、HUD 网格/扫描/四角括线，可用开关关闭。Iron-Man style dark holographic theme with floating chamfered panels, a telemetry top rail and HUD overlays.",
         "en": "JARVIS-style holographic HUD skin for the DeepSeek Harness Web GUI: instrument dock, floating cut-corner panels, data strip header and reactor emblem."
       }
+    },
+    "yanling983.dsh.skin.onyx.gold": {
+      "name": {
+        "zh": "黑金·鲸鱼娘",
+        "en": "Onyx Gold Whale Girl"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "深色黑金皮肤：近黑表面、暖白文字、金色强调，对话区右下角一枚很淡的写实鲸鱼娘水印；设置 → 通用 里可启用/停用。",
+        "en": "A dark onyx-and-gold skin: near-black surfaces, warm off-white text and gold accents, with a faint realistic whale-girl watermark at the lower right of the conversation area; enable or disable it under Settings → General."
+      },
+      "source": {
+        "kind": "repository-evidence",
+        "hash": "d2fb5d1f9871f1e092d3c003fa2825002fab1f8eac9c22cfa801beb74c718afa",
+        "approvedAt": "2026-12-14"
+      },
+      "override": true,
+      "nameSource": "repository-evidence"
+    },
+    "yanling983.dsh.skin.onyx.gold.q": {
+      "name": {
+        "zh": "黑金·鲸鱼娘 Q版",
+        "en": "Onyx Gold Whale Girl (Chibi)"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "Q 版黑金皮肤：近黑表面、暖白文字、金色强调，右下角换成 Q 版鲸鱼娘水印；设置 → 通用 里可启用/停用。",
+        "en": "A chibi take on the onyx-and-gold skin: near-black surfaces, warm off-white text and gold accents, with a chibi whale-girl watermark at the lower right; enable or disable it under Settings → General."
+      },
+      "source": {
+        "kind": "repository-evidence",
+        "hash": "254926bef26de3e43e9723406c08b068cc57958ef1057b939162968fc421d103",
+        "approvedAt": "2026-12-14"
+      },
+      "override": true,
+      "nameSource": "repository-evidence"
+    },
+    "yunyizhouid.dsh.skin.kafka": {
+      "name": {
+        "zh": "卡芙卡主题",
+        "en": "Kafka Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "卡芙卡主题皮肤：用紫黑金 CSS token 重绘 DSH 外壳并固定深色模式，带 15 张星穹铁道卡芙卡立绘轮播壁纸、纯 CSS 烬火粒子，以及每次会话首次加载时 2.6 秒的开屏卡片；左下角面板可切换壁纸、调亮度并开关粒子与开屏。",
+        "en": "A Kafka-themed DSH skin: purple-black-gold CSS tokens restyle the shell in fixed dark mode, with 15 rotating Honkai: Star Rail Kafka wallpapers, CSS ember particles, and a 2.6-second splash card on first load; the corner panel switches wallpapers, adjusts brightness and toggles the effects."
+      },
+      "source": {
+        "kind": "repository-evidence",
+        "hash": "970167422390b4f6a29bb8415941a96bb4d97ad1a219cd8e9165b4eb294b4478",
+        "approvedAt": "2026-12-14"
+      },
+      "override": true,
+      "nameSource": "repository-evidence"
     }
   }
 }
