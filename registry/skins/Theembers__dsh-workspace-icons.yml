@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Theembers/dsh-workspace-icons#247236c7c3ebaada0a89751c1b26fb0185a7ee06
-  version: 0.1.0
-  commit: 247236c7c3ebaada0a89751c1b26fb0185a7ee06
+  target: github:Theembers/dsh-workspace-icons#a31809cf12606d2baa7032b483a368a9e2b85618
+  version: 0.1.1
+  commit: a31809cf12606d2baa7032b483a368a9e2b85618
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -35,33 +35,34 @@ screenshots:
   - https://raw.githubusercontent.com/Theembers/dsh-workspace-icons/247236c7c3ebaada0a89751c1b26fb0185a7ee06/docs/iconify-catalog.png
 listScreenshot: https://raw.githubusercontent.com/Theembers/dsh-workspace-icons/247236c7c3ebaada0a89751c1b26fb0185a7ee06/docs/sidebar.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.2-rc.1 <0.3.0-0 未被本次检测范围 >=0.3.0-rc.2 <0.4.0-0 完全覆盖（固定版本 a31809cf12606d2baa7032b483a368a9e2b85618）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 247236c7c3ebaada0a89751c1b26fb0185a7ee06
-    packageVersion: 0.1.0
+    commit: a31809cf12606d2baa7032b483a368a9e2b85618
+    packageVersion: 0.1.1
     scannerVersion: static-v2
-    dshVersion: ">=0.2.2-rc.1 <0.3.0-0"
+    dshVersion: ">=0.3.0-rc.2 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-26T23:40:51.680Z
+    checkedAt: 2026-12-15T09:55:52.788Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1588
-releaseUpdatedAt: 2026-12-02T23:25:30.223Z
-metadataUpdatedAt: 2026-11-28T23:23:46.648Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-15T09:55:54.442Z
+metadataUpdatedAt: 2026-12-15T09:55:54.442Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-12-02T23:25:30.223Z
+updatedAt: 2026-12-15T09:55:54.442Z

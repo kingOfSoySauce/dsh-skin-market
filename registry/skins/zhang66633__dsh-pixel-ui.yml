@@ -15,21 +15,21 @@ modes:
   - light
   - dark
 install:
-  target: github:zhang66633/dsh-pixel-ui#ebbbec1ae661a69a9b85b00a2a53234219ad62a6
-  version: 1.13.2
-  commit: ebbbec1ae661a69a9b85b00a2a53234219ad62a6
+  target: github:zhang66633/dsh-pixel-ui#f3c42b1eb899430117a033a32e37dc7865c5d2cf
+  version: 1.14.0
+  commit: f3c42b1eb899430117a033a32e37dc7865c5d2cf
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-pixel-ui
-    packageVersion: 1.13.2
-    integrity: sha512-PJ0GrtfuZvcgkewPFlQoxKkj5nuNXUlxWaM/a3NHOlq54M4688ysTaoS0C4DFIT07vNFjYYUF9RaH86XSt+DJA==
+    packageVersion: 1.14.0
+    integrity: sha512-v2Nkkh3TpInIDO5ujAY8uFqR9BB/Exv/sJCbmXfQeqXjusz5guJZlpsWJVDLNJezyDK4HXkU3+ha8udH+rNY3g==
   npm:
     name: dsh-pixel-ui
-    version: 1.13.2
-    integrity: sha512-PJ0GrtfuZvcgkewPFlQoxKkj5nuNXUlxWaM/a3NHOlq54M4688ysTaoS0C4DFIT07vNFjYYUF9RaH86XSt+DJA==
+    version: 1.14.0
+    integrity: sha512-v2Nkkh3TpInIDO5ujAY8uFqR9BB/Exv/sJCbmXfQeqXjusz5guJZlpsWJVDLNJezyDK4HXkU3+ha8udH+rNY3g==
     repository: https://github.com/zhang66633/dsh-pixel-ui
-    gitHead: ebbbec1ae661a69a9b85b00a2a53234219ad62a6
+    gitHead: f3c42b1eb899430117a033a32e37dc7865c5d2cf
 compatibility:
   dsh: 0.1.0-rc.6
   platform:
@@ -52,20 +52,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: ebbbec1ae661a69a9b85b00a2a53234219ad62a6
-    packageVersion: 1.13.2
+    commit: f3c42b1eb899430117a033a32e37dc7865c5d2cf
+    packageVersion: 1.14.0
     scannerVersion: static-v2
-    dshVersion: ">=0.1.0-rc.6 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0"
+    dshVersion: ">=0.1.0-rc.6 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:44:42.986Z
+    checkedAt: 2026-12-15T09:54:31.708Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 4
 featuredRank: 1053
-releaseUpdatedAt: 2026-11-09T00:14:24.144Z
-metadataUpdatedAt: 2026-11-14T23:44:45.459Z
+starsSnapshot: 4
+releaseUpdatedAt: 2026-12-15T09:54:33.376Z
+metadataUpdatedAt: 2026-12-15T09:54:33.376Z
 starsUpdatedAt: 2026-11-07T05:33:38.409Z
-updatedAt: 2026-11-14T23:44:45.459Z
+updatedAt: 2026-12-15T09:54:33.376Z

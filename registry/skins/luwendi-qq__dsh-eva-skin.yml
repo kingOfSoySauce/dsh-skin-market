@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:luwendi-qq/dsh-eva-skin#6248abfc4c7da0119dde91e8874ab39356bcaf99
-  version: 1.0.88
-  commit: 6248abfc4c7da0119dde91e8874ab39356bcaf99
+  target: github:luwendi-qq/dsh-eva-skin#21f2c4f54d86670c6cdad7b2adf33c2439602f2b
+  version: 1.0.95
+  commit: 21f2c4f54d86670c6cdad7b2adf33c2439602f2b
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -47,20 +47,20 @@ health:
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 6248abfc4c7da0119dde91e8874ab39356bcaf99
-    packageVersion: 1.0.88
+    commit: 21f2c4f54d86670c6cdad7b2adf33c2439602f2b
+    packageVersion: 1.0.95
     scannerVersion: static-v2
     dshVersion: ">=0.2.0-rc.2"
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:45:07.501Z
+    checkedAt: 2026-12-15T09:56:54.947Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1394
-releaseUpdatedAt: 2026-11-15T20:45:08.006Z
-metadataUpdatedAt: 2026-11-15T20:45:08.006Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-15T09:56:55.726Z
+metadataUpdatedAt: 2026-12-15T09:56:55.726Z
 starsUpdatedAt: 2026-11-14T11:57:59.992Z
-updatedAt: 2026-11-15T20:45:08.006Z
+updatedAt: 2026-12-15T09:56:55.726Z

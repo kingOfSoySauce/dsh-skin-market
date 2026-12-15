@@ -17,22 +17,22 @@ modes:
   - light
   - dark
 install:
-  target: github:aurasuisui/dsh-moonset-theme#6a16d15bf220fcb56c920f65cd9524a9c47ceb10
-  version: 0.1.15
-  commit: 6a16d15bf220fcb56c920f65cd9524a9c47ceb10
+  target: github:aurasuisui/dsh-moonset-theme#211c8c147827da164ccf56784306677a602f73fb
+  version: 0.1.16
+  commit: 211c8c147827da164ccf56784306677a602f73fb
   desktop:
     mode: managed
     registry: npm
     packageName: "@aurasuisui/dsh-moonset-theme"
-    packageVersion: 0.1.15
-    integrity: sha512-WEn1UnMcA6ltgTcmYtxIzdAbVaSAoAEWNpC+9Au0Frbsp5AJT4AfMEQ7QVxyGKnivgu6S/R4i18KLzMDnRWeOg==
-  allowBuild: "@aurasuisui/dsh-moonset-theme@https://codeload.github.com/aurasuisui/dsh-moonset-theme/tar.gz/6a16d15bf220fcb56c920f65cd9524a9c47ceb10"
+    packageVersion: 0.1.16
+    integrity: sha512-6PjAABhcE0GSVUgHvLRq4Ol6zQqlm1mVFCCps4X88AzmrY+n0jXlspLsqwoW6rZMTpuMF9qxC79QUEq2TTd27Q==
+  allowBuild: "@aurasuisui/dsh-moonset-theme@https://codeload.github.com/aurasuisui/dsh-moonset-theme/tar.gz/211c8c147827da164ccf56784306677a602f73fb"
   npm:
     name: "@aurasuisui/dsh-moonset-theme"
-    version: 0.1.15
-    integrity: sha512-WEn1UnMcA6ltgTcmYtxIzdAbVaSAoAEWNpC+9Au0Frbsp5AJT4AfMEQ7QVxyGKnivgu6S/R4i18KLzMDnRWeOg==
+    version: 0.1.16
+    integrity: sha512-6PjAABhcE0GSVUgHvLRq4Ol6zQqlm1mVFCCps4X88AzmrY+n0jXlspLsqwoW6rZMTpuMF9qxC79QUEq2TTd27Q==
     repository: https://github.com/aurasuisui/dsh-moonset-theme
-    gitHead: 6a16d15bf220fcb56c920f65cd9524a9c47ceb10
+    gitHead: 211c8c147827da164ccf56784306677a602f73fb
 compatibility:
   dsh: 0.2.1-rc.2
   platform:
@@ -60,15 +60,15 @@ health:
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 0.2.1-rc.2 未被本次检测范围 >=0.1.7-rc.1 完全覆盖（固定版本 6a16d15bf220fcb56c920f65cd9524a9c47ceb10）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.1-rc.2 未被本次检测范围 >=0.1.7-rc.1 完全覆盖（固定版本 211c8c147827da164ccf56784306677a602f73fb）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 6a16d15bf220fcb56c920f65cd9524a9c47ceb10
-    packageVersion: 0.1.15
+    commit: 211c8c147827da164ccf56784306677a602f73fb
+    packageVersion: 0.1.16
     scannerVersion: static-v2
     dshVersion: ">=0.1.7-rc.1"
     mode: static
     result: unknown
-    checkedAt: 2026-12-08T01:44:05.142Z
+    checkedAt: 2026-12-15T09:54:19.612Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -77,7 +77,7 @@ license:
   commercialUse: true
 featuredRank: 1551
 starsSnapshot: 5
-releaseUpdatedAt: 2026-12-08T01:44:07.347Z
-metadataUpdatedAt: 2026-12-08T01:44:07.347Z
+releaseUpdatedAt: 2026-12-15T09:54:21.745Z
+metadataUpdatedAt: 2026-12-15T09:54:21.745Z
 starsUpdatedAt: 2026-12-02T10:38:00.908Z
-updatedAt: 2026-12-08T01:44:07.347Z
+updatedAt: 2026-12-15T09:54:21.745Z

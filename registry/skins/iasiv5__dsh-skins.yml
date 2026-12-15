@@ -17,22 +17,22 @@ modes:
   - light
   - dark
 install:
-  target: github:iasiv5/dsh-skins#82018ee46fa4c657ec531471289e4fc5235652b4
-  version: 1.5.36
-  commit: 82018ee46fa4c657ec531471289e4fc5235652b4
+  target: github:iasiv5/dsh-skins#5a7a7ac463bd4e1797553da90b2752545871b787
+  version: 1.5.37
+  commit: 5a7a7ac463bd4e1797553da90b2752545871b787
   desktop:
     mode: managed
     registry: npm
     packageName: "@iasiv5/dsh-skins"
-    packageVersion: 1.5.36
-    integrity: sha512-WaNRamGYksdqAFWLANoaFDwyP0eqs2I0RKWeI77uZu4SS3d2CDjgcuFWWCWH0JqNM3sevuKfF8yg9VOu9F2L8w==
-  allowBuild: "@iasiv5/dsh-skins@https://codeload.github.com/iasiv5/dsh-skins/tar.gz/82018ee46fa4c657ec531471289e4fc5235652b4"
+    packageVersion: 1.5.37
+    integrity: sha512-bV1DEADsKc6zWqB9J8EI/evG/IJytOleBV98k4XwAXWUh8Ck6MQ6Y9D8lJIwosBrL2t6glGRtx3Epmy0ip/Q1A==
+  allowBuild: "@iasiv5/dsh-skins@https://codeload.github.com/iasiv5/dsh-skins/tar.gz/5a7a7ac463bd4e1797553da90b2752545871b787"
   npm:
     name: "@iasiv5/dsh-skins"
-    version: 1.5.36
-    integrity: sha512-WaNRamGYksdqAFWLANoaFDwyP0eqs2I0RKWeI77uZu4SS3d2CDjgcuFWWCWH0JqNM3sevuKfF8yg9VOu9F2L8w==
+    version: 1.5.37
+    integrity: sha512-bV1DEADsKc6zWqB9J8EI/evG/IJytOleBV98k4XwAXWUh8Ck6MQ6Y9D8lJIwosBrL2t6glGRtx3Epmy0ip/Q1A==
     repository: https://github.com/iasiv5/dsh-skins
-    gitHead: 82018ee46fa4c657ec531471289e4fc5235652b4
+    gitHead: 5a7a7ac463bd4e1797553da90b2752545871b787
 compatibility:
   dsh: 0.2.2--rc.1 || 0.2.1-rc.2 || 0.2.0-rc.2 || 0.2.0-rc.1
   platform:
@@ -58,22 +58,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.2--rc.1 || 0.2.1-rc.2 || 0.2.0-rc.2 || 0.2.0-rc.1 未被本次检测范围 >=0.2.0-rc.1 || >=0.2.1-rc.1 || >=0.3.0-rc.1 完全覆盖（固定版本 82018ee46fa4c657ec531471289e4fc5235652b4）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2--rc.1 || 0.2.1-rc.2 || 0.2.0-rc.2 || 0.2.0-rc.1 未被本次检测范围 >=0.2.0-rc.1 || >=0.2.1-rc.1 || >=0.3.0-rc.1 完全覆盖（固定版本 5a7a7ac463bd4e1797553da90b2752545871b787）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 82018ee46fa4c657ec531471289e4fc5235652b4
-    packageVersion: 1.5.36
+    commit: 5a7a7ac463bd4e1797553da90b2752545871b787
+    packageVersion: 1.5.37
     scannerVersion: static-v2
     dshVersion: ">=0.2.0-rc.1 || >=0.2.1-rc.1 || >=0.3.0-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-13T23:16:59.729Z
+    checkedAt: 2026-12-15T09:54:12.123Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1226
 starsSnapshot: 8
-releaseUpdatedAt: 2026-12-13T23:17:01.115Z
-metadataUpdatedAt: 2026-12-13T23:17:01.115Z
+releaseUpdatedAt: 2026-12-15T09:54:14.272Z
+metadataUpdatedAt: 2026-12-15T09:54:14.272Z
 starsUpdatedAt: 2026-11-20T19:56:33.985Z
-updatedAt: 2026-12-13T23:17:01.115Z
+updatedAt: 2026-12-15T09:54:14.272Z

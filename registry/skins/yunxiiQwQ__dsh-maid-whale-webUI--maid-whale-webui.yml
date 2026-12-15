@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:yunxiiQwQ/dsh-maid-whale-webUI#ac2632cd866971bbf909dbf1233f4ff33b092517&path:/maid-whale-webui
+  target: github:yunxiiQwQ/dsh-maid-whale-webUI#412cd1afc9226f68a0cb86a5ebe360f30f044966&path:/maid-whale-webui
   version: 0.1.1
-  commit: ac2632cd866971bbf909dbf1233f4ff33b092517
+  commit: 412cd1afc9226f68a0cb86a5ebe360f30f044966
   desktop:
     mode: managed
     registry: npm
@@ -56,19 +56,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: ac2632cd866971bbf909dbf1233f4ff33b092517
+    commit: 412cd1afc9226f68a0cb86a5ebe360f30f044966
     packageVersion: 0.1.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-12T23:16:55.059Z
+    checkedAt: 2026-12-15T09:53:53.829Z
     findings: []
 license:
   code: BSD-3-Clause
   commercialUse: true
-starsSnapshot: 49
 featuredRank: 22
-releaseUpdatedAt: 2026-12-12T23:16:57.251Z
-metadataUpdatedAt: 2026-12-12T23:16:57.251Z
-starsUpdatedAt: 2026-12-09T23:20:29.890Z
-updatedAt: 2026-12-12T23:16:57.251Z
+starsSnapshot: 50
+releaseUpdatedAt: 2026-12-15T09:53:56.230Z
+metadataUpdatedAt: 2026-12-15T09:53:56.230Z
+starsUpdatedAt: 2026-12-15T09:53:56.230Z
+updatedAt: 2026-12-15T09:53:56.230Z

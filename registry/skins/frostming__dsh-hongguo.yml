@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:frostming/dsh-hongguo#cb00f6fe746a1287510f6d7682e0c04b6c62ec7e
+  target: github:frostming/dsh-hongguo#9c4823d496cef2d49928919a6511fb1a65317e4b
   version: 1.2.1
-  commit: cb00f6fe746a1287510f6d7682e0c04b6c62ec7e
+  commit: 9c4823d496cef2d49928919a6511fb1a65317e4b
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -47,19 +47,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: cb00f6fe746a1287510f6d7682e0c04b6c62ec7e
+    commit: 9c4823d496cef2d49928919a6511fb1a65317e4b
     packageVersion: 1.2.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:41:59.254Z
+    checkedAt: 2026-12-15T09:53:45.655Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 206
 featuredRank: 1558
-releaseUpdatedAt: 2026-11-30T09:20:26.500Z
-metadataUpdatedAt: 2026-11-28T23:23:46.648Z
+starsSnapshot: 206
+releaseUpdatedAt: 2026-12-15T09:53:46.512Z
+metadataUpdatedAt: 2026-12-15T09:53:46.512Z
 starsUpdatedAt: 2026-12-12T05:32:28.542Z
-updatedAt: 2026-12-12T05:32:28.542Z
+updatedAt: 2026-12-15T09:53:46.512Z

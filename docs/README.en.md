@@ -23,7 +23,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-12-14**: [Onyx Gold Whale Girl](https://github.com/yanling983/dsh-skin-onyx-gold) (yanling983). See the [recent additions log](./docs/recently-added.md#recent-2026-12-14-yanling983-dsh-skin-onyx-gold).
+- **2026-12-15**: [Appearance Settings](https://github.com/shkzhang/dsh-appearance) (shkzhang). See the [recent additions log](./docs/recently-added.md#recent-2026-12-15-shkzhang-dsh-appearance).
 
 See the [recent additions log](./recently-added.md).
 

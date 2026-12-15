@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:abcd753951-gg/dsh-claude-mode#23413f327e930c478c4c04e9c1777242f55a36ab
-  version: 1.2.0
-  commit: 23413f327e930c478c4c04e9c1777242f55a36ab
+  target: github:abcd753951-gg/dsh-claude-mode#9340697cddd5f488f21b67130c348e8df0ce84c7
+  version: 1.4.1
+  commit: 9340697cddd5f488f21b67130c348e8df0ce84c7
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -37,7 +37,7 @@ screenshots:
   - https://raw.githubusercontent.com/abcd753951-gg/dsh-claude-mode/0379d86088cce3190f3d71c5278a4077a8a1e99e/docs/preview/shortcuts-new.png
 listScreenshot: https://raw.githubusercontent.com/abcd753951-gg/dsh-claude-mode/0379d86088cce3190f3d71c5278a4077a8a1e99e/docs/preview/dark-session.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
@@ -49,23 +49,23 @@ health:
     installCommand: improve
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 || 0.1.2-rc.1 未被本次检测范围 ^0.3.0-rc.2 完全覆盖（固定版本 9340697cddd5f488f21b67130c348e8df0ce84c7）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 23413f327e930c478c4c04e9c1777242f55a36ab
-    packageVersion: 1.2.0
+    commit: 9340697cddd5f488f21b67130c348e8df0ce84c7
+    packageVersion: 1.4.1
     scannerVersion: static-v2
-    dshVersion: 0.2.2-rc.1 || 0.1.2-rc.1
+    dshVersion: ^0.3.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-11-19T20:22:13.515Z
+    checkedAt: 2026-12-15T09:56:08.768Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1208
-releaseUpdatedAt: 2026-11-19T20:22:16.651Z
-metadataUpdatedAt: 2026-11-19T20:22:16.651Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-15T09:56:11.581Z
+metadataUpdatedAt: 2026-12-15T09:56:11.581Z
 starsUpdatedAt: 2026-11-14T07:53:29.580Z
-updatedAt: 2026-11-19T20:22:16.651Z
+updatedAt: 2026-12-15T09:56:11.581Z

@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:c-ling/dsh-plugin-pet#672c068626a460268cc3e5514e9ff912dc5630a6
-  version: 2.0.0
-  commit: 672c068626a460268cc3e5514e9ff912dc5630a6
+  target: github:c-ling/dsh-plugin-pet#1032489eca0b6df577d9c97b09f60d118458692c
+  version: 3.0.0
+  commit: 1032489eca0b6df577d9c97b09f60d118458692c
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -24,40 +24,41 @@ compatibility:
   dsh: ">=0.2.1-rc.2 <0.3.0-0"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/c-ling__dsh-plugin-pet/672c068626a460268cc3e5514e9ff912dc5630a6/home.png
+  - skin-screenshots/c-ling__dsh-plugin-pet/672c068626a460268cc3e5514e9ff912dc5630a6/conversation.png
+  - skin-screenshots/c-ling__dsh-plugin-pet/672c068626a460268cc3e5514e9ff912dc5630a6/settings.png
 screenshots: []
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: improve
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.1-rc.2 <0.3.0-0 未被本次检测范围 ^0.3.0-rc.1 完全覆盖（固定版本 1032489eca0b6df577d9c97b09f60d118458692c）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 672c068626a460268cc3e5514e9ff912dc5630a6
-    packageVersion: 2.0.0
+    commit: 1032489eca0b6df577d9c97b09f60d118458692c
+    packageVersion: 3.0.0
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.2 <0.3.0-0"
+    dshVersion: ^0.3.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:43:59.228Z
+    checkedAt: 2026-12-15T09:54:19.874Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 5
-marketScreenshots:
-  - skin-screenshots/c-ling__dsh-plugin-pet/672c068626a460268cc3e5514e9ff912dc5630a6/home.png
-  - skin-screenshots/c-ling__dsh-plugin-pet/672c068626a460268cc3e5514e9ff912dc5630a6/conversation.png
-  - skin-screenshots/c-ling__dsh-plugin-pet/672c068626a460268cc3e5514e9ff912dc5630a6/settings.png
 featuredRank: 996
-releaseUpdatedAt: 2026-10-25T18:22:32.727Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
+starsSnapshot: 5
+releaseUpdatedAt: 2026-12-15T09:54:19.875Z
+metadataUpdatedAt: 2026-12-15T09:54:19.875Z
 starsUpdatedAt: 2026-11-01T22:47:33.079Z
-updatedAt: 2026-12-09T23:20:29.890Z
+updatedAt: 2026-12-15T09:54:19.875Z

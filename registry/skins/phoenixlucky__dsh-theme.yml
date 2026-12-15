@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:phoenixlucky/dsh-theme#13720ef09331852ec669b04f6ef7abd046394c42
+  target: github:phoenixlucky/dsh-theme#888810aad4f94c35ec42560a116c8ae09b430a8b
   version: 1.2.8
-  commit: 13720ef09331852ec669b04f6ef7abd046394c42
+  commit: 888810aad4f94c35ec42560a116c8ae09b430a8b
   desktop:
     mode: managed
     registry: npm
@@ -31,7 +31,7 @@ install:
     version: 1.2.8
     integrity: sha512-1MP4Ne/xzr0mIfy0YSV8OZp6TkIqupakOFtA8Jgg3Zz+Wr2z5PSrFYE5dUPBOWx5fK6kYq+5B9tsNpVljlK+MQ==
     repository: https://github.com/phoenixlucky/dsh-theme
-    gitHead: 13720ef09331852ec669b04f6ef7abd046394c42
+    gitHead: 888810aad4f94c35ec42560a116c8ae09b430a8b
 compatibility:
   dsh: 0.2.1-rc.3
   platform:
@@ -58,20 +58,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 13720ef09331852ec669b04f6ef7abd046394c42
+    commit: 888810aad4f94c35ec42560a116c8ae09b430a8b
     packageVersion: 1.2.8
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.3 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-12T23:19:35.454Z
+    checkedAt: 2026-12-15T09:57:05.523Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1183
-releaseUpdatedAt: 2026-12-12T23:19:39.575Z
-metadataUpdatedAt: 2026-12-12T23:19:39.575Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-15T09:57:08.582Z
+metadataUpdatedAt: 2026-12-15T09:57:08.582Z
 starsUpdatedAt: 2026-11-14T06:29:10.128Z
-updatedAt: 2026-12-12T23:19:39.575Z
+updatedAt: 2026-12-15T09:57:08.582Z

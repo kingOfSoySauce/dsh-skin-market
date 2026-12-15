@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:ash-qw/dsh-theme-prts#af02d2703dca95c3d113be75f18a23597ba0a084
-  version: 4.5.1
-  commit: af02d2703dca95c3d113be75f18a23597ba0a084
+  target: github:ash-qw/dsh-theme-prts#90fc3ba1d2dd8280d699c2d5e219cd0c8ae7bf65
+  version: 5.0.0
+  commit: 90fc3ba1d2dd8280d699c2d5e219cd0c8ae7bf65
   desktop:
     mode: managed
     registry: npm
     packageName: "@ash-qw/dsh-theme-prts"
-    packageVersion: 4.5.1
-    integrity: sha512-iCMmLevKsdx/7lCyCnd9BIkZhBcu5AF3ueP3sRrFxKIWQyBLTrvzHm6BdKmcydV48AC806rLIt0yYRjLxWsXuA==
+    packageVersion: 5.0.0
+    integrity: sha512-b+UTHbL5haeULrtWG/EsKC1JQA84eF7mL5PE1ou35pRxu40jXt8RpmOVa2LtpFs7uZzLune1NoCahK7cszclMg==
   npm:
     name: "@ash-qw/dsh-theme-prts"
-    version: 4.5.1
-    integrity: sha512-iCMmLevKsdx/7lCyCnd9BIkZhBcu5AF3ueP3sRrFxKIWQyBLTrvzHm6BdKmcydV48AC806rLIt0yYRjLxWsXuA==
+    version: 5.0.0
+    integrity: sha512-b+UTHbL5haeULrtWG/EsKC1JQA84eF7mL5PE1ou35pRxu40jXt8RpmOVa2LtpFs7uZzLune1NoCahK7cszclMg==
     repository: https://github.com/ash-qw/dsh-theme-prts
-    gitHead: af02d2703dca95c3d113be75f18a23597ba0a084
+    gitHead: 90fc3ba1d2dd8280d699c2d5e219cd0c8ae7bf65
 compatibility:
   dsh: 0.2.2-rc.2 || 0.2.2-rc.3
   platform:
@@ -40,34 +40,34 @@ screenshots:
   - https://raw.githubusercontent.com/ash-qw/dsh-theme-prts/45daae7ff26f1d31111bc08f6d79c3224d74d5aa/docs/screenshots/prts-new-conversation-light.png
 listScreenshot: https://raw.githubusercontent.com/ash-qw/dsh-theme-prts/45daae7ff26f1d31111bc08f6d79c3224d74d5aa/docs/screenshots/prts-new-conversation-dark.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
-    readmeScreenshots: improve
-    compatibility: pass
+    readmeScreenshots: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.2 || 0.2.2-rc.3 未被本次检测范围 0.3.0-rc.1 || 0.3.0-rc.2 完全覆盖（固定版本 90fc3ba1d2dd8280d699c2d5e219cd0c8ae7bf65）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: af02d2703dca95c3d113be75f18a23597ba0a084
-    packageVersion: 4.5.1
+    commit: 90fc3ba1d2dd8280d699c2d5e219cd0c8ae7bf65
+    packageVersion: 5.0.0
     scannerVersion: static-v2
-    dshVersion: 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1
+    dshVersion: 0.3.0-rc.1 || 0.3.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-12-13T23:16:50.892Z
+    checkedAt: 2026-12-15T09:53:58.702Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
 featuredRank: 1090
 starsSnapshot: 25
-releaseUpdatedAt: 2026-12-13T23:16:51.375Z
-metadataUpdatedAt: 2026-12-13T23:16:51.375Z
+releaseUpdatedAt: 2026-12-15T09:53:59.381Z
+metadataUpdatedAt: 2026-12-15T09:53:59.381Z
 starsUpdatedAt: 2026-12-13T04:13:55.564Z
-updatedAt: 2026-12-13T23:16:51.375Z
+updatedAt: 2026-12-15T09:53:59.381Z

@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:mantonlove/dsh-prism-plugin#1b4c80bb41fd157184129d6c5da6077c70b52ab7
-  version: 3.0.3
-  commit: 1b4c80bb41fd157184129d6c5da6077c70b52ab7
+  target: github:mantonlove/dsh-prism-plugin#9c957c3aac876668bc2ecdf5cb757ec9c6654dee
+  version: 4.0.0
+  commit: 9c957c3aac876668bc2ecdf5cb757ec9c6654dee
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-prism-plugin
-    packageVersion: 3.0.3
-    integrity: sha512-w6Y7fk0UkhouDygArpNf0cEqBUF0fFhLirCg4oSkQBMW7bzQJrJv84D6ty6jK1dyXEOrF7KZyzaYTXsn52PvgA==
+    packageVersion: 4.0.0
+    integrity: sha512-x7S3U0WNJc7PGpqdVcGrzlkToXJ4t2ghnSU/DbPphohhCrc7CJ9rJf+JPA9qTXsHAimleH3BIUzgT+JkTi8quw==
   npm:
     name: dsh-prism-plugin
-    version: 3.0.3
-    integrity: sha512-w6Y7fk0UkhouDygArpNf0cEqBUF0fFhLirCg4oSkQBMW7bzQJrJv84D6ty6jK1dyXEOrF7KZyzaYTXsn52PvgA==
+    version: 4.0.0
+    integrity: sha512-x7S3U0WNJc7PGpqdVcGrzlkToXJ4t2ghnSU/DbPphohhCrc7CJ9rJf+JPA9qTXsHAimleH3BIUzgT+JkTi8quw==
     repository: https://github.com/mantonlove/dsh-prism-plugin
-    gitHead: 1b4c80bb41fd157184129d6c5da6077c70b52ab7
+    gitHead: 9c957c3aac876668bc2ecdf5cb757ec9c6654dee
 compatibility:
   dsh: ^0.2.2-rc.1
   platform:
@@ -41,33 +41,34 @@ screenshots:
   - https://raw.githubusercontent.com/mantonlove/dsh-prism-plugin/64c4895dc036c98ced38d47e34acb15f6545c4ac/assets/shot-2.jpg
 listScreenshot: https://raw.githubusercontent.com/mantonlove/dsh-prism-plugin/64c4895dc036c98ced38d47e34acb15f6545c4ac/assets/shot-1.jpg
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 ^0.2.2-rc.1 未被本次检测范围 ^0.3.0-rc.2 完全覆盖（固定版本 9c957c3aac876668bc2ecdf5cb757ec9c6654dee）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 1b4c80bb41fd157184129d6c5da6077c70b52ab7
-    packageVersion: 3.0.3
+    commit: 9c957c3aac876668bc2ecdf5cb757ec9c6654dee
+    packageVersion: 4.0.0
     scannerVersion: static-v2
-    dshVersion: ^0.2.2-rc.1
+    dshVersion: ^0.3.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-12-10T23:19:44.965Z
+    checkedAt: 2026-12-15T09:54:38.972Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 3
 featuredRank: 1048
-releaseUpdatedAt: 2026-12-10T23:19:45.672Z
-metadataUpdatedAt: 2026-12-10T23:19:45.672Z
+starsSnapshot: 3
+releaseUpdatedAt: 2026-12-15T09:54:40.424Z
+metadataUpdatedAt: 2026-12-15T09:54:40.424Z
 starsUpdatedAt: 2026-10-30T03:53:41.067Z
-updatedAt: 2026-12-10T23:19:45.672Z
+updatedAt: 2026-12-15T09:54:40.424Z

@@ -19,21 +19,12 @@ modes:
   - light
   - dark
 install:
-  target: github:berhbro/dsh-cyrene-theme#bd7897b61dc55f17c2834b1ed37e2b53bc873226
-  version: 0.6.0
-  commit: bd7897b61dc55f17c2834b1ed37e2b53bc873226
+  target: github:berhbro/dsh-cyrene-theme#9aab5d26d27e35b4e9e1efa71afc790b097716bd
+  version: 0.6.1
+  commit: 9aab5d26d27e35b4e9e1efa71afc790b097716bd
   desktop:
-    mode: managed
-    registry: npm
-    packageName: dsh-cyrene-theme
-    packageVersion: 0.6.0
-    integrity: sha512-5HSOU4+Nz1z5WXcbTuwxgh8as/t2NGuT3Ocoy5pdhQ2/uP7jjB9UFY34bK9dt3SX/yZwlDl9e6TozkM0Fd6LgA==
-  npm:
-    name: dsh-cyrene-theme
-    version: 0.6.0
-    integrity: sha512-5HSOU4+Nz1z5WXcbTuwxgh8as/t2NGuT3Ocoy5pdhQ2/uP7jjB9UFY34bK9dt3SX/yZwlDl9e6TozkM0Fd6LgA==
-    repository: https://github.com/berhbro/dsh-cyrene-theme
-    gitHead: bd7897b61dc55f17c2834b1ed37e2b53bc873226
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
@@ -64,19 +55,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: bd7897b61dc55f17c2834b1ed37e2b53bc873226
-    packageVersion: 0.6.0
+    commit: 9aab5d26d27e35b4e9e1efa71afc790b097716bd
+    packageVersion: 0.6.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-13T23:16:45.302Z
+    checkedAt: 2026-12-15T09:53:49.621Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1109
-starsSnapshot: 64
-releaseUpdatedAt: 2026-12-13T23:16:46.210Z
-metadataUpdatedAt: 2026-12-13T23:16:46.210Z
-starsUpdatedAt: 2026-12-08T23:30:49.514Z
-updatedAt: 2026-12-13T23:16:46.210Z
+starsSnapshot: 65
+releaseUpdatedAt: 2026-12-15T09:53:51.381Z
+metadataUpdatedAt: 2026-12-15T09:53:51.381Z
+starsUpdatedAt: 2026-12-15T09:53:51.381Z
+updatedAt: 2026-12-15T09:53:51.381Z

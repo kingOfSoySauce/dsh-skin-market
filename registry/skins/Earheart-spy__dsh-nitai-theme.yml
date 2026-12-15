@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Earheart-spy/dsh-nitai-theme#a7bfc5fd26da6e6c203de75bb161f694f96de64e
-  version: 0.6.0
-  commit: a7bfc5fd26da6e6c203de75bb161f694f96de64e
+  target: github:Earheart-spy/dsh-nitai-theme#66399c34abfcb2b3264472a5fdbcd47e2c3e478b
+  version: 0.6.1
+  commit: 66399c34abfcb2b3264472a5fdbcd47e2c3e478b
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -47,20 +47,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: a7bfc5fd26da6e6c203de75bb161f694f96de64e
-    packageVersion: 0.6.0
+    commit: 66399c34abfcb2b3264472a5fdbcd47e2c3e478b
+    packageVersion: 0.6.1
     scannerVersion: static-v2
     dshVersion: ">=0.2.0"
     mode: static
     result: pass
-    checkedAt: 2026-11-23T04:40:14.590Z
+    checkedAt: 2026-12-15T09:54:51.499Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
 featuredRank: 1000
-releaseUpdatedAt: 2026-11-23T04:44:12.000Z
-metadataUpdatedAt: 2026-11-23T04:44:12.000Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-15T09:54:54.833Z
+metadataUpdatedAt: 2026-12-15T09:54:54.833Z
 starsUpdatedAt: 2026-11-14T00:23:26.179Z
-updatedAt: 2026-11-23T04:44:12.000Z
+updatedAt: 2026-12-15T09:54:54.833Z

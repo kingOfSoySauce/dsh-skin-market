@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:CoolTea001/dsh-cool-plugins#2b8262e7fdb6656809743e0be509b087bc978a1c&path:/plugins/dsh-cool-theme
-  version: 0.11.1
-  commit: 2b8262e7fdb6656809743e0be509b087bc978a1c
+  target: github:CoolTea001/dsh-cool-plugins#e7f88fb7d69f13d5bcac2d429caf313e4daf4de8&path:/plugins/dsh-cool-theme
+  version: 0.11.2
+  commit: e7f88fb7d69f13d5bcac2d429caf313e4daf4de8
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-cool-theme
-    packageVersion: 0.11.1
-    integrity: sha512-3B4kKn9wTnmx9YVbpBMtvac219wSVzR9tEngcwz727aUi5MsVm1ttMcASDdDEr0oUCKxbB6bYSqCsmlrGX/wIA==
+    packageVersion: 0.11.2
+    integrity: sha512-PfU+wurahNfEtO0YBVUa003LqizNTMTMedSBraGcQZzxqOTXLcswNShFp3AMSOqAxxlcztSdB372OlVQ/pzC6A==
   npm:
     name: dsh-cool-theme
-    version: 0.11.1
-    integrity: sha512-3B4kKn9wTnmx9YVbpBMtvac219wSVzR9tEngcwz727aUi5MsVm1ttMcASDdDEr0oUCKxbB6bYSqCsmlrGX/wIA==
+    version: 0.11.2
+    integrity: sha512-PfU+wurahNfEtO0YBVUa003LqizNTMTMedSBraGcQZzxqOTXLcswNShFp3AMSOqAxxlcztSdB372OlVQ/pzC6A==
     repository: https://github.com/CoolTea001/dsh-cool-plugins
-    gitHead: 2b8262e7fdb6656809743e0be509b087bc978a1c
+    gitHead: e7f88fb7d69f13d5bcac2d429caf313e4daf4de8
 compatibility:
   dsh: unverified
   platform:
@@ -55,19 +55,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 2b8262e7fdb6656809743e0be509b087bc978a1c
-    packageVersion: 0.11.1
+    commit: e7f88fb7d69f13d5bcac2d429caf313e4daf4de8
+    packageVersion: 0.11.2
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-08T01:44:59.610Z
+    checkedAt: 2026-12-15T09:55:18.019Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1056
-releaseUpdatedAt: 2026-12-08T01:45:00.681Z
-metadataUpdatedAt: 2026-12-08T01:45:00.681Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-15T09:55:18.730Z
+metadataUpdatedAt: 2026-12-15T09:55:18.730Z
 starsUpdatedAt: 2026-11-28T23:23:46.648Z
-updatedAt: 2026-12-08T01:45:00.681Z
+updatedAt: 2026-12-15T09:55:18.730Z

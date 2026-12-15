@@ -13,9 +13,9 @@ tags:
 modes:
   - light
 install:
-  target: github:louke6572/dsh-whale-widget-plus#7164da0476fc2420586c6b90cbaaf1f7056f13f0
-  version: 0.7.14
-  commit: 7164da0476fc2420586c6b90cbaaf1f7056f13f0
+  target: github:louke6572/dsh-whale-widget-plus#bfccc1a776a600f9f534ab9eeb2a4a253681fd1c
+  version: 0.7.15
+  commit: bfccc1a776a600f9f534ab9eeb2a4a253681fd1c
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -23,6 +23,10 @@ compatibility:
   dsh: 0.1.1-rc.2
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/louke6572__dsh-whale-widget-plus/cfe274aa7e59590501592d28825ff487035666aa/home.png
+  - skin-screenshots/louke6572__dsh-whale-widget-plus/cfe274aa7e59590501592d28825ff487035666aa/conversation.png
+  - skin-screenshots/louke6572__dsh-whale-widget-plus/cfe274aa7e59590501592d28825ff487035666aa/settings.png
 screenshots:
   - https://raw.githubusercontent.com/louke6572/dsh-whale-widget-plus/cfe274aa7e59590501592d28825ff487035666aa/assets/DSH2.png
 listScreenshot: https://raw.githubusercontent.com/louke6572/dsh-whale-widget-plus/cfe274aa7e59590501592d28825ff487035666aa/assets/DSH2.png
@@ -39,26 +43,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.1.1-rc.2 未被本次检测范围 >=0.2.1-rc.2 完全覆盖（固定版本 7164da0476fc2420586c6b90cbaaf1f7056f13f0）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.1.1-rc.2 未被本次检测范围 >=0.2.1-rc.2 完全覆盖（固定版本 bfccc1a776a600f9f534ab9eeb2a4a253681fd1c）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 7164da0476fc2420586c6b90cbaaf1f7056f13f0
-    packageVersion: 0.7.14
+    commit: bfccc1a776a600f9f534ab9eeb2a4a253681fd1c
+    packageVersion: 0.7.15
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.2"
     mode: static
     result: pass
-    checkedAt: 2026-12-04T23:19:22.940Z
+    checkedAt: 2026-12-15T09:53:47.099Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 106
-marketScreenshots:
-  - skin-screenshots/louke6572__dsh-whale-widget-plus/cfe274aa7e59590501592d28825ff487035666aa/home.png
-  - skin-screenshots/louke6572__dsh-whale-widget-plus/cfe274aa7e59590501592d28825ff487035666aa/conversation.png
-  - skin-screenshots/louke6572__dsh-whale-widget-plus/cfe274aa7e59590501592d28825ff487035666aa/settings.png
 featuredRank: 944
-releaseUpdatedAt: 2026-12-05T00:16:21.930Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
+starsSnapshot: 106
+releaseUpdatedAt: 2026-12-15T09:53:47.443Z
+metadataUpdatedAt: 2026-12-15T09:53:47.443Z
 starsUpdatedAt: 2026-11-28T23:23:56.160Z
-updatedAt: 2026-12-09T23:20:29.890Z
+updatedAt: 2026-12-15T09:53:47.443Z
