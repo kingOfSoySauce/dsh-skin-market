@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:vianvio/dsh-assistant#8febebb0cbb57d0eaadce39b8d492087fae8a246
-  version: 0.5.1
-  commit: 8febebb0cbb57d0eaadce39b8d492087fae8a246
+  target: github:vianvio/dsh-assistant#22bbfeb6f9378b443b6f8f52b9397976158c6bf4
+  version: 0.5.2
+  commit: 22bbfeb6f9378b443b6f8f52b9397976158c6bf4
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-assistant
-    packageVersion: 0.5.1
-    integrity: sha512-Kw7dwH/OuDqV/8ptLoVEEqEcNF7z6pkx6guDYV0vGeNuXkSqAGspwzGTH7HNgds3t20A17934MWr9+AyBytY/w==
+    packageVersion: 0.5.2
+    integrity: sha512-+X2e6KJEyX2qMquV9aRhJ/C8bUPpFxIh2+uJeeNSFvNG5goPNjnpqyf5NTFp3KROLPzi64B+lFngeC9SoaKG2Q==
   npm:
     name: dsh-assistant
-    version: 0.5.1
-    integrity: sha512-Kw7dwH/OuDqV/8ptLoVEEqEcNF7z6pkx6guDYV0vGeNuXkSqAGspwzGTH7HNgds3t20A17934MWr9+AyBytY/w==
+    version: 0.5.2
+    integrity: sha512-+X2e6KJEyX2qMquV9aRhJ/C8bUPpFxIh2+uJeeNSFvNG5goPNjnpqyf5NTFp3KROLPzi64B+lFngeC9SoaKG2Q==
     repository: https://github.com/vianvio/dsh-assistant
-    gitHead: 8febebb0cbb57d0eaadce39b8d492087fae8a246
+    gitHead: 22bbfeb6f9378b443b6f8f52b9397976158c6bf4
 compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
@@ -59,20 +59,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 8febebb0cbb57d0eaadce39b8d492087fae8a246
-    packageVersion: 0.5.1
+    commit: 22bbfeb6f9378b443b6f8f52b9397976158c6bf4
+    packageVersion: 0.5.2
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-12T23:18:35.380Z
+    checkedAt: 2026-12-15T23:20:22.939Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1272
-releaseUpdatedAt: 2026-12-12T23:18:38.154Z
-metadataUpdatedAt: 2026-12-12T23:18:38.154Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-15T23:20:26.616Z
+metadataUpdatedAt: 2026-12-15T23:20:26.616Z
 starsUpdatedAt: 2026-11-14T07:57:16.245Z
-updatedAt: 2026-12-12T23:18:38.154Z
+updatedAt: 2026-12-15T23:20:26.616Z

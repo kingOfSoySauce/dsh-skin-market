@@ -17,35 +17,56 @@ tags:
 modes:
   - light
 install:
-  target: github:Liyuk/dsh-skin-chatlab#adb8fcfc3fb80eea1aadfa4f88a52631d736e376&path:/packages/core
+  target: github:Liyuk/dsh-skin-chatlab#9d1f983c8f660fc61a2b9ef6a8a9c30c9c6ca36e&path:/packages/core
   version: 1.0.5
-  commit: adb8fcfc3fb80eea1aadfa4f88a52631d736e376
+  commit: 9d1f983c8f660fc61a2b9ef6a8a9c30c9c6ca36e
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: "@liyuk/dsh-skin-chatlab-core"
+    packageVersion: 1.0.5
+    integrity: sha512-98fanBxNqRxnvlOhWxg9GsxKijwki+RMG2FVI7fQa1uL+tZfNrKgM7N+MZG/zc6MvdpLZIyoh4m/PfAi8Q5/SQ==
+  npm:
+    name: "@liyuk/dsh-skin-chatlab-core"
+    version: 1.0.5
+    integrity: sha512-98fanBxNqRxnvlOhWxg9GsxKijwki+RMG2FVI7fQa1uL+tZfNrKgM7N+MZG/zc6MvdpLZIyoh4m/PfAi8Q5/SQ==
+    repository: https://github.com/Liyuk/dsh-skin-chatlab
+    gitHead: 9d1f983c8f660fc61a2b9ef6a8a9c30c9c6ca36e
 compatibility:
-  dsh: unverified
+  dsh: ">=0.3.0-rc.2"
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/Liyuk/dsh-skin-chatlab/main/docs/demo-switch.gif
+listScreenshot: https://raw.githubusercontent.com/Liyuk/dsh-skin-chatlab/9d1f983c8f660fc61a2b9ef6a8a9c30c9c6ca36e/docs/demo-switch.gif
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
-  status: improvements
+  status: healthy
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+  suggestions: []
+  scan:
+    commit: 9d1f983c8f660fc61a2b9ef6a8a9c30c9c6ca36e
+    packageVersion: 1.0.5
+    scannerVersion: static-v2
+    dshVersion: ">=0.3.0-rc.2"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-15T23:20:00.697Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-15T11:49:04.008Z
-metadataUpdatedAt: 2026-12-15T11:49:04.008Z
+releaseUpdatedAt: 2026-12-15T23:20:01.078Z
+metadataUpdatedAt: 2026-12-15T23:20:01.078Z
 starsUpdatedAt: 2026-12-15T11:49:04.008Z
-updatedAt: 2026-12-15T11:49:04.008Z
+updatedAt: 2026-12-15T23:20:01.078Z

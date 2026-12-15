@@ -16,23 +16,23 @@ modes:
   - light
   - dark
 install:
-  target: github:drliuhuan/dsh-plugin-vrmpet3d#462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc
-  version: 0.1.4
-  commit: 462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc
+  target: github:drliuhuan/dsh-plugin-vrmpet3d#0ed0949dad43b00f7d6e601e8c637884de3867a8
+  version: 0.1.6
+  commit: 0ed0949dad43b00f7d6e601e8c637884de3867a8
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-plugin-vrmpet3d
-    packageVersion: 0.1.4
-    integrity: sha512-Okoes++kIo8cbnv0sUkN5tNsEdZCO5y1ERe0gB75NPGjT3JaasHGU+cagIi3VYzqmLQgOxAJiSncFrw9n+7wHw==
+    packageVersion: 0.1.6
+    integrity: sha512-XcW6cSoTpA7KtoyY1aBMpFGRuelzlOoulllsGmgerFl5Lp6BNmYlwhvMahnu7VzT70kOnI9ZGHC8fWnFZTZs2A==
   npm:
     name: dsh-plugin-vrmpet3d
-    version: 0.1.4
-    integrity: sha512-Okoes++kIo8cbnv0sUkN5tNsEdZCO5y1ERe0gB75NPGjT3JaasHGU+cagIi3VYzqmLQgOxAJiSncFrw9n+7wHw==
+    version: 0.1.6
+    integrity: sha512-XcW6cSoTpA7KtoyY1aBMpFGRuelzlOoulllsGmgerFl5Lp6BNmYlwhvMahnu7VzT70kOnI9ZGHC8fWnFZTZs2A==
     repository: https://github.com/drliuhuan/dsh-plugin-vrmpet3d
-    gitHead: 462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc
+    gitHead: 0ed0949dad43b00f7d6e601e8c637884de3867a8
 compatibility:
-  dsh: unverified
+  dsh: ">=0.2.0-0"
   platform:
     - web
 screenshots:
@@ -44,34 +44,34 @@ screenshots:
   - https://raw.githubusercontent.com/drliuhuan/dsh-plugin-vrmpet3d/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/assets/screenshots/done.png
 listScreenshot: https://raw.githubusercontent.com/drliuhuan/dsh-plugin-vrmpet3d/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/assets/screenshots/states-overview.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: improve
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc
-    packageVersion: 0.1.4
+    commit: 0ed0949dad43b00f7d6e601e8c637884de3867a8
+    packageVersion: 0.1.6
     scannerVersion: static-v2
+    dshVersion: ">=0.2.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-10T00:11:09.847Z
+    checkedAt: 2026-12-15T23:18:18.261Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 16
 featuredRank: 1126
-releaseUpdatedAt: 2026-11-10T18:11:15.809Z
-metadataUpdatedAt: 2026-11-11T00:07:28.933Z
+starsSnapshot: 16
+releaseUpdatedAt: 2026-12-15T23:18:21.325Z
+metadataUpdatedAt: 2026-12-15T23:18:21.325Z
 starsUpdatedAt: 2026-12-13T23:16:37.817Z
-updatedAt: 2026-12-13T23:16:37.817Z
+updatedAt: 2026-12-15T23:18:21.325Z

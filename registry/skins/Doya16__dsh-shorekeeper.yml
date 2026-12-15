@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Doya16/dsh-shorekeeper#271d9531dd4075d7011384841a676c9907438f64
-  version: 1.2.10
-  commit: 271d9531dd4075d7011384841a676c9907438f64
+  target: github:Doya16/dsh-shorekeeper#870778414dbc7f2188f73d62a2d31903e300dcd6
+  version: 1.2.12
+  commit: 870778414dbc7f2188f73d62a2d31903e300dcd6
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-shorekeeper
-    packageVersion: 1.2.10
-    integrity: sha512-PuGQwqW2gGpJ9l7gwzxPkw6q+LIi+LmUe9HTqmCAGZBZqTVG+uMWuFjtX5gOD6XNpo5D40yGOVxxE1hA1pdoOg==
+    packageVersion: 1.2.12
+    integrity: sha512-JASZgio/md4yzcKOnS0MkSB0n9elfJRBdn4A13GaxnPR/sBr3ngYBu7du0V20yRI+qxFtglpbDNwrvpNUv2wlQ==
   npm:
     name: dsh-shorekeeper
-    version: 1.2.10
-    integrity: sha512-PuGQwqW2gGpJ9l7gwzxPkw6q+LIi+LmUe9HTqmCAGZBZqTVG+uMWuFjtX5gOD6XNpo5D40yGOVxxE1hA1pdoOg==
+    version: 1.2.12
+    integrity: sha512-JASZgio/md4yzcKOnS0MkSB0n9elfJRBdn4A13GaxnPR/sBr3ngYBu7du0V20yRI+qxFtglpbDNwrvpNUv2wlQ==
     repository: https://github.com/Doya16/dsh-shorekeeper
-    gitHead: 271d9531dd4075d7011384841a676c9907438f64
+    gitHead: 870778414dbc7f2188f73d62a2d31903e300dcd6
 compatibility:
   dsh: 0.2.1-rc.5
   platform:
@@ -59,20 +59,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 271d9531dd4075d7011384841a676c9907438f64
-    packageVersion: 1.2.10
+    commit: 870778414dbc7f2188f73d62a2d31903e300dcd6
+    packageVersion: 1.2.12
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.5 <0.4.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:55:20.465Z
+    checkedAt: 2026-12-15T23:19:44.851Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1324
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-15T09:55:25.150Z
-metadataUpdatedAt: 2026-12-15T09:55:25.150Z
+releaseUpdatedAt: 2026-12-15T23:19:49.327Z
+metadataUpdatedAt: 2026-12-15T23:19:49.327Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-12-15T09:55:25.150Z
+updatedAt: 2026-12-15T23:19:49.327Z

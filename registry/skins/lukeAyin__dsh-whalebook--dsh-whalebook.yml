@@ -19,9 +19,9 @@ modes:
   - light
   - dark
 install:
-  target: github:lukeAyin/dsh-whalebook#e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768&path:/dsh-whalebook
+  target: github:lukeAyin/dsh-whalebook#ec8b2b58a4f632265460ca1dbd1cab4f38dae7ea&path:/dsh-whalebook
   version: 0.1.0
-  commit: e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768
+  commit: ec8b2b58a4f632265460ca1dbd1cab4f38dae7ea
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -38,28 +38,29 @@ screenshots:
   - https://raw.githubusercontent.com/lukeAyin/dsh-whalebook/e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768/assets/screenshots/dsh-whalebook-running-6.png
 listScreenshot: https://raw.githubusercontent.com/lukeAyin/dsh-whalebook/e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768/assets/screenshots/dsh-whalebook-running-1.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: manual-only
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: improve
     installCommand: pass
     topic: pass
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+    - DSH 兼容范围待核对：保留的市场范围 ^0.2.0-rc.1 未被本次检测范围 ^0.2.3-alpha.4 完全覆盖（固定版本 ec8b2b58a4f632265460ca1dbd1cab4f38dae7ea）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: e5d1fc12e71ceffaaa00a7e447ca9b9393cb8768
+    commit: ec8b2b58a4f632265460ca1dbd1cab4f38dae7ea
     packageVersion: 0.1.0
     scannerVersion: static-v2
-    dshVersion: ^0.2.0-rc.1
+    dshVersion: ^0.2.3-alpha.4
     mode: static
     result: unknown
-    checkedAt: 2026-11-28T23:26:24.501Z
+    checkedAt: 2026-12-15T23:20:01.998Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -68,7 +69,7 @@ license:
   commercialUse: true
 featuredRank: 1576
 starsSnapshot: 1
-releaseUpdatedAt: 2026-11-28T23:26:29.858Z
-metadataUpdatedAt: 2026-11-28T23:26:29.858Z
+releaseUpdatedAt: 2026-12-15T23:20:07.341Z
+metadataUpdatedAt: 2026-12-15T23:20:07.341Z
 starsUpdatedAt: 2026-12-02T10:41:58.975Z
-updatedAt: 2026-12-02T10:41:58.975Z
+updatedAt: 2026-12-15T23:20:07.341Z

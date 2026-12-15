@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:drliuhuan/dsh-plugin-agy-bg#ca6b1bc447eea51198221e718e2388864ef96966
-  version: 0.1.8
-  commit: ca6b1bc447eea51198221e718e2388864ef96966
+  target: github:drliuhuan/dsh-plugin-agy-bg#dbbfb5f5ccc5b7aac72873deefc677780bc1b42c
+  version: 0.1.9
+  commit: dbbfb5f5ccc5b7aac72873deefc677780bc1b42c
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-plugin-agy-bg
-    packageVersion: 0.1.8
-    integrity: sha512-quYlaLsOU3e4MTyGSwOxWSUqLaXo8S2M21ai+Kr5NqloKu0mpKPwfgTV3YUAR0MmTT+ZCignebIbK2pJqijrcQ==
+    packageVersion: 0.1.9
+    integrity: sha512-pO8W+AX1KCD1L3gTFrnfdaLfPyG3jrDcGfGPBfH9AkPn9/iqldbItoHxvSQSB5nhPiL6BX6+5MTvfEYn0H8cUA==
   npm:
     name: dsh-plugin-agy-bg
-    version: 0.1.8
-    integrity: sha512-quYlaLsOU3e4MTyGSwOxWSUqLaXo8S2M21ai+Kr5NqloKu0mpKPwfgTV3YUAR0MmTT+ZCignebIbK2pJqijrcQ==
+    version: 0.1.9
+    integrity: sha512-pO8W+AX1KCD1L3gTFrnfdaLfPyG3jrDcGfGPBfH9AkPn9/iqldbItoHxvSQSB5nhPiL6BX6+5MTvfEYn0H8cUA==
     repository: https://github.com/drliuhuan/dsh-plugin-agy-bg
-    gitHead: ca6b1bc447eea51198221e718e2388864ef96966
+    gitHead: dbbfb5f5ccc5b7aac72873deefc677780bc1b42c
 compatibility:
   dsh: 0.2.1-rc.2
   platform:
@@ -42,33 +42,34 @@ screenshots:
   - https://raw.githubusercontent.com/drliuhuan/dsh-plugin-agy-bg/409a924eee77d11f7f6090bd730dc0ae86e9c4cd/docs/settings.png
 listScreenshot: https://raw.githubusercontent.com/drliuhuan/dsh-plugin-agy-bg/409a924eee77d11f7f6090bd730dc0ae86e9c4cd/docs/preview-light.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 0.2.1-rc.2 未被本次检测范围 >=0.2.0-0 完全覆盖（固定版本 dbbfb5f5ccc5b7aac72873deefc677780bc1b42c）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: ca6b1bc447eea51198221e718e2388864ef96966
-    packageVersion: 0.1.8
+    commit: dbbfb5f5ccc5b7aac72873deefc677780bc1b42c
+    packageVersion: 0.1.9
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.2 <0.3.0-0"
+    dshVersion: ">=0.2.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:44:13.321Z
+    checkedAt: 2026-12-15T23:20:54.394Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1326
-releaseUpdatedAt: 2026-11-15T20:44:14.030Z
-metadataUpdatedAt: 2026-11-15T20:44:14.030Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-15T23:20:55.226Z
+metadataUpdatedAt: 2026-12-15T23:20:55.226Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-11-15T20:44:14.030Z
+updatedAt: 2026-12-15T23:20:55.226Z

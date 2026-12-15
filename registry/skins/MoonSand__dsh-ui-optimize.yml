@@ -17,25 +17,29 @@ modes:
   - light
   - dark
 install:
-  target: github:MoonSand/dsh-ui-optimize#9cd387d574c1c02254617eb9b65129225c0d5180
-  version: 0.12.5
-  commit: 9cd387d574c1c02254617eb9b65129225c0d5180
+  target: github:MoonSand/dsh-ui-optimize#14616245569ab66077c4bd41bcdaffae769eca2b
+  version: 0.12.12
+  commit: 14616245569ab66077c4bd41bcdaffae769eca2b
   desktop:
     mode: managed
     registry: npm
     packageName: "@moonsand/dsh-ui-optimize"
-    packageVersion: 0.12.5
-    integrity: sha512-0UrTM/g4gJVEYubr3bEg0RbTPNe6Skw+fqcj0I28z1nMVbYNIB9A84NDaVt26CFIZakpfkQKYe33XZH3xpfQ/A==
+    packageVersion: 0.12.12
+    integrity: sha512-WAeBLRlQgU47DlsRjdV7KMeyryTAcBry8qgffwF5RvVUfbLB6X4qql3DY3yj5t0O92xWQqd5kx61HM86fqIagg==
   npm:
     name: "@moonsand/dsh-ui-optimize"
-    version: 0.12.5
-    integrity: sha512-0UrTM/g4gJVEYubr3bEg0RbTPNe6Skw+fqcj0I28z1nMVbYNIB9A84NDaVt26CFIZakpfkQKYe33XZH3xpfQ/A==
+    version: 0.12.12
+    integrity: sha512-WAeBLRlQgU47DlsRjdV7KMeyryTAcBry8qgffwF5RvVUfbLB6X4qql3DY3yj5t0O92xWQqd5kx61HM86fqIagg==
     repository: https://github.com/MoonSand/dsh-ui-optimize
-    gitHead: 9cd387d574c1c02254617eb9b65129225c0d5180
+    gitHead: 14616245569ab66077c4bd41bcdaffae769eca2b
 compatibility:
   dsh: ">=0.2.1-rc.3"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/MoonSand__dsh-ui-optimize/3292f89a0b7a427955fa32657a423a262663648e/home.png
+  - skin-screenshots/MoonSand__dsh-ui-optimize/3292f89a0b7a427955fa32657a423a262663648e/conversation.png
+  - skin-screenshots/MoonSand__dsh-ui-optimize/3292f89a0b7a427955fa32657a423a262663648e/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -53,24 +57,20 @@ health:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 9cd387d574c1c02254617eb9b65129225c0d5180
-    packageVersion: 0.12.5
+    commit: 14616245569ab66077c4bd41bcdaffae769eca2b
+    packageVersion: 0.12.12
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.3"
     mode: static
     result: pass
-    checkedAt: 2026-11-22T23:26:20.985Z
+    checkedAt: 2026-12-15T23:21:27.344Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/MoonSand__dsh-ui-optimize/3292f89a0b7a427955fa32657a423a262663648e/home.png
-  - skin-screenshots/MoonSand__dsh-ui-optimize/3292f89a0b7a427955fa32657a423a262663648e/conversation.png
-  - skin-screenshots/MoonSand__dsh-ui-optimize/3292f89a0b7a427955fa32657a423a262663648e/settings.png
 featuredRank: 1194
-releaseUpdatedAt: 2026-11-22T23:26:21.170Z
-metadataUpdatedAt: 2026-12-10T23:18:57.871Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-15T23:21:27.639Z
+metadataUpdatedAt: 2026-12-15T23:21:27.639Z
 starsUpdatedAt: 2026-11-14T06:29:27.360Z
-updatedAt: 2026-12-10T23:18:57.871Z
+updatedAt: 2026-12-15T23:21:27.639Z

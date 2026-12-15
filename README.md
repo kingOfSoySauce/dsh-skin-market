@@ -23,7 +23,7 @@
 
 ### 近期收录
 
-- **2026-12-15**：[外观设置](https://github.com/shkzhang/dsh-appearance)（shkzhang）——把主题、字体、字号、会话流密度与液态玻璃收进一个「外观」设置页：浅色 3 套、深色 8 套主题预设，各自从 10 个种子色推导 90 余个界面 token。UI 与代码字体可选本机字体，字号分别为 10–24px、9–24px；液态玻璃只作用于菜单与模态对话框。详见[收录日志](./docs/recently-added.md#recent-2026-12-15-shkzhang-dsh-appearance)。
+- **2026-12-16**：[DSH 哀鸿](https://github.com/AiNaer/dsh-aihong-skin)（AiNaer）——一次安装，在设置中切换林翩翩、苏怜烟、满穗三套昼夜皮肤，分别保存显示偏好。详见[收录日志](./docs/recently-added.md#recent-2026-12-16-ainaer-dsh-aihong-skin)。
 
 最新收录见[收录日志](./docs/recently-added.md)。
 

@@ -58,7 +58,7 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 19
+starsSnapshot: 20
 marketScreenshots:
   - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png
   - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/conversation.png
@@ -66,5 +66,5 @@ marketScreenshots:
 featuredRank: 1000
 releaseUpdatedAt: 2026-12-06T20:12:47.834Z
 metadataUpdatedAt: 2026-12-09T23:20:29.890Z
-starsUpdatedAt: 2026-12-08T01:43:26.572Z
-updatedAt: 2026-12-09T23:20:29.890Z
+starsUpdatedAt: 2026-12-15T23:17:53.695Z
+updatedAt: 2026-12-15T23:17:53.695Z

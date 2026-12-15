@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:luodaoyi/dsh-cabinet-mode#ae166a4fa1cd93e3b4bb47ea413c682e6f584132
-  version: 0.9.3
-  commit: ae166a4fa1cd93e3b4bb47ea413c682e6f584132
+  target: github:luodaoyi/dsh-cabinet-mode#7062ad5baaf0605ee6ee2919769a2b7627cd4434
+  version: 0.10.0
+  commit: 7062ad5baaf0605ee6ee2919769a2b7627cd4434
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-cabinet-mode
-    packageVersion: 0.9.3
-    integrity: sha512-vtUKTCwKyBWB7nTxLyonfOWdHZeelAyHttruNqjeFiuK3ObeHoL5O+hxg404Vbk84j4q2XMcbIUO9+PHfS7rXQ==
+    packageVersion: 0.10.0
+    integrity: sha512-5GvM8tgqcZOPC8SYidXiN1c+5lIFyIX7MSctNCizuRjRRHSdX9iB4KeCL7WlTOGvZTEqUwfkVrOorww6+A5WbA==
   npm:
     name: dsh-cabinet-mode
-    version: 0.9.3
-    integrity: sha512-vtUKTCwKyBWB7nTxLyonfOWdHZeelAyHttruNqjeFiuK3ObeHoL5O+hxg404Vbk84j4q2XMcbIUO9+PHfS7rXQ==
+    version: 0.10.0
+    integrity: sha512-5GvM8tgqcZOPC8SYidXiN1c+5lIFyIX7MSctNCizuRjRRHSdX9iB4KeCL7WlTOGvZTEqUwfkVrOorww6+A5WbA==
     repository: https://github.com/luodaoyi/dsh-cabinet-mode
-    gitHead: ae166a4fa1cd93e3b4bb47ea413c682e6f584132
+    gitHead: 7062ad5baaf0605ee6ee2919769a2b7627cd4434
 compatibility:
   dsh: 0.2.2-rc.1 || 0.2.1-rc.3 || 0.2.1-rc.5
   platform:
@@ -53,22 +53,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 || 0.2.1-rc.3 || 0.2.1-rc.5 未被本次检测范围 0.2.1-rc.5 完全覆盖（固定版本 ae166a4fa1cd93e3b4bb47ea413c682e6f584132）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 || 0.2.1-rc.3 || 0.2.1-rc.5 未被本次检测范围 0.2.1-rc.5 完全覆盖（固定版本 7062ad5baaf0605ee6ee2919769a2b7627cd4434）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: ae166a4fa1cd93e3b4bb47ea413c682e6f584132
-    packageVersion: 0.9.3
+    commit: 7062ad5baaf0605ee6ee2919769a2b7627cd4434
+    packageVersion: 0.10.0
     scannerVersion: static-v2
     dshVersion: 0.2.1-rc.5
     mode: static
     result: pass
-    checkedAt: 2026-12-02T10:37:32.088Z
+    checkedAt: 2026-12-15T23:18:09.264Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 40
 featuredRank: 1239
-releaseUpdatedAt: 2026-12-02T10:37:33.412Z
-metadataUpdatedAt: 2026-12-02T10:37:33.412Z
+starsSnapshot: 40
+releaseUpdatedAt: 2026-12-15T23:18:10.669Z
+metadataUpdatedAt: 2026-12-15T23:18:10.669Z
 starsUpdatedAt: 2026-12-11T23:18:51.210Z
-updatedAt: 2026-12-11T23:18:51.210Z
+updatedAt: 2026-12-15T23:18:10.669Z

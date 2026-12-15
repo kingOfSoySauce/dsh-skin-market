@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:165890/dsh-claude-code-desktop-theme#d3c53f02dfe46853f696cc6fa67a90834a75d917
+  target: github:165890/dsh-claude-code-desktop-theme#7aec23866419731247fe181d21123ab3af9e4a5e
   version: 2.5.2
-  commit: d3c53f02dfe46853f696cc6fa67a90834a75d917
+  commit: 7aec23866419731247fe181d21123ab3af9e4a5e
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -54,20 +54,20 @@ health:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: d3c53f02dfe46853f696cc6fa67a90834a75d917
+    commit: 7aec23866419731247fe181d21123ab3af9e4a5e
     packageVersion: 2.5.2
     scannerVersion: static-v2
     dshVersion: 0.2.1-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:44:44.777Z
+    checkedAt: 2026-12-15T23:18:47.973Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 3
 featuredRank: 1201
-releaseUpdatedAt: 2026-11-14T23:44:45.809Z
-metadataUpdatedAt: 2026-11-14T23:44:45.809Z
+starsSnapshot: 3
+releaseUpdatedAt: 2026-12-15T23:18:50.051Z
+metadataUpdatedAt: 2026-12-15T23:18:50.051Z
 starsUpdatedAt: 2026-11-14T07:53:29.580Z
-updatedAt: 2026-11-14T23:44:45.809Z
+updatedAt: 2026-12-15T23:18:50.051Z
