@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Chiyang001/dsh-codsh-theme#d901f124516f1567cffbc4ea95ecd6923df5d3e3
-  version: 0.3.61
-  commit: d901f124516f1567cffbc4ea95ecd6923df5d3e3
+  target: github:Chiyang001/dsh-codsh-theme#c6869843ef4b21e5de60acf99568b65952521dfd
+  version: 0.3.62
+  commit: c6869843ef4b21e5de60acf99568b65952521dfd
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -27,6 +27,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/home.png
+  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/conversation.png
+  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -45,23 +49,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: d901f124516f1567cffbc4ea95ecd6923df5d3e3
-    packageVersion: 0.3.61
+    commit: c6869843ef4b21e5de60acf99568b65952521dfd
+    packageVersion: 0.3.62
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-02T10:37:46.115Z
+    checkedAt: 2026-12-15T09:54:04.510Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 12
-marketScreenshots:
-  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/home.png
-  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/conversation.png
-  - skin-screenshots/Chiyang001__dsh-codsh-theme/5682891468196f1b0727c2fcb7bda0ed2b08af55/settings.png
 featuredRank: 1532
-releaseUpdatedAt: 2026-12-02T10:37:46.115Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
+starsSnapshot: 12
+releaseUpdatedAt: 2026-12-15T09:54:04.511Z
+metadataUpdatedAt: 2026-12-15T09:54:04.511Z
 starsUpdatedAt: 2026-12-05T00:16:21.930Z
-updatedAt: 2026-12-09T23:20:29.890Z
+updatedAt: 2026-12-15T09:54:04.511Z

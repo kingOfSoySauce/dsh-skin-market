@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:kjx-talesofai/dsh-plugin-theme-workbench#1de592b032a4e3800d087e672a2b992b0642385c
-  version: 0.1.4
-  commit: 1de592b032a4e3800d087e672a2b992b0642385c
+  target: github:kjx-talesofai/dsh-plugin-theme-workbench#f73ac289361fc46c86f712e16a750c2b56bed514
+  version: 0.2.0
+  commit: f73ac289361fc46c86f712e16a750c2b56bed514
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -24,40 +24,41 @@ compatibility:
   dsh: ">=0.2.0-rc.1 <0.3.0-0"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/kjx-talesofai__dsh-plugin-theme-workbench/1de592b032a4e3800d087e672a2b992b0642385c/home.png
+  - skin-screenshots/kjx-talesofai__dsh-plugin-theme-workbench/1de592b032a4e3800d087e672a2b992b0642385c/conversation.png
+  - skin-screenshots/kjx-talesofai__dsh-plugin-theme-workbench/1de592b032a4e3800d087e672a2b992b0642385c/settings.png
 screenshots: []
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: improve
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
   suggestions:
     - README 图片未通过文件、尺寸或图片 hash 检查，请补充可核验的运行截图。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.0-rc.1 <0.3.0-0 未被本次检测范围 ^0.3.0-rc.2 完全覆盖（固定版本 f73ac289361fc46c86f712e16a750c2b56bed514）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 1de592b032a4e3800d087e672a2b992b0642385c
-    packageVersion: 0.1.4
+    commit: f73ac289361fc46c86f712e16a750c2b56bed514
+    packageVersion: 0.2.0
     scannerVersion: static-v2
-    dshVersion: ">=0.2.0-rc.1 <0.3.0-0"
+    dshVersion: ^0.3.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-11-16T09:18:03.141Z
+    checkedAt: 2026-12-15T09:56:45.177Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/kjx-talesofai__dsh-plugin-theme-workbench/1de592b032a4e3800d087e672a2b992b0642385c/home.png
-  - skin-screenshots/kjx-talesofai__dsh-plugin-theme-workbench/1de592b032a4e3800d087e672a2b992b0642385c/conversation.png
-  - skin-screenshots/kjx-talesofai__dsh-plugin-theme-workbench/1de592b032a4e3800d087e672a2b992b0642385c/settings.png
 featuredRank: 1000
-releaseUpdatedAt: 2026-10-25T18:22:32.727Z
-metadataUpdatedAt: 2026-12-10T23:18:57.871Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-15T09:56:45.289Z
+metadataUpdatedAt: 2026-12-15T09:56:45.289Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-10T23:18:57.871Z
+updatedAt: 2026-12-15T09:56:45.289Z

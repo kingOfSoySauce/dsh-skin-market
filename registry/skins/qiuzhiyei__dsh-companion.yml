@@ -14,18 +14,18 @@ modes:
   - light
   - dark
 install:
-  target: github:qiuzhiyei/dsh-companion#ae95d902df214b9df681ee8eb4d67c1f5adc06e7
-  version: 2.2.1
-  commit: ae95d902df214b9df681ee8eb4d67c1f5adc06e7
+  target: github:qiuzhiyei/dsh-companion#912df35317ab070e3edbb346bd0e977604f68a3d
+  version: 2.3.0
+  commit: 912df35317ab070e3edbb346bd0e977604f68a3d
   desktop:
     mode: manual-only
     reason: 首次使用需要 Electron 辅助进程和原生桌宠验收。
   npm:
     name: "@qiuzhiyei/dsh-companion"
-    version: 2.2.1
-    integrity: sha512-wsojtp4/IC5Qt/Ps8TlX3P+E6qcAeTyjH26nzx7JZH9/0CqdHMkn6du5K+pvLv2lTHuDxZubmHrwkrJUBk8+Nw==
+    version: 2.3.0
+    integrity: sha512-WeFAGdeuIJ7L4s4uQZgiUxS0VZz65taVQAR+VYZmbzwbibepmvL086dAAKeQzC+Z2e2yCXLnZEFJy6rFOeBDgg==
     repository: https://github.com/qiuzhiyei/dsh-companion
-    gitHead: ae95d902df214b9df681ee8eb4d67c1f5adc06e7
+    gitHead: 912df35317ab070e3edbb346bd0e977604f68a3d
 compatibility:
   dsh: 0.2.0-rc.2
   platform:
@@ -47,20 +47,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: ae95d902df214b9df681ee8eb4d67c1f5adc06e7
-    packageVersion: 2.2.1
+    commit: 912df35317ab070e3edbb346bd0e977604f68a3d
+    packageVersion: 2.3.0
     scannerVersion: static-v2
     dshVersion: 0.2.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-11-07T05:34:08.894Z
+    checkedAt: 2026-12-15T09:55:44.393Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1000
-releaseUpdatedAt: 2026-11-07T05:34:10.393Z
-metadataUpdatedAt: 2026-11-07T05:34:10.393Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-15T09:55:45.823Z
+metadataUpdatedAt: 2026-12-15T09:55:45.823Z
 starsUpdatedAt: 2026-10-31T11:28:16Z
-updatedAt: 2026-11-07T05:34:10.393Z
+updatedAt: 2026-12-15T09:55:45.823Z

@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Srelka/dsh-ascii-scenes#b35a072285a06e6928762984ca459cac696a05a5
-  version: 0.5.0
-  commit: b35a072285a06e6928762984ca459cac696a05a5
+  target: github:Srelka/dsh-ascii-scenes#5da749065925b4069fd413d4af8a281b6dd35b04
+  version: 0.5.1
+  commit: 5da749065925b4069fd413d4af8a281b6dd35b04
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -45,20 +45,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: b35a072285a06e6928762984ca459cac696a05a5
-    packageVersion: 0.5.0
+    commit: 5da749065925b4069fd413d4af8a281b6dd35b04
+    packageVersion: 0.5.1
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.3 <0.3.0-0"
+    dshVersion: ">=0.2.1-rc.3 <0.3.0-0 || >=0.3.0-rc.2 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:48:40.981Z
+    checkedAt: 2026-12-15T09:55:50.964Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1263
-releaseUpdatedAt: 2026-11-14T23:48:42.156Z
-metadataUpdatedAt: 2026-11-14T23:48:42.156Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-15T09:55:52.085Z
+metadataUpdatedAt: 2026-12-15T09:55:52.085Z
 starsUpdatedAt: 2026-11-14T07:56:31.671Z
-updatedAt: 2026-11-14T23:48:42.156Z
+updatedAt: 2026-12-15T09:55:52.085Z

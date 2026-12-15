@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:KDDKBD/DeepSeek-splash-animation#bd82a5718507ecb752f04492d9639058ee9291d8
+  target: github:KDDKBD/DeepSeek-splash-animation#4b4df91ce268c1d85a772a43d2512c176443d356
   version: 0.4.5
-  commit: bd82a5718507ecb752f04492d9639058ee9291d8
+  commit: 4b4df91ce268c1d85a772a43d2512c176443d356
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -42,19 +42,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: bd82a5718507ecb752f04492d9639058ee9291d8
+    commit: 4b4df91ce268c1d85a772a43d2512c176443d356
     packageVersion: 0.4.5
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-10T12:26:40.576Z
+    checkedAt: 2026-12-15T09:53:50.164Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 60
 featuredRank: 1113
-releaseUpdatedAt: 2026-11-10T18:11:15.809Z
-metadataUpdatedAt: 2026-11-10T18:11:15.809Z
-starsUpdatedAt: 2026-12-08T23:30:50.972Z
-updatedAt: 2026-12-08T23:30:50.972Z
+starsSnapshot: 61
+releaseUpdatedAt: 2026-12-15T09:53:50.531Z
+metadataUpdatedAt: 2026-12-15T09:53:50.531Z
+starsUpdatedAt: 2026-12-15T09:53:50.531Z
+updatedAt: 2026-12-15T09:53:50.531Z

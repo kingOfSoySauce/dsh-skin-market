@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Doya16/dsh-shorekeeper#de2344d90a0f17ec0ff468c52bc360c144709148
-  version: 1.2.9
-  commit: de2344d90a0f17ec0ff468c52bc360c144709148
+  target: github:Doya16/dsh-shorekeeper#271d9531dd4075d7011384841a676c9907438f64
+  version: 1.2.10
+  commit: 271d9531dd4075d7011384841a676c9907438f64
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-shorekeeper
-    packageVersion: 1.2.9
-    integrity: sha512-10ZEvTnHiyDYcxSVq0+x+ellmLt3j8gNnTQ9FAjx8whikDyjpAqGg/7MCzbsd3snFVk4FN3SqHMc9OitBWSsmg==
+    packageVersion: 1.2.10
+    integrity: sha512-PuGQwqW2gGpJ9l7gwzxPkw6q+LIi+LmUe9HTqmCAGZBZqTVG+uMWuFjtX5gOD6XNpo5D40yGOVxxE1hA1pdoOg==
   npm:
     name: dsh-shorekeeper
-    version: 1.2.9
-    integrity: sha512-10ZEvTnHiyDYcxSVq0+x+ellmLt3j8gNnTQ9FAjx8whikDyjpAqGg/7MCzbsd3snFVk4FN3SqHMc9OitBWSsmg==
+    version: 1.2.10
+    integrity: sha512-PuGQwqW2gGpJ9l7gwzxPkw6q+LIi+LmUe9HTqmCAGZBZqTVG+uMWuFjtX5gOD6XNpo5D40yGOVxxE1hA1pdoOg==
     repository: https://github.com/Doya16/dsh-shorekeeper
-    gitHead: de2344d90a0f17ec0ff468c52bc360c144709148
+    gitHead: 271d9531dd4075d7011384841a676c9907438f64
 compatibility:
   dsh: 0.2.1-rc.5
   platform:
@@ -59,20 +59,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: de2344d90a0f17ec0ff468c52bc360c144709148
-    packageVersion: 1.2.9
+    commit: 271d9531dd4075d7011384841a676c9907438f64
+    packageVersion: 1.2.10
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.5 <0.3.0"
+    dshVersion: ">=0.2.1-rc.5 <0.4.0"
     mode: static
     result: pass
-    checkedAt: 2026-11-23T23:21:53.211Z
+    checkedAt: 2026-12-15T09:55:20.465Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1324
-releaseUpdatedAt: 2026-11-23T23:21:57.455Z
-metadataUpdatedAt: 2026-11-23T23:21:57.455Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-15T09:55:25.150Z
+metadataUpdatedAt: 2026-12-15T09:55:25.150Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-11-23T23:21:57.455Z
+updatedAt: 2026-12-15T09:55:25.150Z

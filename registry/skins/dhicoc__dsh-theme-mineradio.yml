@@ -16,18 +16,18 @@ modes:
   - light
   - dark
 install:
-  target: github:dhicoc/dsh-theme-mineradio#d720bf6640f4de2345d50e450dd49eff973fcf73
-  version: 3.0.9
-  commit: d720bf6640f4de2345d50e450dd49eff973fcf73
+  target: github:dhicoc/dsh-theme-mineradio#a4ea005fda729b8ad4686df3e4203c35fd37ddbc
+  version: 3.0.22
+  commit: a4ea005fda729b8ad4686df3e4203c35fd37ddbc
   desktop:
     mode: manual-only
     reason: 当前仅完成 DSH Web 隔离运行验收；Desktop 安装路径尚未单独核验。
   npm:
     name: dsh-theme-mineradio
-    version: 3.0.9
-    integrity: sha512-LBqqj/unDn/1KbPKf+cPZphSLpNJM10lwkIG1bgP6M4K7Ci2CZAYz0xz1TnWRhmXiqtYZZp1fKDPBbK6JpFnKQ==
+    version: 3.0.22
+    integrity: sha512-9RXZROecVhGjSv2W58qVTHusDkHDcMt5uAmHBcVXTpMbR3S42p5+bKQKXhkPAmIWnYtcgx4lYSxGj2LuRVWpbA==
     repository: https://github.com/dhicoc/dsh-theme-mineradio
-    gitHead: d720bf6640f4de2345d50e450dd49eff973fcf73
+    gitHead: a4ea005fda729b8ad4686df3e4203c35fd37ddbc
 compatibility:
   dsh: 0.1.7-rc.2
   platform:
@@ -59,22 +59,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.1.7-rc.2 未被本次检测范围 >=0.2.0-rc.2 完全覆盖（固定版本 d720bf6640f4de2345d50e450dd49eff973fcf73）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.1.7-rc.2 未被本次检测范围 >=0.2.0-rc.2 完全覆盖（固定版本 a4ea005fda729b8ad4686df3e4203c35fd37ddbc）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: d720bf6640f4de2345d50e450dd49eff973fcf73
-    packageVersion: 3.0.9
+    commit: a4ea005fda729b8ad4686df3e4203c35fd37ddbc
+    packageVersion: 3.0.22
     scannerVersion: static-v2
     dshVersion: ">=0.2.0-rc.2"
     mode: static
     result: pass
-    checkedAt: 2026-12-13T23:16:52.160Z
+    checkedAt: 2026-12-15T09:54:00.205Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 22
-releaseUpdatedAt: 2026-12-13T23:16:52.646Z
-metadataUpdatedAt: 2026-12-13T23:16:52.646Z
+releaseUpdatedAt: 2026-12-15T09:54:00.937Z
+metadataUpdatedAt: 2026-12-15T09:54:00.937Z
 starsUpdatedAt: 2026-11-18T20:22:04.502Z
-updatedAt: 2026-12-13T23:16:52.646Z
+updatedAt: 2026-12-15T09:54:00.937Z

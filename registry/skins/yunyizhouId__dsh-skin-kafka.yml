@@ -16,9 +16,9 @@ tags:
 modes:
   - dark
 install:
-  target: github:yunyizhouId/dsh-skin-kafka#c1db5ca4de11d64aeeef9a5bc701d9adf5a58a8e
+  target: github:yunyizhouId/dsh-skin-kafka#adcf42afa83e76e095c8c048b8f3984a1a916586
   version: 1.1.0
-  commit: c1db5ca4de11d64aeeef9a5bc701d9adf5a58a8e
+  commit: adcf42afa83e76e095c8c048b8f3984a1a916586
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -46,20 +46,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: c1db5ca4de11d64aeeef9a5bc701d9adf5a58a8e
+    commit: adcf42afa83e76e095c8c048b8f3984a1a916586
     packageVersion: 1.1.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.0-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-10T23:22:24.717Z
+    checkedAt: 2026-12-15T09:57:38.350Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-10T23:22:25.619Z
-metadataUpdatedAt: 2026-12-10T23:22:25.619Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-15T09:57:39.691Z
+metadataUpdatedAt: 2026-12-15T09:57:39.691Z
 starsUpdatedAt: 2026-12-09T22:57:50.662Z
-updatedAt: 2026-12-10T23:22:25.619Z
+updatedAt: 2026-12-15T09:57:39.691Z

@@ -15,9 +15,9 @@ tags:
 modes:
   - dark
 install:
-  target: github:RizenHNT/dsh-skin-digital-arcade#0e0e3fadc9bdf1bfebdc036851890bb9792f3b2c
-  version: 0.4.0
-  commit: 0e0e3fadc9bdf1bfebdc036851890bb9792f3b2c
+  target: github:RizenHNT/dsh-skin-digital-arcade#c480b897a39d75b0991c90d3ad79a11cad342425
+  version: 0.5.0
+  commit: c480b897a39d75b0991c90d3ad79a11cad342425
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -47,19 +47,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 0e0e3fadc9bdf1bfebdc036851890bb9792f3b2c
-    packageVersion: 0.4.0
+    commit: c480b897a39d75b0991c90d3ad79a11cad342425
+    packageVersion: 0.5.0
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-13T23:18:01.663Z
+    checkedAt: 2026-12-15T09:55:46.243Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1428
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-13T23:18:02.368Z
-metadataUpdatedAt: 2026-12-13T23:18:02.368Z
+releaseUpdatedAt: 2026-12-15T09:55:47.675Z
+metadataUpdatedAt: 2026-12-15T09:55:47.675Z
 starsUpdatedAt: 2026-11-14T11:59:04.760Z
-updatedAt: 2026-12-13T23:18:02.368Z
+updatedAt: 2026-12-15T09:55:47.675Z

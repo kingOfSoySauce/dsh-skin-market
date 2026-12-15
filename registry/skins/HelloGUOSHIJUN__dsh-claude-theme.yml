@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:HelloGUOSHIJUN/dsh-claude-theme#99b13eb22734ee9bd59a1e764045f4763c4d376c
-  version: 1.3.1
-  commit: 99b13eb22734ee9bd59a1e764045f4763c4d376c
+  target: github:HelloGUOSHIJUN/dsh-claude-theme#1463c13e66373d9d62203e3e41fa8ebc5a0c0d3d
+  version: 1.3.3
+  commit: 1463c13e66373d9d62203e3e41fa8ebc5a0c0d3d
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-theme-claude
-    packageVersion: 1.3.1
-    integrity: sha512-8jnRwgQSkzcVbl48RTCG822xghe9F9EdvB+ptp5S6GbSOaU0PSJ4XXHfVPrd3rWkRAMZVodFt5cgQanlwhw/Aw==
+    packageVersion: 1.3.3
+    integrity: sha512-W77SCjxR/IAsDTgCgcnX/w+wxMY5kJpdGhT6pETwimGUysTAMlGdRpqL6X0triOMZzSSUaG27WUyxGXZf62k7Q==
   npm:
     name: dsh-theme-claude
-    version: 1.3.1
-    integrity: sha512-8jnRwgQSkzcVbl48RTCG822xghe9F9EdvB+ptp5S6GbSOaU0PSJ4XXHfVPrd3rWkRAMZVodFt5cgQanlwhw/Aw==
+    version: 1.3.3
+    integrity: sha512-W77SCjxR/IAsDTgCgcnX/w+wxMY5kJpdGhT6pETwimGUysTAMlGdRpqL6X0triOMZzSSUaG27WUyxGXZf62k7Q==
     repository: https://github.com/HelloGUOSHIJUN/dsh-claude-theme
-    gitHead: 99b13eb22734ee9bd59a1e764045f4763c4d376c
+    gitHead: 1463c13e66373d9d62203e3e41fa8ebc5a0c0d3d
 compatibility:
   dsh: 0.2.2-rc.5 || >=0.2.2-0
   platform:
@@ -41,33 +41,34 @@ screenshots:
   - https://github.com/HelloGUOSHIJUN/dsh-claude-theme/raw/main/docs/previews/conversation-page.png
 listScreenshot: https://github.com/HelloGUOSHIJUN/dsh-claude-theme/raw/main/docs/previews/plugin-page.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.5 || >=0.2.2-0 未被本次检测范围 ^0.3.0-rc.2 完全覆盖（固定版本 1463c13e66373d9d62203e3e41fa8ebc5a0c0d3d）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 99b13eb22734ee9bd59a1e764045f4763c4d376c
-    packageVersion: 1.3.1
+    commit: 1463c13e66373d9d62203e3e41fa8ebc5a0c0d3d
+    packageVersion: 1.3.3
     scannerVersion: static-v2
-    dshVersion: ">=0.2.2-0"
+    dshVersion: ^0.3.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-11-28T23:25:15.279Z
+    checkedAt: 2026-12-15T09:55:27.744Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1564
-releaseUpdatedAt: 2026-11-28T23:25:16.353Z
-metadataUpdatedAt: 2026-11-28T23:25:16.353Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-15T09:55:28.866Z
+metadataUpdatedAt: 2026-12-15T09:55:28.866Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-11-28T23:25:16.353Z
+updatedAt: 2026-12-15T09:55:28.866Z

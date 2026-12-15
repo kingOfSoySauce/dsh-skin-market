@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:fewoot/dsh-whale-particles#e8ac7eef66255be053b330b6dd1e4bb65d5ccb91
-  version: 0.6.0
-  commit: e8ac7eef66255be053b330b6dd1e4bb65d5ccb91
+  target: github:fewoot/dsh-whale-particles#75d3d96302d9187425bfedd108d50715c581b90a
+  version: 0.7.1
+  commit: 75d3d96302d9187425bfedd108d50715c581b90a
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-whale-particles
-    packageVersion: 0.6.0
-    integrity: sha512-QSc+T9pdPfrw2nfEG2eonboLLR9+KNI6Xl4oLz07e/9BX+TBgO6eabFz3gOUGFKlMDSfhgUFPqCEHkM9mC3M1Q==
+    packageVersion: 0.7.1
+    integrity: sha512-6oD8ebdQ5nxaohIdOGaZ8qloBiLN7Sm2xQVJa2LulqNImtZx2hDNphKF5rmCliKGtVWwGjDeRD2EnUDfKLUs9g==
   npm:
     name: dsh-whale-particles
-    version: 0.6.0
-    integrity: sha512-QSc+T9pdPfrw2nfEG2eonboLLR9+KNI6Xl4oLz07e/9BX+TBgO6eabFz3gOUGFKlMDSfhgUFPqCEHkM9mC3M1Q==
+    version: 0.7.1
+    integrity: sha512-6oD8ebdQ5nxaohIdOGaZ8qloBiLN7Sm2xQVJa2LulqNImtZx2hDNphKF5rmCliKGtVWwGjDeRD2EnUDfKLUs9g==
     repository: https://github.com/fewoot/dsh-whale-particles
-    gitHead: e8ac7eef66255be053b330b6dd1e4bb65d5ccb91
+    gitHead: 75d3d96302d9187425bfedd108d50715c581b90a
 compatibility:
   dsh: 0.2.0-rc.2 || 0.1.2-rc.1
   platform:
@@ -57,20 +57,20 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: e8ac7eef66255be053b330b6dd1e4bb65d5ccb91
-    packageVersion: 0.6.0
+    commit: 75d3d96302d9187425bfedd108d50715c581b90a
+    packageVersion: 0.7.1
     scannerVersion: static-v2
     dshVersion: 0.2.0-rc.2 || 0.1.2-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:44:19.539Z
+    checkedAt: 2026-12-15T09:56:30.394Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1335
-releaseUpdatedAt: 2026-11-15T20:44:19.939Z
-metadataUpdatedAt: 2026-11-15T20:44:19.939Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-15T09:56:31.359Z
+metadataUpdatedAt: 2026-12-15T09:56:31.359Z
 starsUpdatedAt: 2026-11-14T11:56:57.679Z
-updatedAt: 2026-11-15T20:44:19.939Z
+updatedAt: 2026-12-15T09:56:31.359Z

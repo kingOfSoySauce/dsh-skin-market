@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:buddha68/dsh-msg-resize#14381dae55c18455313fc3dd5b5c1263d57794b4
-  version: 2.6.0
-  commit: 14381dae55c18455313fc3dd5b5c1263d57794b4
+  target: github:buddha68/dsh-msg-resize#ae04640569959d5732a34c58f1638ae13b6565f0
+  version: 3.0.1
+  commit: ae04640569959d5732a34c58f1638ae13b6565f0
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -47,19 +47,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 14381dae55c18455313fc3dd5b5c1263d57794b4
-    packageVersion: 2.6.0
+    commit: ae04640569959d5732a34c58f1638ae13b6565f0
+    packageVersion: 3.0.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:43:57.459Z
+    checkedAt: 2026-12-15T09:56:16.905Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1304
-releaseUpdatedAt: 2026-11-15T20:43:58.073Z
-metadataUpdatedAt: 2026-11-15T20:43:58.073Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-15T09:56:17.457Z
+metadataUpdatedAt: 2026-12-15T09:56:17.457Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-11-15T20:43:58.073Z
+updatedAt: 2026-12-15T09:56:17.457Z

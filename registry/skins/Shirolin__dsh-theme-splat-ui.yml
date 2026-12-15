@@ -19,21 +19,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Shirolin/dsh-theme-splat-ui#17326dd84ccf83b6aa8037d2adebf27eb28c4323
-  version: 0.2.1
-  commit: 17326dd84ccf83b6aa8037d2adebf27eb28c4323
+  target: github:Shirolin/dsh-theme-splat-ui#d88bd811ddbc1515d090898f4f170a73adea9d0e
+  version: 0.3.0
+  commit: d88bd811ddbc1515d090898f4f170a73adea9d0e
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-theme-splat-ui
-    packageVersion: 0.2.1
-    integrity: sha512-4pZcv0ZrBrktPNpbC7BeA8DZ6AWDaRsZZ77TXdTVv8f8ln3FBnABTwHsbm+nUri6QDwCHE6fqQUIBZRjjaxLZg==
+    packageVersion: 0.3.0
+    integrity: sha512-ttZMJvC0cPhVj2VV1wEJJNWYE/tZVGBZLcL9owIufTFjX01C+RWVufvg60FjJvb4zJusdiuY3J91VKuoErvPSg==
   npm:
     name: dsh-theme-splat-ui
-    version: 0.2.1
-    integrity: sha512-4pZcv0ZrBrktPNpbC7BeA8DZ6AWDaRsZZ77TXdTVv8f8ln3FBnABTwHsbm+nUri6QDwCHE6fqQUIBZRjjaxLZg==
+    version: 0.3.0
+    integrity: sha512-ttZMJvC0cPhVj2VV1wEJJNWYE/tZVGBZLcL9owIufTFjX01C+RWVufvg60FjJvb4zJusdiuY3J91VKuoErvPSg==
     repository: https://github.com/Shirolin/dsh-theme-splat-ui
-    gitHead: 17326dd84ccf83b6aa8037d2adebf27eb28c4323
+    gitHead: d88bd811ddbc1515d090898f4f170a73adea9d0e
 compatibility:
   dsh: 0.1.5-rc.3
   platform:
@@ -64,13 +64,13 @@ health:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: 17326dd84ccf83b6aa8037d2adebf27eb28c4323
-    packageVersion: 0.2.1
+    commit: d88bd811ddbc1515d090898f4f170a73adea9d0e
+    packageVersion: 0.3.0
     scannerVersion: static-v2
     dshVersion: 0.1.5-rc.3
     mode: static
     result: unknown
-    checkedAt: 2026-12-06T20:13:29.944Z
+    checkedAt: 2026-12-15T09:55:48.225Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -79,7 +79,7 @@ license:
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-06T20:13:31.502Z
-metadataUpdatedAt: 2026-12-06T20:13:31.502Z
+releaseUpdatedAt: 2026-12-15T09:55:51.161Z
+metadataUpdatedAt: 2026-12-15T09:55:51.161Z
 starsUpdatedAt: 2026-12-08T01:44:43.373Z
-updatedAt: 2026-12-08T01:44:43.373Z
+updatedAt: 2026-12-15T09:55:51.161Z

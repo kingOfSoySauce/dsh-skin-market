@@ -19,9 +19,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Small-tailqwq/dsh-deep-whale#d41e37911c3e0950f7e999f842fcc146caffbb99&path:/orca-link
-  version: 0.3.0-rc.1
-  commit: d41e37911c3e0950f7e999f842fcc146caffbb99
+  target: github:Small-tailqwq/dsh-deep-whale#1325c62dc2a8b59a7ab969522ae1e74b64c852e1&path:/orca-link
+  version: 0.3.0-rc.2
+  commit: 1325c62dc2a8b59a7ab969522ae1e74b64c852e1
   desktop:
     mode: manual-only
     reason: npm-version-not-stable
@@ -31,12 +31,6 @@ install:
       version: 0.1.0
       commit: b693d2c224a0a6fb5b621e7cc1284f20d9849c1c
       rowId: ui-skin-deep-whale-manager
-  npm:
-    name: "@smalltailqwq/dsh-client-ui-skin-orca-link"
-    version: 0.3.0-rc.1
-    integrity: sha512-XjbPtM3VjLz5kZvn1rz3kuFlmhGQyzBWe/cjtAZHn5zcsk4cFqKleggmjgjnVXWDcM9ruYhz3y0kv3qxx0hqVA==
-    repository: https://github.com/Small-tailqwq/dsh-deep-whale
-    gitHead: d41e37911c3e0950f7e999f842fcc146caffbb99
 compatibility:
   dsh: ^0.1.11
   platform:
@@ -68,23 +62,23 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 ^0.1.11 未被本次检测范围 ^0.3.0-rc.1 完全覆盖（固定版本 d41e37911c3e0950f7e999f842fcc146caffbb99）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 ^0.1.11 未被本次检测范围 ^0.3.0-rc.2 完全覆盖（固定版本 1325c62dc2a8b59a7ab969522ae1e74b64c852e1）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: d41e37911c3e0950f7e999f842fcc146caffbb99
-    packageVersion: 0.3.0-rc.1
+    commit: 1325c62dc2a8b59a7ab969522ae1e74b64c852e1
+    packageVersion: 0.3.0-rc.2
     scannerVersion: static-v2
-    dshVersion: ^0.3.0-rc.1
+    dshVersion: ^0.3.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-12-13T23:16:38.634Z
+    checkedAt: 2026-12-15T09:53:39.335Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
   notice: 仅限非商业使用；详情页必须保留原仓库 NOTICE 署名链。
 featuredRank: 3
-starsSnapshot: 3190
-releaseUpdatedAt: 2026-12-13T23:16:40.269Z
-metadataUpdatedAt: 2026-12-13T23:16:40.269Z
-starsUpdatedAt: 2026-12-13T23:16:40.269Z
-updatedAt: 2026-12-13T23:16:40.269Z
+starsSnapshot: 3197
+releaseUpdatedAt: 2026-12-15T09:53:41.589Z
+metadataUpdatedAt: 2026-12-15T09:53:41.589Z
+starsUpdatedAt: 2026-12-15T09:53:41.589Z
+updatedAt: 2026-12-15T09:53:41.589Z

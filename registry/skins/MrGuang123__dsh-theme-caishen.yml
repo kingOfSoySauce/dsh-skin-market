@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:MrGuang123/dsh-theme-caishen#72e2b5f6c9cd45c29fa2a9460336b195fcd7e18e
-  version: 0.2.6
-  commit: 72e2b5f6c9cd45c29fa2a9460336b195fcd7e18e
+  target: github:MrGuang123/dsh-theme-caishen#98f34260bdea6e50640295e77417c11d9966c7ba
+  version: 0.2.7
+  commit: 98f34260bdea6e50640295e77417c11d9966c7ba
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -27,6 +27,10 @@ compatibility:
   dsh: 0.2.1-rc.2 || >=0.2.1-rc.5 <0.3.0-0 || 0.2.1-rc.5
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/MrGuang123__dsh-theme-caishen/6d14cdace6e80a0b3e2ab550f19f6c23c3a3ab23/home.png
+  - skin-screenshots/MrGuang123__dsh-theme-caishen/6d14cdace6e80a0b3e2ab550f19f6c23c3a3ab23/conversation.png
+  - skin-screenshots/MrGuang123__dsh-theme-caishen/6d14cdace6e80a0b3e2ab550f19f6c23c3a3ab23/settings.png
 screenshots:
   - https://raw.githubusercontent.com/MrGuang123/dsh-theme-caishen/562b4625b8040e755324f037c0087cdd746e4d8f/assets/previews/documentation/visual-repair-host-home-dark.png
   - https://raw.githubusercontent.com/MrGuang123/dsh-theme-caishen/562b4625b8040e755324f037c0087cdd746e4d8f/assets/previews/documentation/visual-repair-host-home-light.png
@@ -48,26 +52,22 @@ health:
     topic: improve
   suggestions:
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
-    - DSH 兼容范围待核对：保留的市场范围 0.2.1-rc.2 || >=0.2.1-rc.5 <0.3.0-0 || 0.2.1-rc.5 未被本次检测范围 >=0.2.1-rc.5 <0.3.0-0 || 0.3.0-rc.1 完全覆盖（固定版本 72e2b5f6c9cd45c29fa2a9460336b195fcd7e18e）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.1-rc.2 || >=0.2.1-rc.5 <0.3.0-0 || 0.2.1-rc.5 未被本次检测范围 >=0.2.1-rc.5 <0.3.0-0 || >=0.3.0-rc.1 <0.3.1-0 完全覆盖（固定版本 98f34260bdea6e50640295e77417c11d9966c7ba）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 72e2b5f6c9cd45c29fa2a9460336b195fcd7e18e
-    packageVersion: 0.2.6
+    commit: 98f34260bdea6e50640295e77417c11d9966c7ba
+    packageVersion: 0.2.7
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.5 <0.3.0-0 || 0.3.0-rc.1"
+    dshVersion: ">=0.2.1-rc.5 <0.3.0-0 || >=0.3.0-rc.1 <0.3.1-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-13T04:14:35.649Z
+    checkedAt: 2026-12-15T09:54:39.672Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 3
-marketScreenshots:
-  - skin-screenshots/MrGuang123__dsh-theme-caishen/6d14cdace6e80a0b3e2ab550f19f6c23c3a3ab23/home.png
-  - skin-screenshots/MrGuang123__dsh-theme-caishen/6d14cdace6e80a0b3e2ab550f19f6c23c3a3ab23/conversation.png
-  - skin-screenshots/MrGuang123__dsh-theme-caishen/6d14cdace6e80a0b3e2ab550f19f6c23c3a3ab23/settings.png
 featuredRank: 1406
-releaseUpdatedAt: 2026-12-13T04:14:37.014Z
-metadataUpdatedAt: 2026-12-13T23:16:37.817Z
+starsSnapshot: 3
+releaseUpdatedAt: 2026-12-15T09:54:41.128Z
+metadataUpdatedAt: 2026-12-15T09:54:41.128Z
 starsUpdatedAt: 2026-11-14T11:57:59.992Z
-updatedAt: 2026-12-13T23:16:37.817Z
+updatedAt: 2026-12-15T09:54:41.128Z
