@@ -1,0 +1,15 @@
+url: https://github.com/AiNaer/dsh-aihong-skin
+name:
+  zh: DSH 哀鸿
+  en: DSH aihong
+author: AiNaer
+description: 一次安装，在设置中切换林翩翩、苏怜烟、满穗三套昼夜皮肤，分别保存显示偏好。
+category: skin
+tags: [appearance, guofeng, aihong, desktop, web]
+modes: [light, dark]
+screenshots:
+  - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/linpianpian-light.webp
+  - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/sulianyan-dark.webp
+  - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/mansui-light.webp
+  - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/desktop.webp
+  - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/settings-dark.webp
