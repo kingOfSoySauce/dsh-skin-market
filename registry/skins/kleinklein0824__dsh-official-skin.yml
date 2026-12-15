@@ -30,7 +30,7 @@ install:
     repository: https://github.com/kleinklein0824/dsh-official-skin
     gitHead: 166d552872b9174443363fb78886a852eed7d3a7
 compatibility:
-  dsh: ^0.2.1-rc.5 || ^0.2.2-rc.1
+  dsh: ^0.3.0-rc.1
   platform:
     - web
 screenshots:
