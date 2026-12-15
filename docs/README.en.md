@@ -23,7 +23,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-12-15**: [Appearance Settings](https://github.com/shkzhang/dsh-appearance) (shkzhang). See the [recent additions log](./docs/recently-added.md#recent-2026-12-15-shkzhang-dsh-appearance).
+- **2026-12-16**: [DSH aihong](https://github.com/AiNaer/dsh-aihong-skin) (AiNaer). See the [recent additions log](./docs/recently-added.md#recent-2026-12-16-ainaer-dsh-aihong-skin).
 
 See the [recent additions log](./recently-added.md).
 

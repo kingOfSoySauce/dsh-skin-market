@@ -21,6 +21,9 @@ install:
   target: github:AiNaer/dsh-aihong-skin#29d0a71db9d473cbf8569b3ca235919bb47071e8
   version: 1.0.0
   commit: 29d0a71db9d473cbf8569b3ca235919bb47071e8
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
@@ -33,6 +36,7 @@ screenshots:
   - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/settings-dark.webp
   - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/HEAD/preview/light.webp
   - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/HEAD/screenshots/settings-dark.webp
+listScreenshot: https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/29d0a71db9d473cbf8569b3ca235919bb47071e8/preview/light.webp
 review:
   compatibility: unverified
   preview: verified
@@ -46,13 +50,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 29d0a71db9d473cbf8569b3ca235919bb47071e8
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-15T23:19:01.947Z
+    findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
 featuredRank: 1000
 starsSnapshot: 2
-releaseUpdatedAt: 2026-12-15T11:49:02.251Z
-metadataUpdatedAt: 2026-12-15T11:49:02.251Z
+releaseUpdatedAt: 2026-12-15T23:19:04.246Z
+metadataUpdatedAt: 2026-12-15T23:19:04.246Z
 starsUpdatedAt: 2026-12-15T11:49:02.251Z
-updatedAt: 2026-12-15T11:49:02.251Z
+updatedAt: 2026-12-15T23:19:04.246Z

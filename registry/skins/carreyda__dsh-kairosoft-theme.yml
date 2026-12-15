@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:carreyda/dsh-kairosoft-theme#ccdf1b94dbd56fb08b404740a2a4c56ee4d08d24
+  target: github:carreyda/dsh-kairosoft-theme#985dd7001f405a3170c5257c5cfdaa4e73fdf52e
   version: 0.8.1
-  commit: ccdf1b94dbd56fb08b404740a2a4c56ee4d08d24
+  commit: 985dd7001f405a3170c5257c5cfdaa4e73fdf52e
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -51,20 +51,20 @@ health:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: ccdf1b94dbd56fb08b404740a2a4c56ee4d08d24
+    commit: 985dd7001f405a3170c5257c5cfdaa4e73fdf52e
     packageVersion: 0.8.1
     scannerVersion: static-v2
     dshVersion: ">=0.2.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-13T23:17:41.530Z
+    checkedAt: 2026-12-15T23:19:39.594Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1552
-releaseUpdatedAt: 2026-12-13T23:17:42.143Z
-metadataUpdatedAt: 2026-12-13T23:17:42.143Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-15T23:19:40.353Z
+metadataUpdatedAt: 2026-12-15T23:19:40.353Z
 starsUpdatedAt: 2026-12-09T23:23:19.851Z
-updatedAt: 2026-12-13T23:17:42.143Z
+updatedAt: 2026-12-15T23:19:40.353Z

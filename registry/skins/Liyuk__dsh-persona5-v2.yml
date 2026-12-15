@@ -17,9 +17,21 @@ modes:
   - dark
   - light
 install:
-  target: github:Liyuk/dsh-persona5-v2#74639be89ea60c21bfe66559ebad3429f6275a5a
+  target: github:Liyuk/dsh-persona5-v2#3facd4a5d6b097b1f6458d37d61ef1f14b0b39ad
   version: 0.2.0
-  commit: 74639be89ea60c21bfe66559ebad3429f6275a5a
+  commit: 3facd4a5d6b097b1f6458d37d61ef1f14b0b39ad
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-persona5-v2
+    packageVersion: 0.2.0
+    integrity: sha512-s+5pYcDXhKABlqevpB7UyESYrfeDeEmEvOiCH4N2akDJQh1oWbxyFO4H/ZWxw5s08zaqkvBXB4OXLRR3RHvv4w==
+  npm:
+    name: dsh-persona5-v2
+    version: 0.2.0
+    integrity: sha512-s+5pYcDXhKABlqevpB7UyESYrfeDeEmEvOiCH4N2akDJQh1oWbxyFO4H/ZWxw5s08zaqkvBXB4OXLRR3RHvv4w==
+    repository: https://github.com/Liyuk/dsh-persona5-v2
+    gitHead: 3facd4a5d6b097b1f6458d37d61ef1f14b0b39ad
 compatibility:
   dsh: ^0.3.0-rc.0 || ^0.3.0
   platform:
@@ -31,25 +43,36 @@ screenshots:
   - https://raw.githubusercontent.com/Liyuk/dsh-persona5-v2/HEAD/assets/demo.gif
   - https://raw.githubusercontent.com/Liyuk/dsh-persona5-v2/HEAD/assets/preview-dark.png
   - https://raw.githubusercontent.com/Liyuk/dsh-persona5-v2/HEAD/assets/preview-light.png
+listScreenshot: https://raw.githubusercontent.com/Liyuk/dsh-persona5-v2/3facd4a5d6b097b1f6458d37d61ef1f14b0b39ad/assets/demo.gif
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 ^0.3.0-rc.0 || ^0.3.0 未被本次检测范围 >=0.3.0-rc.2 完全覆盖（固定版本 3facd4a5d6b097b1f6458d37d61ef1f14b0b39ad）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 3facd4a5d6b097b1f6458d37d61ef1f14b0b39ad
+    packageVersion: 0.2.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.3.0-rc.2"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-15T23:21:21.331Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-15T11:49:03.428Z
-metadataUpdatedAt: 2026-12-15T11:49:03.428Z
+releaseUpdatedAt: 2026-12-15T23:21:23.837Z
+metadataUpdatedAt: 2026-12-15T23:21:23.837Z
 starsUpdatedAt: 2026-12-15T11:49:03.428Z
-updatedAt: 2026-12-15T11:49:03.428Z
+updatedAt: 2026-12-15T23:21:23.837Z

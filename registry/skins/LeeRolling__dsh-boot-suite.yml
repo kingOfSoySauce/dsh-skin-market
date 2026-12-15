@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:LeeRolling/dsh-boot-suite#5aa5cde893e7abc0fe4e38fde6eeb176da580cb9
-  version: 2.16.18
-  commit: 5aa5cde893e7abc0fe4e38fde6eeb176da580cb9
+  target: github:LeeRolling/dsh-boot-suite#f02bf8e310661dda6d2934107c19164e184ed20d
+  version: 2.16.19
+  commit: f02bf8e310661dda6d2934107c19164e184ed20d
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-boot-suite
-    packageVersion: 2.16.18
-    integrity: sha512-Mib6FEhys09sPmZsOV4bculZSRrGx/kiEfVzp4UFRmqWGO8+hLINbe0f3pzSyK3qPXRIVWt9jfx6a6VHM8nWGw==
+    packageVersion: 2.16.19
+    integrity: sha512-yGJNcQauRqLh0dGT8Au05s2sP8LnY51jSKZmn5n0hbzGRbib4cwuyD9ZwLlMyT/t88bWWGMsJN+zq5vZde1Q3A==
   npm:
     name: dsh-boot-suite
-    version: 2.16.18
-    integrity: sha512-Mib6FEhys09sPmZsOV4bculZSRrGx/kiEfVzp4UFRmqWGO8+hLINbe0f3pzSyK3qPXRIVWt9jfx6a6VHM8nWGw==
+    version: 2.16.19
+    integrity: sha512-yGJNcQauRqLh0dGT8Au05s2sP8LnY51jSKZmn5n0hbzGRbib4cwuyD9ZwLlMyT/t88bWWGMsJN+zq5vZde1Q3A==
     repository: https://github.com/LeeRolling/dsh-boot-suite
-    gitHead: 5aa5cde893e7abc0fe4e38fde6eeb176da580cb9
+    gitHead: f02bf8e310661dda6d2934107c19164e184ed20d
 compatibility:
   dsh: unverified
   platform:
@@ -55,19 +55,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 5aa5cde893e7abc0fe4e38fde6eeb176da580cb9
-    packageVersion: 2.16.18
+    commit: f02bf8e310661dda6d2934107c19164e184ed20d
+    packageVersion: 2.16.19
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-02T10:37:19.567Z
+    checkedAt: 2026-12-15T23:18:00.305Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 217
 featuredRank: 1109
-releaseUpdatedAt: 2026-12-02T10:37:20.512Z
-metadataUpdatedAt: 2026-12-02T10:37:20.512Z
-starsUpdatedAt: 2026-12-15T09:53:38.280Z
-updatedAt: 2026-12-15T09:53:38.280Z
+starsSnapshot: 218
+releaseUpdatedAt: 2026-12-15T23:18:01.548Z
+metadataUpdatedAt: 2026-12-15T23:18:01.548Z
+starsUpdatedAt: 2026-12-15T23:18:01.548Z
+updatedAt: 2026-12-15T23:18:01.548Z
