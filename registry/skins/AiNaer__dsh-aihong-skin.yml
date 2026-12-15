@@ -1,15 +1,58 @@
-url: https://github.com/AiNaer/dsh-aihong-skin
+id: ainaer.dsh.aihong.skin
 name:
   zh: DSH 哀鸿
   en: DSH aihong
 author: AiNaer
 description: 一次安装，在设置中切换林翩翩、苏怜烟、满穗三套昼夜皮肤，分别保存显示偏好。
+repo: https://github.com/AiNaer/dsh-aihong-skin
+package: dsh-aihong-skin
+rowId: ui-skin-aihong
 category: skin
-tags: [appearance, guofeng, aihong, desktop, web]
-modes: [light, dark]
+tags:
+  - appearance
+  - guofeng
+  - aihong
+  - desktop
+  - web
+modes:
+  - light
+  - dark
+install:
+  target: github:AiNaer/dsh-aihong-skin#29d0a71db9d473cbf8569b3ca235919bb47071e8
+  version: 1.0.0
+  commit: 29d0a71db9d473cbf8569b3ca235919bb47071e8
+compatibility:
+  dsh: unverified
+  platform:
+    - web
 screenshots:
   - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/linpianpian-light.webp
   - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/sulianyan-dark.webp
   - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/mansui-light.webp
   - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/desktop.webp
   - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/settings-dark.webp
+  - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/HEAD/preview/light.webp
+  - https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/HEAD/screenshots/settings-dark.webp
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+license:
+  code: SEE LICENSE IN LICENSE
+  commercialUse: false
+featuredRank: 1000
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-15T11:49:02.251Z
+metadataUpdatedAt: 2026-12-15T11:49:02.251Z
+starsUpdatedAt: 2026-12-15T11:49:02.251Z
+updatedAt: 2026-12-15T11:49:02.251Z

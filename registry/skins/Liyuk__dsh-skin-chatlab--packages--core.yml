@@ -1,10 +1,13 @@
-url: https://github.com/Liyuk/dsh-skin-chatlab
-subpath: packages/core
+id: liyuk.core
 name:
   zh: ChatLab 办公 IM 皮肤套件
   en: ChatLab Office IM Skin Suite
 author: Liyuk
 description: Office IM disguise skin suite for DSH with one-click Feishu, WeCom, DingTalk, Slack, Telegram and WhatsApp chat looks; appearance-only. / DSH 上班伪装 / 办公 IM 皮肤套件：一键切换飞书、企业微信、钉钉、Slack、Telegram、WhatsApp 聊天外观；仅改外观。
+repo: https://github.com/Liyuk/dsh-skin-chatlab
+subpath: packages/core
+package: "@liyuk/dsh-skin-chatlab-core"
+rowId: chatlab-core
 category: skin
 tags:
   - theme
@@ -13,5 +16,36 @@ tags:
   - light
 modes:
   - light
+install:
+  target: github:Liyuk/dsh-skin-chatlab#adb8fcfc3fb80eea1aadfa4f88a52631d736e376&path:/packages/core
+  version: 1.0.5
+  commit: adb8fcfc3fb80eea1aadfa4f88a52631d736e376
+compatibility:
+  dsh: unverified
+  platform:
+    - web
 screenshots:
   - https://raw.githubusercontent.com/Liyuk/dsh-skin-chatlab/main/docs/demo-switch.gif
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1000
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-15T11:49:04.008Z
+metadataUpdatedAt: 2026-12-15T11:49:04.008Z
+starsUpdatedAt: 2026-12-15T11:49:04.008Z
+updatedAt: 2026-12-15T11:49:04.008Z
