@@ -1080,21 +1080,6 @@ GitHub：[huguangyu666/dsh-plugin-backdrop](https://github.com/huguangyu666/dsh-
 
 <!-- /dsh-admission:huguangyu666.dsh.plugin.backdrop -->
 
-<!-- dsh-admission:95384.dsh.themes.people.ai -->
-<a id="recent-2026-11-18-95384-dsh-themes-people-ai"></a>
-
-## 2026-11-18 · 人民的AI
-
-作者：95384
-
-把应用背景换成随包携带的一张固定壁纸，刷新后仍是同一张；侧栏、输入框与设置面板改成半透明毛玻璃，让壁纸透出来。加载时强制深色外观并禁用切换，新会话标题同时换成「人民的AI」。
-
-GitHub：[95384/DSH-themes-people-ai](https://github.com/95384/DSH-themes-people-ai)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/95384__DSH-themes-people-ai/dab5b78bcc51b42319b2daa582565abee1746a1c/home.png" width="60%" alt="人民的AI">
-
-<!-- /dsh-admission:95384.dsh.themes.people.ai -->
-
 <!-- dsh-admission:cooltea001.dsh-cool-theme -->
 <a id="recent-2026-11-16-cooltea001-dsh-cool-theme"></a>
 
@@ -8913,16 +8898,49 @@ GitHub：[CAPTAIN1275/dsh-ui-web](https://github.com/CAPTAIN1275/dsh-ui-web)
 <!-- DSH_SKIN_MARKET_AUTO_RECENT:START -->
 ## 自动同步更新
 
-<!-- dsh-auto-entry:sundusk.dsh-yu-pet -->
-### 2026-12-16 · dsh-yu-pet
+<!-- dsh-auto-entry:qiaoshi-dot.dsh-wechat-classic-theme -->
+### 2026-12-16 · dsh-wechat-classic-theme
 
-作者：sundusk
+作者：qiaoshi-dot
 
-Xiaoyu floating web pet plugin for the dsh web GUI: 8x8 sprite-sheet frame animation with per-frame timing, drag-to-run, double-click wave, mood follows session activity (thinking / approval / question / done / failed)
+微信经典绿主题：DeepSeek Harness Desktop 的浅色会话界面。
 
-GitHub：[sundusk/dsh-yu-pet](https://github.com/sundusk/dsh-yu-pet)
+GitHub：[qiaoshi-dot/dsh-wechat-classic-theme](https://github.com/qiaoshi-dot/dsh-wechat-classic-theme)
 
-<img src="https://raw.githubusercontent.com/sundusk/dsh-yu-pet/4bf5b8177d509e49161915f8a87267f594581fd7/docs/poses.png" width="60%" alt="dsh-yu-pet">
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/qiaoshi-dot__dsh-wechat-classic-theme/0792e66cc08a622acd53ca1d570b3f99b8960bc6/home.png" width="60%" alt="dsh-wechat-classic-theme">
+
+<!-- dsh-auto-entry:la-sandrone.packages-dsh-sandrone-ui-patches -->
+### 2026-12-16 · dsh-sandrone-ui-patches
+
+作者：la-sandrone
+
+衬线字体方案 + 字号倍率 + 皮肤字族压制。正文字族 Source Serif 4 Display 打头、Times New Roman / 中文仿宋 / 思源宋体兜底；代码字族 Fira Code -> 仿宋 -> serif（与 VSCode 对齐）。字号（2026-10-08 改比例式）：唯一绝对数字交还 ui-theme 的 --dsh-content-font-size（设置面板「字号大小」10..22）——本包不再覆盖它，覆盖会以 !important 压过 body 内联样式，让整个设置面板失效；本包只接管官方那几档硬编码绝对值（code 12px / code-block 11px / banner 11px，它们不参与 delta 链），改为「基准 × 固定倍率」等比跟随（16/18、26/18、24/18、15/18 —— 与 DPI 缩放同构）。倍率按 2026-10-07 在 18px 基准下定稿的绝对值折算，故基准设 18px 时与当时逐像素一致。另用两层通用规则压制皮肤对 code/pre 的组件级直接声明（皮肤会新增，逐皮肤特判必漏）。client 半区注入全局 CSS，与 furina/navia 暗色表格分割线增强、宽 markdown 表格（≥4 列）滚动行为同源。
+
+GitHub：[la-sandrone/dsh-taller-y-relojeria-de-sandrone](https://github.com/la-sandrone/dsh-taller-y-relojeria-de-sandrone)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/la-sandrone__dsh-taller-y-relojeria-de-sandrone--packages--dsh-sandrone-ui-patches/5cd447a084902e62e639d62497a1a075f4dec2fd/home.png" width="60%" alt="dsh-sandrone-ui-patches">
+
+<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
+### 2026-12-16 · dsh-claude-style
+
+作者：Nwflower
+
+Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
+
+GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
+
+<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
+
+<!-- dsh-auto-entry:alterofficial.dsh.theme.sakura.mist -->
+### 2026-12-16 · 樱雾
+
+作者：aLterofficial
+
+樱雾主题：以暖玫瑰纸色与低饱和粉调重绘整套界面，浅色是暖樱纸、深色是暮樱，配圆角石子感、纸纹与柔光；注入一层自带样式表（配色令牌 + 纸纹）并跟随外观的浅色/深色开关。
+
+GitHub：[aLterofficial/dsh-theme-sakura-mist](https://github.com/aLterofficial/dsh-theme-sakura-mist)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/aLterofficial__dsh-theme-sakura-mist/f5ca5db6c6cacc415889873763b1515c4716ea4e/home.png" width="60%" alt="樱雾">
 
 <!-- dsh-auto-entry:alycestocking.dsh-yukimi-theme -->
 ### 2026-12-16 · 佐城雪美主题
@@ -8935,50 +8953,6 @@ GitHub：[AlyceStocking/dsh-yukimi-theme](https://github.com/AlyceStocking/dsh-y
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/AlyceStocking__dsh-yukimi-theme/5813a4c84e53fd028dfa56d5c462515ec5a6d974/home.png" width="60%" alt="佐城雪美主题">
 
-<!-- dsh-auto-entry:wanxi123w.dsh-theme-theresa -->
-### 2026-12-16 · @local/dsh-theme-theresa
-
-作者：wanxi123w
-
-特蕾西娅主题：象牙白 / 墨 / 淡玫瑰配色，整页背景图 + 毛玻璃 + 飘落花瓣
-
-GitHub：[wanxi123w/dsh-theme-theresa](https://github.com/wanxi123w/dsh-theme-theresa)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/wanxi123w__dsh-theme-theresa/4c87cff277af144b3c53d52d6d2720c539c37e48/home.png" width="60%" alt="@local/dsh-theme-theresa">
-
-<!-- dsh-auto-entry:rainbowdashy.dsh-theme-palettes -->
-### 2026-12-16 · dsh-theme-palettes
-
-作者：RainbowDashy
-
-dsh-theme-palettes
-
-GitHub：[RainbowDashy/dsh-theme-palettes](https://github.com/RainbowDashy/dsh-theme-palettes)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/RainbowDashy__dsh-theme-palettes/887d5a4ee5c037b5e69a6e867984dfb300c2dda4/home.png" width="60%" alt="dsh-theme-palettes">
-
-<!-- dsh-auto-entry:mittermeiergithub.dsh-darksoft-theme -->
-### 2026-12-16 · dsh-darksoft-theme
-
-作者：MitterMeierGithub
-
-dsh web 暗色主题插件（移植自 Obsidian things-soft-colorful-headings）：通过 --dsw-alias-label-* token 覆盖实现暖灰调暗文本，配合柔和的彩色 h1-h6 标题，零依赖。
-
-GitHub：[MitterMeierGithub/dsh-darksoft-theme](https://github.com/MitterMeierGithub/dsh-darksoft-theme)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/MitterMeierGithub__dsh-darksoft-theme/5c8fc05e545d7e135be7afc786d00ba0b160b3c5/home.png" width="60%" alt="dsh-darksoft-theme">
-
-<!-- dsh-auto-entry:le.overdue.dsh.theme -->
-### 2026-12-16 · Overdue 暖色主题
-
-作者：Le-Overdue
-
-Overdue 暖色主题：一层配色令牌而非独立主题条目，浅色是奶油底配墨黑主按钮与柔和紫强调，深色是暖炭底配琥珀强调；后续新增令牌不覆盖、无设置项也不联网，另加一条鼠标悬停时的图标缩放样式。
-
-GitHub：[Le-Overdue/DSH-theme](https://github.com/Le-Overdue/DSH-theme)
-
-<img src="https://raw.githubusercontent.com/Le-Overdue/DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/assets/screenshot-1.png" width="60%" alt="Overdue 暖色主题">
-
 <!-- dsh-auto-entry:chajiuqqq.dsh-claude-theme -->
 ### 2026-12-16 · dsh-claude-theme
 
@@ -8989,28 +8963,6 @@ dsh的claude风格界面
 GitHub：[chajiuqqq/dsh-claude-theme](https://github.com/chajiuqqq/dsh-claude-theme)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/chajiuqqq__dsh-claude-theme/976b65da11bd0e23d77aac9cbadd466fea51eb1b/home.png" width="60%" alt="dsh-claude-theme">
-
-<!-- dsh-auto-entry:victor10035445.dsh-v-theme -->
-### 2026-12-16 · dsh-v-theme
-
-作者：victor10035445
-
-V CYBER — multi-colorway plugin for the DeepSeek Harness Web client: NEON baseline + five neon colorways (Sunset Drive / Dream Core / Neon Violet / Y2K Chrome / Blue Nocturne) and TACTICAL (SOC red/blue ops center)
-
-GitHub：[victor10035445/dsh-v-theme](https://github.com/victor10035445/dsh-v-theme)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/victor10035445__dsh-v-theme/160f84354af237fa1f305b2337b61261a81b75c5/home.png" width="60%" alt="dsh-v-theme">
-
-<!-- dsh-auto-entry:herta.st.dsh.theme.herta -->
-### 2026-12-16 · 黑塔主题
-
-作者：HerTa-st
-
-黑塔主题：启动时逐帧播放一段 ASCII 开场（冷启动一次，最多 15 秒即收场），界面换成紫罗兰配色，背景是一层可换壁纸；自带四张背景（默认「魔女阳台」），也可填图片网址、导入本机图片或用纯色，设置里另有「黑塔外观」页调遮罩与配色。
-
-GitHub：[HerTa-st/dsh-theme-herta](https://github.com/HerTa-st/dsh-theme-herta)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/HerTa-st__dsh-theme-herta/9fa4112e97f2b118cae6c8d780daca3241807978/home.png" width="60%" alt="黑塔主题">
 
 <!-- dsh-auto-entry:columbina-sn.dsh-columbina-theme -->
 ### 2026-12-16 · 哥伦比娅 · 月隐银蓝
@@ -9023,16 +8975,93 @@ GitHub：[Columbina-sn/dsh-columbina-theme](https://github.com/Columbina-sn/dsh-
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Columbina-sn__dsh-columbina-theme/464dd05c5b9f3942b7ba383a3ed5534ec844f6fe/home.png" width="60%" alt="哥伦比娅 · 月隐银蓝">
 
-<!-- dsh-auto-entry:alterofficial.dsh.theme.sakura.mist -->
-### 2026-12-16 · 樱雾
+<!-- dsh-auto-entry:dhicoc.dsh-theme-mineradio -->
+### 2026-12-16 · dsh-theme-mineradio
 
-作者：aLterofficial
+作者：dhicoc
 
-樱雾主题：以暖玫瑰纸色与低饱和粉调重绘整套界面，浅色是暖樱纸、深色是暮樱，配圆角石子感、纸纹与柔光；注入一层自带样式表（配色令牌 + 纸纹）并跟随外观的浅色/深色开关。
+A cinematic visual-radio glass theme for DeepSeek Harness (DSH) Desktop — port of the Mineradio music player's champagne-glass aesthetic. Fluid or wallpaper backdrop, light-glass panels, custom knobs, and the drifting-glow cursor treatment.
 
-GitHub：[aLterofficial/dsh-theme-sakura-mist](https://github.com/aLterofficial/dsh-theme-sakura-mist)
+GitHub：[dhicoc/dsh-theme-mineradio](https://github.com/dhicoc/dsh-theme-mineradio)
 
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/aLterofficial__dsh-theme-sakura-mist/f5ca5db6c6cacc415889873763b1515c4716ea4e/home.png" width="60%" alt="樱雾">
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/dhicoc__dsh-theme-mineradio/60ac976b9fb761ba6ded8f0ddf3a51459b82ffea/home.gif" width="60%" alt="dsh-theme-mineradio">
+
+<!-- dsh-auto-entry:herta.st.dsh.theme.herta -->
+### 2026-12-16 · 黑塔主题
+
+作者：HerTa-st
+
+黑塔主题：启动时逐帧播放一段 ASCII 开场（冷启动一次，最多 15 秒即收场），界面换成紫罗兰配色，背景是一层可换壁纸；自带四张背景（默认「魔女阳台」），也可填图片网址、导入本机图片或用纯色，设置里另有「黑塔外观」页调遮罩与配色。
+
+GitHub：[HerTa-st/dsh-theme-herta](https://github.com/HerTa-st/dsh-theme-herta)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/HerTa-st__dsh-theme-herta/9fa4112e97f2b118cae6c8d780daca3241807978/home.png" width="60%" alt="黑塔主题">
+
+<!-- dsh-auto-entry:le.overdue.dsh.theme -->
+### 2026-12-16 · Overdue 暖色主题
+
+作者：Le-Overdue
+
+Overdue 暖色主题：一层配色令牌而非独立主题条目，浅色是奶油底配墨黑主按钮与柔和紫强调，深色是暖炭底配琥珀强调；后续新增令牌不覆盖、无设置项也不联网，另加一条鼠标悬停时的图标缩放样式。
+
+GitHub：[Le-Overdue/DSH-theme](https://github.com/Le-Overdue/DSH-theme)
+
+<img src="https://raw.githubusercontent.com/Le-Overdue/DSH-theme/91c54d1f84b7a476dd76de4996965f432c3a2057/assets/screenshot-1.png" width="60%" alt="Overdue 暖色主题">
+
+<!-- dsh-auto-entry:mittermeiergithub.dsh-darksoft-theme -->
+### 2026-12-16 · dsh-darksoft-theme
+
+作者：MitterMeierGithub
+
+dsh web 暗色主题插件（移植自 Obsidian things-soft-colorful-headings）：通过 --dsw-alias-label-* token 覆盖实现暖灰调暗文本，配合柔和的彩色 h1-h6 标题，零依赖。
+
+GitHub：[MitterMeierGithub/dsh-darksoft-theme](https://github.com/MitterMeierGithub/dsh-darksoft-theme)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/MitterMeierGithub__dsh-darksoft-theme/5c8fc05e545d7e135be7afc786d00ba0b160b3c5/home.png" width="60%" alt="dsh-darksoft-theme">
+
+<!-- dsh-auto-entry:rainbowdashy.dsh-theme-palettes -->
+### 2026-12-16 · dsh-theme-palettes
+
+作者：RainbowDashy
+
+dsh-theme-palettes
+
+GitHub：[RainbowDashy/dsh-theme-palettes](https://github.com/RainbowDashy/dsh-theme-palettes)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/RainbowDashy__dsh-theme-palettes/887d5a4ee5c037b5e69a6e867984dfb300c2dda4/home.png" width="60%" alt="dsh-theme-palettes">
+
+<!-- dsh-auto-entry:sundusk.dsh-yu-pet -->
+### 2026-12-16 · dsh-yu-pet
+
+作者：sundusk
+
+Xiaoyu floating web pet plugin for the dsh web GUI: 8x8 sprite-sheet frame animation with per-frame timing, drag-to-run, double-click wave, mood follows session activity (thinking / approval / question / done / failed)
+
+GitHub：[sundusk/dsh-yu-pet](https://github.com/sundusk/dsh-yu-pet)
+
+<img src="https://raw.githubusercontent.com/sundusk/dsh-yu-pet/4bf5b8177d509e49161915f8a87267f594581fd7/docs/poses.png" width="60%" alt="dsh-yu-pet">
+
+<!-- dsh-auto-entry:victor10035445.dsh-v-theme -->
+### 2026-12-16 · dsh-v-theme
+
+作者：victor10035445
+
+V CYBER — multi-colorway plugin for the DeepSeek Harness Web client: NEON baseline + five neon colorways (Sunset Drive / Dream Core / Neon Violet / Y2K Chrome / Blue Nocturne) and TACTICAL (SOC red/blue ops center)
+
+GitHub：[victor10035445/dsh-v-theme](https://github.com/victor10035445/dsh-v-theme)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/victor10035445__dsh-v-theme/160f84354af237fa1f305b2337b61261a81b75c5/home.png" width="60%" alt="dsh-v-theme">
+
+<!-- dsh-auto-entry:wanxi123w.dsh-theme-theresa -->
+### 2026-12-16 · @local/dsh-theme-theresa
+
+作者：wanxi123w
+
+特蕾西娅主题：象牙白 / 墨 / 淡玫瑰配色，整页背景图 + 毛玻璃 + 飘落花瓣
+
+GitHub：[wanxi123w/dsh-theme-theresa](https://github.com/wanxi123w/dsh-theme-theresa)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/wanxi123w__dsh-theme-theresa/4c87cff277af144b3c53d52d6d2720c539c37e48/home.png" width="60%" alt="@local/dsh-theme-theresa">
 
 <!-- dsh-auto-entry:lildanger.dsh-skin-win2000 -->
 ### 2026-12-16 · dsh-skin-win2000
@@ -9067,17 +9096,6 @@ GitHub：[nishuoyang/dsh-wallpaper-bg](https://github.com/nishuoyang/dsh-wallpap
 
 <img src="https://raw.githubusercontent.com/nishuoyang/dsh-wallpaper-bg/ea350232fbbe01be97bb7fdfe23705bb317eb4e1/docs/screenshots/preview-hero.jpg" width="60%" alt="dsh-wallpaper-bg">
 
-<!-- dsh-auto-entry:dhicoc.dsh-theme-mineradio -->
-### 2026-12-16 · dsh-theme-mineradio
-
-作者：dhicoc
-
-A cinematic visual-radio glass theme for DeepSeek Harness (DSH) Desktop — port of the Mineradio music player's champagne-glass aesthetic. Fluid or wallpaper backdrop, light-glass panels, custom knobs, and the drifting-glow cursor treatment.
-
-GitHub：[dhicoc/dsh-theme-mineradio](https://github.com/dhicoc/dsh-theme-mineradio)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/dhicoc__dsh-theme-mineradio/60ac976b9fb761ba6ded8f0ddf3a51459b82ffea/home.gif" width="60%" alt="dsh-theme-mineradio">
-
 <!-- dsh-auto-entry:ash-qw.dsh-theme-prts -->
 ### 2026-12-16 · dsh-theme-prts
 
@@ -9110,17 +9128,6 @@ Multi-pet companion plugin for the DSH Web GUI：registry 驱动的浮层桌宠�
 GitHub：[zhu1090093659/dsh-pet](https://github.com/zhu1090093659/dsh-pet)
 
 <img src="https://raw.githubusercontent.com/zhu1090093659/dsh-pet/d19284a539618e5eadb6c263d842008a2b600bb0/assets/whale-refined/previews/idle.gif" width="60%" alt="dsh-pet">
-
-<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
-### 2026-12-16 · dsh-claude-style
-
-作者：Nwflower
-
-Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
-
-GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
-
-<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
 
 <!-- dsh-auto-entry:berhbro.dsh-cyrene-theme -->
 ### 2026-12-16 · dsh-cyrene-theme
@@ -9594,17 +9601,6 @@ DeepSeek Harness 外观自定义:主题调色、壁纸与视频背景、半透�
 GitHub：[TQSY114514/dsh-ui-appearance](https://github.com/TQSY114514/dsh-ui-appearance)
 
 <img src="https://raw.githubusercontent.com/TQSY114514/dsh-ui-appearance/bc18837c99741f76c5f96b426e2cfefa01e065fd/docs/screenshot-settings.png" width="60%" alt="dsh-ui-appearance">
-
-<!-- dsh-auto-entry:la-sandrone.packages-dsh-sandrone-ui-patches -->
-### 2026-12-12 · dsh-sandrone-ui-patches
-
-作者：la-sandrone
-
-衬线字体方案 + 字号倍率 + 皮肤字族压制。正文字族 Source Serif 4 Display 打头、Times New Roman / 中文仿宋 / 思源宋体兜底；代码字族 Fira Code -> 仿宋 -> serif（与 VSCode 对齐）。字号（2026-10-08 改比例式）：唯一绝对数字交还 ui-theme 的 --dsh-content-font-size（设置面板「字号大小」10..22）——本包不再覆盖它，覆盖会以 !important 压过 body 内联样式，让整个设置面板失效；本包只接管官方那几档硬编码绝对值（code 12px / code-block 11px / banner 11px，它们不参与 delta 链），改为「基准 × 固定倍率」等比跟随（16/18、26/18、24/18、15/18 —— 与 DPI 缩放同构）。倍率按 2026-10-07 在 18px 基准下定稿的绝对值折算，故基准设 18px 时与当时逐像素一致。另用两层通用规则压制皮肤对 code/pre 的组件级直接声明（皮肤会新增，逐皮肤特判必漏）。client 半区注入全局 CSS，与 furina/navia 暗色表格分割线增强、宽 markdown 表格（≥4 列）滚动行为同源。
-
-GitHub：[la-sandrone/dsh-taller-y-relojeria-de-sandrone](https://github.com/la-sandrone/dsh-taller-y-relojeria-de-sandrone)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/la-sandrone__dsh-taller-y-relojeria-de-sandrone--packages--dsh-sandrone-ui-patches/5cd447a084902e62e639d62497a1a075f4dec2fd/home.png" width="60%" alt="dsh-sandrone-ui-patches">
 
 <!-- dsh-auto-entry:jungenius.stack.dsh.zcode.ui -->
 ### 2026-12-12 · dsh-zcode-ui
@@ -10188,17 +10184,6 @@ API3D（api3d.cn）站点专属的 DSH 桌宠挂件：右下角常驻鲸鱼气�
 GitHub：[ptb-xiaou/dsh-api3d-pet](https://github.com/ptb-xiaou/dsh-api3d-pet)
 
 <img src="https://raw.githubusercontent.com/ptb-xiaou/dsh-api3d-pet/619bdb8cb97941d2a6a9fa1104af83847efdcc8b/assets/DSH2.png" width="60%" alt="dsh-api3d-pet">
-
-<!-- dsh-auto-entry:qiaoshi-dot.dsh-wechat-classic-theme -->
-### 2026-12-11 · dsh-wechat-classic-theme
-
-作者：qiaoshi-dot
-
-微信经典绿主题：DeepSeek Harness Desktop 的浅色会话界面。
-
-GitHub：[qiaoshi-dot/dsh-wechat-classic-theme](https://github.com/qiaoshi-dot/dsh-wechat-classic-theme)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/qiaoshi-dot__dsh-wechat-classic-theme/0792e66cc08a622acd53ca1d570b3f99b8960bc6/home.png" width="60%" alt="dsh-wechat-classic-theme">
 
 <!-- dsh-auto-entry:raheemmi.dsh.theme.palette -->
 ### 2026-12-11 · 调色盘

@@ -16,21 +16,12 @@ tags:
 modes:
   - light
 install:
-  target: github:elegant01/dsh-workbuddy-theme#d18c68ad3023daf0d29660ac44be02093f7317c8
-  version: 2.4.3
-  commit: d18c68ad3023daf0d29660ac44be02093f7317c8
+  target: github:elegant01/dsh-workbuddy-theme#5e6793c38e3d99a36a337b52f86df0e3fd589ffa
+  version: 2.4.4
+  commit: 5e6793c38e3d99a36a337b52f86df0e3fd589ffa
   desktop:
-    mode: managed
-    registry: npm
-    packageName: dsh-workbuddy-theme
-    packageVersion: 2.4.3
-    integrity: sha512-fG/iSY0iAzR8i5oYzsdE9xK+4hn8g7vIGEXe1AFphblLO6sYUUoNQvNoZwJeSKLvWTiK55/OhBDcVviFp4a3Ag==
-  npm:
-    name: dsh-workbuddy-theme
-    version: 2.4.3
-    integrity: sha512-fG/iSY0iAzR8i5oYzsdE9xK+4hn8g7vIGEXe1AFphblLO6sYUUoNQvNoZwJeSKLvWTiK55/OhBDcVviFp4a3Ag==
-    repository: https://github.com/elegant01/dsh-workbuddy-theme
-    gitHead: d18c68ad3023daf0d29660ac44be02093f7317c8
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
@@ -53,19 +44,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: d18c68ad3023daf0d29660ac44be02093f7317c8
-    packageVersion: 2.4.3
+    commit: 5e6793c38e3d99a36a337b52f86df0e3fd589ffa
+    packageVersion: 2.4.4
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:56:28.782Z
+    checkedAt: 2026-12-16T05:56:32.140Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1556
-releaseUpdatedAt: 2026-12-15T09:56:29.027Z
-metadataUpdatedAt: 2026-12-15T09:56:29.027Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-16T05:56:32.413Z
+metadataUpdatedAt: 2026-12-16T05:56:32.413Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-15T09:56:29.027Z
+updatedAt: 2026-12-16T05:56:32.413Z

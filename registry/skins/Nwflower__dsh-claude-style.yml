@@ -16,9 +16,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Nwflower/dsh-claude-style#58d350f713c887e641dd44eb1db0f34bc85df84c
+  target: github:Nwflower/dsh-claude-style#552a577b0906b69edb6dec92ec7be6b270d9054d
   version: 0.23.2
-  commit: 58d350f713c887e641dd44eb1db0f34bc85df84c
+  commit: 552a577b0906b69edb6dec92ec7be6b270d9054d
   desktop:
     mode: manual-only
     reason: 当前仅完成固定版本的公开展示/DSH Web 隔离验收；Desktop 安装路径尚未单独核验。
@@ -27,7 +27,7 @@ install:
     version: 0.23.2
     integrity: sha512-u9+8Qu1ZKLlQZkufd6xfWVU7KRwRM0YANlQa/ZbHUcp8a4NZmKnmFirvuS3Vc9ZwPouceuPkfDPflz1oymOXDw==
     repository: https://github.com/Nwflower/dsh-claude-style
-    gitHead: 58d350f713c887e641dd44eb1db0f34bc85df84c
+    gitHead: 552a577b0906b69edb6dec92ec7be6b270d9054d
 compatibility:
   dsh: ">=0.1.7"
   platform:
@@ -51,15 +51,15 @@ health:
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 >=0.1.7 未被本次检测范围 >=0.2.2-rc.3 完全覆盖（固定版本 58d350f713c887e641dd44eb1db0f34bc85df84c）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.1.7 未被本次检测范围 >=0.2.2-rc.3 完全覆盖（固定版本 552a577b0906b69edb6dec92ec7be6b270d9054d）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 58d350f713c887e641dd44eb1db0f34bc85df84c
+    commit: 552a577b0906b69edb6dec92ec7be6b270d9054d
     packageVersion: 0.23.2
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.3"
     mode: static
     result: unknown
-    checkedAt: 2026-12-15T23:17:55.975Z
+    checkedAt: 2026-12-16T05:54:10.725Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -67,8 +67,8 @@ license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
-starsSnapshot: 859
-releaseUpdatedAt: 2026-12-15T23:17:58.101Z
-metadataUpdatedAt: 2026-12-15T23:17:58.101Z
-starsUpdatedAt: 2026-12-15T23:17:58.101Z
-updatedAt: 2026-12-15T23:17:58.101Z
+starsSnapshot: 860
+releaseUpdatedAt: 2026-12-16T05:54:13.298Z
+metadataUpdatedAt: 2026-12-16T05:54:13.298Z
+starsUpdatedAt: 2026-12-16T05:54:13.298Z
+updatedAt: 2026-12-16T05:54:13.298Z
