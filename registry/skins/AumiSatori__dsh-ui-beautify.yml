@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:AumiSatori/dsh-ui-beautify#d1e85d06720add99ed74e7bda091ec8bbd11ac4f
-  version: 0.6.8
-  commit: d1e85d06720add99ed74e7bda091ec8bbd11ac4f
+  target: github:AumiSatori/dsh-ui-beautify#d3f97bb0b491cd0a5b747e72fb7eefa8aa55c1a9
+  version: 0.7.0
+  commit: d3f97bb0b491cd0a5b747e72fb7eefa8aa55c1a9
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证 npm 安装包，请使用项目说明中的安装方式。
@@ -28,6 +28,10 @@ compatibility:
   dsh: ">=0.2.1-rc.2 <0.3.0-0"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png
+  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/conversation.png
+  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/settings.png
 screenshots:
   - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png
   - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/conversation.png
@@ -47,24 +51,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: d1e85d06720add99ed74e7bda091ec8bbd11ac4f
-    packageVersion: 0.6.8
+    commit: d3f97bb0b491cd0a5b747e72fb7eefa8aa55c1a9
+    packageVersion: 0.7.0
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.2 <0.3.0-0"
+    dshVersion: ">=0.2.1-rc.2 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-06T20:12:47.408Z
+    checkedAt: 2026-12-16T21:08:39.880Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 20
-marketScreenshots:
-  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/home.png
-  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/conversation.png
-  - skin-screenshots/AumiSatori__dsh-ui-beautify/35be68aff6e178a69ba4fb6459bcd1331b2efeb5/settings.png
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-06T20:12:47.834Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
-starsUpdatedAt: 2026-12-15T23:17:53.695Z
-updatedAt: 2026-12-15T23:17:53.695Z
+starsSnapshot: 21
+releaseUpdatedAt: 2026-12-16T21:08:40.705Z
+metadataUpdatedAt: 2026-12-16T21:08:40.705Z
+starsUpdatedAt: 2026-12-16T21:08:40.705Z
+updatedAt: 2026-12-16T21:08:40.705Z

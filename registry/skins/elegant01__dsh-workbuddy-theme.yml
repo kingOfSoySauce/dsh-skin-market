@@ -20,8 +20,17 @@ install:
   version: 2.4.4
   commit: 5e6793c38e3d99a36a337b52f86df0e3fd589ffa
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-workbuddy-theme
+    packageVersion: 2.4.4
+    integrity: sha512-do0+NJmhiWUCdhYQUV62rXrpPSxOy8ZzwJH6Fd0UCN00ewoqaxsWDoAHFl1Sl96niZdCjln3Svfo/7kU6HZEZQ==
+  npm:
+    name: dsh-workbuddy-theme
+    version: 2.4.4
+    integrity: sha512-do0+NJmhiWUCdhYQUV62rXrpPSxOy8ZzwJH6Fd0UCN00ewoqaxsWDoAHFl1Sl96niZdCjln3Svfo/7kU6HZEZQ==
+    repository: https://github.com/elegant01/dsh-workbuddy-theme
+    gitHead: 5e6793c38e3d99a36a337b52f86df0e3fd589ffa
 compatibility:
   dsh: unverified
   platform:
@@ -54,9 +63,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1556
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-16T05:56:32.413Z
+featuredRank: 1556
+releaseUpdatedAt: 2026-12-16T21:08:15.448Z
 metadataUpdatedAt: 2026-12-16T05:56:32.413Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-16T05:56:32.413Z
+updatedAt: 2026-12-16T21:08:15.448Z

@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:loyalchiiina/dsh-sidebar-media-player#b4349c8a101840e1024267c7e5df4db4338e1713
-  version: 1.6.41
-  commit: b4349c8a101840e1024267c7e5df4db4338e1713
+  target: github:loyalchiiina/dsh-sidebar-media-player#bbe54b5a7746275a33506ddf1d3e854e100b660a
+  version: 1.6.47
+  commit: bbe54b5a7746275a33506ddf1d3e854e100b660a
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-sidebar-media-player
-    packageVersion: 1.6.41
-    integrity: sha512-DnnHS3iSa9Eawc9G454ywQiSosrMz+R52VWrW9OUzF5MQemrsdaQqa7/9Rqaiz1tj+DsHeKno+vyS/j9V1kKtg==
+    packageVersion: 1.6.47
+    integrity: sha512-8zG68pS2llpbgJQVSl05W+l8rojEph0fXNoh5iYiH79sw/BHvmd0bDiAFMV5d8Bsf9x6e8COEAWAGCRdSBykQw==
   npm:
     name: dsh-sidebar-media-player
-    version: 1.6.41
-    integrity: sha512-DnnHS3iSa9Eawc9G454ywQiSosrMz+R52VWrW9OUzF5MQemrsdaQqa7/9Rqaiz1tj+DsHeKno+vyS/j9V1kKtg==
+    version: 1.6.47
+    integrity: sha512-8zG68pS2llpbgJQVSl05W+l8rojEph0fXNoh5iYiH79sw/BHvmd0bDiAFMV5d8Bsf9x6e8COEAWAGCRdSBykQw==
     repository: https://github.com/loyalchiiina/dsh-sidebar-media-player
-    gitHead: b4349c8a101840e1024267c7e5df4db4338e1713
+    gitHead: bbe54b5a7746275a33506ddf1d3e854e100b660a
 compatibility:
   dsh: 0.2.2-rc.1
   platform:
@@ -55,20 +55,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: b4349c8a101840e1024267c7e5df4db4338e1713
-    packageVersion: 1.6.41
+    commit: bbe54b5a7746275a33506ddf1d3e854e100b660a
+    packageVersion: 1.6.47
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-03T15:01:03.909Z
+    checkedAt: 2026-12-16T21:10:20.787Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1390
-releaseUpdatedAt: 2026-12-03T15:01:05.570Z
-metadataUpdatedAt: 2026-12-03T15:01:05.570Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-16T21:10:22.656Z
+metadataUpdatedAt: 2026-12-16T21:10:22.656Z
 starsUpdatedAt: 2026-11-20T19:58:57.065Z
-updatedAt: 2026-12-03T15:01:05.570Z
+updatedAt: 2026-12-16T21:10:22.656Z

@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:A7m0spHere/dsh-feiyuFM#df114b5601a3480e0796502505a6b34b3855671a
+  target: github:A7m0spHere/dsh-feiyuFM#fde20d605b72b0373ef892fafac7f8d9f860b05b
   version: 0.2.0
-  commit: df114b5601a3480e0796502505a6b34b3855671a
+  commit: fde20d605b72b0373ef892fafac7f8d9f860b05b
   desktop:
     mode: managed
     registry: npm
@@ -32,7 +32,7 @@ install:
     version: 0.2.0
     integrity: sha512-Bg2waqmyFaolXhLFPopvHrdTBtis+mDiAOn3ZgRvr1HUNNA/xTHuq25bpvJ8O4/AdiOGszKPIAGnxLJHHffisA==
     repository: https://github.com/A7m0spHere/dsh-feiyuFM
-    gitHead: df114b5601a3480e0796502505a6b34b3855671a
+    gitHead: fde20d605b72b0373ef892fafac7f8d9f860b05b
 compatibility:
   dsh: 0.2.2-rc.1
   platform:
@@ -54,22 +54,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 未被本次检测范围 =0.2.0 完全覆盖（固定版本 df114b5601a3480e0796502505a6b34b3855671a）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 未被本次检测范围 =0.2.0 完全覆盖（固定版本 fde20d605b72b0373ef892fafac7f8d9f860b05b）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: df114b5601a3480e0796502505a6b34b3855671a
+    commit: fde20d605b72b0373ef892fafac7f8d9f860b05b
     packageVersion: 0.2.0
     scannerVersion: static-v2
     dshVersion: =0.2.0
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:54:47.063Z
+    checkedAt: 2026-12-16T21:09:27.475Z
     findings: []
 license:
   code: SEE LICENSE IN THIRD_PARTY_NOTICES.md
   commercialUse: false
-starsSnapshot: 2
 featuredRank: 1290
-releaseUpdatedAt: 2026-12-15T09:54:48.756Z
-metadataUpdatedAt: 2026-12-15T09:54:48.756Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-16T21:09:29.853Z
+metadataUpdatedAt: 2026-12-16T21:09:29.853Z
 starsUpdatedAt: 2026-11-30T09:23:22.035Z
-updatedAt: 2026-12-15T09:54:48.756Z
+updatedAt: 2026-12-16T21:09:29.853Z
