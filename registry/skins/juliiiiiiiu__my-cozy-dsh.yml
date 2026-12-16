@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:juliiiiiiiu/my-cozy-dsh#441641d9762f6350abe55387489d4b368b69cdc2
-  version: 1.0.12
-  commit: 441641d9762f6350abe55387489d4b368b69cdc2
+  target: github:juliiiiiiiu/my-cozy-dsh#ba986203e66fc0b20674336880dd07fa4ef4609e
+  version: 1.0.14
+  commit: ba986203e66fc0b20674336880dd07fa4ef4609e
   desktop:
     mode: managed
     registry: npm
     packageName: my-cozy-dsh
-    packageVersion: 1.0.12
-    integrity: sha512-cG35SyNGGyxSDrTlPRHLzrRw9QRppiXJPQi4kewHOP0sumqGMW5koWA+oFCPDZkQh/+Y/FzCk8bL5BTZLPxrQg==
+    packageVersion: 1.0.14
+    integrity: sha512-G/ptZhk0GBi4/z80fNSfDx3H/XmiU/U4iryaFKNranue3+USv9uByfYCx3rbbPKUEY3DK00r/rHk55ZPQoZugg==
   npm:
     name: my-cozy-dsh
-    version: 1.0.12
-    integrity: sha512-cG35SyNGGyxSDrTlPRHLzrRw9QRppiXJPQi4kewHOP0sumqGMW5koWA+oFCPDZkQh/+Y/FzCk8bL5BTZLPxrQg==
+    version: 1.0.14
+    integrity: sha512-G/ptZhk0GBi4/z80fNSfDx3H/XmiU/U4iryaFKNranue3+USv9uByfYCx3rbbPKUEY3DK00r/rHk55ZPQoZugg==
     repository: https://github.com/juliiiiiiiu/my-cozy-dsh
-    gitHead: 441641d9762f6350abe55387489d4b368b69cdc2
+    gitHead: ba986203e66fc0b20674336880dd07fa4ef4609e
 compatibility:
   dsh: unverified
   platform:
@@ -52,19 +52,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 441641d9762f6350abe55387489d4b368b69cdc2
-    packageVersion: 1.0.12
+    commit: ba986203e66fc0b20674336880dd07fa4ef4609e
+    packageVersion: 1.0.14
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-01T01:33:55.998Z
+    checkedAt: 2026-12-16T21:08:38.112Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 24
 featuredRank: 1649
-releaseUpdatedAt: 2026-12-05T00:16:21.930Z
-metadataUpdatedAt: 2026-12-05T00:16:21.930Z
+starsSnapshot: 24
+releaseUpdatedAt: 2026-12-16T21:08:38.683Z
+metadataUpdatedAt: 2026-12-16T21:08:38.683Z
 starsUpdatedAt: 2026-12-15T09:53:38.280Z
-updatedAt: 2026-12-15T09:53:38.280Z
+updatedAt: 2026-12-16T21:08:38.683Z

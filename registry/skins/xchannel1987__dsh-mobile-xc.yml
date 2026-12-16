@@ -14,16 +14,25 @@ modes:
   - light
   - dark
 install:
-  target: github:xchannel1987/dsh-mobile-xc#b96b1b691d37e5f3985685ce4b018bc1a390d24a
-  version: 0.6.17
-  commit: b96b1b691d37e5f3985685ce4b018bc1a390d24a
+  target: github:xchannel1987/dsh-mobile-xc#34d06b867d8ba27807409a59e9dcad6f10902a6a
+  version: 0.6.19
+  commit: 34d06b867d8ba27807409a59e9dcad6f10902a6a
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
+  npm:
+    name: dsh-mobile-xc
+    version: 0.6.19
+    integrity: sha512-srjuEJthF9HJ0vxjBFKIgxDy+fCvuaraIE2DyMGkHx5lRMdUVj6l6ug2QCPS1rhJ4Exi4G8Y2+Jmqvtp2J4+nw==
+    repository: https://github.com/xchannel1987/dsh-mobile-xc
+    gitHead: 34d06b867d8ba27807409a59e9dcad6f10902a6a
 compatibility:
   dsh: ">=0.1.7-rc.1"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/xchannel1987__dsh-mobile-xc/48afb6b005c130a231cedf71f18865273eda4599/home.png
+  - skin-screenshots/xchannel1987__dsh-mobile-xc/48afb6b005c130a231cedf71f18865273eda4599/conversation.png
 screenshots: []
 review:
   compatibility: verified
@@ -40,23 +49,20 @@ health:
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
   scan:
-    commit: b96b1b691d37e5f3985685ce4b018bc1a390d24a
-    packageVersion: 0.6.17
+    commit: 34d06b867d8ba27807409a59e9dcad6f10902a6a
+    packageVersion: 0.6.19
     scannerVersion: static-v2
     dshVersion: ">=0.1.7-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-09T23:21:27.075Z
+    checkedAt: 2026-12-16T21:09:25.374Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 3
-marketScreenshots:
-  - skin-screenshots/xchannel1987__dsh-mobile-xc/48afb6b005c130a231cedf71f18865273eda4599/home.png
-  - skin-screenshots/xchannel1987__dsh-mobile-xc/48afb6b005c130a231cedf71f18865273eda4599/conversation.png
 featuredRank: 999
-releaseUpdatedAt: 2026-12-09T23:21:27.076Z
-metadataUpdatedAt: 2026-12-10T02:48:32.802Z
+starsSnapshot: 3
+releaseUpdatedAt: 2026-12-16T21:09:25.391Z
+metadataUpdatedAt: 2026-12-16T21:09:25.391Z
 starsUpdatedAt: 2026-10-30T03:54:03.224Z
-updatedAt: 2026-12-10T02:48:32.802Z
+updatedAt: 2026-12-16T21:09:25.391Z

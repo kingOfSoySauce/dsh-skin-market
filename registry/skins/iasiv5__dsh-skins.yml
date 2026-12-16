@@ -17,22 +17,22 @@ modes:
   - light
   - dark
 install:
-  target: github:iasiv5/dsh-skins#5a7a7ac463bd4e1797553da90b2752545871b787
+  target: github:iasiv5/dsh-skins#00e16cd02cd46a7b89db415aed4af23cb23f06e0
   version: 1.5.37
-  commit: 5a7a7ac463bd4e1797553da90b2752545871b787
+  commit: 00e16cd02cd46a7b89db415aed4af23cb23f06e0
   desktop:
     mode: managed
     registry: npm
     packageName: "@iasiv5/dsh-skins"
     packageVersion: 1.5.37
     integrity: sha512-bV1DEADsKc6zWqB9J8EI/evG/IJytOleBV98k4XwAXWUh8Ck6MQ6Y9D8lJIwosBrL2t6glGRtx3Epmy0ip/Q1A==
-  allowBuild: "@iasiv5/dsh-skins@https://codeload.github.com/iasiv5/dsh-skins/tar.gz/5a7a7ac463bd4e1797553da90b2752545871b787"
+  allowBuild: "@iasiv5/dsh-skins@https://codeload.github.com/iasiv5/dsh-skins/tar.gz/00e16cd02cd46a7b89db415aed4af23cb23f06e0"
   npm:
     name: "@iasiv5/dsh-skins"
     version: 1.5.37
     integrity: sha512-bV1DEADsKc6zWqB9J8EI/evG/IJytOleBV98k4XwAXWUh8Ck6MQ6Y9D8lJIwosBrL2t6glGRtx3Epmy0ip/Q1A==
     repository: https://github.com/iasiv5/dsh-skins
-    gitHead: 5a7a7ac463bd4e1797553da90b2752545871b787
+    gitHead: 00e16cd02cd46a7b89db415aed4af23cb23f06e0
 compatibility:
   dsh: 0.2.2--rc.1 || 0.2.1-rc.2 || 0.2.0-rc.2 || 0.2.0-rc.1
   platform:
@@ -58,22 +58,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.2--rc.1 || 0.2.1-rc.2 || 0.2.0-rc.2 || 0.2.0-rc.1 未被本次检测范围 >=0.2.0-rc.1 || >=0.2.1-rc.1 || >=0.3.0-rc.1 完全覆盖（固定版本 5a7a7ac463bd4e1797553da90b2752545871b787）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2--rc.1 || 0.2.1-rc.2 || 0.2.0-rc.2 || 0.2.0-rc.1 未被本次检测范围 >=0.2.0-rc.1 || >=0.2.1-rc.1 || >=0.3.0-rc.1 完全覆盖（固定版本 00e16cd02cd46a7b89db415aed4af23cb23f06e0）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 5a7a7ac463bd4e1797553da90b2752545871b787
+    commit: 00e16cd02cd46a7b89db415aed4af23cb23f06e0
     packageVersion: 1.5.37
     scannerVersion: static-v2
     dshVersion: ">=0.2.0-rc.1 || >=0.2.1-rc.1 || >=0.3.0-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:54:12.123Z
+    checkedAt: 2026-12-16T21:08:53.936Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 8
 featuredRank: 1226
-releaseUpdatedAt: 2026-12-15T09:54:14.272Z
-metadataUpdatedAt: 2026-12-15T09:54:14.272Z
+starsSnapshot: 8
+releaseUpdatedAt: 2026-12-16T21:08:56.629Z
+metadataUpdatedAt: 2026-12-16T21:08:56.629Z
 starsUpdatedAt: 2026-11-20T19:56:33.985Z
-updatedAt: 2026-12-15T09:54:14.272Z
+updatedAt: 2026-12-16T21:08:56.629Z
