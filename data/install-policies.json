@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T23:22:21.232Z",
+  "generatedAt": "2026-12-16T05:57:50.292Z",
   "policies": {
     "01virex.dsh-deepshub": {
       "schema": "install-policy-v1",
@@ -390,16 +390,6 @@
         "observedAt": "2026-11-18T20:26:31.240Z"
       }
     },
-    "95384.dsh.themes.people.ai": {
-      "schema": "install-policy-v1",
-      "mode": "github",
-      "package": "people-ai",
-      "resolved": {
-        "version": "0.1.1",
-        "commit": "dab5b78bcc51b42319b2daa582565abee1746a1c",
-        "observedAt": "2026-11-17T20:56:25.172Z"
-      }
-    },
     "96274zxc.vscode.pet": {
       "schema": "install-policy-v1",
       "mode": "github",
@@ -691,9 +681,9 @@
       "mode": "github",
       "package": "dsh-aihong-skin",
       "resolved": {
-        "version": "1.0.0",
-        "commit": "29d0a71db9d473cbf8569b3ca235919bb47071e8",
-        "observedAt": "2026-12-15T23:22:21.232Z"
+        "version": "1.0.1",
+        "commit": "e8d18d3ee653b96f96f7eef82b94e6538ff74ffc",
+        "observedAt": "2026-12-16T05:57:50.292Z"
       }
     },
     "air-pixel.air-pixel-liquid-glass": {
@@ -2201,9 +2191,9 @@
       "mode": "github",
       "package": "dsh-obsidian-prism",
       "resolved": {
-        "version": "0.0.34",
-        "commit": "2bf437351698848c3caa5b2b783655f878dbc463",
-        "observedAt": "2026-12-15T23:22:21.232Z"
+        "version": "0.0.35",
+        "commit": "cd44718bbe38f7f2573affcaad23a3eed9e68e7f",
+        "observedAt": "2026-12-16T05:57:50.292Z"
       }
     },
     "danieltoraji.dsh-skin-kamisato": {
@@ -2696,14 +2686,12 @@
     },
     "elegant01.dsh.workbuddy.theme": {
       "schema": "install-policy-v1",
-      "mode": "npm",
+      "mode": "github",
       "package": "dsh-workbuddy-theme",
       "resolved": {
-        "version": "2.4.3",
-        "commit": "d18c68ad3023daf0d29660ac44be02093f7317c8",
-        "integrity": "sha512-fG/iSY0iAzR8i5oYzsdE9xK+4hn8g7vIGEXe1AFphblLO6sYUUoNQvNoZwJeSKLvWTiK55/OhBDcVviFp4a3Ag==",
-        "gitHead": "d18c68ad3023daf0d29660ac44be02093f7317c8",
-        "observedAt": "2026-12-15T09:58:00.910Z"
+        "version": "2.4.4",
+        "commit": "5e6793c38e3d99a36a337b52f86df0e3fd589ffa",
+        "observedAt": "2026-12-16T05:57:50.292Z"
       }
     },
     "elong16.dsh-skin-xuyuanwu": {
@@ -5104,8 +5092,8 @@
       "package": "dsh-sandrone-ui-patches",
       "resolved": {
         "version": "0.1.0",
-        "commit": "8959e9d0895cbd16c3a5b537c82a39a059fa7764",
-        "observedAt": "2026-12-11T23:22:31.767Z"
+        "commit": "bd6672674caea5d41925ed30ce82bbe0407314f8",
+        "observedAt": "2026-12-16T05:57:50.292Z"
       }
     },
     "lan-tina-ws.dsh-gui-customization": {
@@ -7002,10 +6990,10 @@
       "package": "dsh-claude-style",
       "resolved": {
         "version": "0.23.2",
-        "commit": "58d350f713c887e641dd44eb1db0f34bc85df84c",
+        "commit": "552a577b0906b69edb6dec92ec7be6b270d9054d",
         "integrity": "sha512-u9+8Qu1ZKLlQZkufd6xfWVU7KRwRM0YANlQa/ZbHUcp8a4NZmKnmFirvuS3Vc9ZwPouceuPkfDPflz1oymOXDw==",
-        "gitHead": "58d350f713c887e641dd44eb1db0f34bc85df84c",
-        "observedAt": "2026-12-15T23:22:21.232Z"
+        "gitHead": "552a577b0906b69edb6dec92ec7be6b270d9054d",
+        "observedAt": "2026-12-16T05:57:50.292Z"
       }
     },
     "nxz1026.singleplayer": {
@@ -8554,8 +8542,8 @@
       "package": "@ssamurias/dsh-fish",
       "resolved": {
         "version": "1.3.10",
-        "commit": "58a152fb6c122ef93952adccf236a09fc101102b",
-        "observedAt": "2026-12-15T23:22:21.232Z"
+        "commit": "2edfa450a47a50eb86175ad8736c0bf99a2ec7b3",
+        "observedAt": "2026-12-16T05:57:50.292Z"
       }
     },
     "st21a1.dsh.bili.wallpaper": {
