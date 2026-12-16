@@ -25,7 +25,7 @@ install:
     mode: manual-only
     reason: npm-package-not-found
 compatibility:
-  dsh: unverified
+  dsh: 0.2.2-rc.5 || 0.3.0-rc.2
   platform:
     - web
 screenshots:
