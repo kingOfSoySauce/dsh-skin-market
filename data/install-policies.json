@@ -228,16 +228,6 @@
         "observedAt": "2026-12-15T23:22:21.232Z"
       }
     },
-    "1739321142.devtools-custom-beautification-plugin-for-deepseekharness-class": {
-      "schema": "install-policy-v1",
-      "mode": "github",
-      "package": "dsh-beautify-plugin",
-      "resolved": {
-        "version": "1.0.0",
-        "commit": "fad66134b822194a4da5aff58307a200ed47d8db",
-        "observedAt": "2026-11-14T23:50:15.754Z"
-      }
-    },
     "1mlightyears.dsh-theme-synthwave": {
       "schema": "install-policy-v1",
       "mode": "github",
