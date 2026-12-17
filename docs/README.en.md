@@ -23,7 +23,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-12-16**: [DSH aihong](https://github.com/AiNaer/dsh-aihong-skin) (AiNaer). See the [recent additions log](./docs/recently-added.md#recent-2026-12-16-ainaer-dsh-aihong-skin).
+- **2026-12-18**: [People's AI](https://github.com/95384/DSH-themes-people-ai) (95384). See the [recent additions log](./docs/recently-added.md#recent-2026-12-18-95384-dsh-themes-people-ai).
 
 See the [recent additions log](./recently-added.md).
 

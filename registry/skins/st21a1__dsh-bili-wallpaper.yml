@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:st21a1/dsh-bili-wallpaper#ce97e2b6739270ccae8d5236a4f1dad97ced1b95
-  version: 0.3.4
-  commit: ce97e2b6739270ccae8d5236a4f1dad97ced1b95
+  target: github:st21a1/dsh-bili-wallpaper#53cdf10017cb49b43acc7d87a437f21ab9702153
+  version: 0.3.5
+  commit: 53cdf10017cb49b43acc7d87a437f21ab9702153
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-bili-wallpaper
-    packageVersion: 0.3.4
-    integrity: sha512-6ryoebOohW7mBgnaR5BiD1Oyb7lP/eE4UR4UduveINGrwivmaIjtIHunRiVG+Ulxjw+Ik6uWCmz747Vq17rHmQ==
+    packageVersion: 0.3.5
+    integrity: sha512-iNr8g/JqqKdrCo2JVRf4glmscEw1FGX6e+0DvMIBvgXaO7+8mmvjxhYzKDSdQRU4h9ih+hheJ3q81uqYmHZ/ig==
   npm:
     name: dsh-bili-wallpaper
-    version: 0.3.4
-    integrity: sha512-6ryoebOohW7mBgnaR5BiD1Oyb7lP/eE4UR4UduveINGrwivmaIjtIHunRiVG+Ulxjw+Ik6uWCmz747Vq17rHmQ==
+    version: 0.3.5
+    integrity: sha512-iNr8g/JqqKdrCo2JVRf4glmscEw1FGX6e+0DvMIBvgXaO7+8mmvjxhYzKDSdQRU4h9ih+hheJ3q81uqYmHZ/ig==
     repository: https://github.com/st21a1/dsh-bili-wallpaper
-    gitHead: ce97e2b6739270ccae8d5236a4f1dad97ced1b95
+    gitHead: 53cdf10017cb49b43acc7d87a437f21ab9702153
 compatibility:
   dsh: ^0.2.0-rc.1
   platform:
@@ -46,29 +46,30 @@ review:
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: ce97e2b6739270ccae8d5236a4f1dad97ced1b95
-    packageVersion: 0.3.4
+    commit: 53cdf10017cb49b43acc7d87a437f21ab9702153
+    packageVersion: 0.3.5
     scannerVersion: static-v2
     dshVersion: ^0.2.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-11-25T21:32:28.606Z
+    checkedAt: 2026-12-17T18:04:33.821Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1444
-releaseUpdatedAt: 2026-11-25T21:32:29.290Z
-metadataUpdatedAt: 2026-11-25T21:32:29.290Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-17T18:04:34.269Z
+metadataUpdatedAt: 2026-12-17T18:04:34.269Z
 starsUpdatedAt: 2026-11-14T11:59:04.760Z
-updatedAt: 2026-11-25T21:32:29.290Z
+updatedAt: 2026-12-17T18:04:34.269Z

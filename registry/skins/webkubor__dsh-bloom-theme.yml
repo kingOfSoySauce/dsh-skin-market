@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:webkubor/dsh-bloom-theme#ba19ed13162753031fc13f921b4e8f8ad566db40
-  version: 0.33.0
-  commit: ba19ed13162753031fc13f921b4e8f8ad566db40
+  target: github:webkubor/dsh-bloom-theme#d4e8355a543181f8bd232ab90f0e5f6c37bec26c
+  version: 0.34.0
+  commit: d4e8355a543181f8bd232ab90f0e5f6c37bec26c
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-bloom-theme
-    packageVersion: 0.33.0
-    integrity: sha512-RHcvnVdZWAkwtyFepTiTkFFNsp8JtQhgSw21fkS+/aSxP0ZRnKsoL/DThsOFI16at+kkk8rmoCzmnRGC1Lyu7A==
+    packageVersion: 0.34.0
+    integrity: sha512-VQ9ncbnfxwrGEHigcKgm77jDyEPQC6ir+NMRgc6Ml/tGcXb75qnaX16IUyz24l4IxRkZySmqyS820825Z9L+Ng==
   npm:
     name: dsh-bloom-theme
-    version: 0.33.0
-    integrity: sha512-RHcvnVdZWAkwtyFepTiTkFFNsp8JtQhgSw21fkS+/aSxP0ZRnKsoL/DThsOFI16at+kkk8rmoCzmnRGC1Lyu7A==
+    version: 0.34.0
+    integrity: sha512-VQ9ncbnfxwrGEHigcKgm77jDyEPQC6ir+NMRgc6Ml/tGcXb75qnaX16IUyz24l4IxRkZySmqyS820825Z9L+Ng==
     repository: https://github.com/webkubor/dsh-bloom-theme
-    gitHead: ba19ed13162753031fc13f921b4e8f8ad566db40
+    gitHead: d4e8355a543181f8bd232ab90f0e5f6c37bec26c
 compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
@@ -56,20 +56,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: ba19ed13162753031fc13f921b4e8f8ad566db40
-    packageVersion: 0.33.0
+    commit: d4e8355a543181f8bd232ab90f0e5f6c37bec26c
+    packageVersion: 0.34.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-09T23:20:34.370Z
+    checkedAt: 2026-12-17T18:01:10.465Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 372
 featuredRank: 193
-releaseUpdatedAt: 2026-12-09T23:20:35.985Z
-metadataUpdatedAt: 2026-12-09T23:20:35.985Z
-starsUpdatedAt: 2026-12-16T21:08:15.448Z
-updatedAt: 2026-12-16T21:08:15.448Z
+starsSnapshot: 374
+releaseUpdatedAt: 2026-12-17T18:01:11.975Z
+metadataUpdatedAt: 2026-12-17T18:01:11.975Z
+starsUpdatedAt: 2026-12-17T18:01:11.975Z
+updatedAt: 2026-12-17T18:01:11.975Z

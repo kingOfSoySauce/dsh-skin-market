@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Gin-7/dsh-pet-remielle#d5f3032046210bab5b9ad01e5b149365159c29ba
-  version: 0.4.10
-  commit: d5f3032046210bab5b9ad01e5b149365159c29ba
+  target: github:Gin-7/dsh-pet-remielle#cebbdafb97c73a6974fb6ee48bc310537e422dcb
+  version: 0.4.11
+  commit: cebbdafb97c73a6974fb6ee48bc310537e422dcb
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-pet-remielle
-    packageVersion: 0.4.10
-    integrity: sha512-xguCOSAuzbGCV4nSIRgDdUitYt+xZbvtHxhJlQ/gs5UmZ6HS66xtepcLaxLZvV9hGSJgfzQehNXlm8su431+Wg==
+    packageVersion: 0.4.11
+    integrity: sha512-OCUbnd9kX29F7i22eMnS11gwewijsNzP7uNJTqwMq5FmCN8vr96ZEi/cfiyGEAnpjahTBYqQ4LhEsIOU6xnn9Q==
   npm:
     name: dsh-pet-remielle
-    version: 0.4.10
-    integrity: sha512-xguCOSAuzbGCV4nSIRgDdUitYt+xZbvtHxhJlQ/gs5UmZ6HS66xtepcLaxLZvV9hGSJgfzQehNXlm8su431+Wg==
+    version: 0.4.11
+    integrity: sha512-OCUbnd9kX29F7i22eMnS11gwewijsNzP7uNJTqwMq5FmCN8vr96ZEi/cfiyGEAnpjahTBYqQ4LhEsIOU6xnn9Q==
     repository: https://github.com/Gin-7/dsh-pet-remielle
-    gitHead: d5f3032046210bab5b9ad01e5b149365159c29ba
+    gitHead: cebbdafb97c73a6974fb6ee48bc310537e422dcb
 compatibility:
   dsh: ">=0.1.2-alpha.1 <0.3.0-0"
   platform:
@@ -56,22 +56,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 >=0.1.2-alpha.1 <0.3.0-0 未被本次检测范围 >0.2.0 <0.4.0-0 完全覆盖（固定版本 d5f3032046210bab5b9ad01e5b149365159c29ba）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.1.2-alpha.1 <0.3.0-0 未被本次检测范围 >0.2.0 <0.4.0-0 完全覆盖（固定版本 cebbdafb97c73a6974fb6ee48bc310537e422dcb）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: d5f3032046210bab5b9ad01e5b149365159c29ba
-    packageVersion: 0.4.10
+    commit: cebbdafb97c73a6974fb6ee48bc310537e422dcb
+    packageVersion: 0.4.11
     scannerVersion: static-v2
     dshVersion: ">0.2.0 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-16T21:08:26.332Z
+    checkedAt: 2026-12-17T18:01:14.364Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1112
 starsSnapshot: 67
-releaseUpdatedAt: 2026-12-16T21:08:29.807Z
-metadataUpdatedAt: 2026-12-16T21:08:29.807Z
+releaseUpdatedAt: 2026-12-17T18:01:16.520Z
+metadataUpdatedAt: 2026-12-17T18:01:16.520Z
 starsUpdatedAt: 2026-12-16T21:08:29.807Z
-updatedAt: 2026-12-16T21:08:29.807Z
+updatedAt: 2026-12-17T18:01:16.520Z

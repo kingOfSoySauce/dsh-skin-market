@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:AbiTssE6/dsh-theme-zzz#56797c7f6a159cb27c752f9b566a94cc501fe231&path:/packages/dsh-theme-zzz
-  version: 0.3.11
-  commit: 56797c7f6a159cb27c752f9b566a94cc501fe231
+  target: github:AbiTssE6/dsh-theme-zzz#b96dd1783d2d7d49b1e2296550224f6e0290eb5a&path:/packages/dsh-theme-zzz
+  version: 0.3.12
+  commit: b96dd1783d2d7d49b1e2296550224f6e0290eb5a
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -47,20 +47,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 56797c7f6a159cb27c752f9b566a94cc501fe231
-    packageVersion: 0.3.11
+    commit: b96dd1783d2d7d49b1e2296550224f6e0290eb5a
+    packageVersion: 0.3.12
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.4"
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:54:19.174Z
+    checkedAt: 2026-12-17T18:01:38.724Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 5
 featuredRank: 1173
-releaseUpdatedAt: 2026-12-15T09:54:19.716Z
-metadataUpdatedAt: 2026-12-15T09:54:19.716Z
+starsSnapshot: 5
+releaseUpdatedAt: 2026-12-17T18:01:39.429Z
+metadataUpdatedAt: 2026-12-17T18:01:39.429Z
 starsUpdatedAt: 2026-12-09T23:20:29.890Z
-updatedAt: 2026-12-15T09:54:19.716Z
+updatedAt: 2026-12-17T18:01:39.429Z
