@@ -19,9 +19,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Small-tailqwq/dsh-deep-whale#1325c62dc2a8b59a7ab969522ae1e74b64c852e1&path:/orca-link
+  target: github:Small-tailqwq/dsh-deep-whale#9f61893f6ecd82f8337e868e04a259556e2d9ab4&path:/orca-link
   version: 0.3.0-rc.2
-  commit: 1325c62dc2a8b59a7ab969522ae1e74b64c852e1
+  commit: 9f61893f6ecd82f8337e868e04a259556e2d9ab4
   desktop:
     mode: manual-only
     reason: npm-version-not-stable
@@ -31,10 +31,20 @@ install:
       version: 0.1.0
       commit: b693d2c224a0a6fb5b621e7cc1284f20d9849c1c
       rowId: ui-skin-deep-whale-manager
+  npm:
+    name: "@smalltailqwq/dsh-client-ui-skin-orca-link"
+    version: 0.3.0-rc.2
+    integrity: sha512-KhKtPvyhI9P4PXr7rsVcfdDHngfPbaDooR45iq8zU7z3xWFjsE7syAqOWJBhWKsqVD/NNqbKkRNNXcqROJL10A==
+    repository: https://github.com/Small-tailqwq/dsh-deep-whale
+    gitHead: 9f61893f6ecd82f8337e868e04a259556e2d9ab4
 compatibility:
   dsh: ^0.1.11
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Small-tailqwq__dsh-deep-whale--orca-link/b693d2c224a0a6fb5b621e7cc1284f20d9849c1c/home.png
+  - skin-screenshots/Small-tailqwq__dsh-deep-whale--orca-link/b693d2c224a0a6fb5b621e7cc1284f20d9849c1c/conversation.png
+  - skin-screenshots/Small-tailqwq__dsh-deep-whale--orca-link/b693d2c224a0a6fb5b621e7cc1284f20d9849c1c/settings.png
 screenshots:
   - skin-screenshots/Small-tailqwq__dsh-deep-whale--orca-link/b693d2c224a0a6fb5b621e7cc1284f20d9849c1c/preset-orca-link-dark.gif
   - skin-screenshots/Small-tailqwq__dsh-deep-whale--orca-link/b693d2c224a0a6fb5b621e7cc1284f20d9849c1c/preset-orca-link-light.gif
@@ -58,27 +68,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 ^0.1.11 未被本次检测范围 ^0.3.0-rc.2 完全覆盖（固定版本 1325c62dc2a8b59a7ab969522ae1e74b64c852e1）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 1325c62dc2a8b59a7ab969522ae1e74b64c852e1
+    commit: 9f61893f6ecd82f8337e868e04a259556e2d9ab4
     packageVersion: 0.3.0-rc.2
     scannerVersion: static-v2
-    dshVersion: ^0.3.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:53:39.335Z
+    checkedAt: 2026-12-17T18:01:07.366Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
   notice: 仅限非商业使用；详情页必须保留原仓库 NOTICE 署名链。
-starsSnapshot: 3204
-marketScreenshots:
-  - skin-screenshots/Small-tailqwq__dsh-deep-whale--orca-link/b693d2c224a0a6fb5b621e7cc1284f20d9849c1c/home.png
-  - skin-screenshots/Small-tailqwq__dsh-deep-whale--orca-link/b693d2c224a0a6fb5b621e7cc1284f20d9849c1c/conversation.png
-  - skin-screenshots/Small-tailqwq__dsh-deep-whale--orca-link/b693d2c224a0a6fb5b621e7cc1284f20d9849c1c/settings.png
 featuredRank: 3
-releaseUpdatedAt: 2026-12-15T09:53:41.589Z
-metadataUpdatedAt: 2026-12-15T23:17:53.695Z
-starsUpdatedAt: 2026-12-16T21:08:15.448Z
-updatedAt: 2026-12-16T21:08:15.448Z
+starsSnapshot: 3206
+releaseUpdatedAt: 2026-12-17T18:01:09.002Z
+metadataUpdatedAt: 2026-12-17T18:01:09.002Z
+starsUpdatedAt: 2026-12-17T18:01:09.002Z
+updatedAt: 2026-12-17T18:01:09.002Z

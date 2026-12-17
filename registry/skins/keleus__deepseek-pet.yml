@@ -52,7 +52,7 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 62
+starsSnapshot: 61
 marketScreenshots:
   - skin-screenshots/keleus__deepseek-pet/b9b61a35c3b2443ecdeab0ed442d6b33c603d343/home.png
   - skin-screenshots/keleus__deepseek-pet/b9b61a35c3b2443ecdeab0ed442d6b33c603d343/conversation.png
@@ -60,5 +60,5 @@ marketScreenshots:
 featuredRank: 939
 releaseUpdatedAt: 2026-10-25T18:22:32.727Z
 metadataUpdatedAt: 2026-12-09T23:20:29.890Z
-starsUpdatedAt: 2026-12-02T10:37:08.792Z
-updatedAt: 2026-12-09T23:20:29.890Z
+starsUpdatedAt: 2026-12-17T18:01:06.610Z
+updatedAt: 2026-12-17T18:01:06.610Z

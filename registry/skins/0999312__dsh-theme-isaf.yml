@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:0999312/dsh-theme-isaf#161c909029ea640c8d1f8d8cabb5290fdd16aef1
-  version: 0.1.8
-  commit: 161c909029ea640c8d1f8d8cabb5290fdd16aef1
+  target: github:0999312/dsh-theme-isaf#c1c0b4b82bdec01e86ca24175853b84cb4a83a5a
+  version: 0.1.9
+  commit: c1c0b4b82bdec01e86ca24175853b84cb4a83a5a
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -27,40 +27,41 @@ compatibility:
   dsh: ">=0.2.1-rc.2 <0.3.0"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/0999312__dsh-theme-isaf/161c909029ea640c8d1f8d8cabb5290fdd16aef1/home.gif
 screenshots:
   - https://raw.githubusercontent.com/0999312/dsh-theme-isaf/161c909029ea640c8d1f8d8cabb5290fdd16aef1/assets/startup-poster.png
 listScreenshot: skin-screenshots/0999312__dsh-theme-isaf/161c909029ea640c8d1f8d8cabb5290fdd16aef1/home.gif
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: improve
   suggestions:
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.1-rc.2 <0.3.0 未被本次检测范围 >=0.3.0-rc.3 <0.4.0-0 完全覆盖（固定版本 c1c0b4b82bdec01e86ca24175853b84cb4a83a5a）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 161c909029ea640c8d1f8d8cabb5290fdd16aef1
-    packageVersion: 0.1.8
+    commit: c1c0b4b82bdec01e86ca24175853b84cb4a83a5a
+    packageVersion: 0.1.9
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.2 <0.3.0-0"
+    dshVersion: ">=0.3.0-rc.3 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:45:17.303Z
+    checkedAt: 2026-12-17T18:02:03.841Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
-marketScreenshots:
-  - skin-screenshots/0999312__dsh-theme-isaf/161c909029ea640c8d1f8d8cabb5290fdd16aef1/home.gif
 featuredRank: 1206
-releaseUpdatedAt: 2026-11-14T23:45:17.492Z
-metadataUpdatedAt: 2026-12-16T05:54:09.576Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-17T18:02:04.033Z
+metadataUpdatedAt: 2026-12-17T18:02:04.033Z
 starsUpdatedAt: 2026-11-14T07:53:29.580Z
-updatedAt: 2026-12-16T05:54:09.576Z
+updatedAt: 2026-12-17T18:02:04.033Z

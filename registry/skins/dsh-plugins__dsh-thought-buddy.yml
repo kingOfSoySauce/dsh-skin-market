@@ -16,9 +16,9 @@ modes:
   - light
   - dark
 install:
-  target: github:dsh-plugins/dsh-thought-buddy#3ea93d3ef02a66d8ded607577fcc724e8d452ef4
+  target: github:dsh-plugins/dsh-thought-buddy#9960d37320cd0e76f62c91517a7513c8dde0daa9
   version: 2.0.0
-  commit: 3ea93d3ef02a66d8ded607577fcc724e8d452ef4
+  commit: 9960d37320cd0e76f62c91517a7513c8dde0daa9
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -32,28 +32,29 @@ screenshots:
   - https://raw.githubusercontent.com/dsh-plugins/dsh-thought-buddy/bb8f1aa5972aab844b0c9793f0793b34f4a486b8/docs/img.png
 listScreenshot: https://raw.githubusercontent.com/dsh-plugins/dsh-thought-buddy/dd8fc9056d22530085b2bfda44443a1788d979ab/docs/img.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: manual-only
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: improve
     installCommand: pass
     topic: pass
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+    - DSH 兼容范围待核对：保留的市场范围 ^2.0.0-dev.42783642741 未被本次检测范围 ^0.3.0-rc.3 完全覆盖（固定版本 9960d37320cd0e76f62c91517a7513c8dde0daa9）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 3ea93d3ef02a66d8ded607577fcc724e8d452ef4
+    commit: 9960d37320cd0e76f62c91517a7513c8dde0daa9
     packageVersion: 2.0.0
     scannerVersion: static-v2
-    dshVersion: ^2.0.0-dev.42783642741
+    dshVersion: ^0.3.0-rc.3
     mode: static
     result: unknown
-    checkedAt: 2026-11-16T21:58:25.637Z
+    checkedAt: 2026-12-17T18:01:30.144Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -62,7 +63,7 @@ license:
   commercialUse: true
 featuredRank: 29
 starsSnapshot: 9
-releaseUpdatedAt: 2026-11-16T21:58:26.954Z
-metadataUpdatedAt: 2026-11-16T21:58:26.954Z
+releaseUpdatedAt: 2026-12-17T18:01:30.921Z
+metadataUpdatedAt: 2026-12-17T18:01:30.921Z
 starsUpdatedAt: 2026-11-18T20:22:43.489Z
-updatedAt: 2026-11-18T20:22:43.489Z
+updatedAt: 2026-12-17T18:01:30.921Z

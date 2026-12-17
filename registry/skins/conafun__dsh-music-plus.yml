@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:conafun/dsh-music-plus#2db3f863110c18eb18be6e41d17508e642694b32
+  target: github:conafun/dsh-music-plus#bc6e8e1c4f8325177bbba71920bf87c6859ae1ab
   version: 0.6.7
-  commit: 2db3f863110c18eb18be6e41d17508e642694b32
+  commit: bc6e8e1c4f8325177bbba71920bf87c6859ae1ab
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -24,6 +24,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/conafun__dsh-music-plus/aeb6c74ffa2e26e18da668cc247fd75796a8b3e0/home.png
+  - skin-screenshots/conafun__dsh-music-plus/aeb6c74ffa2e26e18da668cc247fd75796a8b3e0/conversation.png
+  - skin-screenshots/conafun__dsh-music-plus/aeb6c74ffa2e26e18da668cc247fd75796a8b3e0/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -41,23 +45,19 @@ health:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 2db3f863110c18eb18be6e41d17508e642694b32
+    commit: bc6e8e1c4f8325177bbba71920bf87c6859ae1ab
     packageVersion: 0.6.7
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:55:18.043Z
+    checkedAt: 2026-12-17T18:02:38.107Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/conafun__dsh-music-plus/aeb6c74ffa2e26e18da668cc247fd75796a8b3e0/home.png
-  - skin-screenshots/conafun__dsh-music-plus/aeb6c74ffa2e26e18da668cc247fd75796a8b3e0/conversation.png
-  - skin-screenshots/conafun__dsh-music-plus/aeb6c74ffa2e26e18da668cc247fd75796a8b3e0/settings.png
 featuredRank: 0
-releaseUpdatedAt: 2026-12-15T09:55:18.044Z
-metadataUpdatedAt: 2026-12-15T23:17:53.695Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-17T18:02:38.108Z
+metadataUpdatedAt: 2026-12-17T18:02:38.108Z
 starsUpdatedAt: 2026-10-27T05:10:00.000Z
-updatedAt: 2026-12-15T23:17:53.695Z
+updatedAt: 2026-12-17T18:02:38.108Z

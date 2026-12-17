@@ -23,7 +23,7 @@
 
 ### 近期收录
 
-- **2026-12-16**：[DSH 哀鸿](https://github.com/AiNaer/dsh-aihong-skin)（AiNaer）——一次安装，在设置中切换林翩翩、苏怜烟、满穗三套昼夜皮肤，分别保存显示偏好。详见[收录日志](./docs/recently-added.md#recent-2026-12-16-ainaer-dsh-aihong-skin)。
+- **2026-12-18**：[人民的AI](https://github.com/95384/DSH-themes-people-ai)（95384）——把应用背景换成随包携带的一张固定壁纸，刷新后仍是同一张；侧栏、输入框与设置面板改成半透明毛玻璃，让壁纸透出来。加载时强制深色外观并禁用切换，新会话标题同时换成「人民的AI」。详见[收录日志](./docs/recently-added.md#recent-2026-12-18-95384-dsh-themes-people-ai)。
 
 最新收录见[收录日志](./docs/recently-added.md)。
 
