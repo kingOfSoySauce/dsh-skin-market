@@ -380,16 +380,6 @@
         "observedAt": "2026-11-18T20:26:31.240Z"
       }
     },
-    "95384.dsh.themes.people.ai": {
-      "schema": "install-policy-v1",
-      "mode": "github",
-      "package": "people-ai",
-      "resolved": {
-        "version": "0.1.1",
-        "commit": "dab5b78bcc51b42319b2daa582565abee1746a1c",
-        "observedAt": "2026-12-17T18:05:08.662Z"
-      }
-    },
     "96274zxc.vscode.pet": {
       "schema": "install-policy-v1",
       "mode": "github",
