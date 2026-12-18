@@ -1,0 +1,21 @@
+url: https://github.com/Guozifan7/dsh-hongyun-kaipan
+name:
+  zh: 红运开盘 · 金牛涨停
+  en: Hongyun Kaipan · Golden Bull
+author: Guozifan7
+description: 红日金牛开屏、瓷白亮红与墨黑珊瑚红的明暗双色外观，金色走势线随入场动画上扬。
+category: skin
+tags:
+  - appearance
+  - token-theme
+  - light-dark
+  - motion
+  - bull
+  - red
+  - gold
+  - stock-market
+modes:
+  - light
+  - dark
+screenshots:
+  - https://raw.githubusercontent.com/Guozifan7/dsh-hongyun-kaipan/HEAD/docs/preview.png
