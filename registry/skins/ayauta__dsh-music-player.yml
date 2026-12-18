@@ -15,9 +15,9 @@ modes:
   - light
   - dark
 install:
-  target: github:ayauta/dsh-music-player#2af45a2e9b32a103876a749ed32711fe21bc3535
+  target: github:ayauta/dsh-music-player#7fc3d6bc8e0454ce3fe0bfd8a4ae89346186a29e
   version: 1.8.1
-  commit: 2af45a2e9b32a103876a749ed32711fe21bc3535
+  commit: 7fc3d6bc8e0454ce3fe0bfd8a4ae89346186a29e
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -25,6 +25,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/home.png
+  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/conversation.png
+  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -44,23 +48,19 @@ health:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 2af45a2e9b32a103876a749ed32711fe21bc3535
+    commit: 7fc3d6bc8e0454ce3fe0bfd8a4ae89346186a29e
     packageVersion: 1.8.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-02T10:40:41.722Z
+    checkedAt: 2026-12-18T17:47:24.932Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/home.png
-  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/conversation.png
-  - skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/settings.png
 featuredRank: 1598
-releaseUpdatedAt: 2026-12-02T10:40:41.722Z
-metadataUpdatedAt: 2026-12-10T23:18:57.871Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-18T17:47:24.932Z
+metadataUpdatedAt: 2026-12-18T17:47:24.932Z
 starsUpdatedAt: 2026-11-29T05:29:07.095Z
-updatedAt: 2026-12-10T23:18:57.871Z
+updatedAt: 2026-12-18T17:47:24.932Z

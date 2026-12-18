@@ -17,13 +17,22 @@ modes:
   - light
   - dark
 install:
-  target: github:AlexPeng07/dsh-custom-plugin#fa901d917e6f3ed154fbe2b598035a4961b2d3f5
+  target: github:AlexPeng07/dsh-custom-plugin#2001e5b99c7747a897ec0229536c0c5e2103e6ee
   version: 0.13.3
-  commit: fa901d917e6f3ed154fbe2b598035a4961b2d3f5
+  commit: 2001e5b99c7747a897ec0229536c0c5e2103e6ee
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
-  allowBuild: "@alexpeng/dsh-custom-plugin@https://codeload.github.com/AlexPeng07/dsh-custom-plugin/tar.gz/fa901d917e6f3ed154fbe2b598035a4961b2d3f5"
+    mode: managed
+    registry: npm
+    packageName: "@alexpeng/dsh-custom-plugin"
+    packageVersion: 0.13.3
+    integrity: sha512-5c5RrxoCrrvxiCQP8mi4Hsj8DttqDSnprcDk+QyqKR33oe+i4Cz0W87j1MZg+eo+9ZUH4gZANpwnPEy/Pg/5ow==
+  allowBuild: "@alexpeng/dsh-custom-plugin@https://codeload.github.com/AlexPeng07/dsh-custom-plugin/tar.gz/2001e5b99c7747a897ec0229536c0c5e2103e6ee"
+  npm:
+    name: "@alexpeng/dsh-custom-plugin"
+    version: 0.13.3
+    integrity: sha512-5c5RrxoCrrvxiCQP8mi4Hsj8DttqDSnprcDk+QyqKR33oe+i4Cz0W87j1MZg+eo+9ZUH4gZANpwnPEy/Pg/5ow==
+    repository: https://github.com/AlexPeng07/dsh-custom-plugin
+    gitHead: 2001e5b99c7747a897ec0229536c0c5e2103e6ee
 compatibility:
   dsh: ^0.1.1-rc.1
   platform:
@@ -47,15 +56,15 @@ health:
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 ^0.1.1-rc.1 未被本次检测范围 >=0.1.7-rc.2 完全覆盖（固定版本 fa901d917e6f3ed154fbe2b598035a4961b2d3f5）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 ^0.1.1-rc.1 未被本次检测范围 >=0.1.7-rc.2 完全覆盖（固定版本 2001e5b99c7747a897ec0229536c0c5e2103e6ee）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: fa901d917e6f3ed154fbe2b598035a4961b2d3f5
+    commit: 2001e5b99c7747a897ec0229536c0c5e2103e6ee
     packageVersion: 0.13.3
     scannerVersion: static-v2
     dshVersion: ">=0.1.7-rc.2"
     mode: static
     result: unknown
-    checkedAt: 2026-12-17T18:01:28.365Z
+    checkedAt: 2026-12-18T17:45:33.890Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -64,7 +73,7 @@ license:
   commercialUse: true
 featuredRank: 1038
 starsSnapshot: 10
-releaseUpdatedAt: 2026-12-17T18:01:30.438Z
-metadataUpdatedAt: 2026-12-17T18:01:30.438Z
+releaseUpdatedAt: 2026-12-18T17:45:35.905Z
+metadataUpdatedAt: 2026-12-18T17:45:35.905Z
 starsUpdatedAt: 2026-12-16T05:54:32.347Z
-updatedAt: 2026-12-17T18:01:30.438Z
+updatedAt: 2026-12-18T17:45:35.905Z

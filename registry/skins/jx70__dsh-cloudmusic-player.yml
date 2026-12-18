@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:jx70/dsh-cloudmusic-player#f9417bdedbf00de3f935f8b375bad06168ed9d9b
-  version: 0.6.0
-  commit: f9417bdedbf00de3f935f8b375bad06168ed9d9b
+  target: github:jx70/dsh-cloudmusic-player#0eb1b60b23f0b2852215dd871b0c744d91062550
+  version: 0.6.2
+  commit: 0eb1b60b23f0b2852215dd871b0c744d91062550
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-cloudmusic-player
-    packageVersion: 0.6.0
-    integrity: sha512-FQyRIjmQ3avHG2j/yuL/TD09KsT5u1rIKMUn2PKXTZXbbajkWvat8taX+JMkRGxM4ymr0a4Rbfp59eb1RHPSBw==
+    packageVersion: 0.6.2
+    integrity: sha512-LjUYpLAGeLyucGUQpvCweArmM1XSRZvD2u65G14v0TYVC9r0gvT7WDkjCKGIjahXTj3wMqC24nfP2TGR0MmM2g==
   npm:
     name: dsh-cloudmusic-player
-    version: 0.6.0
-    integrity: sha512-FQyRIjmQ3avHG2j/yuL/TD09KsT5u1rIKMUn2PKXTZXbbajkWvat8taX+JMkRGxM4ymr0a4Rbfp59eb1RHPSBw==
+    version: 0.6.2
+    integrity: sha512-LjUYpLAGeLyucGUQpvCweArmM1XSRZvD2u65G14v0TYVC9r0gvT7WDkjCKGIjahXTj3wMqC24nfP2TGR0MmM2g==
     repository: https://github.com/jx70/dsh-cloudmusic-player
-    gitHead: f9417bdedbf00de3f935f8b375bad06168ed9d9b
+    gitHead: 0eb1b60b23f0b2852215dd871b0c744d91062550
 compatibility:
   dsh: 0.1.0--rc.6-4b6bfb.svg || 0.1.0-rc.6
   platform:
@@ -52,22 +52,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.1.0--rc.6-4b6bfb.svg || 0.1.0-rc.6 未被本次检测范围 >=0.1.0-rc.6 完全覆盖（固定版本 f9417bdedbf00de3f935f8b375bad06168ed9d9b）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.1.0--rc.6-4b6bfb.svg || 0.1.0-rc.6 未被本次检测范围 >=0.1.0-rc.6 完全覆盖（固定版本 0eb1b60b23f0b2852215dd871b0c744d91062550）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: f9417bdedbf00de3f935f8b375bad06168ed9d9b
-    packageVersion: 0.6.0
+    commit: 0eb1b60b23f0b2852215dd871b0c744d91062550
+    packageVersion: 0.6.2
     scannerVersion: static-v2
     dshVersion: ">=0.1.0-rc.6"
     mode: static
     result: pass
-    checkedAt: 2026-12-04T23:20:57.648Z
+    checkedAt: 2026-12-18T17:46:50.145Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1526
-releaseUpdatedAt: 2026-12-05T00:16:21.930Z
-metadataUpdatedAt: 2026-12-05T00:16:21.930Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-18T17:46:50.358Z
+metadataUpdatedAt: 2026-12-18T17:46:50.358Z
 starsUpdatedAt: 2026-11-15T16:38:24.792Z
-updatedAt: 2026-12-05T00:16:21.930Z
+updatedAt: 2026-12-18T17:46:50.358Z

@@ -17,16 +17,27 @@ tags:
 modes:
   - dark
 install:
-  target: github:milkly909-code/dsh-plugin-starlight-protocol#540994bba60d03ed9c239266fb114fa446a7e244
-  version: 2.0.0
-  commit: 540994bba60d03ed9c239266fb114fa446a7e244
+  target: github:milkly909-code/dsh-plugin-starlight-protocol#78abcf90f9af5fd758b153e21d7473a5255827d6
+  version: 2.0.1
+  commit: 78abcf90f9af5fd758b153e21d7473a5255827d6
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-plugin-starlight-protocol
+    packageVersion: 2.0.1
+    integrity: sha512-raiKDU32MYTAIj7+nnzWrh9LW0Tsb5NcTZoZ2GxjeLs0j4a2TFpNMZvM2T/rKWEMeLFyquXOGlME+1Bel2qZEA==
+  npm:
+    name: dsh-plugin-starlight-protocol
+    version: 2.0.1
+    integrity: sha512-raiKDU32MYTAIj7+nnzWrh9LW0Tsb5NcTZoZ2GxjeLs0j4a2TFpNMZvM2T/rKWEMeLFyquXOGlME+1Bel2qZEA==
+    repository: https://github.com/milkly909-code/dsh-plugin-starlight-protocol
+    gitHead: 78abcf90f9af5fd758b153e21d7473a5255827d6
 compatibility:
   dsh: ">=0.2.1-rc.3 <0.3.0"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/milkly909-code__dsh-plugin-starlight-protocol/bce59320cad7073e818291417dfe05d3cc893c60/home.gif
 screenshots:
   - https://raw.githubusercontent.com/milkly909-code/dsh-plugin-starlight-protocol/eb2febdff32261bc3b5c133907eb6b91cf2f2a14/assets/app-expanded.png
   - https://raw.githubusercontent.com/milkly909-code/dsh-plugin-starlight-protocol/eb2febdff32261bc3b5c133907eb6b91cf2f2a14/assets/app-folded.png
@@ -47,22 +58,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 540994bba60d03ed9c239266fb114fa446a7e244
-    packageVersion: 2.0.0
+    commit: 78abcf90f9af5fd758b153e21d7473a5255827d6
+    packageVersion: 2.0.1
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.3 <0.3.0-0"
+    dshVersion: ">=0.2.1-rc.3 <0.3.0-0 || ^0.3.0-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-11-23T23:23:28.273Z
+    checkedAt: 2026-12-18T17:46:57.605Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/milkly909-code__dsh-plugin-starlight-protocol/bce59320cad7073e818291417dfe05d3cc893c60/home.gif
 featuredRank: 1398
-releaseUpdatedAt: 2026-11-23T23:23:30.186Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-18T17:46:58.404Z
+metadataUpdatedAt: 2026-12-18T17:46:58.404Z
 starsUpdatedAt: 2026-11-27T21:06:18.183Z
-updatedAt: 2026-12-09T23:20:29.890Z
+updatedAt: 2026-12-18T17:46:58.404Z
