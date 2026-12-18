@@ -3188,8 +3188,8 @@
         "en": "DeepSeek Website-Inspired Skin"
       },
       "description": {
-        "zh": "以 DeepSeek 官网为灵感：深色为深蓝极光、粒子鲸鱼与星座网格，浅色为蓝色渐变与玻璃面板；右上角单个按钮切换主题，并同步宿主外观设置与标题栏配色。",
-        "en": "Inspired by the DeepSeek website: deep-blue aurora, a particle whale and a constellation grid in dark mode, blue gradients and glass panels in light mode; one button in the top-right switches themes and syncs the host’s appearance setting and title-bar colors."
+        "zh": "以 DeepSeek 官网为灵感：深色为深蓝极光、粒子鲸鱼与星座网格，浅色为蓝色渐变与玻璃面板；右上角单个按钮切换主题，并同步宿主外观设置与标题栏配色。1.1.10 修复 DSH 0.3.0-rc.4 下隐藏常驻对话框误暂停粒子动画的问题，已通过 35 项界面回归；1.1.11 与 1.1.10 的运行时代码相同，同步了发布后的文档。最新 1.1.11 已发布到 npm 与 GitHub Release v1.1.11；市场当前固定安装版本仍为 1.1.9，待维护者刷新发行记录。",
+        "en": "Inspired by the DeepSeek website: deep-blue aurora, a particle whale and a constellation grid in dark mode, blue gradients and glass panels in light mode; one button in the top-right switches themes and syncs the host’s appearance setting and title-bar colors. Version 1.1.10 fixes hidden persistent dialogs pausing the particle animation on DSH 0.3.0-rc.4 and passes 35 UI regression checks; 1.1.11 keeps the same runtime code and syncs the published documentation. Version 1.1.11 is published to npm and GitHub Release v1.1.11. The market’s pinned install version remains 1.1.9 until maintainers refresh the release record."
       },
       "descriptionPolicy": "show",
       "source": {

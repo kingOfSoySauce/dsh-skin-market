@@ -3,7 +3,7 @@ name:
   zh: DSH 官网风格皮肤
   en: DSH Official-Site Style Skin
 author: kleinklein0824
-description: DeepSeek 官网风格皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色；1.1.10 修复 DSH 0.3.0-rc.4 下隐藏常驻对话框误暂停背景动画的问题，已在真实 0.3.0-rc.4 Desktop profile 验证粒子交互并通过 35 项界面回归，声明支持 DSH ^0.3.0-rc.1。注意：npm 最新仍是 1.1.9；修复版 1.1.10 已发布于 GitHub Release（v1.1.10），在 npm 发布并由市场刷新固定版本前，请从该 Release 安装修复版。
+description: DeepSeek 官网风格皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色；1.1.10 修复 DSH 0.3.0-rc.4 下隐藏常驻对话框误暂停背景动画的问题，已在真实 0.3.0-rc.4 Desktop profile 验证粒子交互并通过 35 项界面回归，声明支持 DSH ^0.3.0-rc.1。1.1.11 与 1.1.10 的运行时代码相同，同步了发布后的 README、CHANGELOG 与兼容记录；最新 1.1.11 已发布到 npm 与 GitHub Release（v1.1.11），市场当前固定安装版本仍为 1.1.9，待维护者刷新发行记录。
 repo: https://github.com/kleinklein0824/dsh-official-skin
 package: dsh-official-skin
 rowId: official-skin
