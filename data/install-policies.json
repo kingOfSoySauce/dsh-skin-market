@@ -5076,16 +5076,6 @@
         "observedAt": "2026-11-30T09:25:10.912Z"
       }
     },
-    "la-sandrone.packages-dsh-sandrone-ui-patches": {
-      "schema": "install-policy-v1",
-      "mode": "github",
-      "package": "dsh-sandrone-ui-patches",
-      "resolved": {
-        "version": "0.1.0",
-        "commit": "a1bc80dd17bbd3ceff0427583977ae3573916803",
-        "observedAt": "2026-12-16T21:12:30.722Z"
-      }
-    },
     "lan-tina-ws.dsh-gui-customization": {
       "schema": "install-policy-v1",
       "mode": "npm",
