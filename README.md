@@ -23,7 +23,7 @@
 
 ### 近期收录
 
-- **2026-12-18**：[人民的AI](https://github.com/95384/DSH-themes-people-ai)（95384）——把应用背景换成随包携带的一张固定壁纸，刷新后仍是同一张；侧栏、输入框与设置面板改成半透明毛玻璃，让壁纸透出来。加载时强制深色外观并禁用切换，新会话标题同时换成「人民的AI」。详见[收录日志](./docs/recently-added.md#recent-2026-12-18-95384-dsh-themes-people-ai)。
+- **2026-12-19**：[红运开盘 · 金牛涨停](https://github.com/Guozifan7/dsh-hongyun-kaipan)（Guozifan7）——红日金牛开屏、瓷白亮红与墨黑珊瑚红的明暗双色外观，金色走势线随入场动画上扬。详见[收录日志](./docs/recently-added.md#recent-2026-12-19-guozifan7-dsh-hongyun-kaipan)。
 
 最新收录见[收录日志](./docs/recently-added.md)。
 

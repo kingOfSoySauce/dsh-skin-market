@@ -24,12 +24,16 @@ install:
   target: github:Guozifan7/dsh-hongyun-kaipan#4edbddb575c7891e13201cd8c7c36a36c78268fa
   version: 1.0.0
   commit: 4edbddb575c7891e13201cd8c7c36a36c78268fa
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ^0.3.0-rc.2
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/Guozifan7/dsh-hongyun-kaipan/HEAD/docs/preview.png
+listScreenshot: https://raw.githubusercontent.com/Guozifan7/dsh-hongyun-kaipan/4edbddb575c7891e13201cd8c7c36a36c78268fa/docs/preview.png
 review:
   compatibility: verified
   preview: verified
@@ -43,12 +47,21 @@ health:
     installCommand: pass
     topic: pass
   suggestions: []
+  scan:
+    commit: 4edbddb575c7891e13201cd8c7c36a36c78268fa
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    dshVersion: ^0.3.0-rc.2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-18T17:47:43.455Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-18T09:41:59.600Z
-metadataUpdatedAt: 2026-12-18T09:41:59.600Z
+releaseUpdatedAt: 2026-12-18T17:47:43.535Z
+metadataUpdatedAt: 2026-12-18T17:47:43.535Z
 starsUpdatedAt: 2026-12-18T09:41:59.600Z
-updatedAt: 2026-12-18T09:41:59.600Z
+updatedAt: 2026-12-18T17:47:43.535Z
