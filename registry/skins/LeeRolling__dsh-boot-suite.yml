@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:LeeRolling/dsh-boot-suite#f02bf8e310661dda6d2934107c19164e184ed20d
-  version: 2.16.19
-  commit: f02bf8e310661dda6d2934107c19164e184ed20d
+  target: github:LeeRolling/dsh-boot-suite#c5b89eea09590c8295c1335ae26a3f973d04f8c5
+  version: 2.16.20
+  commit: c5b89eea09590c8295c1335ae26a3f973d04f8c5
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-boot-suite
-    packageVersion: 2.16.19
-    integrity: sha512-yGJNcQauRqLh0dGT8Au05s2sP8LnY51jSKZmn5n0hbzGRbib4cwuyD9ZwLlMyT/t88bWWGMsJN+zq5vZde1Q3A==
+    packageVersion: 2.16.20
+    integrity: sha512-F/VroDfPhhfJJJibQt9fLCNqd01BKVqKB9Vg6CxmrGzz636kxA3I/u1pO1JDmRSSQDiRfq34zjccvUbBnZULFw==
   npm:
     name: dsh-boot-suite
-    version: 2.16.19
-    integrity: sha512-yGJNcQauRqLh0dGT8Au05s2sP8LnY51jSKZmn5n0hbzGRbib4cwuyD9ZwLlMyT/t88bWWGMsJN+zq5vZde1Q3A==
+    version: 2.16.20
+    integrity: sha512-F/VroDfPhhfJJJibQt9fLCNqd01BKVqKB9Vg6CxmrGzz636kxA3I/u1pO1JDmRSSQDiRfq34zjccvUbBnZULFw==
     repository: https://github.com/LeeRolling/dsh-boot-suite
-    gitHead: f02bf8e310661dda6d2934107c19164e184ed20d
+    gitHead: c5b89eea09590c8295c1335ae26a3f973d04f8c5
 compatibility:
   dsh: unverified
   platform:
@@ -55,19 +55,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: f02bf8e310661dda6d2934107c19164e184ed20d
-    packageVersion: 2.16.19
+    commit: c5b89eea09590c8295c1335ae26a3f973d04f8c5
+    packageVersion: 2.16.20
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-15T23:18:00.305Z
+    checkedAt: 2026-12-20T17:12:21.900Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 224
+starsSnapshot: 227
 featuredRank: 1109
-releaseUpdatedAt: 2026-12-15T23:18:01.548Z
-metadataUpdatedAt: 2026-12-15T23:18:01.548Z
-starsUpdatedAt: 2026-12-18T17:45:10.840Z
-updatedAt: 2026-12-18T17:45:10.840Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
+starsUpdatedAt: 2026-12-20T18:06:14.028Z
+updatedAt: 2026-12-20T18:06:14.028Z

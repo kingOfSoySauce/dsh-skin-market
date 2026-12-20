@@ -18,15 +18,15 @@ modes:
   - light
   - dark
 install:
-  target: github:Yuanawaqwq/dsh-columbina-pet#6a6dd2f7358b697f834a6cee04d93262fbf760f6
-  version: 1.3.0
-  commit: 6a6dd2f7358b697f834a6cee04d93262fbf760f6
+  target: github:Yuanawaqwq/dsh-columbina-pet#1ada52c5c6e66dd9eef004cb1ae6c423973e428d
+  version: 1.3.1
+  commit: 1ada52c5c6e66dd9eef004cb1ae6c423973e428d
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-columbina-pet
-    packageVersion: 1.3.0
-    integrity: sha512-+kVLrYBqfKlDJJIovmpwXI1xqq7zubE5aOJmsKnv2nyuYOgt59GiQedkNrOhwbj6zE6JGskJUgLcn4Tb7KaENQ==
+    packageVersion: 1.3.1
+    integrity: sha512-Pt+gX7l9rNDHbgLwTeTZcPJPKcROPxg4+kG0EIrmPeLoNqJV2yzq0VQm2Xym4mepzsDFQukHuzp75helIpyjZw==
 compatibility:
   dsh: 0.2.2-rc.1 || 0.2.1-rc.2
   platform:
@@ -51,22 +51,22 @@ health:
     topic: pass
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 || 0.2.1-rc.2 未被本次检测范围 ^1.2.2 完全覆盖（固定版本 6a6dd2f7358b697f834a6cee04d93262fbf760f6）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 || 0.2.1-rc.2 未被本次检测范围 ^1.2.2 完全覆盖（固定版本 1ada52c5c6e66dd9eef004cb1ae6c423973e428d）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 6a6dd2f7358b697f834a6cee04d93262fbf760f6
-    packageVersion: 1.3.0
+    commit: 1ada52c5c6e66dd9eef004cb1ae6c423973e428d
+    packageVersion: 1.3.1
     scannerVersion: static-v2
     dshVersion: ^1.2.2
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:54:18.400Z
+    checkedAt: 2026-12-20T17:13:09.755Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 6
 featuredRank: 1495
-releaseUpdatedAt: 2026-12-15T09:54:20.083Z
-metadataUpdatedAt: 2026-12-15T09:54:20.083Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-12-11T23:18:51.210Z
-updatedAt: 2026-12-15T09:54:20.083Z
+updatedAt: 2026-12-20T18:06:14.028Z

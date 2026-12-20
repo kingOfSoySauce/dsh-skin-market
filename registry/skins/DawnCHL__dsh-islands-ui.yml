@@ -20,21 +20,21 @@ modes:
   - light
   - dark
 install:
-  target: github:DawnCHL/dsh-islands-ui#024758be8c117749ae92191965b737b2ed154b21
-  version: 1.3.1
-  commit: 024758be8c117749ae92191965b737b2ed154b21
+  target: github:DawnCHL/dsh-islands-ui#fc3633630c976b4aa19bc9953a88e635337f370f
+  version: 1.3.2
+  commit: fc3633630c976b4aa19bc9953a88e635337f370f
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-islands-ui
-    packageVersion: 1.3.1
-    integrity: sha512-HggxpjPzrx+5Ns0FbvxsleI11RF+I0vzWglEPDDok8XutMUFtvyHEnUOyjs3vGOCicqF3lh4G+6JSCPEi3Sxxw==
+    packageVersion: 1.3.2
+    integrity: sha512-7WS8iSBjfRFYBt4nASNuzubxgrW0UR5bFJYxosfs5xnTFrLfuIMskPp1LyG14s2NFwDqrxeLU/sy96PuAwBnKw==
   npm:
     name: dsh-islands-ui
-    version: 1.3.1
-    integrity: sha512-HggxpjPzrx+5Ns0FbvxsleI11RF+I0vzWglEPDDok8XutMUFtvyHEnUOyjs3vGOCicqF3lh4G+6JSCPEi3Sxxw==
+    version: 1.3.2
+    integrity: sha512-7WS8iSBjfRFYBt4nASNuzubxgrW0UR5bFJYxosfs5xnTFrLfuIMskPp1LyG14s2NFwDqrxeLU/sy96PuAwBnKw==
     repository: https://github.com/DawnCHL/dsh-islands-ui
-    gitHead: 024758be8c117749ae92191965b737b2ed154b21
+    gitHead: fc3633630c976b4aa19bc9953a88e635337f370f
 compatibility:
   dsh: ">=0.2.2-rc.1 <0.3.0-0"
   platform:
@@ -61,20 +61,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 024758be8c117749ae92191965b737b2ed154b21
-    packageVersion: 1.3.1
+    commit: fc3633630c976b4aa19bc9953a88e635337f370f
+    packageVersion: 1.3.2
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-13T23:16:53.687Z
+    checkedAt: 2026-12-19T16:53:26.310Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 18
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-13T23:16:54.750Z
-metadataUpdatedAt: 2026-12-13T23:16:54.750Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-12-15T09:53:38.280Z
-updatedAt: 2026-12-15T09:53:38.280Z
+updatedAt: 2026-12-20T18:06:14.028Z

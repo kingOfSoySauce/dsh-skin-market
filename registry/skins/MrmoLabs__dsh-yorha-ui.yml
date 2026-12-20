@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:MrmoLabs/dsh-yorha-ui#7b98a3a5a1a99e580d235e6501e07d3e433401c5
-  version: 0.3.1
-  commit: 7b98a3a5a1a99e580d235e6501e07d3e433401c5
+  target: github:MrmoLabs/dsh-yorha-ui#06e29481c7dfe096d6f8819f9bbbf4167a1929d2
+  version: 0.3.2
+  commit: 06e29481c7dfe096d6f8819f9bbbf4167a1929d2
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-yorha-ui
-    packageVersion: 0.3.1
-    integrity: sha512-/7Zg/7pXUpX6hfhEKVgVYvD+sPAh/Q6qvJQQewxExq9OMVxQ3aSfUh/5WnSzL+F0heJbDq6W+0VNSH58+EQLsQ==
+    packageVersion: 0.3.2
+    integrity: sha512-M5J8rTtM/YYRPpUn7xhM4W55DDFzL6xii1gLPI2V+N1FDWObO6SZ7psL9TehAmu/No25dD6HBfeWhQO1lBl1iA==
   npm:
     name: dsh-yorha-ui
-    version: 0.3.1
-    integrity: sha512-/7Zg/7pXUpX6hfhEKVgVYvD+sPAh/Q6qvJQQewxExq9OMVxQ3aSfUh/5WnSzL+F0heJbDq6W+0VNSH58+EQLsQ==
+    version: 0.3.2
+    integrity: sha512-M5J8rTtM/YYRPpUn7xhM4W55DDFzL6xii1gLPI2V+N1FDWObO6SZ7psL9TehAmu/No25dD6HBfeWhQO1lBl1iA==
     repository: https://github.com/MrmoLabs/dsh-yorha-ui
-    gitHead: 7b98a3a5a1a99e580d235e6501e07d3e433401c5
+    gitHead: 06e29481c7dfe096d6f8819f9bbbf4167a1929d2
 compatibility:
   dsh: unverified
   platform:
@@ -52,12 +52,12 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 7b98a3a5a1a99e580d235e6501e07d3e433401c5
-    packageVersion: 0.3.1
+    commit: 06e29481c7dfe096d6f8819f9bbbf4167a1929d2
+    packageVersion: 0.3.2
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:54:39.466Z
+    checkedAt: 2026-12-20T17:13:33.514Z
     findings: []
 license:
   code: MIT
@@ -68,7 +68,7 @@ marketScreenshots:
   - skin-screenshots/MrmoLabs__dsh-yorha-ui/6497a671620d101951c2e68dbb6c2084b55db40e/conversation.png
   - skin-screenshots/MrmoLabs__dsh-yorha-ui/6497a671620d101951c2e68dbb6c2084b55db40e/settings.png
 featuredRank: 997
-releaseUpdatedAt: 2026-12-15T09:54:40.176Z
-metadataUpdatedAt: 2026-12-15T23:17:53.695Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-15T23:17:53.695Z
+updatedAt: 2026-12-20T18:06:14.028Z

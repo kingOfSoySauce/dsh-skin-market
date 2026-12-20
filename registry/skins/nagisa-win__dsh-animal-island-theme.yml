@@ -15,9 +15,9 @@ modes:
   - light
   - dark
 install:
-  target: github:nagisa-win/dsh-animal-island-theme#96ddea7a1b774ced76a7b3e0c60bab4716175f27
+  target: github:nagisa-win/dsh-animal-island-theme#1925227dc96cab6bfae83ca919b862a929425103
   version: 0.1.0
-  commit: 96ddea7a1b774ced76a7b3e0c60bab4716175f27
+  commit: 1925227dc96cab6bfae83ca919b862a929425103
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -43,24 +43,24 @@ health:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 96ddea7a1b774ced76a7b3e0c60bab4716175f27
+    commit: 1925227dc96cab6bfae83ca919b862a929425103
     packageVersion: 0.1.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-02T10:42:12.205Z
+    checkedAt: 2026-12-20T17:15:07.401Z
     findings: []
 license:
-  code: MIT
-  commercialUse: true
+  code: SEE LICENSE IN LICENSE
+  commercialUse: false
 starsSnapshot: 1
 marketScreenshots:
   - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/home.png
   - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/conversation.png
   - skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/settings.png
 featuredRank: 1617
-releaseUpdatedAt: 2026-12-02T10:42:12.206Z
-metadataUpdatedAt: 2026-12-10T23:18:57.871Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-12-02T10:42:12.206Z
-updatedAt: 2026-12-10T23:18:57.871Z
+updatedAt: 2026-12-20T18:06:14.028Z

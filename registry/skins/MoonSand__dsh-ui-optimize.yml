@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:MoonSand/dsh-ui-optimize#14616245569ab66077c4bd41bcdaffae769eca2b
-  version: 0.12.12
-  commit: 14616245569ab66077c4bd41bcdaffae769eca2b
+  target: github:MoonSand/dsh-ui-optimize#231d6303d3ed6202f0b463c10842439ce24bfac6
+  version: 0.12.13
+  commit: 231d6303d3ed6202f0b463c10842439ce24bfac6
   desktop:
     mode: managed
     registry: npm
     packageName: "@moonsand/dsh-ui-optimize"
-    packageVersion: 0.12.12
-    integrity: sha512-WAeBLRlQgU47DlsRjdV7KMeyryTAcBry8qgffwF5RvVUfbLB6X4qql3DY3yj5t0O92xWQqd5kx61HM86fqIagg==
+    packageVersion: 0.12.13
+    integrity: sha512-bq6oe1KfWESyCQAMB5lG2v7z2gKPK0YnR2AQ7pBD62vQ87oYOxdz/evhPVbrklkvTW8PFAmoE12/arxqFyV7qw==
   npm:
     name: "@moonsand/dsh-ui-optimize"
-    version: 0.12.12
-    integrity: sha512-WAeBLRlQgU47DlsRjdV7KMeyryTAcBry8qgffwF5RvVUfbLB6X4qql3DY3yj5t0O92xWQqd5kx61HM86fqIagg==
+    version: 0.12.13
+    integrity: sha512-bq6oe1KfWESyCQAMB5lG2v7z2gKPK0YnR2AQ7pBD62vQ87oYOxdz/evhPVbrklkvTW8PFAmoE12/arxqFyV7qw==
     repository: https://github.com/MoonSand/dsh-ui-optimize
-    gitHead: 14616245569ab66077c4bd41bcdaffae769eca2b
+    gitHead: 231d6303d3ed6202f0b463c10842439ce24bfac6
 compatibility:
   dsh: ">=0.2.1-rc.3"
   platform:
@@ -53,13 +53,13 @@ health:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 14616245569ab66077c4bd41bcdaffae769eca2b
-    packageVersion: 0.12.12
+    commit: 231d6303d3ed6202f0b463c10842439ce24bfac6
+    packageVersion: 0.12.13
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.3"
     mode: static
     result: pass
-    checkedAt: 2026-12-15T23:21:27.344Z
+    checkedAt: 2026-12-20T17:16:55.790Z
     findings: []
 license:
   code: MIT
@@ -70,7 +70,7 @@ marketScreenshots:
   - skin-screenshots/MoonSand__dsh-ui-optimize/3292f89a0b7a427955fa32657a423a262663648e/conversation.png
   - skin-screenshots/MoonSand__dsh-ui-optimize/3292f89a0b7a427955fa32657a423a262663648e/settings.png
 featuredRank: 1194
-releaseUpdatedAt: 2026-12-15T23:21:27.639Z
-metadataUpdatedAt: 2026-12-16T05:54:09.576Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-11-14T06:29:27.360Z
-updatedAt: 2026-12-16T05:54:09.576Z
+updatedAt: 2026-12-20T18:06:14.028Z

@@ -16,21 +16,21 @@ tags:
 modes:
   - dark
 install:
-  target: github:proglop/dsh-skin-silver-wolf-topic#a0273a7b7020440f749ba5bf9d75dab6fc92d270
-  version: 2.0.1
-  commit: a0273a7b7020440f749ba5bf9d75dab6fc92d270
+  target: github:proglop/dsh-skin-silver-wolf-topic#4b7c1eafca98f8f7654287f1f406c81627941eaf
+  version: 2.0.3
+  commit: 4b7c1eafca98f8f7654287f1f406c81627941eaf
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-skin-silver-wolf-topic
-    packageVersion: 2.0.1
-    integrity: sha512-8B0E86Y6MiSdu59dnw3M1FAfJdsrHNhH4fTVzqi19a9AOaNchZbXM5PB0K+SvUKXzII7pcMp7KCv4019gPoPNw==
+    packageVersion: 2.0.3
+    integrity: sha512-liBCgP1Wbxe3Wd2M8jaePJ3SYgQ7JcobGv1vEk4CEDIWq7WO0r1z2MJIu5B7QYB4pq6rc5Qz2TX+7hJdbhpx4Q==
   npm:
     name: dsh-skin-silver-wolf-topic
-    version: 2.0.1
-    integrity: sha512-8B0E86Y6MiSdu59dnw3M1FAfJdsrHNhH4fTVzqi19a9AOaNchZbXM5PB0K+SvUKXzII7pcMp7KCv4019gPoPNw==
+    version: 2.0.3
+    integrity: sha512-liBCgP1Wbxe3Wd2M8jaePJ3SYgQ7JcobGv1vEk4CEDIWq7WO0r1z2MJIu5B7QYB4pq6rc5Qz2TX+7hJdbhpx4Q==
     repository: https://github.com/proglop/dsh-skin-silver-wolf-topic
-    gitHead: a0273a7b7020440f749ba5bf9d75dab6fc92d270
+    gitHead: 4b7c1eafca98f8f7654287f1f406c81627941eaf
 compatibility:
   dsh: 0.2.2-rc.1 || 0.2.1-rc.2
   platform:
@@ -53,19 +53,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: a0273a7b7020440f749ba5bf9d75dab6fc92d270
-    packageVersion: 2.0.1
+    commit: 4b7c1eafca98f8f7654287f1f406c81627941eaf
+    packageVersion: 2.0.3
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:54:42.055Z
+    checkedAt: 2026-12-19T16:53:48.649Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 3
+starsSnapshot: 4
 featuredRank: 1140
-releaseUpdatedAt: 2026-12-15T09:54:42.667Z
-metadataUpdatedAt: 2026-12-15T09:54:42.667Z
-starsUpdatedAt: 2026-12-05T00:16:21.930Z
-updatedAt: 2026-12-15T09:54:42.667Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
+starsUpdatedAt: 2026-12-20T18:06:14.028Z
+updatedAt: 2026-12-20T18:06:14.028Z
