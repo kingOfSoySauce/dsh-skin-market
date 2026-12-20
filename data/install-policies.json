@@ -9856,16 +9856,6 @@
         "observedAt": "2026-11-14T13:40:24.422Z"
       }
     },
-    "wildchiken.dsh.prism.skin": {
-      "schema": "install-policy-v1",
-      "mode": "github",
-      "package": "dsh-prism-skin",
-      "resolved": {
-        "version": "0.7.0",
-        "commit": "f3eefeec46fa041b187af7bee8c1744e0e3f538d",
-        "observedAt": "2026-11-14T23:50:15.754Z"
-      }
-    },
     "wilsonchengassistant.dsh-media-web-preview": {
       "schema": "install-policy-v1",
       "mode": "npm",
