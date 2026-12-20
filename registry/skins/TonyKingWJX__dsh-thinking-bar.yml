@@ -17,15 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:TonyKingWJX/dsh-thinking-bar#4cdcfa72bbf97c3e171a1f259ef1d683d6d3f0cb
-  version: 1.0.7
-  commit: 4cdcfa72bbf97c3e171a1f259ef1d683d6d3f0cb
+  target: github:TonyKingWJX/dsh-thinking-bar#7204852a495ff45ce8ba9617acfdcce75129ddb6
+  version: 1.0.8
+  commit: 7204852a495ff45ce8ba9617acfdcce75129ddb6
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-thinking-bar
-    packageVersion: 1.0.7
-    integrity: sha512-CWl/HrkTbFMoFDXTQuUWUASmUEpHnM537StGK8PU2K5tNrhUUD4NdAfGcFB1jgCf0juzgJo0sx7+4R34Fwv7bw==
+    packageVersion: 1.0.8
+    integrity: sha512-hmSPtU8btoEQH7Oe0r8De8QMgGgDLdxgz3ASyo8WScJ9fRiXeRWcehy/LWBg9E83Dwq5643nBRDWqVM5IKfKyg==
+  npm:
+    name: dsh-thinking-bar
+    version: 1.0.8
+    integrity: sha512-hmSPtU8btoEQH7Oe0r8De8QMgGgDLdxgz3ASyo8WScJ9fRiXeRWcehy/LWBg9E83Dwq5643nBRDWqVM5IKfKyg==
+    repository: https://github.com/TonyKingWJX/dsh-thinking-bar
+    gitHead: 7204852a495ff45ce8ba9617acfdcce75129ddb6
 compatibility:
   dsh: 0.2.1-rc.2 || >=0.2.1-rc.2
   platform:
@@ -39,33 +45,34 @@ screenshots:
   - https://raw.githubusercontent.com/TonyKingWJX/dsh-thinking-bar/4cdcfa72bbf97c3e171a1f259ef1d683d6d3f0cb/docs/screenshots/popup-liang-dark.png
 listScreenshot: https://raw.githubusercontent.com/TonyKingWJX/dsh-thinking-bar/4cdcfa72bbf97c3e171a1f259ef1d683d6d3f0cb/docs/screenshots/popup-codex-dark.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 0.2.1-rc.2 || >=0.2.1-rc.2 未被本次检测范围 >=0.3.0-rc.4 完全覆盖（固定版本 7204852a495ff45ce8ba9617acfdcce75129ddb6）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 4cdcfa72bbf97c3e171a1f259ef1d683d6d3f0cb
-    packageVersion: 1.0.7
+    commit: 7204852a495ff45ce8ba9617acfdcce75129ddb6
+    packageVersion: 1.0.8
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.2"
+    dshVersion: ">=0.3.0-rc.4"
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:45:10.050Z
+    checkedAt: 2026-12-20T17:13:39.056Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 3
 featuredRank: 1269
-releaseUpdatedAt: 2026-11-14T23:45:11.334Z
-metadataUpdatedAt: 2026-11-14T23:45:11.334Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-11-14T07:57:16.245Z
-updatedAt: 2026-11-14T23:45:11.334Z
+updatedAt: 2026-12-20T18:06:14.028Z

@@ -15,18 +15,18 @@ tags:
 modes:
   - dark
 install:
-  target: github:yannicksong0106/dsh-550c-skin#2e5146e26682739944e7e5a5f43a812faeed6ef4
-  version: 0.1.0-beta.10
-  commit: 2e5146e26682739944e7e5a5f43a812faeed6ef4
+  target: github:yannicksong0106/dsh-550c-skin#0c72bf4f1e415446c4d4803bab94cc9ed155f0d4
+  version: 0.1.0-beta.11
+  commit: 0c72bf4f1e415446c4d4803bab94cc9ed155f0d4
   desktop:
     mode: manual-only
     reason: published-npm-gitHead-differs-from-pin
   npm:
     name: dsh-550c-skin
-    version: 0.1.0-beta.10
-    integrity: sha512-El2xIjW+IktOXxfy3IudDVMtH3vGCcg1fvZJcbv9qG6pDvF9isWr/p6PPkA8E9hTCexvifxReiUM5QVvTEDRxQ==
+    version: 0.1.0-beta.11
+    integrity: sha512-8h/Rif6VGKV8Y6n/NzMzE+mR46OoBgKfL5j16kOCg04Zq7xm+7SONJiQxMqrgmIKfexJ5U2CByuGd52NzWKjZw==
     repository: https://github.com/yannicksong0106/dsh-550c-skin
-    gitHead: 2e5146e26682739944e7e5a5f43a812faeed6ef4
+    gitHead: 0c72bf4f1e415446c4d4803bab94cc9ed155f0d4
 compatibility:
   dsh: ">=0.2.0-rc.1"
   platform:
@@ -52,19 +52,19 @@ health:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 2e5146e26682739944e7e5a5f43a812faeed6ef4
-    packageVersion: 0.1.0-beta.10
+    commit: 0c72bf4f1e415446c4d4803bab94cc9ed155f0d4
+    packageVersion: 0.1.0-beta.11
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-13T23:16:55.632Z
+    checkedAt: 2026-12-20T17:12:52.758Z
     findings: []
 license:
-  code: MIT
-  commercialUse: true
+  code: SEE LICENSE IN LICENSE
+  commercialUse: false
 starsSnapshot: 12
 featuredRank: 1107
-releaseUpdatedAt: 2026-12-13T23:16:56.156Z
-metadataUpdatedAt: 2026-12-13T23:16:56.156Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-11-30T09:21:03.855Z
-updatedAt: 2026-12-13T23:16:56.156Z
+updatedAt: 2026-12-20T18:06:14.028Z

@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:zfwoo/dsh-splash#13515fc004ce15c40eb2b62f4447b1872a056fe5
-  version: 1.0.0
-  commit: 13515fc004ce15c40eb2b62f4447b1872a056fe5
+  target: github:zfwoo/dsh-splash#5d46ec553cf26bd606ae15b7ff72da1d8fc48585
+  version: 1.0.3
+  commit: 5d46ec553cf26bd606ae15b7ff72da1d8fc48585
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -36,23 +36,22 @@ review:
   preview: verified
   installation: verified
 health:
-  status: improvements
+  status: healthy
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  suggestions: []
   scan:
-    commit: 13515fc004ce15c40eb2b62f4447b1872a056fe5
-    packageVersion: 1.0.0
+    commit: 5d46ec553cf26bd606ae15b7ff72da1d8fc48585
+    packageVersion: 1.0.3
     scannerVersion: static-v2
-    dshVersion: 0.1.6-alpha.2
+    dshVersion: 0.1.6-alpha.2 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:46:35.359Z
+    checkedAt: 2026-12-19T16:56:33.273Z
     findings: []
 license:
   code: MIT
@@ -61,7 +60,7 @@ starsSnapshot: 0
 marketScreenshots:
   - skin-screenshots/zfwoo__dsh-splash/13515fc004ce15c40eb2b62f4447b1872a056fe5/launch.gif
 featuredRank: 1502
-releaseUpdatedAt: 2026-11-15T20:46:35.456Z
-metadataUpdatedAt: 2026-12-10T23:18:57.871Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-11-14T12:00:04.493Z
-updatedAt: 2026-12-10T23:18:57.871Z
+updatedAt: 2026-12-20T18:06:14.028Z

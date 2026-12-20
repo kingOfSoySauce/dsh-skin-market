@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Zalpha263/dsh-ui-beautify#5d0be8938515b73ca1d0364a508d890a2a9603ac
+  target: github:Zalpha263/dsh-ui-beautify#77b5ff6a25fd53d9173a1bb2fc86a0f64081e50f
   version: 4.2.0
-  commit: 5d0be8938515b73ca1d0364a508d890a2a9603ac
+  commit: 77b5ff6a25fd53d9173a1bb2fc86a0f64081e50f
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -43,26 +43,26 @@ health:
     topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - DSH 兼容范围待核对：保留的市场范围 0.1.0-rc.7 未被本次检测范围 >=0.2.0-rc.1 <0.3.0-0 完全覆盖（固定版本 5d0be8938515b73ca1d0364a508d890a2a9603ac）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.1.0-rc.7 未被本次检测范围 >=0.2.0-rc.1 <0.3.0-0 完全覆盖（固定版本 77b5ff6a25fd53d9173a1bb2fc86a0f64081e50f）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 5d0be8938515b73ca1d0364a508d890a2a9603ac
+    commit: 77b5ff6a25fd53d9173a1bb2fc86a0f64081e50f
     packageVersion: 4.2.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.0-rc.1 <0.3.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:46:26.732Z
+    checkedAt: 2026-12-20T17:14:16.336Z
     findings: []
 license:
-  code: MIT
-  commercialUse: true
+  code: SEE LICENSE IN LICENSE
+  commercialUse: false
 starsSnapshot: 2
 marketScreenshots:
   - https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Zalpha263__dsh-ui-beautify/c3fd6f0ece9d4d262a236c400d0789e3738c3afc/home.png
   - https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Zalpha263__dsh-ui-beautify/c3fd6f0ece9d4d262a236c400d0789e3738c3afc/conversation.png
   - https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Zalpha263__dsh-ui-beautify/c3fd6f0ece9d4d262a236c400d0789e3738c3afc/settings.png
 featuredRank: 998
-releaseUpdatedAt: 2026-11-10T00:42:47.982Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-09-28T23:51:06.230Z
-updatedAt: 2026-12-09T23:20:29.890Z
+updatedAt: 2026-12-20T18:06:14.028Z

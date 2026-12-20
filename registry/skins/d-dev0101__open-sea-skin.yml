@@ -18,12 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:d-dev0101/open-sea-skin#b93ac337d16e54f6a626d76ed87ec372d82a0662
-  version: 1.2.9
-  commit: b93ac337d16e54f6a626d76ed87ec372d82a0662
+  target: github:d-dev0101/open-sea-skin#f706d72e8c6cc7d2e0be8ca2d033ce382a5020c9
+  version: 1.2.11
+  commit: f706d72e8c6cc7d2e0be8ca2d033ce382a5020c9
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: open-sea-skin
+    packageVersion: 1.2.11
+    integrity: sha512-NkKLVZvAl9F+m2ZpiW6tPtnuQTYr2BUpI8d2ac/ZUtCy29Z9pvhqB4GAeCeL+iHsvlKJwl4l/D4BnnV5tV4SyQ==
+  npm:
+    name: open-sea-skin
+    version: 1.2.11
+    integrity: sha512-NkKLVZvAl9F+m2ZpiW6tPtnuQTYr2BUpI8d2ac/ZUtCy29Z9pvhqB4GAeCeL+iHsvlKJwl4l/D4BnnV5tV4SyQ==
+    repository: https://github.com/d-dev0101/open-sea-skin
+    gitHead: f706d72e8c6cc7d2e0be8ca2d033ce382a5020c9
 compatibility:
   dsh: 0.1.0-rc.6
   platform:
@@ -53,25 +62,25 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: b93ac337d16e54f6a626d76ed87ec372d82a0662
-    packageVersion: 1.2.9
+    commit: f706d72e8c6cc7d2e0be8ca2d033ce382a5020c9
+    packageVersion: 1.2.11
     scannerVersion: static-v2
     dshVersion: 0.1.0-rc.6
     mode: static
     result: pass
-    checkedAt: 2026-11-21T19:02:08.274Z
+    checkedAt: 2026-12-20T17:12:16.139Z
     findings: []
 license:
   code: MIT
   commercialUse: true
   notice: Includes vendored three.js under MIT and Geist fonts under SIL OFL 1.1.
-starsSnapshot: 403
+starsSnapshot: 404
 marketScreenshots:
   - skin-screenshots/d-dev0101__open-sea-skin/387740c974f3fd47ef22eebd7c20da4645f2f213/home.png
   - skin-screenshots/d-dev0101__open-sea-skin/387740c974f3fd47ef22eebd7c20da4645f2f213/conversation.png
   - skin-screenshots/d-dev0101__open-sea-skin/387740c974f3fd47ef22eebd7c20da4645f2f213/settings.png
 featuredRank: 0
-releaseUpdatedAt: 2026-11-21T19:02:12.947Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
-starsUpdatedAt: 2026-12-18T17:45:10.840Z
-updatedAt: 2026-12-18T17:45:10.840Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
+starsUpdatedAt: 2026-12-20T18:06:14.028Z
+updatedAt: 2026-12-20T18:06:14.028Z

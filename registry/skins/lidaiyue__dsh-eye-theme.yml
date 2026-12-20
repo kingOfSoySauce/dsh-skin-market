@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:lidaiyue/dsh-eye-theme#38f44586c095377ddf750f099a491d39510e64c1
-  version: 2.3.1
-  commit: 38f44586c095377ddf750f099a491d39510e64c1
+  target: github:lidaiyue/dsh-eye-theme#714b6d7d14a380a08bf77523a9fde47ba0a61c83
+  version: 2.3.3
+  commit: 714b6d7d14a380a08bf77523a9fde47ba0a61c83
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-eye-theme
-    packageVersion: 2.3.1
-    integrity: sha512-yNw83qR115nTlliaknfEIRpVBN8ejL/cdx0ikB3S6mk5cWt3yOLuIfM5xV+ZNMv0na9dnbge7Ne7tKVj2/tZWg==
+    packageVersion: 2.3.3
+    integrity: sha512-RMtgyxD5uALleVPww3zHeNu5PIEMD6TBl0r41rzx2NiG/Ee7DaZIIuaDdQUw/GQodO0LCMbWOjtZ8YbOt9gd6w==
   npm:
     name: dsh-eye-theme
-    version: 2.3.1
-    integrity: sha512-yNw83qR115nTlliaknfEIRpVBN8ejL/cdx0ikB3S6mk5cWt3yOLuIfM5xV+ZNMv0na9dnbge7Ne7tKVj2/tZWg==
+    version: 2.3.3
+    integrity: sha512-RMtgyxD5uALleVPww3zHeNu5PIEMD6TBl0r41rzx2NiG/Ee7DaZIIuaDdQUw/GQodO0LCMbWOjtZ8YbOt9gd6w==
     repository: https://github.com/lidaiyue/dsh-eye-theme
-    gitHead: 38f44586c095377ddf750f099a491d39510e64c1
+    gitHead: 714b6d7d14a380a08bf77523a9fde47ba0a61c83
 compatibility:
   dsh: unverified
   platform:
@@ -43,27 +43,28 @@ review:
 health:
   status: improvements
   checks:
-    readmeScreenshots: pass
+    readmeScreenshots: improve
     compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
   suggestions:
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 38f44586c095377ddf750f099a491d39510e64c1
-    packageVersion: 2.3.1
+    commit: 714b6d7d14a380a08bf77523a9fde47ba0a61c83
+    packageVersion: 2.3.3
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-18T17:47:58.398Z
+    checkedAt: 2026-12-19T16:55:51.688Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1569
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-18T17:47:58.610Z
-metadataUpdatedAt: 2026-12-18T17:47:58.610Z
+featuredRank: 1569
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-12-18T17:47:58.610Z
+updatedAt: 2026-12-20T18:06:14.028Z

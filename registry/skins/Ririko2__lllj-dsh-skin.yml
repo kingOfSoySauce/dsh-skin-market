@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Ririko2/lllj-dsh-skin#368067923229018246637e0645cd2fc0e60cb5bf
-  version: 0.9.18
-  commit: 368067923229018246637e0645cd2fc0e60cb5bf
+  target: github:Ririko2/lllj-dsh-skin#8d9f936a616811d3bed633009b52eaa2292af9db
+  version: 0.9.28
+  commit: 8d9f936a616811d3bed633009b52eaa2292af9db
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -47,20 +47,20 @@ health:
   suggestions:
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 368067923229018246637e0645cd2fc0e60cb5bf
-    packageVersion: 0.9.18
+    commit: 8d9f936a616811d3bed633009b52eaa2292af9db
+    packageVersion: 0.9.28
     scannerVersion: static-v2
     dshVersion: ">=0.1.0-rc.6"
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:43:09.470Z
+    checkedAt: 2026-12-20T17:15:13.877Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 1
 featuredRank: 1000
-releaseUpdatedAt: 2026-11-15T20:43:29.625Z
-metadataUpdatedAt: 2026-11-15T20:43:29.625Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-11-08T17:48:02.165Z
-updatedAt: 2026-11-15T20:43:29.625Z
+updatedAt: 2026-12-20T18:06:14.028Z

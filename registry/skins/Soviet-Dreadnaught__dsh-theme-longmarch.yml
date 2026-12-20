@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Soviet-Dreadnaught/dsh-theme-longmarch#557eae9c06c25ce8e6c0db0c85e7d8c7eca11ba0
+  target: github:Soviet-Dreadnaught/dsh-theme-longmarch#544956ca0d0b2d01cfc9e11f7f8409ae7f7ebab5
   version: 1.2.0
-  commit: 557eae9c06c25ce8e6c0db0c85e7d8c7eca11ba0
+  commit: 544956ca0d0b2d01cfc9e11f7f8409ae7f7ebab5
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -46,19 +46,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 557eae9c06c25ce8e6c0db0c85e7d8c7eca11ba0
+    commit: 544956ca0d0b2d01cfc9e11f7f8409ae7f7ebab5
     packageVersion: 1.2.0
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-10T00:10:58.661Z
+    checkedAt: 2026-12-20T17:41:31.574Z
     findings: []
 license:
-  code: MIT
-  commercialUse: true
+  code: SEE LICENSE IN LICENSE
+  commercialUse: false
 starsSnapshot: 18
 featuredRank: 1122
-releaseUpdatedAt: 2026-11-11T06:41:11.005Z
-metadataUpdatedAt: 2026-11-11T13:17:15.192Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-12-09T23:20:29.890Z
-updatedAt: 2026-12-09T23:20:29.890Z
+updatedAt: 2026-12-20T18:06:14.028Z
