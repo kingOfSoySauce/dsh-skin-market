@@ -1,9 +1,12 @@
-url: https://github.com/hackerxun/dsh-five-star-red-skin
+id: hackerxun.dsh.five.star.red.skin
 name:
   zh: 五星红旗皮肤
   en: Five-Star Red Flag Skin
 author: hackerxun
-description: "五星红旗 / 中国红 DSH Web 皮肤：79 个主题令牌，亮/暗双色；旗面、八一印章、铭牌、肖像与 1927–1949 时间线装饰。需激活码使用（源可见商业许可）。"
+description: 五星红旗 / 中国红 DSH Web 皮肤：79 个主题令牌，亮/暗双色；旗面、八一印章、铭牌、肖像与 1927–1949 时间线装饰。需激活码使用（源可见商业许可）。
+repo: https://github.com/hackerxun/dsh-five-star-red-skin
+package: dsh-five-star-red-skin
+rowId: dsh-five-star-red-skin
 category: skin
 tags:
   - appearance
@@ -12,9 +15,42 @@ tags:
 modes:
   - light
   - dark
+install:
+  target: github:hackerxun/dsh-five-star-red-skin#e62e82158ed89e97579912a1a51d5b7248554233
+  version: 1.1.0
+  commit: e62e82158ed89e97579912a1a51d5b7248554233
+compatibility:
+  dsh: ">=0.2.2-rc.1 <0.3.0-0"
+  platform:
+    - web
 screenshots:
   - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/main/screenshots/light.png
   - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/main/screenshots/dark.png
   - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/main/screenshots/unactivated-dark.png
   - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/main/screenshots/settings.png
   - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/main/screenshots/activation.png
+  - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/HEAD/screenshots/light.png
+  - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/HEAD/screenshots/dark.png
+  - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/HEAD/screenshots/unactivated-dark.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: healthy
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions: []
+license:
+  code: SEE LICENSE IN LICENSE
+  commercialUse: false
+featuredRank: 1000
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-22T22:52:12.465Z
+metadataUpdatedAt: 2026-12-22T22:52:12.465Z
+starsUpdatedAt: 2026-12-22T22:52:12.465Z
+updatedAt: 2026-12-22T22:52:12.465Z
