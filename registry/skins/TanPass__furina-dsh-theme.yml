@@ -16,9 +16,9 @@ modes:
   - light
   - dark
 install:
-  target: github:TanPass/furina-dsh-theme#e60be75e2f7660ee5b4706b9a3da77f789446760
-  version: 1.2.8
-  commit: e60be75e2f7660ee5b4706b9a3da77f789446760
+  target: github:TanPass/furina-dsh-theme#84d992498197cf673ea3298ddf9af309d92202e0
+  version: 1.3.0
+  commit: 84d992498197cf673ea3298ddf9af309d92202e0
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -51,15 +51,15 @@ health:
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 未被本次检测范围 >=0.2.0-rc.1 <0.3.0-0 完全覆盖（固定版本 e60be75e2f7660ee5b4706b9a3da77f789446760）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 未被本次检测范围 ^0.3.0-rc.2 完全覆盖（固定版本 84d992498197cf673ea3298ddf9af309d92202e0）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: e60be75e2f7660ee5b4706b9a3da77f789446760
-    packageVersion: 1.2.8
+    commit: 84d992498197cf673ea3298ddf9af309d92202e0
+    packageVersion: 1.3.0
     scannerVersion: static-v2
-    dshVersion: ">=0.2.0-rc.1 <0.3.0-0"
+    dshVersion: ^0.3.0-rc.2
     mode: static
     result: unknown
-    checkedAt: 2026-11-15T20:45:50.764Z
+    checkedAt: 2026-12-22T19:09:35.257Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -68,7 +68,7 @@ license:
   commercialUse: true
 featuredRank: 1152
 starsSnapshot: 2
-releaseUpdatedAt: 2026-11-15T20:45:52.737Z
-metadataUpdatedAt: 2026-11-17T20:55:30.476Z
+releaseUpdatedAt: 2026-12-22T19:09:37.216Z
+metadataUpdatedAt: 2026-12-22T19:09:37.216Z
 starsUpdatedAt: 2026-12-15T09:55:52.022Z
-updatedAt: 2026-12-15T09:55:52.022Z
+updatedAt: 2026-12-22T19:09:37.216Z

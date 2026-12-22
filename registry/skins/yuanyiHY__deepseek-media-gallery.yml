@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:yuanyiHY/deepseek-media-gallery#c84a6f80aa1348713e375e2ec9f3f2f314609851
+  target: github:yuanyiHY/deepseek-media-gallery#f7ee49fcbf54168538dce831f1676e7064d5d610
   version: 1.0.0
-  commit: c84a6f80aa1348713e375e2ec9f3f2f314609851
+  commit: f7ee49fcbf54168538dce831f1676e7064d5d610
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -42,20 +42,20 @@ health:
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: c84a6f80aa1348713e375e2ec9f3f2f314609851
+    commit: f7ee49fcbf54168538dce831f1676e7064d5d610
     packageVersion: 1.0.0
     scannerVersion: static-v2
     dshVersion: ^0.1.5-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-10-26T09:10:38.256Z
+    checkedAt: 2026-12-21T21:13:07.767Z
     findings: []
 license:
-  code: MIT
-  commercialUse: true
+  code: SEE LICENSE IN LICENSE
+  commercialUse: false
 starsSnapshot: 0
 featuredRank: 0
-releaseUpdatedAt: 2026-10-27T05:10:00.000Z
-metadataUpdatedAt: 2026-10-27T23:00:28.784Z
+releaseUpdatedAt: 2026-12-22T19:08:22.078Z
+metadataUpdatedAt: 2026-12-22T19:08:22.078Z
 starsUpdatedAt: 2026-10-27T05:10:00.000Z
-updatedAt: 2026-10-27T23:00:28.784Z
+updatedAt: 2026-12-22T19:08:22.078Z

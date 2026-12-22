@@ -15,21 +15,21 @@ modes:
   - light
   - dark
 install:
-  target: github:tpmoonchefryan/dsh-joi-channel-theme#12301a16430ac05c11fa446a9c8a72d0bbbe9fd6
-  version: 0.2.2
-  commit: 12301a16430ac05c11fa446a9c8a72d0bbbe9fd6
+  target: github:tpmoonchefryan/dsh-joi-channel-theme#41183db0567b4ad51b9e6cd327ddf12aa1e27f18
+  version: 0.2.3
+  commit: 41183db0567b4ad51b9e6cd327ddf12aa1e27f18
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-joi-channel-theme
-    packageVersion: 0.2.2
-    integrity: sha512-ZT1s56DGO1Fq9KmU7Kqwy4rXLRyIV7GGHIG6XDvpyLLDpL9vmhhPQODcCAwu/ebfthVBasofMTymijKMKk/edw==
+    packageVersion: 0.2.3
+    integrity: sha512-yYI7EThT/AvZCw2lHNbhj12jCEZzvH8SZrT2NLkFZymzheSXk4pVwyRg1EaZW6pQucglL53APgL4bBdNOpDEMQ==
   npm:
     name: dsh-joi-channel-theme
-    version: 0.2.2
-    integrity: sha512-ZT1s56DGO1Fq9KmU7Kqwy4rXLRyIV7GGHIG6XDvpyLLDpL9vmhhPQODcCAwu/ebfthVBasofMTymijKMKk/edw==
+    version: 0.2.3
+    integrity: sha512-yYI7EThT/AvZCw2lHNbhj12jCEZzvH8SZrT2NLkFZymzheSXk4pVwyRg1EaZW6pQucglL53APgL4bBdNOpDEMQ==
     repository: https://github.com/tpmoonchefryan/dsh-joi-channel-theme
-    gitHead: 12301a16430ac05c11fa446a9c8a72d0bbbe9fd6
+    gitHead: 41183db0567b4ad51b9e6cd327ddf12aa1e27f18
 compatibility:
   dsh: 0.1.0-rc.5
   platform:
@@ -59,15 +59,15 @@ health:
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 0.1.0-rc.5 未被本次检测范围 ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-rc.1 完全覆盖（固定版本 12301a16430ac05c11fa446a9c8a72d0bbbe9fd6）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.1.0-rc.5 未被本次检测范围 ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-rc.1 完全覆盖（固定版本 41183db0567b4ad51b9e6cd327ddf12aa1e27f18）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 12301a16430ac05c11fa446a9c8a72d0bbbe9fd6
-    packageVersion: 0.2.2
+    commit: 41183db0567b4ad51b9e6cd327ddf12aa1e27f18
+    packageVersion: 0.2.3
     scannerVersion: static-v2
     dshVersion: ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-rc.1
     mode: static
     result: unknown
-    checkedAt: 2026-12-15T09:53:58.163Z
+    checkedAt: 2026-12-22T19:08:36.859Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -76,7 +76,7 @@ license:
   commercialUse: true
 featuredRank: 94
 starsSnapshot: 27
-releaseUpdatedAt: 2026-12-15T09:54:03.187Z
-metadataUpdatedAt: 2026-12-15T09:54:03.187Z
+releaseUpdatedAt: 2026-12-22T19:08:39.718Z
+metadataUpdatedAt: 2026-12-22T19:08:39.718Z
 starsUpdatedAt: 2026-12-17T18:01:23.685Z
-updatedAt: 2026-12-17T18:01:23.685Z
+updatedAt: 2026-12-22T19:08:39.718Z
