@@ -1,0 +1,20 @@
+url: https://github.com/hackerxun/dsh-five-star-red-skin
+name:
+  zh: 五星红旗皮肤
+  en: Five-Star Red Flag Skin
+author: hackerxun
+description: "五星红旗 / 中国红 DSH Web 皮肤：79 个主题令牌，亮/暗双色；旗面、八一印章、铭牌、肖像与 1927–1949 时间线装饰。需激活码使用（源可见商业许可）。"
+category: skin
+tags:
+  - appearance
+  - red
+  - flag
+modes:
+  - light
+  - dark
+screenshots:
+  - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/main/screenshots/light.png
+  - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/main/screenshots/dark.png
+  - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/main/screenshots/unactivated-dark.png
+  - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/main/screenshots/settings.png
+  - https://raw.githubusercontent.com/hackerxun/dsh-five-star-red-skin/main/screenshots/activation.png
