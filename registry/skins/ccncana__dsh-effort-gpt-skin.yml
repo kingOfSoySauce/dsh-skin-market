@@ -1,9 +1,12 @@
-url: https://github.com/ccncana/dsh-effort-gpt-skin
+id: ccncana.dsh.effort.gpt.skin
 name:
   zh: 兼容claude code 风格界面皮肤的类GPT风格炫酷滑动条皮肤
   en: GPT-style flashy slider skin compatible with Claude Code-style UI skins
-author: "DeepSeek V4.1 Flash & GPT-6.3 Astra"
-description: "给 Claude Code 风格界面皮肤的推理等级弹层换上类 GPT 风格炫酷滑动条：GPT 蓝紫渐变星尘与全轨树状闪电、无粒子的高速流动渐变极光、黑洞吞噬星云三套外观可一键原地切换；明暗跟随 DSH 主题，关闭即还原原生皮肤。"
+author: DeepSeek V4.1 Flash & GPT-6.3 Astra
+description: 给 Claude Code 风格界面皮肤的推理等级弹层换上类 GPT 风格炫酷滑动条：GPT 蓝紫渐变星尘与全轨树状闪电、无粒子的高速流动渐变极光、黑洞吞噬星云三套外观可一键原地切换；明暗跟随 DSH 主题，关闭即还原原生皮肤。
+repo: https://github.com/ccncana/dsh-effort-gpt-skin
+package: dsh-effort-gpt-skin
+rowId: effort-gpt-skin
 category: skin
 tags:
   - appearance
@@ -13,3 +16,40 @@ tags:
 modes:
   - light
   - dark
+install:
+  target: github:ccncana/dsh-effort-gpt-skin#3ec70a0941d225fcfafdcb3ddce8eade3b559cde
+  version: 1.0.0
+  commit: 3ec70a0941d225fcfafdcb3ddce8eade3b559cde
+compatibility:
+  dsh: ^0.3.0-rc.4
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/ccncana/dsh-effort-gpt-skin/HEAD/screenshots/gpt-light-max.png
+  - https://raw.githubusercontent.com/ccncana/dsh-effort-gpt-skin/HEAD/screenshots/gpt-light-max-sequence.png
+  - https://raw.githubusercontent.com/ccncana/dsh-effort-gpt-skin/HEAD/screenshots/aurora-light-max.png
+  - https://raw.githubusercontent.com/ccncana/dsh-effort-gpt-skin/HEAD/screenshots/aurora-light-max-sequence.png
+  - https://raw.githubusercontent.com/ccncana/dsh-effort-gpt-skin/HEAD/screenshots/nebula-light-max.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1000
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-22T05:36:51.458Z
+metadataUpdatedAt: 2026-12-22T05:36:51.458Z
+starsUpdatedAt: 2026-12-22T05:36:51.458Z
+updatedAt: 2026-12-22T05:36:51.458Z
