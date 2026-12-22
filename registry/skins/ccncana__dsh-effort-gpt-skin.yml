@@ -1,0 +1,15 @@
+url: https://github.com/ccncana/dsh-effort-gpt-skin
+name:
+  zh: 兼容claude code 风格界面皮肤的类GPT风格炫酷滑动条皮肤
+  en: GPT-style flashy slider skin compatible with Claude Code-style UI skins
+author: "DeepSeek V4.1 Flash & GPT-6.3 Astra"
+description: "给 Claude Code 风格界面皮肤的推理等级弹层换上类 GPT 风格炫酷滑动条：GPT 蓝紫渐变星尘与全轨树状闪电、无粒子的高速流动渐变极光、黑洞吞噬星云三套外观可一键原地切换；明暗跟随 DSH 主题，关闭即还原原生皮肤。"
+category: skin
+tags:
+  - appearance
+  - animation
+  - light-dark
+  - theme
+modes:
+  - light
+  - dark
