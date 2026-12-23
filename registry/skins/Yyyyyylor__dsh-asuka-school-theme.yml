@@ -34,7 +34,7 @@ install:
     repository: https://github.com/Yyyyyylor/dsh-asuka-school-theme
     gitHead: ddaaa2a75c0039a46cf6c45f03a832e6992c6722
 compatibility:
-  dsh: 0.1.1-rc.2
+  dsh: 0.3.0-rc.4
   platform:
     - web
 screenshots:

@@ -23,7 +23,7 @@ install:
     mode: manual-only
     reason: npm-package-not-found
 compatibility:
-  dsh: 0.2.2-rc.1
+  dsh: ^0.3.0-rc.2
   platform:
     - web
 marketScreenshots:
