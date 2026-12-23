@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:lidaiyue/dsh-eye-theme#714b6d7d14a380a08bf77523a9fde47ba0a61c83
-  version: 2.3.3
-  commit: 714b6d7d14a380a08bf77523a9fde47ba0a61c83
+  target: github:lidaiyue/dsh-eye-theme#1b334dd60c170b9bb0b7a676d5690aa17b4e2f0b
+  version: 2.3.4
+  commit: 1b334dd60c170b9bb0b7a676d5690aa17b4e2f0b
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-eye-theme
-    packageVersion: 2.3.3
-    integrity: sha512-RMtgyxD5uALleVPww3zHeNu5PIEMD6TBl0r41rzx2NiG/Ee7DaZIIuaDdQUw/GQodO0LCMbWOjtZ8YbOt9gd6w==
+    packageVersion: 2.3.4
+    integrity: sha512-T4HNJz1cXHGnyH18GatSXogb0A9VjnwK3yhXQQu4UQefCnuLQoln+Xdl7T/SARl3DSzhwyY9VM8x02OaC6on3w==
   npm:
     name: dsh-eye-theme
-    version: 2.3.3
-    integrity: sha512-RMtgyxD5uALleVPww3zHeNu5PIEMD6TBl0r41rzx2NiG/Ee7DaZIIuaDdQUw/GQodO0LCMbWOjtZ8YbOt9gd6w==
+    version: 2.3.4
+    integrity: sha512-T4HNJz1cXHGnyH18GatSXogb0A9VjnwK3yhXQQu4UQefCnuLQoln+Xdl7T/SARl3DSzhwyY9VM8x02OaC6on3w==
     repository: https://github.com/lidaiyue/dsh-eye-theme
-    gitHead: 714b6d7d14a380a08bf77523a9fde47ba0a61c83
+    gitHead: 1b334dd60c170b9bb0b7a676d5690aa17b4e2f0b
 compatibility:
   dsh: unverified
   platform:
@@ -43,28 +43,27 @@ review:
 health:
   status: improvements
   checks:
-    readmeScreenshots: improve
+    readmeScreenshots: pass
     compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 714b6d7d14a380a08bf77523a9fde47ba0a61c83
-    packageVersion: 2.3.3
+    commit: 1b334dd60c170b9bb0b7a676d5690aa17b4e2f0b
+    packageVersion: 2.3.4
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-19T16:55:51.688Z
+    checkedAt: 2026-12-21T21:12:23.893Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 0
 featuredRank: 1569
-releaseUpdatedAt: 2026-12-20T18:06:14.028Z
-metadataUpdatedAt: 2026-12-20T18:06:14.028Z
+releaseUpdatedAt: 2026-12-22T19:08:22.078Z
+metadataUpdatedAt: 2026-12-22T19:08:22.078Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-12-20T18:06:14.028Z
+updatedAt: 2026-12-22T19:08:22.078Z

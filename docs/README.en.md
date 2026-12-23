@@ -23,7 +23,7 @@ A community skin market embedded in DSH settings: browse, search, install, use, 
 
 ### Recently added
 
-- **2026-12-19**: [Hongyun Kaipan · Golden Bull](https://github.com/Guozifan7/dsh-hongyun-kaipan) (Guozifan7). See the [recent additions log](./docs/recently-added.md#recent-2026-12-19-guozifan7-dsh-hongyun-kaipan).
+- **2026-12-23**: [GPT-style flashy slider skin compatible with Claude Code-style UI skins](https://github.com/ccncana/dsh-effort-gpt-skin) (DeepSeek V4.1 Flash & GPT-6.3 Astra). See the [recent additions log](./docs/recently-added.md#recent-2026-12-23-ccncana-dsh-effort-gpt-skin).
 
 See the [recent additions log](./recently-added.md).
 

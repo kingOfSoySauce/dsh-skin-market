@@ -15,21 +15,21 @@ modes:
   - light
   - dark
 install:
-  target: github:zkforge/dsh-claude-desktop-theme#a59f4f13a09649e48f732fabe0f5055ec3454801
-  version: 0.13.0
-  commit: a59f4f13a09649e48f732fabe0f5055ec3454801
+  target: github:zkforge/dsh-claude-desktop-theme#898a4f131435d78e8fcdc3275e7735315fce5163
+  version: 0.13.3
+  commit: 898a4f131435d78e8fcdc3275e7735315fce5163
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-claude-desktop-theme
-    packageVersion: 0.13.0
-    integrity: sha512-aLZ3nW7NEF6eAGZrR4Hjq4zpSrmNaHl702K338spo/b4WvoLUM2ptz9UiQQ+UJMSfH1yAVE1LxoMpVLFQ309eQ==
+    packageVersion: 0.13.3
+    integrity: sha512-zwtg6tU7z4NcwGFT6uqo6XRBtk0TLILk1L2bf0+zhbTqpWL0HCqe3SwFd9VxO1QTsN2Yf9oIlghvnPFj94lGQg==
   npm:
     name: dsh-claude-desktop-theme
-    version: 0.13.0
-    integrity: sha512-aLZ3nW7NEF6eAGZrR4Hjq4zpSrmNaHl702K338spo/b4WvoLUM2ptz9UiQQ+UJMSfH1yAVE1LxoMpVLFQ309eQ==
+    version: 0.13.3
+    integrity: sha512-zwtg6tU7z4NcwGFT6uqo6XRBtk0TLILk1L2bf0+zhbTqpWL0HCqe3SwFd9VxO1QTsN2Yf9oIlghvnPFj94lGQg==
     repository: https://github.com/zkforge/dsh-claude-desktop-theme
-    gitHead: a59f4f13a09649e48f732fabe0f5055ec3454801
+    gitHead: 898a4f131435d78e8fcdc3275e7735315fce5163
 compatibility:
   dsh: 0.2.0-rc.2
   platform:
@@ -59,15 +59,15 @@ health:
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 0.2.0-rc.2 未被本次检测范围 >=0.3.0-rc.4 <0.4.0-0 完全覆盖（固定版本 a59f4f13a09649e48f732fabe0f5055ec3454801）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.0-rc.2 未被本次检测范围 >=0.3.0-rc.4 <0.4.0-0 完全覆盖（固定版本 898a4f131435d78e8fcdc3275e7735315fce5163）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: a59f4f13a09649e48f732fabe0f5055ec3454801
-    packageVersion: 0.13.0
+    commit: 898a4f131435d78e8fcdc3275e7735315fce5163
+    packageVersion: 0.13.3
     scannerVersion: static-v2
     dshVersion: ">=0.3.0-rc.4 <0.4.0-0"
     mode: static
     result: unknown
-    checkedAt: 2026-12-18T17:45:16.064Z
+    checkedAt: 2026-12-22T19:08:26.845Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -75,8 +75,8 @@ license:
   code: MIT
   commercialUse: true
 featuredRank: 1113
-starsSnapshot: 138
-releaseUpdatedAt: 2026-12-18T17:45:17.593Z
-metadataUpdatedAt: 2026-12-18T17:45:17.593Z
-starsUpdatedAt: 2026-12-18T17:45:17.593Z
-updatedAt: 2026-12-18T17:45:17.593Z
+starsSnapshot: 144
+releaseUpdatedAt: 2026-12-22T19:08:28.543Z
+metadataUpdatedAt: 2026-12-22T19:08:28.543Z
+starsUpdatedAt: 2026-12-22T19:08:28.543Z
+updatedAt: 2026-12-22T19:08:28.543Z

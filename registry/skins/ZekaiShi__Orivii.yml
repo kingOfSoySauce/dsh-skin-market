@@ -17,23 +17,23 @@ modes:
   - light
   - dark
 install:
-  target: github:ZekaiShi/Orivii#f9d879dcce911848aad09a52d77f67b106b9511e
-  version: 1.2.0
-  commit: f9d879dcce911848aad09a52d77f67b106b9511e
+  target: github:ZekaiShi/Orivii#536c6a523ec48ccc3f2437f7dc658b01455b158b
+  version: 1.3.0
+  commit: 536c6a523ec48ccc3f2437f7dc658b01455b158b
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-orivii
-    packageVersion: 1.2.0
-    integrity: sha512-Xmq+zXIshv+jWPWOW8cDTLbplC3wMcbQ42W3sIrQk/NmxVN1BPi2+E+V7gGrwQxMzAfMOj9iOxblFvLw7n2ugg==
+    packageVersion: 1.3.0
+    integrity: sha512-eKa0IfZGeyVzABc1/kPwRjkAvThtR/vEkSL13ZwRGCxg08EE4aTgL8Oms0i24KT9J1hhqgUHbYS+dquO0BKvXg==
   npm:
     name: dsh-orivii
-    version: 1.2.0
-    integrity: sha512-Xmq+zXIshv+jWPWOW8cDTLbplC3wMcbQ42W3sIrQk/NmxVN1BPi2+E+V7gGrwQxMzAfMOj9iOxblFvLw7n2ugg==
+    version: 1.3.0
+    integrity: sha512-eKa0IfZGeyVzABc1/kPwRjkAvThtR/vEkSL13ZwRGCxg08EE4aTgL8Oms0i24KT9J1hhqgUHbYS+dquO0BKvXg==
     repository: https://github.com/ZekaiShi/Orivii
-    gitHead: f9d879dcce911848aad09a52d77f67b106b9511e
+    gitHead: 536c6a523ec48ccc3f2437f7dc658b01455b158b
 compatibility:
-  dsh: 0.2.1-rc.2
+  dsh: ^0.2.1-rc.2 || ^0.3.0-rc.2
   platform:
     - web
 screenshots:
@@ -61,20 +61,20 @@ health:
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: f9d879dcce911848aad09a52d77f67b106b9511e
-    packageVersion: 1.2.0
+    commit: 536c6a523ec48ccc3f2437f7dc658b01455b158b
+    packageVersion: 1.3.0
     scannerVersion: static-v2
-    dshVersion: ^0.2.1-rc.2
+    dshVersion: ^0.2.1-rc.2 || ^0.3.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-11-21T19:04:56.499Z
+    checkedAt: 2026-12-21T21:11:39.728Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 1
 featuredRank: 1155
-releaseUpdatedAt: 2026-11-21T19:05:00.447Z
-metadataUpdatedAt: 2026-11-21T19:05:00.447Z
+releaseUpdatedAt: 2026-12-22T19:08:22.078Z
+metadataUpdatedAt: 2026-12-22T19:08:22.078Z
 starsUpdatedAt: 2026-11-13T04:37:09.826Z
-updatedAt: 2026-11-21T19:05:00.447Z
+updatedAt: 2026-12-22T19:08:22.078Z

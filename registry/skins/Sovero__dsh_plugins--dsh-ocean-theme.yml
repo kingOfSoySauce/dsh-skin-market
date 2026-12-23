@@ -16,9 +16,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Sovero/dsh_plugins#3a3751b9a9dee9293adfa0ba6e43f8d6d79f91d9&path:/dsh-ocean-theme
+  target: github:Sovero/dsh_plugins#b3c21d472fee49991ef21b62e87411376ec37490&path:/dsh-ocean-theme
   version: 1.0.2
-  commit: 3a3751b9a9dee9293adfa0ba6e43f8d6d79f91d9
+  commit: b3c21d472fee49991ef21b62e87411376ec37490
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -43,12 +43,12 @@ health:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 3a3751b9a9dee9293adfa0ba6e43f8d6d79f91d9
+    commit: b3c21d472fee49991ef21b62e87411376ec37490
     packageVersion: 1.0.2
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-20T17:15:20.335Z
+    checkedAt: 2026-12-21T21:11:30.091Z
     findings: []
 license:
   code: MIT
@@ -59,7 +59,7 @@ marketScreenshots:
   - skin-screenshots/Sovero__dsh_plugins--dsh-ocean-theme/cf4864c10da496272b483e10d51839372c65713d/conversation.png
   - skin-screenshots/Sovero__dsh_plugins--dsh-ocean-theme/cf4864c10da496272b483e10d51839372c65713d/settings.png
 featuredRank: 999
-releaseUpdatedAt: 2026-12-20T18:06:14.028Z
-metadataUpdatedAt: 2026-12-20T18:06:14.028Z
+releaseUpdatedAt: 2026-12-22T19:08:22.078Z
+metadataUpdatedAt: 2026-12-22T19:08:22.078Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-20T18:06:14.028Z
+updatedAt: 2026-12-22T19:08:22.078Z

@@ -23,7 +23,7 @@
 
 ### 近期收录
 
-- **2026-12-19**：[红运开盘 · 金牛涨停](https://github.com/Guozifan7/dsh-hongyun-kaipan)（Guozifan7）——红日金牛开屏、瓷白亮红与墨黑珊瑚红的明暗双色外观，金色走势线随入场动画上扬。详见[收录日志](./docs/recently-added.md#recent-2026-12-19-guozifan7-dsh-hongyun-kaipan)。
+- **2026-12-23**：[兼容claude code 风格界面皮肤的类GPT风格炫酷滑动条皮肤](https://github.com/ccncana/dsh-effort-gpt-skin)（DeepSeek V4.1 Flash & GPT-6.3 Astra）——给 Claude Code 风格界面皮肤的推理等级弹层换上类 GPT 风格炫酷滑动条：GPT 蓝紫渐变星尘与全轨树状闪电、无粒子的高速流动渐变极光、黑洞吞噬星云三套外观可一键原地切换；明暗跟随 DSH 主题，关闭即还原原生皮肤。详见[收录日志](./docs/recently-added.md#recent-2026-12-23-ccncana-dsh-effort-gpt-skin)。
 
 最新收录见[收录日志](./docs/recently-added.md)。
 

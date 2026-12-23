@@ -19,22 +19,22 @@ modes:
   - light
   - dark
 install:
-  target: github:JasperGuWP/dsh-plugin-whale-soulmate#0c8c5b039fe851734ea417a9e924074a2ae17632
-  version: 0.2.255
-  commit: 0c8c5b039fe851734ea417a9e924074a2ae17632
+  target: github:JasperGuWP/dsh-plugin-whale-soulmate#b5ecd4864ee5d5b7ab47d83eb33ffb8dd5b70234
+  version: 0.2.289
+  commit: b5ecd4864ee5d5b7ab47d83eb33ffb8dd5b70234
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-plugin-whale-soulmate
-    packageVersion: 0.2.255
-    integrity: sha512-Dlj6nk9WQ7853rG4gmlHSoIlPLguip3WQX02PUJy60zf8P6LmnnSGGyJtdZASBuIHAhV69oS1ZgIDJ/d37aYcA==
-  allowBuild: dsh-plugin-whale-soulmate@https://codeload.github.com/JasperGuWP/dsh-plugin-whale-soulmate/tar.gz/0c8c5b039fe851734ea417a9e924074a2ae17632
+    packageVersion: 0.2.289
+    integrity: sha512-pzWjo3Sp7o+ZUI1OE00eMttHpTNvS9pdG2rXw3Wa1rqkbbYwPZPd4Lq9EztJtnf8awlQJKEjnSIJev/Y1K7PZg==
+  allowBuild: dsh-plugin-whale-soulmate@https://codeload.github.com/JasperGuWP/dsh-plugin-whale-soulmate/tar.gz/b5ecd4864ee5d5b7ab47d83eb33ffb8dd5b70234
   npm:
     name: dsh-plugin-whale-soulmate
-    version: 0.2.255
-    integrity: sha512-Dlj6nk9WQ7853rG4gmlHSoIlPLguip3WQX02PUJy60zf8P6LmnnSGGyJtdZASBuIHAhV69oS1ZgIDJ/d37aYcA==
+    version: 0.2.289
+    integrity: sha512-pzWjo3Sp7o+ZUI1OE00eMttHpTNvS9pdG2rXw3Wa1rqkbbYwPZPd4Lq9EztJtnf8awlQJKEjnSIJev/Y1K7PZg==
     repository: https://github.com/JasperGuWP/dsh-plugin-whale-soulmate
-    gitHead: 0c8c5b039fe851734ea417a9e924074a2ae17632
+    gitHead: b5ecd4864ee5d5b7ab47d83eb33ffb8dd5b70234
 compatibility:
   dsh: unverified
   platform:
@@ -64,12 +64,12 @@ health:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: 0c8c5b039fe851734ea417a9e924074a2ae17632
-    packageVersion: 0.2.255
+    commit: b5ecd4864ee5d5b7ab47d83eb33ffb8dd5b70234
+    packageVersion: 0.2.289
     scannerVersion: static-v2
     mode: static
     result: unknown
-    checkedAt: 2026-12-15T09:54:36.332Z
+    checkedAt: 2026-12-22T19:08:57.449Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -77,8 +77,8 @@ license:
   code: MIT
   commercialUse: true
 featuredRank: 1567
-starsSnapshot: 3
-releaseUpdatedAt: 2026-12-15T09:54:39.661Z
-metadataUpdatedAt: 2026-12-15T09:54:39.661Z
-starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-15T09:54:39.661Z
+starsSnapshot: 5
+releaseUpdatedAt: 2026-12-22T19:08:59.834Z
+metadataUpdatedAt: 2026-12-22T19:08:59.834Z
+starsUpdatedAt: 2026-12-22T19:08:59.834Z
+updatedAt: 2026-12-22T19:08:59.834Z

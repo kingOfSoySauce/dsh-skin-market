@@ -17,9 +17,12 @@ modes:
   - light
   - dark
 install:
-  target: github:ccncana/dsh-effort-gpt-skin#3ec70a0941d225fcfafdcb3ddce8eade3b559cde
-  version: 1.0.0
-  commit: 3ec70a0941d225fcfafdcb3ddce8eade3b559cde
+  target: github:ccncana/dsh-effort-gpt-skin#76adf834838b1c8f9bb581c5455932db2a9d277a
+  version: 1.1.0
+  commit: 76adf834838b1c8f9bb581c5455932db2a9d277a
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ^0.3.0-rc.4
   platform:
@@ -30,26 +33,35 @@ screenshots:
   - https://raw.githubusercontent.com/ccncana/dsh-effort-gpt-skin/HEAD/screenshots/aurora-light-max.png
   - https://raw.githubusercontent.com/ccncana/dsh-effort-gpt-skin/HEAD/screenshots/aurora-light-max-sequence.png
   - https://raw.githubusercontent.com/ccncana/dsh-effort-gpt-skin/HEAD/screenshots/nebula-light-max.png
+listScreenshot: https://raw.githubusercontent.com/ccncana/dsh-effort-gpt-skin/76adf834838b1c8f9bb581c5455932db2a9d277a/screenshots/gpt-light-max.png
 review:
   compatibility: verified
   preview: verified
   installation: verified
 health:
-  status: improvements
+  status: healthy
   checks:
     readmeScreenshots: pass
     compatibility: pass
     installation: pass
     installCommand: pass
-    topic: improve
-  suggestions:
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    topic: pass
+  suggestions: []
+  scan:
+    commit: 76adf834838b1c8f9bb581c5455932db2a9d277a
+    packageVersion: 1.1.0
+    scannerVersion: static-v2
+    dshVersion: ^0.3.0-rc.4
+    mode: static
+    result: pass
+    checkedAt: 2026-12-22T19:10:45.128Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-22T05:36:51.458Z
-metadataUpdatedAt: 2026-12-22T05:36:51.458Z
+releaseUpdatedAt: 2026-12-22T19:10:45.971Z
+metadataUpdatedAt: 2026-12-22T19:10:45.971Z
 starsUpdatedAt: 2026-12-22T05:36:51.458Z
-updatedAt: 2026-12-22T05:36:51.458Z
+updatedAt: 2026-12-22T19:10:45.971Z

@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Resonanz-3217/dsh-division-ui#9afac95a90d69eea682d382762ef50d24d3e8042
-  version: 1.2.0
-  commit: 9afac95a90d69eea682d382762ef50d24d3e8042
+  target: github:Resonanz-3217/dsh-division-ui#4aa2e2be42c33d255a3d80c5d433022e409c205f
+  version: 1.2.1
+  commit: 4aa2e2be42c33d255a3d80c5d433022e409c205f
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-division-ui
-    packageVersion: 1.2.0
-    integrity: sha512-TF4jtN7bCL4yH5W4BoTHvOU0MNiLypeRERrBS/39HdhgNNbtFYQsdyIRZudoe7LVME3hWS8y3/+9jBUl3YI8Kg==
+    packageVersion: 1.2.1
+    integrity: sha512-jz6ATgHfubvALtrsXplgJjLlKsaE/87X8CqV4nPizbP2QmgR7vKHXZq+HFkcSj1MxRQtKkpVq+Km5GKKxESXew==
   npm:
     name: dsh-division-ui
-    version: 1.2.0
-    integrity: sha512-TF4jtN7bCL4yH5W4BoTHvOU0MNiLypeRERrBS/39HdhgNNbtFYQsdyIRZudoe7LVME3hWS8y3/+9jBUl3YI8Kg==
+    version: 1.2.1
+    integrity: sha512-jz6ATgHfubvALtrsXplgJjLlKsaE/87X8CqV4nPizbP2QmgR7vKHXZq+HFkcSj1MxRQtKkpVq+Km5GKKxESXew==
     repository: https://github.com/Resonanz-3217/dsh-division-ui
-    gitHead: 9afac95a90d69eea682d382762ef50d24d3e8042
+    gitHead: 4aa2e2be42c33d255a3d80c5d433022e409c205f
 compatibility:
   dsh: ">=0.2.0-0 <0.4.0-0"
   platform:
@@ -57,20 +57,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 9afac95a90d69eea682d382762ef50d24d3e8042
-    packageVersion: 1.2.0
+    commit: 4aa2e2be42c33d255a3d80c5d433022e409c205f
+    packageVersion: 1.2.1
     scannerVersion: static-v2
     dshVersion: ">=0.2.0-0 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-13T23:19:02.375Z
+    checkedAt: 2026-12-21T21:12:45.885Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 0
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-13T23:19:03.252Z
-metadataUpdatedAt: 2026-12-13T23:19:03.252Z
+releaseUpdatedAt: 2026-12-22T19:08:22.078Z
+metadataUpdatedAt: 2026-12-22T19:08:22.078Z
 starsUpdatedAt: 2026-12-07T22:54:25.835Z
-updatedAt: 2026-12-13T23:19:03.252Z
+updatedAt: 2026-12-22T19:08:22.078Z
