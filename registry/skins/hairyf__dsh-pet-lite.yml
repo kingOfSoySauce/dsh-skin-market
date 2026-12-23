@@ -17,13 +17,22 @@ modes:
   - light
   - dark
 install:
-  target: github:hairyf/dsh-pet-lite#e7520ec63d832971224e42b6b33fcbede908ef64
-  version: 0.3.4
-  commit: e7520ec63d832971224e42b6b33fcbede908ef64
+  target: github:hairyf/dsh-pet-lite#7842fcddc5f47b7ac4bd2766c9f409d3e95c3149
+  version: 0.3.3
+  commit: 7842fcddc5f47b7ac4bd2766c9f409d3e95c3149
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
-  allowBuild: dsh-pet-lite@https://codeload.github.com/hairyf/dsh-pet-lite/tar.gz/e7520ec63d832971224e42b6b33fcbede908ef64
+    mode: managed
+    registry: npm
+    packageName: dsh-pet-lite
+    packageVersion: 0.3.3
+    integrity: sha512-ljW/7p5IRDzcglX/uludvt1d0pvRQEIqLsTue/mOjnAMdGnAvEy3jcZvIsAgqt8l8yfFK5dufg4sTrJrhb4mjQ==
+  allowBuild: dsh-pet-lite@https://codeload.github.com/hairyf/dsh-pet-lite/tar.gz/7842fcddc5f47b7ac4bd2766c9f409d3e95c3149
+  npm:
+    name: dsh-pet-lite
+    version: 0.3.3
+    integrity: sha512-ljW/7p5IRDzcglX/uludvt1d0pvRQEIqLsTue/mOjnAMdGnAvEy3jcZvIsAgqt8l8yfFK5dufg4sTrJrhb4mjQ==
+    repository: https://github.com/hairyf/dsh-pet-lite
+    gitHead: 7842fcddc5f47b7ac4bd2766c9f409d3e95c3149
 compatibility:
   dsh: ">=0.3.0-alpha.1 <0.4.0"
   platform:
@@ -46,20 +55,20 @@ health:
   suggestions:
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: e7520ec63d832971224e42b6b33fcbede908ef64
-    packageVersion: 0.3.4
+    commit: 7842fcddc5f47b7ac4bd2766c9f409d3e95c3149
+    packageVersion: 0.3.3
     scannerVersion: static-v2
     dshVersion: ">=0.3.0-alpha.1 <0.4.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-22T19:09:59.373Z
+    checkedAt: 2026-12-15T09:55:26.914Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1223
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-22T19:09:59.534Z
-metadataUpdatedAt: 2026-12-22T19:09:59.534Z
+featuredRank: 1223
+releaseUpdatedAt: 2026-12-15T09:55:27.554Z
+metadataUpdatedAt: 2026-12-15T09:55:27.554Z
 starsUpdatedAt: 2026-11-14T07:55:24.352Z
-updatedAt: 2026-12-22T19:09:59.534Z
+updatedAt: 2026-12-15T09:55:27.554Z

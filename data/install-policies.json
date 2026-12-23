@@ -3492,12 +3492,14 @@
     },
     "hairyf.dsh.pet.lite": {
       "schema": "install-policy-v1",
-      "mode": "github",
+      "mode": "npm",
       "package": "dsh-pet-lite",
       "resolved": {
-        "version": "0.3.4",
-        "commit": "e7520ec63d832971224e42b6b33fcbede908ef64",
-        "observedAt": "2026-12-22T19:12:17.594Z"
+        "version": "0.3.3",
+        "commit": "7842fcddc5f47b7ac4bd2766c9f409d3e95c3149",
+        "integrity": "sha512-ljW/7p5IRDzcglX/uludvt1d0pvRQEIqLsTue/mOjnAMdGnAvEy3jcZvIsAgqt8l8yfFK5dufg4sTrJrhb4mjQ==",
+        "gitHead": "7842fcddc5f47b7ac4bd2766c9f409d3e95c3149",
+        "observedAt": "2026-12-15T09:58:00.910Z"
       }
     },
     "haitunlang.dsh.aero.skin": {
@@ -10896,8 +10898,8 @@
       "package": "deepseek-media-gallery",
       "resolved": {
         "version": "1.0.0",
-        "commit": "f7ee49fcbf54168538dce831f1676e7064d5d610",
-        "observedAt": "2026-12-22T19:12:17.594Z"
+        "commit": "c84a6f80aa1348713e375e2ec9f3f2f314609851",
+        "observedAt": "2026-11-14T23:50:15.754Z"
       }
     },
     "yuanzephyr920.oss.dsh.idle.crt": {
