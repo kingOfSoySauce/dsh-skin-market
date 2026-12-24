@@ -3,7 +3,7 @@ name:
   zh: DSH 官网风格皮肤
   en: DSH Official-Site Style Skin
 author: kleinklein0824
-description: DeepSeek 官网风格皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色。1.3.3 起浅色首页保留官方原生自动与点击跃鲸，浅色会话在内容下方使用同源图集叠鲸，支持发送后、回复结束与预览触发，并遵循深色、减少动态等保护。1.3.4 新增显式“保存设置”流程：调参先写入草稿，可预览一次跃鲸、恢复默认或点击保存，校验通过后才生效；关闭面板会放弃未保存修改。继续声明支持 DSH ^0.3.0-rc.1，已发布到 npm 与 GitHub Release（v1.3.4）。
+description: DeepSeek 官网风格皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色。官方同源动效正式命名为「鲸跃云澜」（Whale over Cloud Waves）：浅色首页保留官方原生自动播放与真实点击触发；浅色会话在内容下方使用同源图集，支持发送后、回复结束与预览触发，并遵循深色、减少动态等保护。1.3.4 起设置采用草稿并先校验，点击“保存设置”才生效，关闭面板会放弃未保存修改。继续声明支持 DSH ^0.3.0-rc.1，已发布到 npm 与 GitHub Release（v1.3.5）。
 repo: https://github.com/kleinklein0824/dsh-official-skin
 package: dsh-official-skin
 rowId: official-skin
@@ -34,11 +34,11 @@ compatibility:
   platform:
     - web
 screenshots:
-  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/4998222917c90269a3e331b544d641b8ed0d91ab/docs/preview-dark.png
-  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/4998222917c90269a3e331b544d641b8ed0d91ab/docs/preview-light.png
-  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/4998222917c90269a3e331b544d641b8ed0d91ab/docs/preview-conversation-whale-code.png
-  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/4998222917c90269a3e331b544d641b8ed0d91ab/docs/preview-whale-settings.png
-listScreenshot: https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/4998222917c90269a3e331b544d641b8ed0d91ab/docs/preview-dark.png
+  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/45380cfc5407833da0ffb15cd3b8a9c6632f0293/docs/preview-dark.png
+  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/45380cfc5407833da0ffb15cd3b8a9c6632f0293/docs/preview-light.png
+  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/45380cfc5407833da0ffb15cd3b8a9c6632f0293/docs/preview-conversation-whale-code.png
+  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/45380cfc5407833da0ffb15cd3b8a9c6632f0293/docs/preview-whale-settings.png
+listScreenshot: https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/45380cfc5407833da0ffb15cd3b8a9c6632f0293/docs/preview-dark.png
 review:
   compatibility: verified
   preview: verified
