@@ -3,7 +3,7 @@ name:
   zh: DSH 官网风格皮肤
   en: DSH Official-Site Style Skin
 author: kleinklein0824
-description: DeepSeek 官网风格皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色；1.1.10 修复 DSH 0.3.0-rc.4 下隐藏常驻对话框误暂停背景动画的问题，已在真实 0.3.0-rc.4 Desktop profile 验证粒子交互并通过 35 项界面回归，声明支持 DSH ^0.3.0-rc.1。1.1.11 与 1.1.10 的运行时代码相同，同步了发布后的 README、CHANGELOG 与兼容记录；最新 1.1.11 已发布到 npm 与 GitHub Release（v1.1.11），市场当前固定安装版本仍为 1.1.9，待维护者刷新发行记录。
+description: DeepSeek 官网风格皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色。官方同源动效正式命名为「鲸跃云澜」（Whale over Cloud Waves）：浅色首页保留官方原生自动播放与真实点击触发；浅色会话在内容下方使用同源图集，支持发送后、回复结束与预览触发，并遵循深色、减少动态等保护。1.3.4 起设置采用草稿并先校验，点击“保存设置”才生效，关闭面板会放弃未保存修改。继续声明支持 DSH ^0.3.0-rc.1，已发布到 npm 与 GitHub Release（v1.3.5）。
 repo: https://github.com/kleinklein0824/dsh-official-skin
 package: dsh-official-skin
 rowId: official-skin
@@ -34,9 +34,11 @@ compatibility:
   platform:
     - web
 screenshots:
-  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/fcb3d640561b329cd827c6935edc581db02f0320/docs/preview-dark.png
-  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/fcb3d640561b329cd827c6935edc581db02f0320/docs/preview-light.png
-listScreenshot: https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/fcb3d640561b329cd827c6935edc581db02f0320/docs/preview-dark.png
+  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/45380cfc5407833da0ffb15cd3b8a9c6632f0293/docs/preview-dark.png
+  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/45380cfc5407833da0ffb15cd3b8a9c6632f0293/docs/preview-light.png
+  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/45380cfc5407833da0ffb15cd3b8a9c6632f0293/docs/preview-conversation-whale-code.png
+  - https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/45380cfc5407833da0ffb15cd3b8a9c6632f0293/docs/preview-whale-settings.png
+listScreenshot: https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/45380cfc5407833da0ffb15cd3b8a9c6632f0293/docs/preview-dark.png
 review:
   compatibility: verified
   preview: verified
