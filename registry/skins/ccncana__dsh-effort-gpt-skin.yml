@@ -1,9 +1,9 @@
 id: ccncana.dsh.effort.gpt.skin
 name:
-  zh: 兼容claude code 风格界面皮肤的类GPT风格炫酷滑动条皮肤
-  en: GPT-style flashy slider skin compatible with Claude Code-style UI skins
-author: DeepSeek V4.1 Flash & GPT-6.3 Astra
-description: 给 Claude Code 风格界面皮肤的推理等级弹层换上类 GPT 风格炫酷滑动条：GPT 蓝紫渐变星尘与全轨树状闪电、无粒子的高速流动渐变极光、黑洞吞噬星云三套外观可一键原地切换；明暗跟随 DSH 主题，关闭即还原原生皮肤。
+  zh: DSH 推理强度三主题皮肤 · 独立 Effort 入口与草稿确认
+  en: DSH reasoning-effort three-theme skin with standalone Effort entry and draft confirmation
+author: ccncana、DeepSeek V4.1 Flash、GPT (ChatGPT / OpenAI)
+description: 独立 Effort 入口，不启用 Claude 皮肤也能直接在输入框底部打开推理强度弹层，同时兼容并增强 dsh-claude-style。入口只显示当前档位，选择只更新预览，点击 Confirm 才提交；支持只读、冲突与未确认提示、同会话共享写锁。三套主题 GPT / Aurora / Nebula 可原地切换，支持连续跟手滑块与离散吸附、键盘与减少动态效果，亮暗跟随 DSH。
 repo: https://github.com/ccncana/dsh-effort-gpt-skin
 package: dsh-effort-gpt-skin
 rowId: effort-gpt-skin
