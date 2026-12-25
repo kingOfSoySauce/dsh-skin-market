@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:luweiyabo/dsh-whale-pet#81807a192a6637c38d8f3c17d7868796e0aa0466
-  version: 0.4.0
-  commit: 81807a192a6637c38d8f3c17d7868796e0aa0466
+  target: github:luweiyabo/dsh-whale-pet#f3b964f1e37c10cb9749b9b9ec1ac804f1927b2e
+  version: 0.4.1
+  commit: f3b964f1e37c10cb9749b9b9ec1ac804f1927b2e
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -41,23 +41,23 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 >=0.1.0 <0.2.0-0||0.2.0-rc.2 未被本次检测范围 ^0.1.0-rc.6 || ^0.1.2-rc.1 || ^0.2.0-rc.2 || ^0.2.2-rc.1 || ^0.3.0-rc.1 完全覆盖（固定版本 81807a192a6637c38d8f3c17d7868796e0aa0466）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.1.0 <0.2.0-0||0.2.0-rc.2 未被本次检测范围 ^0.1.0-rc.6 || ^0.1.2-rc.1 || ^0.2.0-rc.2 || ^0.2.2-rc.1 || ^0.3.0-rc.1 || ^0.4.0-alpha.1 完全覆盖（固定版本 f3b964f1e37c10cb9749b9b9ec1ac804f1927b2e）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 81807a192a6637c38d8f3c17d7868796e0aa0466
-    packageVersion: 0.4.0
+    commit: f3b964f1e37c10cb9749b9b9ec1ac804f1927b2e
+    packageVersion: 0.4.1
     scannerVersion: static-v2
-    dshVersion: ^0.1.0-rc.6 || ^0.1.2-rc.1 || ^0.2.0-rc.2 || ^0.2.2-rc.1 || ^0.3.0-rc.1
+    dshVersion: ^0.1.0-rc.6 || ^0.1.2-rc.1 || ^0.2.0-rc.2 || ^0.2.2-rc.1 || ^0.3.0-rc.1 || ^0.4.0-alpha.1
     mode: static
     result: pass
-    checkedAt: 2026-12-20T17:12:37.334Z
+    checkedAt: 2026-12-24T18:40:26.868Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
   notice: 代码MIT；默认动画来自PC2005-cloud，允许开源项目使用但禁止商业用途，须保留来源与资源声明。
-starsSnapshot: 33
+starsSnapshot: 36
 featuredRank: 978
-releaseUpdatedAt: 2026-12-20T18:06:14.028Z
-metadataUpdatedAt: 2026-12-20T18:06:14.028Z
-starsUpdatedAt: 2026-12-05T00:16:21.930Z
-updatedAt: 2026-12-20T18:06:14.028Z
+releaseUpdatedAt: 2026-12-25T18:40:32.049Z
+metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+starsUpdatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-25T18:40:32.049Z

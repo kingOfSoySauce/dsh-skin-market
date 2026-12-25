@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:frank6892103/dsh-WutheringWaves#a994c8d39e18f8314fdd61654f2b42f0ec933a39&path:/themes/aemeath
-  version: 0.3.2
-  commit: a994c8d39e18f8314fdd61654f2b42f0ec933a39
+  target: github:frank6892103/dsh-WutheringWaves#11b1e5f00e748917ddf42d21a0efd837f2e5abc2&path:/themes/aemeath
+  version: 0.3.3
+  commit: 11b1e5f00e748917ddf42d21a0efd837f2e5abc2
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -47,19 +47,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: a994c8d39e18f8314fdd61654f2b42f0ec933a39
-    packageVersion: 0.3.2
+    commit: 11b1e5f00e748917ddf42d21a0efd837f2e5abc2
+    packageVersion: 0.3.3
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-14T00:23:46.460Z
+    checkedAt: 2026-12-23T19:04:44.859Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 1
 featuredRank: 1174
-releaseUpdatedAt: 2026-11-14T00:23:47.125Z
-metadataUpdatedAt: 2026-11-14T00:23:47.125Z
+releaseUpdatedAt: 2026-12-25T18:40:32.049Z
+metadataUpdatedAt: 2026-12-25T18:40:32.049Z
 starsUpdatedAt: 2026-11-13T09:19:15.720Z
-updatedAt: 2026-11-14T00:23:47.125Z
+updatedAt: 2026-12-25T18:40:32.049Z

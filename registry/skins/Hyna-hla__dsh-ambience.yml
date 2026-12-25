@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Hyna-hla/dsh-ambience#6515f8d370fe7a73d34395179a11745128683f8c
+  target: github:Hyna-hla/dsh-ambience#d8c03f42c23c1ea500bcf1024e403618211961d5
   version: 1.1.1
-  commit: 6515f8d370fe7a73d34395179a11745128683f8c
+  commit: d8c03f42c23c1ea500bcf1024e403618211961d5
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -42,19 +42,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 6515f8d370fe7a73d34395179a11745128683f8c
+    commit: d8c03f42c23c1ea500bcf1024e403618211961d5
     packageVersion: 1.1.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-20T17:16:26.724Z
+    checkedAt: 2026-12-23T19:05:56.435Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 0
 featuredRank: 0
-releaseUpdatedAt: 2026-12-20T18:06:14.028Z
-metadataUpdatedAt: 2026-12-20T18:06:14.028Z
+releaseUpdatedAt: 2026-12-25T18:40:32.049Z
+metadataUpdatedAt: 2026-12-25T18:40:32.049Z
 starsUpdatedAt: 2026-10-27T05:10:00.000Z
-updatedAt: 2026-12-20T18:06:14.028Z
+updatedAt: 2026-12-25T18:40:32.049Z

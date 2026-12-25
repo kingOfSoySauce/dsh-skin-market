@@ -18,22 +18,13 @@ modes:
   - light
   - dark
 install:
-  target: github:gooosie/dsh-whale-bg#23a02157a4deb06717fd35717202e18524ea1589
-  version: 0.1.1
-  commit: 23a02157a4deb06717fd35717202e18524ea1589
+  target: github:gooosie/dsh-whale-bg#e9f16760daa267d355a03c4eca1fa714d421daca
+  version: 0.1.2
+  commit: e9f16760daa267d355a03c4eca1fa714d421daca
   desktop:
-    mode: managed
-    registry: npm
-    packageName: dsh-whale-bg
-    packageVersion: 0.1.1
-    integrity: sha512-RbmReOA+Ad4tIiGgd7vCH3d9WKx7F0vegltvDI3QVaju2jHjU4yoAQwI/5wE/FoS4f+6xotcGalWMYgEnshwFQ==
-  allowBuild: dsh-whale-bg@https://codeload.github.com/gooosie/dsh-whale-bg/tar.gz/23a02157a4deb06717fd35717202e18524ea1589
-  npm:
-    name: dsh-whale-bg
-    version: 0.1.1
-    integrity: sha512-RbmReOA+Ad4tIiGgd7vCH3d9WKx7F0vegltvDI3QVaju2jHjU4yoAQwI/5wE/FoS4f+6xotcGalWMYgEnshwFQ==
-    repository: https://github.com/gooosie/dsh-whale-bg
-    gitHead: 23a02157a4deb06717fd35717202e18524ea1589
+    mode: manual-only
+    reason: npm-package-not-found
+  allowBuild: dsh-whale-bg@https://codeload.github.com/gooosie/dsh-whale-bg/tar.gz/e9f16760daa267d355a03c4eca1fa714d421daca
 compatibility:
   dsh: 0.1.0-rc.6
   platform:
@@ -58,13 +49,13 @@ health:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: 23a02157a4deb06717fd35717202e18524ea1589
-    packageVersion: 0.1.1
+    commit: e9f16760daa267d355a03c4eca1fa714d421daca
+    packageVersion: 0.1.2
     scannerVersion: static-v2
     dshVersion: 0.1.0-rc.6
     mode: static
     result: unknown
-    checkedAt: 2026-12-15T09:56:33.643Z
+    checkedAt: 2026-12-25T18:43:13.821Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -73,7 +64,7 @@ license:
   commercialUse: true
 featuredRank: 104
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-15T09:56:34.583Z
-metadataUpdatedAt: 2026-12-15T09:56:34.583Z
+releaseUpdatedAt: 2026-12-25T18:43:14.604Z
+metadataUpdatedAt: 2026-12-25T18:43:14.604Z
 starsUpdatedAt: 2026-09-12T21:26:10.329Z
-updatedAt: 2026-12-15T09:56:34.583Z
+updatedAt: 2026-12-25T18:43:14.604Z

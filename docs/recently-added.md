@@ -8943,8 +8943,380 @@ GitHub：[CAPTAIN1275/dsh-ui-web](https://github.com/CAPTAIN1275/dsh-ui-web)
 <!-- DSH_SKIN_MARKET_AUTO_RECENT:START -->
 ## 自动同步更新
 
+<!-- dsh-auto-entry:weibaohui.dsh-matrix -->
+### 2026-12-26 · dsh-matrix
+
+作者：weibaohui
+
+dsh 插件 · 字符雨：三模式（黑客帝国英文数字 / 道法修仙篆体·嵌入霞鹜篆书 OFL / 甲骨卜辞·嵌入甲骨数据集 CC-BY 4.0）× 七种配色（经典绿/琥珀/赛博青/品红/鎏金/七彩轮转/七彩随机）× 金边发光，三轴自由组合；雨字可标老式注音符号；agent 流式 token 原文实时掺进雨里，雨势随活跃度起伏，透明度/速度/密度/深浅配色可调，双击清屏。
+
+GitHub：[weibaohui/dsh-matrix](https://github.com/weibaohui/dsh-matrix)
+
+<img src="https://cdn.jsdelivr.net/gh/weibaohui/dsh-matrix@main/docs/rain-dark.png" width="60%" alt="dsh-matrix">
+
+<!-- dsh-auto-entry:weibaohui.dsh-ambient -->
+### 2026-12-26 · dsh-ambient
+
+作者：weibaohui
+
+白噪音播放器：场景完全由音频根目录下的文件夹决定——有什么文件夹就有什么场景，有什么音频就播什么。点「执行下载」让 AI 在后台从 Wikimedia Commons 按 CC0/PD/CC BY 许可分门别类下载到对应文件夹（读 INDEX.md 防重复、完成自动刷新库）。顺序/随机/单曲循环/间歇四种播放模式，定时关支持 N 小时或指定时刻。宿主侧流式读取（Range 支持），不上传、不分发音频。
+
+GitHub：[weibaohui/dsh-ambient](https://github.com/weibaohui/dsh-ambient)
+
+<img src="https://foruda.gitee.com/images/1774880015525784725/4fd67005_77493.png" width="60%" alt="dsh-ambient">
+
+<!-- dsh-auto-entry:lengduan.dsh-815-skin -->
+### 2026-12-26 · dsh-815-skin
+
+作者：lengduan
+
+1945-08-15 世界名画 dsh皮肤
+
+GitHub：[lengduan/dsh-815-skin](https://github.com/lengduan/dsh-815-skin)
+
+<img src="https://raw.githubusercontent.com/lengduan/dsh-815-skin/761e3942738a0d1e3cdd4e974aef39b70570ffeb/assets/nanjing-surrender-chen-jian.jpg" width="60%" alt="dsh-815-skin">
+
+<!-- dsh-auto-entry:gooosie.dsh-whale-bg -->
+### 2026-12-26 · dsh-whale-bg
+
+作者：gooosie
+
+一个非官方的 DeepSeek Harness Web UI 背景插件，将 DeepSeek 鱼形轮廓重建为 由不同尺寸粒子组成的动态效果。
+
+GitHub：[gooosie/dsh-whale-bg](https://github.com/gooosie/dsh-whale-bg)
+
+<img src="https://raw.githubusercontent.com/gooosie/dsh-whale-bg/2746a7eacba5c0dde28e29d00b6b15f1f2894164/docs/assets/dsh-whale-bg-preview.gif" width="60%" alt="dsh-whale-bg">
+
+<!-- dsh-auto-entry:wanxi123w.dsh-theme-theresa -->
+### 2026-12-26 · @local/dsh-theme-theresa
+
+作者：wanxi123w
+
+特蕾西娅主题：象牙白 / 墨 / 淡玫瑰配色，整页背景图 + 毛玻璃 + 飘落花瓣
+
+GitHub：[wanxi123w/dsh-theme-theresa](https://github.com/wanxi123w/dsh-theme-theresa)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/wanxi123w__dsh-theme-theresa/4c87cff277af144b3c53d52d6d2720c539c37e48/home.png" width="60%" alt="@local/dsh-theme-theresa">
+
+<!-- dsh-auto-entry:renjie2026.dsh-theme-gallery -->
+### 2026-12-26 · dsh-theme-gallery
+
+作者：renjie2026
+
+A theme gallery for DeepSeek Harness (DSH): JSON-defined skins with full-screen coverage and sidebar scenery, a 15-swatch palette-picker card, a pet-widget card (7 registry-driven pets playing by the chat input), a mood-greeting card (a scrolling greeting on the title bar that rotates every 35 minutes), and a menu-collapse card that moves the panel entry into Settings, switched from the panel under the sidebar's Plugins icon — adding skins needs no code change
+
+GitHub：[renjie2026/dsh-theme-gallery](https://github.com/renjie2026/dsh-theme-gallery)
+
+<img src="https://raw.githubusercontent.com/renjie2026/dsh-theme-gallery/d3019ff56ba0e4a97fd5351fd0f6b2443b28d1e2/screenshots/builtin-light-with-shan-qing-ting-cai.png" width="60%" alt="dsh-theme-gallery">
+
+<!-- dsh-auto-entry:kleinklein0824.dsh.official.skin -->
+### 2026-12-26 · DSH 官网风格皮肤
+
+作者：kleinklein0824
+
+DeepSeek 官网风格皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色。官方同源动效正式命名为「鲸跃云澜」（Whale over Cloud Waves）：浅色首页保留官方原生自动播放与真实点击触发；浅色会话在内容下方使用同源图集，支持发送后、回复结束与预览触发，并遵循深色、减少动态等保护。1.3.4 起设置采用草稿并先校验，点击“保存设置”才生效，关闭面板会放弃未保存修改。继续声明支持 DSH ^0.3.0-rc.1，已发布到 npm 与 GitHub Release（v1.3.5）。
+
+GitHub：[kleinklein0824/dsh-official-skin](https://github.com/kleinklein0824/dsh-official-skin)
+
+<img src="https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/45380cfc5407833da0ffb15cd3b8a9c6632f0293/docs/preview-dark.png" width="60%" alt="DSH 官网风格皮肤">
+
+<!-- dsh-auto-entry:joeseesun.qiaomu-radio-dsh -->
+### 2026-12-26 · qiaomu-radio-dsh
+
+作者：joeseesun
+
+把 乔木电台 的五种播放器环境搬进 DeepSeek Harness：发现并收听全球直播电台， 让音乐陪着你工作与阅读。
+
+GitHub：[joeseesun/qiaomu-radio-dsh](https://github.com/joeseesun/qiaomu-radio-dsh)
+
+<img src="https://raw.githubusercontent.com/joeseesun/qiaomu-radio-dsh/490db5f81643407ab578a8f88639e7c1f31e62b9/docs/screenshots/braun-menu.png" width="60%" alt="qiaomu-radio-dsh">
+
+<!-- dsh-auto-entry:aaronkate.dsh-codex-appearance -->
+### 2026-12-26 · dsh-codex-appearance
+
+作者：AaronKate
+
+Eye-comfort appearance controls for DeepSeek Harness: five light themes, paper-grain texture, accent and background colours, fonts, type sizes, content width, contrast and motion.
+
+GitHub：[AaronKate/dsh-codex-appearance](https://github.com/AaronKate/dsh-codex-appearance)
+
+<img src="https://raw.githubusercontent.com/AaronKate/dsh-codex-appearance/085992962dc6f01383186c0e66015a2ab9d9fda9/assets/five-themes.png" width="60%" alt="dsh-codex-appearance">
+
+<!-- dsh-auto-entry:dsh-plugins.dsh-thought-buddy -->
+### 2026-12-26 · dsh-thought-buddy
+
+作者：dsh-plugins
+
+在「Deep diving...」状态提示前，放一只动态小伙伴——GrokBot 风格动画头像，状态文字还会同步打字机变换。
+
+GitHub：[dsh-plugins/dsh-thought-buddy](https://github.com/dsh-plugins/dsh-thought-buddy)
+
+<img src="https://raw.githubusercontent.com/dsh-plugins/dsh-thought-buddy/bb8f1aa5972aab844b0c9793f0793b34f4a486b8/docs/effect.gif" width="60%" alt="dsh-thought-buddy">
+
+<!-- dsh-auto-entry:alexpeng07.dsh-custom-plugin -->
+### 2026-12-26 · dsh-custom-plugin
+
+作者：AlexPeng07
+
+[](https://www.npmjs.com/package/@alexpeng/dsh-custom-plugin) [](LICENSE) [](#安装) [](https://www.typescriptlang.org) [](https://github.com/AlexPeng07/dsh-custom-plugin/actions/workflows/ci.yml) [](https://awesome-dsh-plugin.com)
+
+GitHub：[AlexPeng07/dsh-custom-plugin](https://github.com/AlexPeng07/dsh-custom-plugin)
+
+<img src="https://raw.githubusercontent.com/AlexPeng07/dsh-custom-plugin/1d470dfd6c7d48f1269f80650c473d0e70c769d7/docs/overview.png" width="60%" alt="dsh-custom-plugin">
+
+<!-- dsh-auto-entry:haoyueqin.deepseek-harness-background -->
+### 2026-12-26 · deepseek-harness-background
+
+作者：HaoyueQin
+
+DeepSeek Harness Background │ ├── timeline.tsx # 会话时间线导航轨（官方 ScrollNav 结构 × 本插件玻璃体系） │ ├── timeline-css.ts # 时间线样式（dsbt- 前缀，官方度量）
+
+GitHub：[HaoyueQin/deepseek-harness-background](https://github.com/HaoyueQin/deepseek-harness-background)
+
+<img src="https://raw.githubusercontent.com/HaoyueQin/deepseek-harness-background/55e252f10c3070388f55deb1477a15557859f66b/docs/images/home.jpg" width="60%" alt="deepseek-harness-background">
+
+<!-- dsh-auto-entry:tpmoonchefryan.dsh-joi-channel-theme -->
+### 2026-12-26 · dsh-joi-channel-theme
+
+作者：tpmoonchefryan
+
+轴伊 Joi 双衣装主题：Flowers 与 Library 是各自成套的明暗令牌体系，新会话页有立绘与趴在标题上的鲸鱼娘，输入框上方两只 Q 版角色随本回合状态换表情，侧栏字标换成二人合影，上下文占用由一颗渐熟的橘子表示；第三张卡可在保持插件安装的前提下切回 DeepSeek 原生外观。
+
+GitHub：[tpmoonchefryan/dsh-joi-channel-theme](https://github.com/tpmoonchefryan/dsh-joi-channel-theme)
+
+<img src="https://raw.githubusercontent.com/tpmoonchefryan/dsh-joi-channel-theme/2df174ba43fced995bc0fb7a24535db470e7dbc2/docs/new-chat-flowers.png" width="60%" alt="dsh-joi-channel-theme">
+
+<!-- dsh-auto-entry:tkingxiao.dsh.any.background -->
+### 2026-12-26 · 主题色与壁纸
+
+作者：Tkingxiao
+
+用 PS 式色轮或取色器定主题色，实时生成 30+ 个设计令牌；背景可放图片、视频（磁盘持久化 + HTTP Range）或网格渐变/Shader/几何生成图，六套预设之外还能逐面调不透明度与模糊，壁纸池按刷新/时/日/周轮换并支持昼夜切换。
+
+GitHub：[Tkingxiao/dsh-any-background](https://github.com/Tkingxiao/dsh-any-background)
+
+<img src="https://raw.githubusercontent.com/Tkingxiao/dsh-any-background/8a50d6576ab4727ea4654a6fb65821465e5ec60a/example_img/image.png" width="60%" alt="主题色与壁纸">
+
+<!-- dsh-auto-entry:zhu1090093659.dsh-pet -->
+### 2026-12-26 · dsh-pet
+
+作者：zhu1090093659
+
+Multi-pet companion plugin for the DSH Web GUI：registry 驱动的浮层桌宠，支持状态反应、命名、投喂、互动和亲密度。
+
+GitHub：[zhu1090093659/dsh-pet](https://github.com/zhu1090093659/dsh-pet)
+
+<img src="https://raw.githubusercontent.com/zhu1090093659/dsh-pet/d19284a539618e5eadb6c263d842008a2b600bb0/assets/whale-refined/previews/idle.gif" width="60%" alt="dsh-pet">
+
+<!-- dsh-auto-entry:webkubor.dsh-bloom-theme -->
+### 2026-12-26 · dsh-bloom-theme
+
+作者：webkubor
+
+DeepSeek Harness (DSH) 主题插件：Bloom 莫兰迪配色 4 变体，OKLCH 调色，明暗双主题，顶栏一键切换，全部达 WCAG AA
+
+GitHub：[webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme)
+
+<img src="https://raw.githubusercontent.com/webkubor/dsh-bloom-theme/b356a6819bcf810755bc29fc0c2256b11f711f82/assets/screenshots/ui-sage-light.png" width="60%" alt="dsh-bloom-theme">
+
+<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
+### 2026-12-26 · dsh-claude-style
+
+作者：Nwflower
+
+Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
+
+GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
+
+<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
+
+<!-- dsh-auto-entry:elysia395.dsh-wallpaper-engine -->
+### 2026-12-26 · dsh-wallpaper-engine
+
+作者：elysia395
+
+一个 DSH bundle，把你电脑上的 Wallpaper Engine 壁纸变成 DSH 网页界面（dsh web）的背景。
+
+GitHub：[elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)
+
+<img src="https://raw.githubusercontent.com/elysia395/dsh-wallpaper-engine/ae734a2c80ca04099b793f8ce8a182bcb5ad8f79/docs/images/main-interface.gif" width="60%" alt="dsh-wallpaper-engine">
+
+<!-- dsh-auto-entry:small-tailqwq.orca-link -->
+### 2026-12-26 · 虎鲸链路
+
+作者：Small-tailqwq
+
+DSH Web 虎鲸链路皮肤：珍珠白机械舱、黑曜虎鲸操作员与电蓝链路信号，包含亮暗双场景、直角 UI、状态角色和动态定价信号。
+
+GitHub：[Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Small-tailqwq__dsh-deep-whale--orca-link/b693d2c224a0a6fb5b621e7cc1284f20d9849c1c/preset-orca-link-dark.gif" width="60%" alt="虎鲸链路">
+
+<!-- dsh-auto-entry:small-tailqwq.maid-atelier -->
+### 2026-12-26 · 深海女仆工坊
+
+作者：Small-tailqwq
+
+DSH Web 鲸鱼娘皮肤系列（深海女仆工坊 maid-atelier）。
+
+GitHub：[Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale)
+
+<img src="https://raw.githubusercontent.com/Small-tailqwq/dsh-deep-whale/d9bb4989c941d4d1d5cee1fa8388f2d14f0a771b/maid-atelier/preview/light.webp" width="60%" alt="深海女仆工坊">
+
+<!-- dsh-auto-entry:huanlinoto.dsh-plugin-better-sidebar-plugin-audio -->
+### 2026-12-26 · dsh-plugin-better-sidebar-plugin-audio
+
+作者：HuanLinOTO
+
+给 dsh-better-sidebar 的音频预览：在 DSH 右侧栏里直接播放音频，看波形、拖进度、量选区、查实时频谱与全曲频谱图。
+
+GitHub：[HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio](https://github.com/HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio)
+
+<img src="https://raw.githubusercontent.com/HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio/9e59a980a6da85b92697412b8c239bdf5d6bbf66/dev/shot-waveform.png" width="60%" alt="dsh-plugin-better-sidebar-plugin-audio">
+
+<!-- dsh-auto-entry:hyna.hla.dsh.ambience -->
+### 2026-12-26 · dsh-ambience
+
+作者：Hyna-hla
+
+DSH 氛围插件：可自主淡化的自定义图片背景（JPG/PNG/WebP，不遮挡 UI）+ 背景音乐播放器（FLAC/MP3/WAV/M4A，音量 0-200%，播放列表/循环/随机）+ 10 段专业均衡器（预设/预放大/旁路），右下角悬浮条展开面板；v1.1 增加设置页入口，v1.1.1 修复大图导入被静默丢弃的问题。
+
+GitHub：[Hyna-hla/dsh-ambience](https://github.com/Hyna-hla/dsh-ambience)
+
+<!-- dsh-auto-entry:km5473.dsh.customizable.theme -->
+### 2026-12-26 · 外观全项自定义
+
+作者：km5473
+
+外观全项自定义：壁纸、明暗两套各 19 个颜色项、主题名/描述/欢迎语、浅深双名称与六个表情位全部可改，支持配置导出导入；另带 AI 生成配色（传立绘、填提示词、粘回 JSON 自动配好 19 色）与聊天框高斯/高级模糊开关。
+
+GitHub：[km5473/dsh-customizable-theme](https://github.com/km5473/dsh-customizable-theme)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/km5473__dsh-customizable-theme/8721d8c2718380043f84cd61e1d8e49ea56bddb4/home.png" width="60%" alt="外观全项自定义">
+
+<!-- dsh-auto-entry:luweiyabo.dsh-whale-pet -->
+### 2026-12-26 · dsh-whale-pet
+
+作者：luweiyabo
+
+A floating whale desktop pet for the DeepSeek Harness Web UI: 95 categorized animations, event-aware actions, custom uploads, click reactions, dragging and screen wandering.
+
+GitHub：[luweiyabo/dsh-whale-pet](https://github.com/luweiyabo/dsh-whale-pet)
+
+<img src="https://raw.githubusercontent.com/luweiyabo/dsh-whale-pet/b61b445e6be05a732fc6738b825240aeffdf6769/docs/images/screenshots/action-browser.png" width="60%" alt="dsh-whale-pet">
+
+<!-- dsh-auto-entry:nlqh7.dsh-beautify -->
+### 2026-12-26 · dsh-beautify
+
+作者：nlqh7
+
+DeepSeek Harness 完整美化包：本地主题换肤（不联网）+ Wallpaper Engine 动态壁纸 + 自定义主题，一个插件搞定，设置页统一管理。
+
+GitHub：[nlqh7/dsh-beautify](https://github.com/nlqh7/dsh-beautify)
+
+<img src="https://raw.githubusercontent.com/nlqh7/dsh-beautify/c7a215c98977454d92414a789b958d6b8077c667/docs/screenshots/01-three-babies.png" width="60%" alt="dsh-beautify">
+
+<!-- dsh-auto-entry:orderg-x.dsh-video-preview -->
+### 2026-12-26 · dsh-video-preview
+
+作者：OrderG-X
+
+让 DSH（DeepSeek Harness）的对话流里直接播放本地视频 / 音频：模型录屏、转码、配音生成的文件，回合结束时播放器自动出现在回复正下方——Claude 桌面端 / Codex 同款位置，不用点任何东西，也不用模型专门调工具。说一句「播一下 /Movies/a.mp4」也行。
+
+GitHub：[OrderG-X/dsh-video-preview](https://github.com/OrderG-X/dsh-video-preview)
+
+<img src="https://raw.githubusercontent.com/OrderG-X/dsh-video-preview/7351b414ce84e296c6d8b1a0b0cfd18906f7b3e1/assets/demo.gif" width="60%" alt="dsh-video-preview">
+
+<!-- dsh-auto-entry:rainpomelo.deepseek-harness-liquid-glass-theme -->
+### 2026-12-26 · deepseek-harness-liquid-glass-theme
+
+作者：Rainpomelo
+
+DeepSeek Harness - 液态玻璃与动态壁纸主题 (Liquid Glass Theme)
+
+GitHub：[Rainpomelo/deepseek-harness-liquid-glass-theme](https://github.com/Rainpomelo/deepseek-harness-liquid-glass-theme)
+
+<img src="https://raw.githubusercontent.com/Rainpomelo/deepseek-harness-liquid-glass-theme/635ac827bfea03795339d873856d532cd94d7d2c/docs/images/live_wallpaper_demo.gif" width="60%" alt="deepseek-harness-liquid-glass-theme">
+
+<!-- dsh-auto-entry:sddft97.dsh-client-ui-skin-verdandi -->
+### 2026-12-26 · dsh-client-ui-skin-verdandi
+
+作者：Sddft97
+
+薇儿丹蒂 · 纯白圣誓
+
+GitHub：[Sddft97/dsh-client-ui-skin-verdandi](https://github.com/Sddft97/dsh-client-ui-skin-verdandi)
+
+<img src="https://raw.githubusercontent.com/Sddft97/dsh-client-ui-skin-verdandi/62a8010869209ff38edfd3acd6c917c6f05b1786/preview/light.png" width="60%" alt="dsh-client-ui-skin-verdandi">
+
+<!-- dsh-auto-entry:sovero.dsh-ocean-theme -->
+### 2026-12-26 · dsh-ocean-theme
+
+作者：Sovero
+
+Тема «Океан» для DSH / Ocean theme for DSH: animated ocean under the interface, fish schools, whales, sharks, jellyfish, kelp and a wrecked ship; pointer movement disturbs the water surface.
+
+GitHub：[Sovero/dsh_plugins](https://github.com/Sovero/dsh_plugins)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Sovero__dsh_plugins--dsh-ocean-theme/cf4864c10da496272b483e10d51839372c65713d/home.png" width="60%" alt="dsh-ocean-theme">
+
+<!-- dsh-auto-entry:under-the-ocean.packages-dsh-cyrene -->
+### 2026-12-26 · 昔涟主题
+
+作者：under-the-ocean
+
+昔涟（Cyrene）主题与桌宠：珍珠白粉配色、Live2D 桌宠、粒子背景、渐变底和可折叠配置卡。
+
+GitHub：[under-the-ocean/dsh-plugin-cyrene](https://github.com/under-the-ocean/dsh-plugin-cyrene)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/under-the-ocean__dsh-plugin-cyrene--packages--dsh-cyrene/4824aab1ffaf5d3f195ab8b68b32c31e206f99b7/home.png" width="60%" alt="昔涟主题">
+
+<!-- dsh-auto-entry:vb2250158.dsh-theme-blue -->
+### 2026-12-26 · dsh-theme-blue
+
+作者：vb2250158
+
+Private blue theme foundation for the DeepSeek Harness web client
+
+GitHub：[vb2250158/dsh-theme-blue](https://github.com/vb2250158/dsh-theme-blue)
+
+<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/vb2250158__dsh-theme-blue/8c99978daf6ba97314652350802dc3445c265efc/home.png" width="60%" alt="dsh-theme-blue">
+
+<!-- dsh-auto-entry:yanzwzz.dsh-whale-girl-pet -->
+### 2026-12-26 · dsh-whale-girl-pet
+
+作者：yanzwzz
+
+🐋 DeepSeek 娘桌宠：住进 DeepSeek Harness Web 界面的蓝发鲸鱼女仆。工作链路（开工/轮播/收工庆祝）、任务完成统计气泡（用时/消耗/花费）、会话与单轮费用 pill（缓存命中/未命中/输出三桶 + 谷峰）、📊 分时段花费看板（北京小时·日趋势、三桶堆叠柱、缓存命中率、可拖动缩放）、睡眠系统、时间感知、余额/天气/喂食按钮与完整设置面板。A whale-girl desktop pet for the DeepSeek Harness Web UI.
+
+GitHub：[yanzwzz/dsh-whale-girl-pet](https://github.com/yanzwzz/dsh-whale-girl-pet)
+
+<img src="https://raw.githubusercontent.com/yanzwzz/dsh-whale-girl-pet/b5ce53cfa87b9fc669eef2aabe64946bb77adb72/assets/preview/preview-idle.gif" width="60%" alt="dsh-whale-girl-pet">
+
+<!-- dsh-auto-entry:yasneg616.marathon-like-deepseek-harness-skin -->
+### 2026-12-26 · Marathon 工业酸
+
+作者：yasneg616
+
+Marathon 风格的工业风 DSH 皮肤：调色板驱动的动效、随机 Max 效果，以及紧凑的工作区切换。
+
+GitHub：[yasneg616/marathon-like-deepseek-harness-skin](https://github.com/yasneg616/marathon-like-deepseek-harness-skin)
+
+<img src="https://raw.githubusercontent.com/yasneg616/marathon-like-deepseek-harness-skin/d95c5e344d223bd7f7a1cef04b8e42202764a1b2/docs/media/overview.jpg" width="60%" alt="Marathon 工业酸">
+
+<!-- dsh-auto-entry:yuanyihy.deepseek-media-gallery -->
+### 2026-12-26 · deepseek-media-gallery
+
+作者：yuanyiHY
+
+DSH（cordis）插件：把一个媒体目录里的图片/视频列成画廊 —— 预览、Range 播放、下载到桌面、删除。入口是侧边栏底部的按钮，打开一个半透明弹出窗口（不占中央聊天区）。
+
+GitHub：[yuanyiHY/deepseek-media-gallery](https://github.com/yuanyiHY/deepseek-media-gallery)
+
+<img src="https://raw.githubusercontent.com/yuanyiHY/deepseek-media-gallery/c84a6f80aa1348713e375e2ec9f3f2f314609851/assets/screenshot-1.png" width="60%" alt="deepseek-media-gallery">
+
 <!-- dsh-auto-entry:yyyyyylor.dsh-asuka-school-theme -->
-### 2026-12-23 · dsh-asuka-school-theme
+### 2026-12-26 · dsh-asuka-school-theme
 
 作者：Yyyyyylor
 
@@ -8953,6 +9325,17 @@ GitHub：[CAPTAIN1275/dsh-ui-web](https://github.com/CAPTAIN1275/dsh-ui-web)
 GitHub：[Yyyyyylor/dsh-asuka-school-theme](https://github.com/Yyyyyylor/dsh-asuka-school-theme)
 
 <img src="https://raw.githubusercontent.com/Yyyyyylor/dsh-asuka-school-theme/905423054241cd3c5200b23387f9f7d4b7314d9d/docs/images/theme-asuka-preview.png" width="60%" alt="dsh-asuka-school-theme">
+
+<!-- dsh-auto-entry:zdjmrq.dsh.shadertoy.skin -->
+### 2026-12-26 · ShaderToy 背景
+
+作者：zdjmrq
+
+实时 ShaderToy 背景皮肤：零依赖 WebGL2 播放器加背景库与玻璃壳界面，自带 15 个预设（3 个自写 MIT、11 个第三方作品、1 个变体）；支持粘贴代码、多文件项目与本地目录导入，背景参数与自定义预设写入 shader-skin.json。
+
+GitHub：[zdjmrq/dsh-shadertoy-skin](https://github.com/zdjmrq/dsh-shadertoy-skin)
+
+<img src="https://raw.githubusercontent.com/zdjmrq/dsh-shadertoy-skin/02b919c8bbd74b6422d01bff3ee251a9a963b1c7/docs/market/01-rain-window.png" width="60%" alt="ShaderToy 背景">
 
 <!-- dsh-auto-entry:sundusk.dsh-yu-pet -->
 ### 2026-12-23 · dsh-yu-pet
@@ -8976,17 +9359,6 @@ GitHub：[bblike/dsh-plugin-odette](https://github.com/bblike/dsh-plugin-odette)
 
 <img src="https://raw.githubusercontent.com/bblike/dsh-plugin-odette/e8014e7b32daa8b23b2847d75e05f16ee4263ae9/assets/preview.png" width="60%" alt="dsh-plugin-odette">
 
-<!-- dsh-auto-entry:km5473.dsh.customizable.theme -->
-### 2026-12-23 · 外观全项自定义
-
-作者：km5473
-
-外观全项自定义：壁纸、明暗两套各 19 个颜色项、主题名/描述/欢迎语、浅深双名称与六个表情位全部可改，支持配置导出导入；另带 AI 生成配色（传立绘、填提示词、粘回 JSON 自动配好 19 色）与聊天框高斯/高级模糊开关。
-
-GitHub：[km5473/dsh-customizable-theme](https://github.com/km5473/dsh-customizable-theme)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/km5473__dsh-customizable-theme/8721d8c2718380043f84cd61e1d8e49ea56bddb4/home.png" width="60%" alt="外观全项自定义">
-
 <!-- dsh-auto-entry:laoduu.deepseek-harness-yizi-themes -->
 ### 2026-12-23 · DeepSeek-Harness-yizi-themes
 
@@ -8998,39 +9370,6 @@ GitHub：[laoduu/DeepSeek-Harness-yizi-themes](https://github.com/laoduu/DeepSee
 
 <img src="https://raw.githubusercontent.com/laoduu/DeepSeek-Harness-yizi-themes/3dd64aad10a9da4f7a30a35718184b626c5d9bfe/assets/dsh-yizi-themes.png" width="60%" alt="DeepSeek-Harness-yizi-themes">
 
-<!-- dsh-auto-entry:alexpeng07.dsh-custom-plugin -->
-### 2026-12-23 · dsh-custom-plugin
-
-作者：AlexPeng07
-
-[](https://www.npmjs.com/package/@alexpeng/dsh-custom-plugin) [](LICENSE) [](#安装) [](https://www.typescriptlang.org) [](https://github.com/AlexPeng07/dsh-custom-plugin/actions/workflows/ci.yml) [](https://awesome-dsh-plugin.com)
-
-GitHub：[AlexPeng07/dsh-custom-plugin](https://github.com/AlexPeng07/dsh-custom-plugin)
-
-<img src="https://raw.githubusercontent.com/AlexPeng07/dsh-custom-plugin/1d470dfd6c7d48f1269f80650c473d0e70c769d7/docs/overview.png" width="60%" alt="dsh-custom-plugin">
-
-<!-- dsh-auto-entry:tpmoonchefryan.dsh-joi-channel-theme -->
-### 2026-12-23 · dsh-joi-channel-theme
-
-作者：tpmoonchefryan
-
-轴伊 Joi 双衣装主题：Flowers 与 Library 是各自成套的明暗令牌体系，新会话页有立绘与趴在标题上的鲸鱼娘，输入框上方两只 Q 版角色随本回合状态换表情，侧栏字标换成二人合影，上下文占用由一颗渐熟的橘子表示；第三张卡可在保持插件安装的前提下切回 DeepSeek 原生外观。
-
-GitHub：[tpmoonchefryan/dsh-joi-channel-theme](https://github.com/tpmoonchefryan/dsh-joi-channel-theme)
-
-<img src="https://raw.githubusercontent.com/tpmoonchefryan/dsh-joi-channel-theme/2df174ba43fced995bc0fb7a24535db470e7dbc2/docs/new-chat-flowers.png" width="60%" alt="dsh-joi-channel-theme">
-
-<!-- dsh-auto-entry:zhu1090093659.dsh-pet -->
-### 2026-12-23 · dsh-pet
-
-作者：zhu1090093659
-
-Multi-pet companion plugin for the DSH Web GUI：registry 驱动的浮层桌宠，支持状态反应、命名、投喂、互动和亲密度。
-
-GitHub：[zhu1090093659/dsh-pet](https://github.com/zhu1090093659/dsh-pet)
-
-<img src="https://raw.githubusercontent.com/zhu1090093659/dsh-pet/d19284a539618e5eadb6c263d842008a2b600bb0/assets/whale-refined/previews/idle.gif" width="60%" alt="dsh-pet">
-
 <!-- dsh-auto-entry:zkforge.dsh-claude-desktop-theme -->
 ### 2026-12-23 · dsh-claude-desktop-theme
 
@@ -9041,17 +9380,6 @@ GitHub：[zhu1090093659/dsh-pet](https://github.com/zhu1090093659/dsh-pet)
 GitHub：[zkforge/dsh-claude-desktop-theme](https://github.com/zkforge/dsh-claude-desktop-theme)
 
 <img src="https://raw.githubusercontent.com/zkforge/dsh-claude-desktop-theme/e6131a700142a3d003e1539219a2b6193220b476/assets/screenshots/fullscreen-light.webp" width="60%" alt="dsh-claude-desktop-theme">
-
-<!-- dsh-auto-entry:nwflower.dsh-claude-style -->
-### 2026-12-23 · dsh-claude-style
-
-作者：Nwflower
-
-Claude Code Desktop theme for DeepSeek Harness：复刻 Claude Code Desktop 风格与交互体验的主题插件。
-
-GitHub：[Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
-
-<img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/d3a511b51e2eebdfc41952135a02d8f2752032a6/docs/screenshots/claude-home-light.png" width="60%" alt="dsh-claude-style">
 
 <!-- dsh-auto-entry:ash-qw.dsh-theme-prts -->
 ### 2026-12-23 · dsh-theme-prts
@@ -9074,28 +9402,6 @@ GitHub：[ash-qw/dsh-theme-prts](https://github.com/ash-qw/dsh-theme-prts)
 GitHub：[d-dev0101/open-sea-skin](https://github.com/d-dev0101/open-sea-skin)
 
 <img src="https://raw.githubusercontent.com/d-dev0101/open-sea-skin/2437d80a96de4124c54fbe89872fa7090103f025/docs/screenshots/harness-dark-overview-40.gif" width="60%" alt="Open Sea 海洋皮肤">
-
-<!-- dsh-auto-entry:sovero.dsh-ocean-theme -->
-### 2026-12-23 · dsh-ocean-theme
-
-作者：Sovero
-
-Тема «Океан» для DSH / Ocean theme for DSH: animated ocean under the interface, fish schools, whales, sharks, jellyfish, kelp and a wrecked ship; pointer movement disturbs the water surface.
-
-GitHub：[Sovero/dsh_plugins](https://github.com/Sovero/dsh_plugins)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Sovero__dsh_plugins--dsh-ocean-theme/cf4864c10da496272b483e10d51839372c65713d/home.png" width="60%" alt="dsh-ocean-theme">
-
-<!-- dsh-auto-entry:yuanyihy.deepseek-media-gallery -->
-### 2026-12-23 · deepseek-media-gallery
-
-作者：yuanyiHY
-
-DSH（cordis）插件：把一个媒体目录里的图片/视频列成画廊 —— 预览、Range 播放、下载到桌面、删除。入口是侧边栏底部的按钮，打开一个半透明弹出窗口（不占中央聊天区）。
-
-GitHub：[yuanyiHY/deepseek-media-gallery](https://github.com/yuanyiHY/deepseek-media-gallery)
-
-<img src="https://raw.githubusercontent.com/yuanyiHY/deepseek-media-gallery/c84a6f80aa1348713e375e2ec9f3f2f314609851/assets/screenshot-1.png" width="60%" alt="deepseek-media-gallery">
 
 <!-- dsh-auto-entry:ahian-lee.dsh-bliss-glass -->
 ### 2026-12-21 · dsh-bliss-glass
@@ -9130,15 +9436,6 @@ GitHub：[ayauta/dsh-music-player](https://github.com/ayauta/dsh-music-player)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/ayauta__dsh-music-player/2af45a2e9b32a103876a749ed32711fe21bc3535/home.png" width="60%" alt="本地 Hi-Res 音乐库">
 
-<!-- dsh-auto-entry:hyna.hla.dsh.ambience -->
-### 2026-12-21 · dsh-ambience
-
-作者：Hyna-hla
-
-DSH 氛围插件：可自主淡化的自定义图片背景（JPG/PNG/WebP，不遮挡 UI）+ 背景音乐播放器（FLAC/MP3/WAV/M4A，音量 0-200%，播放列表/循环/随机）+ 10 段专业均衡器（预设/预放大/旁路），右下角悬浮条展开面板；v1.1 增加设置页入口，v1.1.1 修复大图导入被静默丢弃的问题。
-
-GitHub：[Hyna-hla/dsh-ambience](https://github.com/Hyna-hla/dsh-ambience)
-
 <!-- dsh-auto-entry:la-sandrone.packages-dsh-sandrone-ui-patches -->
 ### 2026-12-21 · dsh-sandrone-ui-patches
 
@@ -9161,17 +9458,6 @@ GitHub：[lisongxuan/ds-hentai](https://github.com/lisongxuan/ds-hentai)
 
 <img src="https://raw.githubusercontent.com/lisongxuan/ds-hentai/ce8442c8c113a3dcebe80449628724799fba2e1c/docs/preview.png" width="60%" alt="ds-hentai">
 
-<!-- dsh-auto-entry:luweiyabo.dsh-whale-pet -->
-### 2026-12-21 · dsh-whale-pet
-
-作者：luweiyabo
-
-A floating whale desktop pet for the DeepSeek Harness Web UI: 95 categorized animations, event-aware actions, custom uploads, click reactions, dragging and screen wandering.
-
-GitHub：[luweiyabo/dsh-whale-pet](https://github.com/luweiyabo/dsh-whale-pet)
-
-<img src="https://raw.githubusercontent.com/luweiyabo/dsh-whale-pet/b61b445e6be05a732fc6738b825240aeffdf6769/docs/images/screenshots/action-browser.png" width="60%" alt="dsh-whale-pet">
-
 <!-- dsh-auto-entry:mrmolabs.dsh-yorha-ui -->
 ### 2026-12-21 · dsh-yorha-ui
 
@@ -9193,28 +9479,6 @@ GitHub：[MrmoLabs/dsh-yorha-ui](https://github.com/MrmoLabs/dsh-yorha-ui)
 GitHub：[nagisa-win/dsh-animal-island-theme](https://github.com/nagisa-win/dsh-animal-island-theme)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/nagisa-win__dsh-animal-island-theme/96ddea7a1b774ced76a7b3e0c60bab4716175f27/home.png" width="60%" alt="动物岛主题">
-
-<!-- dsh-auto-entry:orderg-x.dsh-video-preview -->
-### 2026-12-21 · dsh-video-preview
-
-作者：OrderG-X
-
-让 DSH（DeepSeek Harness）的对话流里直接播放本地视频 / 音频：模型录屏、转码、配音生成的文件，回合结束时播放器自动出现在回复正下方——Claude 桌面端 / Codex 同款位置，不用点任何东西，也不用模型专门调工具。说一句「播一下 /Movies/a.mp4」也行。
-
-GitHub：[OrderG-X/dsh-video-preview](https://github.com/OrderG-X/dsh-video-preview)
-
-<img src="https://raw.githubusercontent.com/OrderG-X/dsh-video-preview/7351b414ce84e296c6d8b1a0b0cfd18906f7b3e1/assets/demo.gif" width="60%" alt="dsh-video-preview">
-
-<!-- dsh-auto-entry:vb2250158.dsh-theme-blue -->
-### 2026-12-21 · dsh-theme-blue
-
-作者：vb2250158
-
-Private blue theme foundation for the DeepSeek Harness web client
-
-GitHub：[vb2250158/dsh-theme-blue](https://github.com/vb2250158/dsh-theme-blue)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/vb2250158__dsh-theme-blue/8c99978daf6ba97314652350802dc3445c265efc/home.png" width="60%" alt="dsh-theme-blue">
 
 <!-- dsh-auto-entry:victor10035445.dsh-v-theme -->
 ### 2026-12-21 · dsh-v-theme
@@ -9249,17 +9513,6 @@ GitHub：[yannicksong0106/dsh-550c-skin](https://github.com/yannicksong0106/dsh-
 
 <img src="https://raw.githubusercontent.com/yannicksong0106/dsh-550c-skin/b568ad529cceda4ae57be6f07b722a2d4cd82e20/docs/preview-amber.png" width="60%" alt="550C">
 
-<!-- dsh-auto-entry:yanzwzz.dsh-whale-girl-pet -->
-### 2026-12-21 · dsh-whale-girl-pet
-
-作者：yanzwzz
-
-🐋 DeepSeek 娘桌宠：住进 DeepSeek Harness Web 界面的蓝发鲸鱼女仆。工作链路（开工/轮播/收工庆祝）、任务完成统计气泡（用时/消耗/花费）、会话与单轮费用 pill（缓存命中/未命中/输出三桶 + 谷峰）、📊 分时段花费看板（北京小时·日趋势、三桶堆叠柱、缓存命中率、可拖动缩放）、睡眠系统、时间感知、余额/天气/喂食按钮与完整设置面板。A whale-girl desktop pet for the DeepSeek Harness Web UI.
-
-GitHub：[yanzwzz/dsh-whale-girl-pet](https://github.com/yanzwzz/dsh-whale-girl-pet)
-
-<img src="https://raw.githubusercontent.com/yanzwzz/dsh-whale-girl-pet/b5ce53cfa87b9fc669eef2aabe64946bb77adb72/assets/preview/preview-idle.gif" width="60%" alt="dsh-whale-girl-pet">
-
 <!-- dsh-auto-entry:yunxiiqwq.maid-whale-webui -->
 ### 2026-12-21 · maid-whale-webui
 
@@ -9282,28 +9535,6 @@ GitHub：[Zalpha263/dsh-ui-beautify](https://github.com/Zalpha263/dsh-ui-beautif
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Zalpha263__dsh-ui-beautify/c3fd6f0ece9d4d262a236c400d0789e3738c3afc/home.png" width="60%" alt="dsh-ui-beautify">
 
-<!-- dsh-auto-entry:kleinklein0824.dsh.official.skin -->
-### 2026-12-19 · DSH 官网风格皮肤
-
-作者：kleinklein0824
-
-DeepSeek 官网风格皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题，单一按钮同步宿主外观设置及标题栏配色；1.1.10 修复 DSH 0.3.0-rc.4 下隐藏常驻对话框误暂停背景动画的问题，已在真实 0.3.0-rc.4 Desktop profile 验证粒子交互并通过 35 项界面回归，声明支持 DSH ^0.3.0-rc.1。1.1.11 与 1.1.10 的运行时代码相同，同步了发布后的 README、CHANGELOG 与兼容记录；最新 1.1.11 已发布到 npm 与 GitHub Release（v1.1.11），市场当前固定安装版本仍为 1.1.9，待维护者刷新发行记录。
-
-GitHub：[kleinklein0824/dsh-official-skin](https://github.com/kleinklein0824/dsh-official-skin)
-
-<img src="https://raw.githubusercontent.com/kleinklein0824/dsh-official-skin/fcb3d640561b329cd827c6935edc581db02f0320/docs/preview-dark.png" width="60%" alt="DSH 官网风格皮肤">
-
-<!-- dsh-auto-entry:joeseesun.qiaomu-radio-dsh -->
-### 2026-12-19 · qiaomu-radio-dsh
-
-作者：joeseesun
-
-把 乔木电台 的五种播放器环境搬进 DeepSeek Harness：发现并收听全球直播电台， 让音乐陪着你工作与阅读。
-
-GitHub：[joeseesun/qiaomu-radio-dsh](https://github.com/joeseesun/qiaomu-radio-dsh)
-
-<img src="https://raw.githubusercontent.com/joeseesun/qiaomu-radio-dsh/490db5f81643407ab578a8f88639e7c1f31e62b9/docs/screenshots/braun-menu.png" width="60%" alt="qiaomu-radio-dsh">
-
 <!-- dsh-auto-entry:jiangnanquan.dsh-ux -->
 ### 2026-12-19 · dsh-ux
 
@@ -9314,17 +9545,6 @@ DSH web 界面增强：Solarized 浅色主题 + Maple Mono 字体、紧凑对话
 GitHub：[jiangnanquan/dsh-ux](https://github.com/jiangnanquan/dsh-ux)
 
 <img src="https://raw.githubusercontent.com/jiangnanquan/dsh-ux/9a2a16c57e05b051fc05ceea26cbcef90af60546/screenshot.png" width="60%" alt="dsh-ux">
-
-<!-- dsh-auto-entry:yasneg616.marathon-like-deepseek-harness-skin -->
-### 2026-12-19 · Marathon 工业酸
-
-作者：yasneg616
-
-Marathon 风格的工业风 DSH 皮肤：调色板驱动的动效、随机 Max 效果，以及紧凑的工作区切换。
-
-GitHub：[yasneg616/marathon-like-deepseek-harness-skin](https://github.com/yasneg616/marathon-like-deepseek-harness-skin)
-
-<img src="https://raw.githubusercontent.com/yasneg616/marathon-like-deepseek-harness-skin/d95c5e344d223bd7f7a1cef04b8e42202764a1b2/docs/media/overview.jpg" width="60%" alt="Marathon 工业酸">
 
 <!-- dsh-auto-entry:alycestocking.dsh-yukimi-theme -->
 ### 2026-12-19 · 佐城雪美主题
@@ -9348,17 +9568,6 @@ GitHub：[conafun/dsh-music-plus](https://github.com/conafun/dsh-music-plus)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/conafun__dsh-music-plus/aeb6c74ffa2e26e18da668cc247fd75796a8b3e0/home.png" width="60%" alt="dsh-music-plus">
 
-<!-- dsh-auto-entry:small-tailqwq.orca-link -->
-### 2026-12-19 · 虎鲸链路
-
-作者：Small-tailqwq
-
-DSH Web 虎鲸链路皮肤：珍珠白机械舱、黑曜虎鲸操作员与电蓝链路信号，包含亮暗双场景、直角 UI、状态角色和动态定价信号。
-
-GitHub：[Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Small-tailqwq__dsh-deep-whale--orca-link/b693d2c224a0a6fb5b621e7cc1284f20d9849c1c/preset-orca-link-dark.gif" width="60%" alt="虎鲸链路">
-
 <!-- dsh-auto-entry:sutera-diffusus.dsh-whale-musume -->
 ### 2026-12-19 · dsh-whale-musume
 
@@ -9381,17 +9590,6 @@ GitHub：[jungenius-stack/dsh-zcode-ui](https://github.com/jungenius-stack/dsh-z
 
 <img src="https://raw.githubusercontent.com/jungenius-stack/dsh-zcode-ui/85551e89c3d88251264e6cf6f1227b90b58886e0/assets/screenshots/settings-light.png" width="60%" alt="dsh-zcode-ui">
 
-<!-- dsh-auto-entry:dsh-plugins.dsh-thought-buddy -->
-### 2026-12-18 · dsh-thought-buddy
-
-作者：dsh-plugins
-
-在「Deep diving...」状态提示前，放一只动态小伙伴——GrokBot 风格动画头像，状态文字还会同步打字机变换。
-
-GitHub：[dsh-plugins/dsh-thought-buddy](https://github.com/dsh-plugins/dsh-thought-buddy)
-
-<img src="https://raw.githubusercontent.com/dsh-plugins/dsh-thought-buddy/bb8f1aa5972aab844b0c9793f0793b34f4a486b8/docs/effect.gif" width="60%" alt="dsh-thought-buddy">
-
 <!-- dsh-auto-entry:nonamelego.dsh-catppuccin -->
 ### 2026-12-18 · dsh-catppuccin
 
@@ -9402,28 +9600,6 @@ DeepSeek Harness 的 Catppuccin 主题插件——一个包同时适配 Web GUI�
 GitHub：[NoNameLeGo/dsh-catppuccin](https://github.com/NoNameLeGo/dsh-catppuccin)
 
 <img src="https://raw.githubusercontent.com/NoNameLeGo/dsh-catppuccin/976d9065f517c2d111d24e67a48c2a5049445c05/assets/previews/combined.png" width="60%" alt="dsh-catppuccin">
-
-<!-- dsh-auto-entry:webkubor.dsh-bloom-theme -->
-### 2026-12-18 · dsh-bloom-theme
-
-作者：webkubor
-
-DeepSeek Harness (DSH) 主题插件：Bloom 莫兰迪配色 4 变体，OKLCH 调色，明暗双主题，顶栏一键切换，全部达 WCAG AA
-
-GitHub：[webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme)
-
-<img src="https://raw.githubusercontent.com/webkubor/dsh-bloom-theme/b356a6819bcf810755bc29fc0c2256b11f711f82/assets/screenshots/ui-sage-light.png" width="60%" alt="dsh-bloom-theme">
-
-<!-- dsh-auto-entry:small-tailqwq.maid-atelier -->
-### 2026-12-18 · 深海女仆工坊
-
-作者：Small-tailqwq
-
-DSH Web 鲸鱼娘皮肤系列（深海女仆工坊 maid-atelier）。
-
-GitHub：[Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale)
-
-<img src="https://raw.githubusercontent.com/Small-tailqwq/dsh-deep-whale/d9bb4989c941d4d1d5cee1fa8388f2d14f0a771b/maid-atelier/preview/light.webp" width="60%" alt="深海女仆工坊">
 
 <!-- dsh-auto-entry:niiang.dsh-kimino-theme -->
 ### 2026-12-18 · dsh-kimino-theme
@@ -9557,17 +9733,6 @@ GitHub：[RainbowDashy/dsh-theme-palettes](https://github.com/RainbowDashy/dsh-t
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/RainbowDashy__dsh-theme-palettes/887d5a4ee5c037b5e69a6e867984dfb300c2dda4/home.png" width="60%" alt="dsh-theme-palettes">
 
-<!-- dsh-auto-entry:wanxi123w.dsh-theme-theresa -->
-### 2026-12-16 · @local/dsh-theme-theresa
-
-作者：wanxi123w
-
-特蕾西娅主题：象牙白 / 墨 / 淡玫瑰配色，整页背景图 + 毛玻璃 + 飘落花瓣
-
-GitHub：[wanxi123w/dsh-theme-theresa](https://github.com/wanxi123w/dsh-theme-theresa)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/wanxi123w__dsh-theme-theresa/4c87cff277af144b3c53d52d6d2720c539c37e48/home.png" width="60%" alt="@local/dsh-theme-theresa">
-
 <!-- dsh-auto-entry:lildanger.dsh-skin-win2000 -->
 ### 2026-12-16 · dsh-skin-win2000
 
@@ -9600,17 +9765,6 @@ GitHub：[HwFee/HwFee-dsh](https://github.com/HwFee/HwFee-dsh)
 GitHub：[nishuoyang/dsh-wallpaper-bg](https://github.com/nishuoyang/dsh-wallpaper-bg)
 
 <img src="https://raw.githubusercontent.com/nishuoyang/dsh-wallpaper-bg/ea350232fbbe01be97bb7fdfe23705bb317eb4e1/docs/screenshots/preview-hero.jpg" width="60%" alt="dsh-wallpaper-bg">
-
-<!-- dsh-auto-entry:tkingxiao.dsh.any.background -->
-### 2026-12-16 · 主题色与壁纸
-
-作者：Tkingxiao
-
-用 PS 式色轮或取色器定主题色，实时生成 30+ 个设计令牌；背景可放图片、视频（磁盘持久化 + HTTP Range）或网格渐变/Shader/几何生成图，六套预设之外还能逐面调不透明度与模糊，壁纸池按刷新/时/日/周轮换并支持昼夜切换。
-
-GitHub：[Tkingxiao/dsh-any-background](https://github.com/Tkingxiao/dsh-any-background)
-
-<img src="https://raw.githubusercontent.com/Tkingxiao/dsh-any-background/8a50d6576ab4727ea4654a6fb65821465e5ec60a/example_img/image.png" width="60%" alt="主题色与壁纸">
 
 <!-- dsh-auto-entry:berhbro.dsh-cyrene-theme -->
 ### 2026-12-16 · dsh-cyrene-theme
@@ -9666,17 +9820,6 @@ DSH Web 界面右下角的 DeepSeek 余额小鲸鱼挂件（基于官方 v0.4.2�
 GitHub：[louke6572/dsh-whale-widget-plus](https://github.com/louke6572/dsh-whale-widget-plus)
 
 <img src="https://raw.githubusercontent.com/louke6572/dsh-whale-widget-plus/cfe274aa7e59590501592d28825ff487035666aa/assets/DSH2.png" width="60%" alt="dsh-whale-widget-plus">
-
-<!-- dsh-auto-entry:gooosie.dsh-whale-bg -->
-### 2026-12-15 · dsh-whale-bg
-
-作者：gooosie
-
-一个非官方的 DeepSeek Harness Web UI 背景插件，将 DeepSeek 鱼形轮廓重建为 由不同尺寸粒子组成的动态效果。
-
-GitHub：[gooosie/dsh-whale-bg](https://github.com/gooosie/dsh-whale-bg)
-
-<img src="https://raw.githubusercontent.com/gooosie/dsh-whale-bg/2746a7eacba5c0dde28e29d00b6b15f1f2894164/docs/assets/dsh-whale-bg-preview.gif" width="60%" alt="dsh-whale-bg">
 
 <!-- dsh-auto-entry:qiuzhiyei.dsh-companion -->
 ### 2026-12-15 · dsh-companion
@@ -9788,17 +9931,6 @@ GitHub：[Lbunc/dsh-composer-glass](https://github.com/Lbunc/dsh-composer-glass)
 
 <img src="https://raw.githubusercontent.com/Lbunc/dsh-composer-glass/fe2f1a87bc3afd6f670391925355d98153cb87b4/images/wallpaper-default.png" width="60%" alt="dsh-composer-glass">
 
-<!-- dsh-auto-entry:huanlinoto.dsh-plugin-better-sidebar-plugin-audio -->
-### 2026-12-14 · dsh-plugin-better-sidebar-plugin-audio
-
-作者：HuanLinOTO
-
-给 dsh-better-sidebar 的音频预览：在 DSH 右侧栏里直接播放音频，看波形、拖进度、量选区、查实时频谱与全曲频谱图。
-
-GitHub：[HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio](https://github.com/HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio)
-
-<img src="https://raw.githubusercontent.com/HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio/9e59a980a6da85b92697412b8c239bdf5d6bbf66/dev/shot-waveform.png" width="60%" alt="dsh-plugin-better-sidebar-plugin-audio">
-
 <!-- dsh-auto-entry:formalistblue.dsh-everforest -->
 ### 2026-12-14 · dsh-everforest
 
@@ -9820,17 +9952,6 @@ GitHub：[FormalistBlue/dsh-everforest](https://github.com/FormalistBlue/dsh-eve
 GitHub：[HarmlessFunny/dsh-background-by-model](https://github.com/HarmlessFunny/dsh-background-by-model)
 
 <img src="https://cdn.jsdelivr.net/gh/HarmlessFunny/assets@v0.1.0/dsh-background-by-model/wallpaper-deepseek.webp" width="60%" alt="dsh-background-by-model">
-
-<!-- dsh-auto-entry:elysia395.dsh-wallpaper-engine -->
-### 2026-12-14 · dsh-wallpaper-engine
-
-作者：elysia395
-
-一个 DSH bundle，把你电脑上的 Wallpaper Engine 壁纸变成 DSH 网页界面（dsh web）的背景。
-
-GitHub：[elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)
-
-<img src="https://raw.githubusercontent.com/elysia395/dsh-wallpaper-engine/ae734a2c80ca04099b793f8ce8a182bcb5ad8f79/docs/images/main-interface.gif" width="60%" alt="dsh-wallpaper-engine">
 
 <!-- dsh-auto-entry:ayase34.wallpaper.plugin -->
 ### 2026-12-14 · 预设墙与壁纸工作室
@@ -9919,17 +10040,6 @@ GitHub：[Nagi-ovo/dsh-ads](https://github.com/Nagi-ovo/dsh-ads)
 GitHub：[xkxkiscoder/dsh-ui-zzz-sunna](https://github.com/xkxkiscoder/dsh-ui-zzz-sunna)
 
 <img src="https://raw.githubusercontent.com/xkxkiscoder/dsh-ui-zzz-sunna/5e98100379b9527df5928b797131734d724e614f/docs/preview-portrait-light.webp" width="60%" alt="千夏 · 绝区零外观主题">
-
-<!-- dsh-auto-entry:aaronkate.dsh-codex-appearance -->
-### 2026-12-11 · dsh-codex-appearance
-
-作者：AaronKate
-
-Eye-comfort appearance controls for DeepSeek Harness: five light themes, paper-grain texture, accent and background colours, fonts, type sizes, content width, contrast and motion.
-
-GitHub：[AaronKate/dsh-codex-appearance](https://github.com/AaronKate/dsh-codex-appearance)
-
-<img src="https://raw.githubusercontent.com/AaronKate/dsh-codex-appearance/085992962dc6f01383186c0e66015a2ab9d9fda9/assets/five-themes.png" width="60%" alt="dsh-codex-appearance">
 
 <!-- dsh-auto-entry:01virex.dsh-deepshub -->
 ### 2026-12-11 · dsh-deepshub
@@ -10667,17 +10777,6 @@ GitHub：[TheHeartFickle/dsh-one-dark-pro](https://github.com/TheHeartFickle/dsh
 GitHub：[ugolnikov/dsh-gothic-theme](https://github.com/ugolnikov/dsh-gothic-theme)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/ugolnikov__dsh-gothic-theme/0f4778b6945eaf290ac5ef92c271ea90d4bd102c/home.png" width="60%" alt="哥特主题">
-
-<!-- dsh-auto-entry:under-the-ocean.packages-dsh-cyrene -->
-### 2026-12-11 · 昔涟主题
-
-作者：under-the-ocean
-
-昔涟（Cyrene）主题与桌宠：珍珠白粉配色、Live2D 桌宠、粒子背景、渐变底和可折叠配置卡。
-
-GitHub：[under-the-ocean/dsh-plugin-cyrene](https://github.com/under-the-ocean/dsh-plugin-cyrene)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/under-the-ocean__dsh-plugin-cyrene--packages--dsh-cyrene/4824aab1ffaf5d3f195ab8b68b32c31e206f99b7/home.png" width="60%" alt="昔涟主题">
 
 <!-- dsh-auto-entry:upstream196.dsh-label-tune -->
 ### 2026-12-11 · dsh-label-tune
@@ -12263,17 +12362,6 @@ GitHub：[z21for99/silk-background](https://github.com/z21for99/silk-background)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/z21for99__silk-background/ea244cda7a70ec7e8a42bae51ae02e74ace1d287/home.gif" width="60%" alt="丝绸背景">
 
-<!-- dsh-auto-entry:zdjmrq.dsh.shadertoy.skin -->
-### 2026-12-10 · ShaderToy 背景
-
-作者：zdjmrq
-
-实时 ShaderToy 背景皮肤：零依赖 WebGL2 播放器加背景库与玻璃壳界面，自带 15 个预设（3 个自写 MIT、11 个第三方作品、1 个变体）；支持粘贴代码、多文件项目与本地目录导入，背景参数与自定义预设写入 shader-skin.json。
-
-GitHub：[zdjmrq/dsh-shadertoy-skin](https://github.com/zdjmrq/dsh-shadertoy-skin)
-
-<img src="https://raw.githubusercontent.com/zdjmrq/dsh-shadertoy-skin/02b919c8bbd74b6422d01bff3ee251a9a963b1c7/docs/market/01-rain-window.png" width="60%" alt="ShaderToy 背景">
-
 <!-- dsh-auto-entry:yicun0316.dsh-claude-slider -->
 ### 2026-12-09 · dsh-claude-slider
 
@@ -12284,17 +12372,6 @@ Claude 风格推理强度滑块插件：一体化液态玻璃面板、背景透�
 GitHub：[yicun0316/dsh-claude-slider](https://github.com/yicun0316/dsh-claude-slider)
 
 <img src="https://raw.githubusercontent.com/yicun0316/dsh-claude-slider/0650abb9903e83fe6c46ffa7cb34d6813a5e3c3a/assets/ui_look.png" width="60%" alt="dsh-claude-slider">
-
-<!-- dsh-auto-entry:lengduan.dsh-815-skin -->
-### 2026-12-08 · dsh-815-skin
-
-作者：lengduan
-
-1945-08-15 世界名画 dsh皮肤
-
-GitHub：[lengduan/dsh-815-skin](https://github.com/lengduan/dsh-815-skin)
-
-<img src="https://raw.githubusercontent.com/lengduan/dsh-815-skin/761e3942738a0d1e3cdd4e974aef39b70570ffeb/assets/nanjing-surrender-chen-jian.jpg" width="60%" alt="dsh-815-skin">
 
 <!-- dsh-auto-entry:linhut.dsh-stock-terminal -->
 ### 2026-12-08 · dsh-stock-terminal
@@ -12626,17 +12703,6 @@ GitHub：[6shenhonghong9/dsh-startup-screen](https://github.com/6shenhonghong9/d
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/6shenhonghong9__dsh-startup-screen/1f35ea33810e02a900b31df01f9c806f92f398df/preset-dark.gif" width="60%" alt="dsh-startup-screen">
 
-<!-- dsh-auto-entry:weibaohui.dsh-ambient -->
-### 2026-11-18 · dsh-ambient
-
-作者：weibaohui
-
-白噪音播放器：场景完全由音频根目录下的文件夹决定——有什么文件夹就有什么场景，有什么音频就播什么。点「执行下载」让 AI 在后台从 Wikimedia Commons 按 CC0/PD/CC BY 许可分门别类下载到对应文件夹（读 INDEX.md 防重复、完成自动刷新库）。顺序/随机/单曲循环/间歇四种播放模式，定时关支持 N 小时或指定时刻。宿主侧流式读取（Range 支持），不上传、不分发音频。
-
-GitHub：[weibaohui/dsh-ambient](https://github.com/weibaohui/dsh-ambient)
-
-<img src="https://foruda.gitee.com/images/1774880015525784725/4fd67005_77493.png" width="60%" alt="dsh-ambient">
-
 <!-- dsh-auto-entry:bruce-hmz.dsh-skin-center -->
 ### 2026-11-18 · dsh-skin-center
 
@@ -12776,17 +12842,6 @@ GitHub：[trees163/dsh-customizations](https://github.com/trees163/dsh-customiza
 
 <img src="https://raw.githubusercontent.com/trees163/dsh-customizations/daf212a6b2d666bb06ec93aedab7d1bf2a822983/images/settings-dark.png" width="60%" alt="dsh-customizations">
 
-<!-- dsh-auto-entry:weibaohui.dsh-matrix -->
-### 2026-11-16 · dsh-matrix
-
-作者：weibaohui
-
-dsh 插件 · 字符雨：三模式（黑客帝国英文数字 / 道法修仙篆体·嵌入霞鹜篆书 OFL / 甲骨卜辞·嵌入甲骨数据集 CC-BY 4.0）× 七种配色（经典绿/琥珀/赛博青/品红/鎏金/七彩轮转/七彩随机）× 金边发光，三轴自由组合；雨字可标老式注音符号；agent 流式 token 原文实时掺进雨里，雨势随活跃度起伏，透明度/速度/密度/深浅配色可调，双击清屏。
-
-GitHub：[weibaohui/dsh-matrix](https://github.com/weibaohui/dsh-matrix)
-
-<img src="https://cdn.jsdelivr.net/gh/weibaohui/dsh-matrix@main/docs/rain-dark.png" width="60%" alt="dsh-matrix">
-
 <!-- dsh-auto-entry:xjg12345.deepseek-harness-bocchi-ui -->
 ### 2026-11-16 · DeepSeek-Harness-Bocchi-UI
 
@@ -12874,17 +12929,6 @@ GitHub：[smdk000/dsh-skin-family](https://github.com/smdk000/dsh-skin-family)
 GitHub：[Smith-yue/harness-plugin](https://github.com/Smith-yue/harness-plugin)
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/Smith-yue__harness-plugin/86c26ca4a4382a08243873f576e50e1b8ef01a2b/home.png" width="60%" alt="harness-plugin">
-
-<!-- dsh-auto-entry:renjie2026.dsh-theme-gallery -->
-### 2026-11-15 · dsh-theme-gallery
-
-作者：renjie2026
-
-A theme gallery for DeepSeek Harness (DSH): JSON-defined skins with full-screen coverage and sidebar scenery, a 15-swatch palette-picker card, a pet-widget card (7 registry-driven pets playing by the chat input), a mood-greeting card (a scrolling greeting on the title bar that rotates every 35 minutes), and a menu-collapse card that moves the panel entry into Settings, switched from the panel under the sidebar's Plugins icon — adding skins needs no code change
-
-GitHub：[renjie2026/dsh-theme-gallery](https://github.com/renjie2026/dsh-theme-gallery)
-
-<img src="https://raw.githubusercontent.com/renjie2026/dsh-theme-gallery/d3019ff56ba0e4a97fd5351fd0f6b2443b28d1e2/screenshots/builtin-light-with-shan-qing-ting-cai.png" width="60%" alt="dsh-theme-gallery">
 
 <!-- dsh-auto-entry:orxz.deepseek-harness-pets -->
 ### 2026-11-15 · deepseek-harness-pets
@@ -13006,17 +13050,6 @@ deepseek harness 开发者预览版纸质仿claude主题
 GitHub：[WuWL-98/dsh-theme-paper](https://github.com/WuWL-98/dsh-theme-paper)
 
 <img src="https://raw.githubusercontent.com/WuWL-98/dsh-theme-paper/a13f7a3383543f14e1a50a58ee25865ea1185ed6/docs/main.png" width="60%" alt="dsh-theme-paper">
-
-<!-- dsh-auto-entry:nlqh7.dsh-beautify -->
-### 2026-11-15 · dsh-beautify
-
-作者：nlqh7
-
-DeepSeek Harness 完整美化包：本地主题换肤（不联网）+ Wallpaper Engine 动态壁纸 + 自定义主题，一个插件搞定，设置页统一管理。
-
-GitHub：[nlqh7/dsh-beautify](https://github.com/nlqh7/dsh-beautify)
-
-<img src="https://raw.githubusercontent.com/nlqh7/dsh-beautify/c7a215c98977454d92414a789b958d6b8077c667/docs/screenshots/01-three-babies.png" width="60%" alt="dsh-beautify">
 
 <!-- dsh-auto-entry:saknutella.dsh-thinking-quips -->
 ### 2026-11-15 · dsh-thinking-quips
@@ -13227,17 +13260,6 @@ GitHub：[bilbillm/deepseek-harness-angelina-themes](https://github.com/bilbillm
 
 <img src="https://raw.githubusercontent.com/bilbillm/deepseek-harness-angelina-themes/ee74b2d6852173c0c1de39f6973685255de7229b/src/assets/angelina-light-hero.webp" width="60%" alt="deepseek-harness-angelina-themes">
 
-<!-- dsh-auto-entry:rainpomelo.deepseek-harness-liquid-glass-theme -->
-### 2026-11-15 · deepseek-harness-liquid-glass-theme
-
-作者：Rainpomelo
-
-DeepSeek Harness - 液态玻璃与动态壁纸主题 (Liquid Glass Theme)
-
-GitHub：[Rainpomelo/deepseek-harness-liquid-glass-theme](https://github.com/Rainpomelo/deepseek-harness-liquid-glass-theme)
-
-<img src="https://raw.githubusercontent.com/Rainpomelo/deepseek-harness-liquid-glass-theme/635ac827bfea03795339d873856d532cd94d7d2c/docs/images/live_wallpaper_demo.gif" width="60%" alt="deepseek-harness-liquid-glass-theme">
-
 <!-- dsh-auto-entry:zemul.dsh-video-preview -->
 ### 2026-11-15 · dsh-video-preview
 
@@ -13246,17 +13268,6 @@ GitHub：[Rainpomelo/deepseek-harness-liquid-glass-theme](https://github.com/Rai
 📌 本插件已收录于 dshfind 插件超市（GitHub 仓库打 dsh-better-sidebar / dsh-plugin topic 后自动收录），点击上方徽章直达主页。
 
 GitHub：[zemul/dsh-video-preview](https://github.com/zemul/dsh-video-preview)
-
-<!-- dsh-auto-entry:haoyueqin.deepseek-harness-background -->
-### 2026-11-15 · deepseek-harness-background
-
-作者：HaoyueQin
-
-DeepSeek Harness Background │ ├── timeline.tsx # 会话时间线导航轨（官方 ScrollNav 结构 × 本插件玻璃体系） │ ├── timeline-css.ts # 时间线样式（dsbt- 前缀，官方度量）
-
-GitHub：[HaoyueQin/deepseek-harness-background](https://github.com/HaoyueQin/deepseek-harness-background)
-
-<img src="https://raw.githubusercontent.com/HaoyueQin/deepseek-harness-background/55e252f10c3070388f55deb1477a15557859f66b/docs/images/home.jpg" width="60%" alt="deepseek-harness-background">
 
 <!-- dsh-auto-entry:suzike.freestyle-dsh-theme -->
 ### 2026-11-15 · freestyle-dsh-theme
@@ -13719,17 +13730,6 @@ GitHub：[realMisakaMikoto/dsh-skin-studio](https://github.com/realMisakaMikoto/
 GitHub：[HeShen-1/deepseek-whale-wallpaper](https://github.com/HeShen-1/deepseek-whale-wallpaper)
 
 <img src="https://raw.githubusercontent.com/HeShen-1/deepseek-whale-wallpaper/2b629f6bb2072d60b4028773880a52ba2b2f2465/docs/screenshots/harness-ui-light.jpg" width="60%" alt="deepseek-whale-wallpaper">
-
-<!-- dsh-auto-entry:sddft97.dsh-client-ui-skin-verdandi -->
-### 2026-11-09 · dsh-client-ui-skin-verdandi
-
-作者：Sddft97
-
-薇儿丹蒂 · 纯白圣誓
-
-GitHub：[Sddft97/dsh-client-ui-skin-verdandi](https://github.com/Sddft97/dsh-client-ui-skin-verdandi)
-
-<img src="https://raw.githubusercontent.com/Sddft97/dsh-client-ui-skin-verdandi/62a8010869209ff38edfd3acd6c917c6f05b1786/preview/light.png" width="60%" alt="dsh-client-ui-skin-verdandi">
 
 <!-- dsh-auto-entry:samizuhm.dsh-client-ui-theme-xp -->
 ### 2026-11-09 · dsh-client-ui-theme-xp
