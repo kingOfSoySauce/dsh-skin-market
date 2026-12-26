@@ -1,25 +1,29 @@
-<p align="center">
-  <a href="#manual-update">安装</a> ·
-  <a href="#install-troubleshooting">常见问题</a> ·
-  <a href="#给皮肤作者">提交或修正我的皮肤</a> ·
-  <a href="./docs/README.en.md">English</a>
-</p>
-
 # DSH 皮肤市场 [![npm version](https://img.shields.io/npm/v/dsh-skin-market.svg?style=flat)](https://www.npmjs.com/package/dsh-skin-market) [![npm downloads](https://img.shields.io/npm/dm/dsh-skin-market.svg?style=flat)](https://www.npmjs.com/package/dsh-skin-market)
 
-浏览、搜索、安装并管理 DSH 皮肤。
+在浏览器里看 DeepSeek Harness 社区皮肤的首页和对话实图，选好后在 DSH 里安装、切换和更新。
 
-<p align="center">
-  <img src="./docs/assets/skin-market-liang.png" alt="DSH 设置中的皮肤市场发现页" width="70%">
-</p>
-
-<p align="center">
-  <img src="./docs/assets/skin-market-deep-whale.png" alt="DSH 皮肤市场中的 Deep Whale 皮肤详情弹窗" width="70%">
-</p>
+**[逛皮肤市场](https://kingofsoysauce.github.io/dsh-skin-market/)** · **[安装市场插件](#manual-update)** · [常见问题](#install-troubleshooting) · [提交或更新皮肤](#给皮肤作者) · [English](./docs/README.en.md)
 
 ## 在线预览
 
-[打开在线皮肤市场](https://kingofsoysauce.github.io/dsh-skin-market/)
+**选款指南**　[玻璃与壁纸](https://kingofsoysauce.github.io/dsh-skin-market/?guide=glass) · [读代码](https://kingofsoysauce.github.io/dsh-skin-market/?guide=code) · [千禧桌面](https://kingofsoysauce.github.io/dsh-skin-market/?guide=retro) · [工业风](https://kingofsoysauce.github.io/dsh-skin-market/?guide=industrial)
+
+<p align="center">
+  <a href="https://kingofsoysauce.github.io/dsh-skin-market/?guide=glass&amp;style=live-wallpaper"><img width="100%" src="./docs/assets/market-online.png" alt="打开在线皮肤市场，查看玻璃与壁纸指南和动态壁纸"></a>
+</p>
+
+<details>
+<summary>查看 DSH 桌面端的皮肤市场和主题详情</summary>
+
+<p align="center">
+  <img src="./docs/assets/market-desktop-discover.png" alt="DSH 桌面端的皮肤市场，按 Stars 排序浏览皮肤" width="100%">
+</p>
+
+<p align="center">
+  <img src="./docs/assets/market-desktop-detail.png" alt="DSH Wallpaper Engine 详情页，包含预览图、版本和启用选项" width="100%">
+</p>
+
+</details>
 
 ### 近期收录
 
@@ -32,34 +36,35 @@
 
 兼容 DSH Web `>=0.1.0-rc.6` 与官方 Desktop `>=0.2.0-rc.1`。
 
-> 更新失败时先按弹窗原因处理，不要先卸载：官方 Desktop 卸载市场会先摘掉正在运行的插件。Web 可直接重装；Desktop 到「插件 → 添加插件」重新添加 `dsh-skin-market@latest`。重装仍失败时再复制诊断日志。
-
-### 方法 1：命令
-
-终端执行：
+<a id="方法-1命令"></a>
+**Web 命令行安装**
 
 ```sh
 dsh plugin --profile web add "dsh-skin-market@latest"
 ```
 
-### 方法 2：应用内
-
-左上角「插件 → 添加插件」，输入：
+<a id="方法-2应用内"></a>
+**应用内安装**　打开左上角「插件 → 添加插件」，输入以下包名。
 
 ```text
 dsh-skin-market@latest
 ```
 
-### 方法 3：插件内更新
-
-皮肤市场内点击「更新」按钮
-
-### 方法 4： Agent 帮忙
-
-复制下面的提示词给你的 DSH Agent。它会先判断当前是 Web 还是官方 Desktop。Web 由 Agent 执行命令；官方 Desktop 如果当前 DSH 提供插件管理工具（plugin_manager），Agent 可以在你确认精确目标和 profile 后直接安装/启用；工具不可用或需要应用内确认时，Agent 指导你在「插件 → 添加插件」操作。重启仍由你完成。
+<a id="方法-3插件内更新"></a>
+**更新**　在皮肤市场点击「更新」。失败时先看弹窗提示，不要先卸载市场。
 
 <details>
-<summary><strong>点击展开提示词</strong></summary>
+<summary>更新失败后怎么重装？</summary>
+
+Web 可以直接重装。官方 Desktop 卸载市场会移除正在运行的插件，请直接到「插件 → 添加插件」重新添加 `dsh-skin-market@latest`。重装仍失败时再复制诊断日志。
+
+</details>
+
+<a id="方法-4-agent-帮忙"></a>
+<details>
+<summary>让 Agent 帮忙安装或更新市场（复制提示词）</summary>
+
+复制下面的提示词给你的 DSH Agent。它会先判断当前是 Web 还是官方 Desktop。Web 由 Agent 执行命令；官方 Desktop 如果当前 DSH 提供插件管理工具（plugin_manager），Agent 可以在你确认精确目标和 profile 后直接安装/启用；工具不可用或需要应用内确认时，Agent 指导你在「插件 → 添加插件」操作。重启仍由你完成。
 
 **安装提示词**
 
@@ -87,16 +92,16 @@ Web 更新后验证同一宿主的 dsh-skin-market 依赖和 bundle；Desktop �
 
 ## 使用皮肤
 
-打开「设置 → 皮肤市场」或 「插件 → dsh-skin-market」
+打开「设置 → 皮肤市场」或「插件 → dsh-skin-market」。
 
 ### 从市场安装具体皮肤
 
 可直接安装的 npm 皮肤会使用「安装」或「安装并使用」流程。官方 Desktop 默认先安装，再进入使用确认；取消使用确认时，皮肤包会保留，但不会启用。
 
-标为「需手动安装」的皮肤，需要把市场提供的完整固定目标交给 Agent。有已发布 npm 包时用 `name@version`（预构建）；没有 npm 包时才用 GitHub 完整 commit 和 `&path:/子目录`。不要用未构建的 GitHub 源码代替 npm 包，也不要把 commit 或子目录改成 `latest`、仓库主分支或另一个包名。
-
 <details>
-<summary><strong>点击展开手动皮肤安装流程</strong></summary>
+<summary>标为「需手动安装」的皮肤怎么装？</summary>
+
+标为「需手动安装」的皮肤，需要把市场提供的完整固定目标交给 Agent。有已发布 npm 包时用 `name@version`（预构建）；没有 npm 包时才用 GitHub 完整 commit 和 `&path:/子目录`。不要用未构建的 GitHub 源码代替 npm 包，也不要把 commit 或子目录改成 `latest`、仓库主分支或另一个包名。
 
 Agent 先只读确认当前 Desktop 版本和其他已启用的皮肤；发现冲突时列出名称，指导你在应用中停用，并核对停用结果后再继续。拿不到启用状态时，应请你提供插件列表或界面状态，不能把“无法确认”当成“没有冲突”。
 
@@ -114,6 +119,9 @@ Agent 先只读确认当前 Desktop 版本和其他已启用的皮肤；发现�
 
 先按市场弹窗或横幅中的具体原因处理。不要因为“已安装”就重复安装，也不要因为某次启用失败就直接卸载整个 profile。
 
+<details>
+<summary>按报错查找解决方法（网络、安装、启用或卸载）</summary>
+
 | 情况 | 先做什么 |
 | --- | --- |
 | 网络或下载超时 | 重试一次；持续失败时复制市场诊断日志，检查 DSH 实际使用的网络和安装源 |
@@ -125,10 +133,11 @@ Agent 先只读确认当前 Desktop 版本和其他已启用的皮肤；发现�
 | 页面因皮肤冲突无法操作 | 停止对应的 DSH Web 进程后，使用下面的 Web 重置命令 |
 | 点击更新后市场从插件列表消失 | 旧版的 Desktop 自更新会先卸载市场再补装，补装可能没有执行。到「插件 → 添加插件」重新安装 `dsh-skin-market@latest` 并启用 |
 
-### 更新后市场从插件列表消失
+</details>
 
+<a id="更新后市场从插件列表消失"></a>
 <details>
-<summary>展开查看原因和处理步骤</summary>
+<summary>更新后市场从插件列表消失</summary>
 
 旧版市场在官方 Desktop 点击「更新」时会先卸载自己，再执行补装；卸载已经把市场从正在运行的组合里摘掉，补装那一步不会执行，profile 里就只剩一个没有市场的状态。
 
@@ -141,12 +150,11 @@ Agent 先只读确认当前 Desktop 版本和其他已启用的皮肤；发现�
 </details>
 
 <a id="release-wait"></a>
-### 安装被新包保护阻止
+<a id="安装被新包保护阻止"></a>
+<details>
+<summary>安装被新包保护阻止（含 Agent 提示词）</summary>
 
 市场会尽量合并当前 profile 中重复的精确版本例外。仍被阻止时，只有在确认包名和版本来自本次报错后，才允许这一版本继续；也可以等待 pnpm 的保护期结束。市场不会为整个包或所有未来版本关闭保护。
-
-<details>
-<summary><strong>需要 Agent 帮忙处理新包保护错误？</strong></summary>
 
 ```text
 请处理这次 DSH Desktop 的新包保护错误。先确认 Desktop 实际使用的 profile 名称和目录，并从本次 ERR_PNPM_MINIMUM_RELEASE_AGE_VIOLATION 诊断中确认被阻止的精确包名和版本；不要把正在安装的皮肤直接当成被阻止的包。
@@ -159,10 +167,9 @@ Agent 先只读确认当前 Desktop 版本和其他已启用的皮肤；发现�
 </details>
 
 <a id="profile-dependency-repair"></a>
-### 安装被已安装插件的失效来源阻塞
-
+<a id="安装被已安装插件的失效来源阻塞"></a>
 <details>
-<summary>展开查看原因、诊断命令和修复步骤</summary>
+<summary>已安装插件的来源失效，导致安装或更新失败</summary>
 
 报错形如 `ERR_PNPM_FETCH_404`，URL 指向 `codeload.github.com/...`，而该仓库属于你**之前安装过**的插件，并不是这次要装的皮肤。pnpm 每次安装都会重新解析 profile 里全部 Git 依赖；只要其中一个上游仓库或 commit 被删除，安装、更新、卸载和更新皮肤市场本身都会失败。
 
@@ -198,7 +205,9 @@ npx -y -p dsh-skin-market@latest dsh-skin-market-repair --profile web --rollback
 
 </details>
 
-### Web 页面异常时重置皮肤
+<a id="web-页面异常时重置皮肤"></a>
+<details>
+<summary>Web 页面异常时重置皮肤</summary>
 
 如果皮肤冲突导致 DSH Web 页面无法操作，先停止当前 DSH Web 进程，再执行：
 
@@ -207,6 +216,8 @@ npx -y -p dsh-skin-market@latest dsh-skin-market-repair --profile web --rollback
 ```
 
 这个命令会关闭皮肤市场管理的皮肤并恢复默认外观，但保留已安装的皮肤包和皮肤市场。随后重新启动 DSH Web。官方 Desktop 不要执行这个 Web profile 命令，请在应用插件管理器或市场中停用冲突皮肤。
+
+</details>
 
 ## 给皮肤作者
 
@@ -297,6 +308,9 @@ url: https://github.com/<owner>/<repo>
 
 </details>
 
+<details>
+<summary>手动提交或更新条目（字段、截图和兼容范围）</summary>
+
 新收录只写薄条目，字段和优先级见下表。`url` 必填；名称、作者、描述、类别、标签、适用模式、预览图和子目录都是可选字段，能确认就尽量填写，缺省由 CI 推导。package、loader id、commit、许可证和兼容范围由 CI 从皮肤仓库读取，不要写进 YAML。新条目只新增一个 `registry/skins/<owner>__<repo>.yml`，不要改 `data/catalog.json`，也不要在新条目的 PR 里改 `data/catalog-copy.json`。
 
 <!-- submission-contract:START -->
@@ -331,6 +345,29 @@ url: https://github.com/<owner>/<repo>
 不要改 id、repo、subpath、package、rowId、install、license、review、health、featuredRank、star 数量和任何时间戳，不要改 `data/catalog.json`，不要改别人的条目，也不要编造 commit、rowId 或兼容性证据。CI 按 PR 自己的 diff 校验：只能有一个 `registry/skins/*.yml`，可选一个自己条目的 `data/catalog-copy.json`。固定版本刷新不由这次 PR 改写；需要时在 PR 正文写明上游 commit，维护者会在发行跟进流程中处理。收录不等于安全认证。
 
 本地验收步骤见 [TESTING.md](./docs/TESTING.md)。
+
+</details>
+
+想纠正署名、修改展示信息或申请下架，可以在 [Issues](https://github.com/kingOfSoySauce/dsh-skin-market/issues) 里附上作品链接和需要调整的内容。
+
+## 微信交流群
+
+欢迎来群里晒晒你的 DSH，聊聊喜欢的皮肤，或者找人一起做新主题。
+
+<p align="center">
+  <img width="188" src="./docs/assets/wechat-group.png" alt="用微信扫码加入 DSH 皮肤市场交流群">
+</p>
+
+群码在 2027 年 1 月 2 日前有效。过期了可以到 [讨论区](https://github.com/kingOfSoySauce/dsh-skin-market/discussions/9) 留言提醒我换码。
+
+## 请市场维护者喝杯咖啡
+
+如果皮肤市场帮你找到了喜欢的皮肤，欢迎请我喝杯咖啡。赞赏由市场维护者收取，用于维护市场和插件。
+
+<p align="center">
+  <img width="220" src="./docs/assets/support-wechat.png" alt="微信支付，赞赏皮肤市场维护者">
+  <img width="220" src="./docs/assets/support-alipay.png" alt="支付宝，赞赏皮肤市场维护者">
+</p>
 
 ## License
 
