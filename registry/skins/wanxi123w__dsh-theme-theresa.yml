@@ -15,50 +15,50 @@ modes:
   - light
   - dark
 install:
-  target: github:wanxi123w/dsh-theme-theresa#d23e03aab099ea36f71cda78f8e70585cef2c331
-  version: 0.4.5
-  commit: d23e03aab099ea36f71cda78f8e70585cef2c331
+  target: github:wanxi123w/dsh-theme-theresa#d1ce11ea780507e512098f3252516ce3232e5c79
+  version: 0.4.6
+  commit: d1ce11ea780507e512098f3252516ce3232e5c79
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
 compatibility:
-  dsh: unverified
+  dsh: ^0.2.3-alpha.4
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/wanxi123w__dsh-theme-theresa/4c87cff277af144b3c53d52d6d2720c539c37e48/home.png
+  - skin-screenshots/wanxi123w__dsh-theme-theresa/4c87cff277af144b3c53d52d6d2720c539c37e48/conversation.png
+  - skin-screenshots/wanxi123w__dsh-theme-theresa/4c87cff277af144b3c53d52d6d2720c539c37e48/settings.png
 screenshots: []
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: improve
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
     topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: d23e03aab099ea36f71cda78f8e70585cef2c331
-    packageVersion: 0.4.5
+    commit: d1ce11ea780507e512098f3252516ce3232e5c79
+    packageVersion: 0.4.6
     scannerVersion: static-v2
+    dshVersion: ^0.2.3-alpha.4
     mode: static
     result: pass
-    checkedAt: 2026-12-12T23:18:35.842Z
+    checkedAt: 2026-12-25T18:42:38.841Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/wanxi123w__dsh-theme-theresa/4c87cff277af144b3c53d52d6d2720c539c37e48/home.png
-  - skin-screenshots/wanxi123w__dsh-theme-theresa/4c87cff277af144b3c53d52d6d2720c539c37e48/conversation.png
-  - skin-screenshots/wanxi123w__dsh-theme-theresa/4c87cff277af144b3c53d52d6d2720c539c37e48/settings.png
 featuredRank: 999
-releaseUpdatedAt: 2026-12-12T23:18:35.843Z
-metadataUpdatedAt: 2026-12-16T05:54:09.576Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-25T18:42:38.841Z
+metadataUpdatedAt: 2026-12-25T18:42:38.841Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-16T05:54:09.576Z
+updatedAt: 2026-12-25T18:42:38.841Z

@@ -16,21 +16,21 @@ tags:
 modes:
   - dark
 install:
-  target: github:Iris-change/dsh-eva-skins#33dde33557635ad28c7d41f14ab78de8d58b7170
-  version: 2.1.6
-  commit: 33dde33557635ad28c7d41f14ab78de8d58b7170
+  target: github:Iris-change/dsh-eva-skins#20c1a4db63813ed85362ef488585474f5fad923d
+  version: 3.0.1
+  commit: 20c1a4db63813ed85362ef488585474f5fad923d
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-eva-skins
-    packageVersion: 2.1.6
-    integrity: sha512-Cya7tG5FsvMpPxWNF1tkgtbhzx/HnUuHxxwVq+L+VgOS5C9IOuhwged1xUUcLPB8as8AqH6bu9BvHhHXcWcHzQ==
+    packageVersion: 3.0.1
+    integrity: sha512-3O9yFCasEejf40IDUoGicSneWCLKJPqNreQlzZAyNMS3RNC7pLa9nBaPGXURIduar3hJSqSX9FIpOdkJDCLanQ==
   npm:
     name: dsh-eva-skins
-    version: 2.1.6
-    integrity: sha512-Cya7tG5FsvMpPxWNF1tkgtbhzx/HnUuHxxwVq+L+VgOS5C9IOuhwged1xUUcLPB8as8AqH6bu9BvHhHXcWcHzQ==
+    version: 3.0.1
+    integrity: sha512-3O9yFCasEejf40IDUoGicSneWCLKJPqNreQlzZAyNMS3RNC7pLa9nBaPGXURIduar3hJSqSX9FIpOdkJDCLanQ==
     repository: https://github.com/Iris-change/dsh-eva-skins
-    gitHead: 33dde33557635ad28c7d41f14ab78de8d58b7170
+    gitHead: 20c1a4db63813ed85362ef488585474f5fad923d
 compatibility:
   dsh: ">=0.2.0-rc.1 <0.3.0-0"
   platform:
@@ -41,26 +41,27 @@ screenshots:
   - https://raw.githubusercontent.com/Iris-change/dsh-eva-skins/2c577415bdd8ea5ca589a5f0004e0ed2ae2a10c4/docs/switcher.jpg
 listScreenshot: skin-screenshots/Iris-change__dsh-eva-skins/33dde33557635ad28c7d41f14ab78de8d58b7170/home-mari.gif
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.0-rc.1 <0.3.0-0 未被本次检测范围 ^0.3.0-rc.3 完全覆盖（固定版本 20c1a4db63813ed85362ef488585474f5fad923d）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 33dde33557635ad28c7d41f14ab78de8d58b7170
-    packageVersion: 2.1.6
+    commit: 20c1a4db63813ed85362ef488585474f5fad923d
+    packageVersion: 3.0.1
     scannerVersion: static-v2
-    dshVersion: ">=0.2.0-rc.1 <0.3.0-0"
+    dshVersion: ^0.3.0-rc.3
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:44:03.434Z
+    checkedAt: 2026-12-24T18:40:27.696Z
     findings: []
 license:
   code: MIT
@@ -69,7 +70,7 @@ starsSnapshot: 30
 marketScreenshots:
   - skin-screenshots/Iris-change__dsh-eva-skins/33dde33557635ad28c7d41f14ab78de8d58b7170/home-mari.gif
 featuredRank: 1228
-releaseUpdatedAt: 2026-11-14T23:44:04.483Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
+releaseUpdatedAt: 2026-12-25T18:40:32.049Z
+metadataUpdatedAt: 2026-12-25T18:40:32.049Z
 starsUpdatedAt: 2026-12-25T18:40:32.049Z
 updatedAt: 2026-12-25T18:40:32.049Z

@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:kleinklein0824/dsh-official-skin#47af90820962ef65fb32a84148defca638f4e320
-  version: 1.1.11
-  commit: 47af90820962ef65fb32a84148defca638f4e320
+  target: github:kleinklein0824/dsh-official-skin#402140075adda08cb3668125251fd023508f244e
+  version: 1.3.6
+  commit: 402140075adda08cb3668125251fd023508f244e
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-official-skin
-    packageVersion: 1.1.11
-    integrity: sha512-7YtBFSEsl0CY0hObU4OBgH4u1EyTs6d8YOH3S+Y1brK6bijhRTvVyxEwBoJjEOvedR8wvtNQwvFEdRCycqyW7w==
+    packageVersion: 1.3.6
+    integrity: sha512-Nouzvqc4+V2nzQFgEb1JnCC8XVtsfhrGTKFDn1p+ymiZuUqbgW5nGA8OJFLQqXC8s3+t8VdldOm4LHxuo3aUWQ==
   npm:
     name: dsh-official-skin
-    version: 1.1.11
-    integrity: sha512-7YtBFSEsl0CY0hObU4OBgH4u1EyTs6d8YOH3S+Y1brK6bijhRTvVyxEwBoJjEOvedR8wvtNQwvFEdRCycqyW7w==
+    version: 1.3.6
+    integrity: sha512-Nouzvqc4+V2nzQFgEb1JnCC8XVtsfhrGTKFDn1p+ymiZuUqbgW5nGA8OJFLQqXC8s3+t8VdldOm4LHxuo3aUWQ==
     repository: https://github.com/kleinklein0824/dsh-official-skin
-    gitHead: 47af90820962ef65fb32a84148defca638f4e320
+    gitHead: 402140075adda08cb3668125251fd023508f244e
 compatibility:
   dsh: ^0.3.0-rc.1
   platform:
@@ -56,20 +56,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 47af90820962ef65fb32a84148defca638f4e320
-    packageVersion: 1.1.11
+    commit: 402140075adda08cb3668125251fd023508f244e
+    packageVersion: 1.3.6
     scannerVersion: static-v2
     dshVersion: ^0.3.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-12-18T17:46:51.107Z
+    checkedAt: 2026-12-25T18:42:16.618Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-18T17:46:51.718Z
-metadataUpdatedAt: 2026-12-18T17:46:51.718Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-25T18:42:18.253Z
+metadataUpdatedAt: 2026-12-25T18:42:18.253Z
 starsUpdatedAt: 2026-12-17T18:01:06.610Z
-updatedAt: 2026-12-18T17:46:51.718Z
+updatedAt: 2026-12-25T18:42:18.253Z

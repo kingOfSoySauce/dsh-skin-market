@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:elysia395/dsh-wallpaper-engine#08f47c6730fe186078e3556641b7e8eccee37095
-  version: 1.5.4
-  commit: 08f47c6730fe186078e3556641b7e8eccee37095
+  target: github:elysia395/dsh-wallpaper-engine#f9d0851effe6d07ff9d30d800bb30e5c65c23c92
+  version: 1.5.5
+  commit: f9d0851effe6d07ff9d30d800bb30e5c65c23c92
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-plugin-wallpaper-engine
-    packageVersion: 1.5.4
-    integrity: sha512-9qvn8dteecj1tryEsrO15SeB65xU03vV1pdWeMenloMGcBZ9vaXr9D6o0j7YF5IkhT6Ed5oVn0xmd2HcOXuvdg==
+    packageVersion: 1.5.5
+    integrity: sha512-YXd+UEHMik8jSP71Ipa4X13MLDXLHhuhNhEUD0Q37gjZS1itiSpHVhsufgphHSz27Uyz3LbSO2ncxcaPJ5E2Lw==
   npm:
     name: dsh-plugin-wallpaper-engine
-    version: 1.5.4
-    integrity: sha512-9qvn8dteecj1tryEsrO15SeB65xU03vV1pdWeMenloMGcBZ9vaXr9D6o0j7YF5IkhT6Ed5oVn0xmd2HcOXuvdg==
+    version: 1.5.5
+    integrity: sha512-YXd+UEHMik8jSP71Ipa4X13MLDXLHhuhNhEUD0Q37gjZS1itiSpHVhsufgphHSz27Uyz3LbSO2ncxcaPJ5E2Lw==
     repository: https://github.com/elysia395/dsh-wallpaper-engine
-    gitHead: 08f47c6730fe186078e3556641b7e8eccee37095
+    gitHead: f9d0851effe6d07ff9d30d800bb30e5c65c23c92
 compatibility:
   dsh: ">=0.1.0-rc.6"
   platform:
@@ -61,15 +61,15 @@ health:
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 >=0.1.0-rc.6 未被本次检测范围 ^0.2.0-rc.1 || ^0.3.0-rc.1 完全覆盖（固定版本 08f47c6730fe186078e3556641b7e8eccee37095）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.1.0-rc.6 未被本次检测范围 ^0.1.0-rc.2 || ^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.4.0-alpha.1 完全覆盖（固定版本 f9d0851effe6d07ff9d30d800bb30e5c65c23c92）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 08f47c6730fe186078e3556641b7e8eccee37095
-    packageVersion: 1.5.4
+    commit: f9d0851effe6d07ff9d30d800bb30e5c65c23c92
+    packageVersion: 1.5.5
     scannerVersion: static-v2
-    dshVersion: ^0.2.0-rc.1 || ^0.3.0-rc.1
+    dshVersion: ^0.1.0-rc.2 || ^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.4.0-alpha.1
     mode: static
     result: unknown
-    checkedAt: 2026-12-13T23:16:38.790Z
+    checkedAt: 2026-12-25T18:40:32.893Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -78,7 +78,7 @@ license:
   commercialUse: true
 featuredRank: 1001
 starsSnapshot: 10787
-releaseUpdatedAt: 2026-12-13T23:16:40.365Z
-metadataUpdatedAt: 2026-12-13T23:16:40.365Z
+releaseUpdatedAt: 2026-12-25T18:40:35.479Z
+metadataUpdatedAt: 2026-12-25T18:40:35.479Z
 starsUpdatedAt: 2026-12-25T18:40:35.479Z
 updatedAt: 2026-12-25T18:40:35.479Z
