@@ -145,6 +145,11 @@ async function count(request, env) {
 }
 
 export default {
+  // Shanghai midnight. Expire old slots even when the site has no traffic.
+  async scheduled(_event, env) {
+    await env.DB.prepare("DELETE FROM market_quarter WHERE day < date('now', '+8 hours', '-29 days')").run()
+  },
+
   async fetch(request, env) {
     if (request.headers.get('Origin') !== origin) return new Response(null, { status: 403 })
     try {

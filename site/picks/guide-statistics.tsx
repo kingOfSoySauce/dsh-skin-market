@@ -132,8 +132,8 @@ export function GuidePrivacy({ counter, open, onChange }: {
           ? 'We count guide views and opens. For home, search, recommendations and each guide, we count skin card views, detail clicks and opens of the install panel. For direct links, only the panel opens count. We don’t track whether you install a skin.'
           : '我们统计专题的曝光和打开次数，按首页、搜索、推荐和各专题汇总皮肤卡片曝光、详情点击和安装面板打开次数。直达详情时只统计安装面板的打开次数。我们不追踪安装结果。'}</p>
         <p>{en
-          ? 'The counter sends public IDs, the source category and action to Cloudflare for daily totals. No cookies, visitor IDs, search terms or page URLs. You can turn it off here at any time.'
-          : '计数请求只发送公开编号、入口类别和动作，由 Cloudflare 按天汇总。不带 Cookie、访客标识、搜索词或页面网址。可随时关闭。'}</p>
+          ? 'The counter sends public IDs, the source category and action to Cloudflare. Daily totals by guide, skin and source cover 90 days. Only site-wide totals are grouped into 15-minute intervals, kept for 30 days. No cookies, visitor IDs, search terms or page URLs. You can turn it off here at any time.'
+          : '计数请求只发送公开编号、入口类别和动作给 Cloudflare。专题、皮肤和入口按天汇总，保留 90 天。每 15 分钟只汇总全站总数，保留 30 天。不带 Cookie、访客标识、搜索词或页面网址。可随时关闭。'}</p>
         <a href="https://github.com/kingOfSoySauce/dsh-skin-market/tree/main/analytics" target="_blank" rel="noreferrer">{en ? 'How it works and source code' : '查看统计说明和源码'}</a>
       </div>
     </dialog>}

@@ -12,6 +12,7 @@
   "d1_databases": [
     { "binding": "DB", "database_name": "dsh-skin-market-guides" }
   ],
+  "triggers": { "crons": ["0 16 * * *"] },
   "ratelimits": [
     { "name": "LIMITER", "namespace_id": "58728641", "simple": { "limit": 60, "period": 60 } }
   ]

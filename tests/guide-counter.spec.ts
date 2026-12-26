@@ -379,3 +379,53 @@ describe('skin events by discovery source', () => {
     expect(db.prepare('SELECT skin FROM skin_source_daily ORDER BY day').all()).toEqual([{ skin: 'kept' }, { skin: 'today' }])
   })
 })
+
+describe('site-wide quarter-hour counts', () => {
+  it('counts accepted actions once across batches, mirrors and legacy clients, without dimensions', async () => {
+    db.exec(schema)
+    const env = bindings()
+    vi.mocked(fetch).mockResolvedValueOnce(Response.json(['a', 'b']))
+    for (const body of [
+      'ink:view', 'ink:open', 'stars:view', 's:home:view:a,b', 's:home:view-detail:a',
+      's:search:view-detail:b', 's:home:detail:a', 'skin:a', 's:home:view-install:b', 's:direct:install:a',
+    ]) expect((await worker.fetch(post(body), env)).status).toBe(204)
+    expect((await worker.fetch(post('s:home:view:unknown'), env)).status).toBe(400)
+    expect(db.prepare("SELECT name FROM pragma_table_info('market_quarter')").all().map(r => r.name))
+      .toEqual(['day', 'slot', 'guide_views', 'guide_opens', 'impressions', 'details', 'installs'])
+    expect(db.prepare(`SELECT sum(guide_views) AS v, sum(guide_opens) AS o, sum(impressions) AS i,
+      sum(details) AS d, sum(installs) AS b FROM market_quarter`).get()).toEqual({ v: 2, o: 1, i: 5, d: 4, b: 2 })
+  })
+
+  it('splits at Shanghai quarter boundaries and midnight without replaying existing totals', () => {
+    const local = new DatabaseSync(':memory:')
+    try {
+      let clock = '2026-12-25 00:00:00'
+      local.function('test_now', () => clock)
+      local.exec(schema.replaceAll("'now'", 'test_now()'))
+      local.exec("INSERT INTO guide_daily VALUES ('2026-12-26', 'ink', 42, 0)")
+      for (const [day, utc] of [['26', '15:44:59'], ['26', '15:45:00'], ['26', '15:59:59'], ['27', '16:00:00']]) {
+        clock = '2026-12-26 ' + utc
+        local.prepare(`INSERT INTO guide_daily VALUES (?, 'ink', 1, 0)
+          ON CONFLICT(day, guide) DO UPDATE SET views = views + 1`).run('2026-12-' + day)
+      }
+      expect(local.prepare('SELECT day, slot, guide_views FROM market_quarter ORDER BY day, slot').all()).toEqual([
+        { day: '2026-12-26', slot: 94, guide_views: 1 },
+        { day: '2026-12-26', slot: 95, guide_views: 2 },
+        { day: '2026-12-27', slot: 0, guide_views: 1 },
+      ])
+    } finally {
+      local.close()
+    }
+  })
+
+  it('expires only old slots at midnight even on an idle site, with insert cleanup as fallback', async () => {
+    const insert = db.prepare("INSERT INTO market_quarter(day, slot) VALUES(date('now', '+8 hours', ?), 0)")
+    insert.run('-30 days')
+    insert.run('-29 days')
+    await worker.scheduled({}, { DB: db })
+    expect(db.prepare('SELECT count(*) AS n FROM market_quarter').get()).toEqual({ n: 1 })
+    insert.run('-30 days')
+    insert.run('0 days')
+    expect(db.prepare('SELECT count(*) AS n FROM market_quarter').get()).toEqual({ n: 2 })
+  })
+})
