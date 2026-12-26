@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Tkingxiao/dsh-any-background#55a0faa7c2a5fc14af99a676a9915d94d6c7aa04
-  version: 0.5.5
-  commit: 55a0faa7c2a5fc14af99a676a9915d94d6c7aa04
+  target: github:Tkingxiao/dsh-any-background#9296fd810b67b4426b87736614d78cc0c8cf750f
+  version: 0.5.6
+  commit: 9296fd810b67b4426b87736614d78cc0c8cf750f
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-any-background
-    packageVersion: 0.5.5
-    integrity: sha512-yKh2xktDKuKj2zHvWHdg6sOiauCMPQ8Qp5/SAlB5QbZUELaYT7dMNik0hlrcg/610xzAUBbDQ7LenlonMfn25A==
+    packageVersion: 0.5.6
+    integrity: sha512-t2+l38Z8AwUuJqfOM8R4aip/duKRWVCCHagJXFCJV5ZbyGn/PMw2jtLB81u8n64O2MDNepr9e1/W0ZynehvE3g==
   npm:
     name: dsh-any-background
-    version: 0.5.5
-    integrity: sha512-yKh2xktDKuKj2zHvWHdg6sOiauCMPQ8Qp5/SAlB5QbZUELaYT7dMNik0hlrcg/610xzAUBbDQ7LenlonMfn25A==
+    version: 0.5.6
+    integrity: sha512-t2+l38Z8AwUuJqfOM8R4aip/duKRWVCCHagJXFCJV5ZbyGn/PMw2jtLB81u8n64O2MDNepr9e1/W0ZynehvE3g==
     repository: https://github.com/Tkingxiao/dsh-any-background
-    gitHead: 55a0faa7c2a5fc14af99a676a9915d94d6c7aa04
+    gitHead: 9296fd810b67b4426b87736614d78cc0c8cf750f
 compatibility:
   dsh: 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || >=0.2.0-rc.1
   platform:
@@ -58,22 +58,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || >=0.2.0-rc.1 未被本次检测范围 >=0.2.2-alpha.2 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.3.1-0 完全覆盖（固定版本 55a0faa7c2a5fc14af99a676a9915d94d6c7aa04）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || >=0.2.0-rc.1 未被本次检测范围 >=0.2.2-alpha.2 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 完全覆盖（固定版本 9296fd810b67b4426b87736614d78cc0c8cf750f）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 55a0faa7c2a5fc14af99a676a9915d94d6c7aa04
-    packageVersion: 0.5.5
+    commit: 9296fd810b67b4426b87736614d78cc0c8cf750f
+    packageVersion: 0.5.6
     scannerVersion: static-v2
-    dshVersion: ">=0.2.2-alpha.2 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.3.1-0"
+    dshVersion: ">=0.2.2-alpha.2 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-15T23:18:04.501Z
+    checkedAt: 2026-12-25T18:40:41.935Z
     findings: []
 license:
-  code: MIT
-  commercialUse: true
-starsSnapshot: 71
+  code: SEE LICENSE IN LICENSE
+  commercialUse: false
 featuredRank: 1538
-releaseUpdatedAt: 2026-12-15T23:18:07.038Z
-metadataUpdatedAt: 2026-12-15T23:18:07.038Z
+starsSnapshot: 71
+releaseUpdatedAt: 2026-12-25T18:40:44.425Z
+metadataUpdatedAt: 2026-12-25T18:40:44.425Z
 starsUpdatedAt: 2026-12-25T18:40:44.425Z
 updatedAt: 2026-12-25T18:40:44.425Z

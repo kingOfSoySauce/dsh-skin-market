@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:weibaohui/dsh-matrix#a8bba88fb0a0e2a62e71ec34957200983c6de610
-  version: 0.7.1
-  commit: a8bba88fb0a0e2a62e71ec34957200983c6de610
+  target: github:weibaohui/dsh-matrix#c53aa1d7247b79b512e78cb4395fc3be506bfeaa
+  version: 0.8.0
+  commit: c53aa1d7247b79b512e78cb4395fc3be506bfeaa
   desktop:
     mode: managed
     registry: npm
     packageName: "@weibaohui/dsh-matrix"
-    packageVersion: 0.7.1
-    integrity: sha512-G6EF6LoEZ9ESkn1I/kvx3tGH1+qXu7j6qES5ckDpG7x5wv6xtleXcU25LbIx6aJS0VoDYsShcslA4ZC4/vaBbQ==
+    packageVersion: 0.8.0
+    integrity: sha512-ypbfO16fmF03WCz8lGmuh09ys+klpd5HJxF1fEQzwmY5q879h+aIX8OiHFgmUnZmNL/9Sl0RFtEifeGFQnpykg==
   npm:
     name: "@weibaohui/dsh-matrix"
-    version: 0.7.1
-    integrity: sha512-G6EF6LoEZ9ESkn1I/kvx3tGH1+qXu7j6qES5ckDpG7x5wv6xtleXcU25LbIx6aJS0VoDYsShcslA4ZC4/vaBbQ==
+    version: 0.8.0
+    integrity: sha512-ypbfO16fmF03WCz8lGmuh09ys+klpd5HJxF1fEQzwmY5q879h+aIX8OiHFgmUnZmNL/9Sl0RFtEifeGFQnpykg==
     repository: https://github.com/weibaohui/dsh-matrix
-    gitHead: a8bba88fb0a0e2a62e71ec34957200983c6de610
+    gitHead: c53aa1d7247b79b512e78cb4395fc3be506bfeaa
 compatibility:
   dsh: ">=0.1.7-rc.2"
   platform:
@@ -50,20 +50,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: a8bba88fb0a0e2a62e71ec34957200983c6de610
-    packageVersion: 0.7.1
+    commit: c53aa1d7247b79b512e78cb4395fc3be506bfeaa
+    packageVersion: 0.8.0
     scannerVersion: static-v2
     dshVersion: ">=0.1.7-rc.2"
     mode: static
     result: pass
-    checkedAt: 2026-11-16T09:18:45.540Z
+    checkedAt: 2026-12-25T18:44:05.245Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1000
-releaseUpdatedAt: 2026-10-30T03:54:26.721Z
-metadataUpdatedAt: 2026-11-16T09:48:54.442Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-25T18:44:07.175Z
+metadataUpdatedAt: 2026-12-25T18:44:07.175Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-11-16T09:48:54.442Z
+updatedAt: 2026-12-25T18:44:07.175Z

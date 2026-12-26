@@ -16,18 +16,18 @@ modes:
   - light
   - dark
 install:
-  target: github:Nwflower/dsh-claude-style#c37631a66cf11f14c5f00a2384e65d01dd2a6e4b
-  version: 0.23.5
-  commit: c37631a66cf11f14c5f00a2384e65d01dd2a6e4b
+  target: github:Nwflower/dsh-claude-style#5156615e52e9a91080de1cf91bc83c57d968dd05
+  version: 0.23.6
+  commit: 5156615e52e9a91080de1cf91bc83c57d968dd05
   desktop:
     mode: manual-only
     reason: 当前仅完成固定版本的公开展示/DSH Web 隔离验收；Desktop 安装路径尚未单独核验。
   npm:
     name: dsh-claude-style
-    version: 0.23.5
-    integrity: sha512-eEoVAgdnAOwhRM7Ph8D0CBx2zXeQPZhdQXvv2SePTHp7r3GQM8d71m6NgkfbwNeJIdg5MONHu/+TR+6nzTAlFw==
+    version: 0.23.6
+    integrity: sha512-d/eROhG5c4C4Lg84OypMOr6DE3wVWj9doI1O3qSleXESJLrI6l3hLN7R1UCSX4RJ0nJrT4bbH5MHA2YgJGogWg==
     repository: https://github.com/Nwflower/dsh-claude-style
-    gitHead: c37631a66cf11f14c5f00a2384e65d01dd2a6e4b
+    gitHead: 5156615e52e9a91080de1cf91bc83c57d968dd05
 compatibility:
   dsh: ">=0.1.7"
   platform:
@@ -45,30 +45,26 @@ health:
   checks:
     readmeScreenshots: pass
     compatibility: improve
-    installation: improve
+    installation: pass
     installCommand: pass
     topic: pass
   suggestions:
-    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
-    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 >=0.1.7 未被本次检测范围 >=0.2.2-rc.3 完全覆盖（固定版本 c37631a66cf11f14c5f00a2384e65d01dd2a6e4b）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.1.7 未被本次检测范围 >=0.2.2-rc.3 完全覆盖（固定版本 5156615e52e9a91080de1cf91bc83c57d968dd05）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: c37631a66cf11f14c5f00a2384e65d01dd2a6e4b
-    packageVersion: 0.23.5
+    commit: 5156615e52e9a91080de1cf91bc83c57d968dd05
+    packageVersion: 0.23.6
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.3"
     mode: static
-    result: unknown
-    checkedAt: 2026-12-22T19:08:23.022Z
-    findings:
-      - code: client-source-unavailable
-        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
+    result: pass
+    checkedAt: 2026-12-26T08:46:47.196Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 923
-releaseUpdatedAt: 2026-12-22T19:08:24.230Z
-metadataUpdatedAt: 2026-12-22T19:08:24.230Z
+releaseUpdatedAt: 2026-12-26T08:46:47.196Z
+metadataUpdatedAt: 2026-12-26T08:46:47.196Z
 starsUpdatedAt: 2026-12-25T18:40:36.694Z
-updatedAt: 2026-12-25T18:40:36.694Z
+updatedAt: 2026-12-26T08:46:47.196Z
