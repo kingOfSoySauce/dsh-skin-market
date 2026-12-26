@@ -15,9 +15,9 @@ modes:
   - light
   - dark
 install:
-  target: github:AlyceStocking/dsh-yukimi-theme#1720f78537d5045afbe0e53895b5c431b2f81361
+  target: github:AlyceStocking/dsh-yukimi-theme#ebbf8a8fa115bc230fa9276a0f4ca5c65aae9228
   version: 1.5.1
-  commit: 1720f78537d5045afbe0e53895b5c431b2f81361
+  commit: ebbf8a8fa115bc230fa9276a0f4ca5c65aae9228
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证 npm 安装包，请使用项目说明中的安装方式。
@@ -25,6 +25,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/AlyceStocking__dsh-yukimi-theme/5813a4c84e53fd028dfa56d5c462515ec5a6d974/home.png
+  - skin-screenshots/AlyceStocking__dsh-yukimi-theme/5813a4c84e53fd028dfa56d5c462515ec5a6d974/conversation.png
+  - skin-screenshots/AlyceStocking__dsh-yukimi-theme/5813a4c84e53fd028dfa56d5c462515ec5a6d974/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -42,24 +46,20 @@ health:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 1720f78537d5045afbe0e53895b5c431b2f81361
+    commit: ebbf8a8fa115bc230fa9276a0f4ca5c65aae9228
     packageVersion: 1.5.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-17T18:03:30.992Z
+    checkedAt: 2026-12-26T17:44:12.475Z
     findings: []
 license:
   code: MIT
   commercialUse: true
   notice: 代码 MIT；角色与在线素材按仓库说明使用，不自动纳入 MIT 范围。
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/AlyceStocking__dsh-yukimi-theme/5813a4c84e53fd028dfa56d5c462515ec5a6d974/home.png
-  - skin-screenshots/AlyceStocking__dsh-yukimi-theme/5813a4c84e53fd028dfa56d5c462515ec5a6d974/conversation.png
-  - skin-screenshots/AlyceStocking__dsh-yukimi-theme/5813a4c84e53fd028dfa56d5c462515ec5a6d974/settings.png
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-17T18:03:30.993Z
-metadataUpdatedAt: 2026-12-18T17:45:10.840Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-26T17:44:12.476Z
+metadataUpdatedAt: 2026-12-26T17:44:12.476Z
 starsUpdatedAt: 2026-11-01T00:00:00.000Z
-updatedAt: 2026-12-18T17:45:10.840Z
+updatedAt: 2026-12-26T17:44:12.476Z

@@ -50,11 +50,11 @@ health:
     checkedAt: 2026-12-23T19:05:56.435Z
     findings: []
 license:
-  code: CC-BY-NC-SA-4.0
-  commercialUse: false
+  code: MIT
+  commercialUse: true
 starsSnapshot: 0
 featuredRank: 0
 releaseUpdatedAt: 2026-12-25T18:40:32.049Z
-metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+metadataUpdatedAt: 2026-12-26T17:41:36.472Z
 starsUpdatedAt: 2026-10-27T05:10:00.000Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-26T17:41:36.472Z

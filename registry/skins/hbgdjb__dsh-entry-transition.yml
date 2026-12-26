@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:hbgdjb/dsh-entry-transition#96f0a90d794fbbf443d2b7d5036263f6399b1d01
+  target: github:hbgdjb/dsh-entry-transition#7056d138de7a406600d659b4b6712217981c9d12
   version: 1.0.1
-  commit: 96f0a90d794fbbf443d2b7d5036263f6399b1d01
+  commit: 7056d138de7a406600d659b4b6712217981c9d12
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -24,6 +24,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/hbgdjb__dsh-entry-transition/96f0a90d794fbbf443d2b7d5036263f6399b1d01/home.png
+  - skin-screenshots/hbgdjb__dsh-entry-transition/96f0a90d794fbbf443d2b7d5036263f6399b1d01/conversation.png
+  - skin-screenshots/hbgdjb__dsh-entry-transition/96f0a90d794fbbf443d2b7d5036263f6399b1d01/settings.png
 screenshots:
   - skin-screenshots/hbgdjb__dsh-entry-transition/96f0a90d794fbbf443d2b7d5036263f6399b1d01/home.gif
 listScreenshot: skin-screenshots/hbgdjb__dsh-entry-transition/96f0a90d794fbbf443d2b7d5036263f6399b1d01/home.gif
@@ -44,23 +48,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 96f0a90d794fbbf443d2b7d5036263f6399b1d01
+    commit: 7056d138de7a406600d659b4b6712217981c9d12
     packageVersion: 1.0.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-10-26T01:52:49.728Z
+    checkedAt: 2026-12-26T17:44:35.705Z
     findings: []
 license:
-  code: MIT
-  commercialUse: true
-starsSnapshot: 0
-marketScreenshots:
-  - skin-screenshots/hbgdjb__dsh-entry-transition/96f0a90d794fbbf443d2b7d5036263f6399b1d01/home.png
-  - skin-screenshots/hbgdjb__dsh-entry-transition/96f0a90d794fbbf443d2b7d5036263f6399b1d01/conversation.png
-  - skin-screenshots/hbgdjb__dsh-entry-transition/96f0a90d794fbbf443d2b7d5036263f6399b1d01/settings.png
+  code: SEE LICENSE IN LICENSE
+  commercialUse: false
 featuredRank: 1000
-releaseUpdatedAt: 2026-10-25T18:22:32.727Z
-metadataUpdatedAt: 2026-12-10T23:18:57.871Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-26T17:44:35.705Z
+metadataUpdatedAt: 2026-12-26T17:44:35.705Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-10T23:18:57.871Z
+updatedAt: 2026-12-26T17:44:35.705Z

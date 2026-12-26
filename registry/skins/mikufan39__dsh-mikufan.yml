@@ -19,9 +19,9 @@ modes:
   - light
   - dark
 install:
-  target: github:mikufan39/dsh-mikufan#206a0a8b1d73f9b80952131a0686390af4d8ae21
-  version: 1.2.0
-  commit: 206a0a8b1d73f9b80952131a0686390af4d8ae21
+  target: github:mikufan39/dsh-mikufan#dd9805cc3c9f9c095c5088809cb9ea10629c93f9
+  version: 1.3.0
+  commit: dd9805cc3c9f9c095c5088809cb9ea10629c93f9
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -29,40 +29,41 @@ compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/mikufan39__dsh-mikufan/3b8c310b08f56cb1d9387ca30141bc320e6f9a2a/home.gif
 screenshots:
   - https://raw.githubusercontent.com/mikufan39/dsh-mikufan/3b8c310b08f56cb1d9387ca30141bc320e6f9a2a/control-panel.png
 listScreenshot: skin-screenshots/mikufan39__dsh-mikufan/3b8c310b08f56cb1d9387ca30141bc320e6f9a2a/home.gif
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: improve
     topic: pass
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.2-rc.1 未被本次检测范围 ^0.2.3-alpha.4 || ^0.3.0-alpha.1 完全覆盖（固定版本 dd9805cc3c9f9c095c5088809cb9ea10629c93f9）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 206a0a8b1d73f9b80952131a0686390af4d8ae21
-    packageVersion: 1.2.0
+    commit: dd9805cc3c9f9c095c5088809cb9ea10629c93f9
+    packageVersion: 1.3.0
     scannerVersion: static-v2
-    dshVersion: ">=0.2.2-rc.1"
+    dshVersion: ^0.2.3-alpha.4 || ^0.3.0-alpha.1
     mode: static
     result: pass
-    checkedAt: 2026-11-23T23:22:13.751Z
+    checkedAt: 2026-12-26T17:43:42.335Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
-marketScreenshots:
-  - skin-screenshots/mikufan39__dsh-mikufan/3b8c310b08f56cb1d9387ca30141bc320e6f9a2a/home.gif
 featuredRank: 1243
-releaseUpdatedAt: 2026-11-23T23:22:14.250Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-26T17:43:42.695Z
+metadataUpdatedAt: 2026-12-26T17:43:42.695Z
 starsUpdatedAt: 2026-11-14T07:56:31.671Z
-updatedAt: 2026-12-09T23:20:29.890Z
+updatedAt: 2026-12-26T17:43:42.695Z
