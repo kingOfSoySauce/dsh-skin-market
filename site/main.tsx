@@ -9,16 +9,24 @@ import type { CatalogSort } from '../src/catalog-order.ts'
 import { getCatalogListScreenshot, getCatalogScreenshotUrls, usesMarketScreenshots } from '../src/catalog-order.ts'
 import { generatedMediaFor, generatedMediaManifestUrl, generatedMediaUrl, hasGeneratedMediaBase, parseGeneratedMediaManifest, previewSourceCandidates, setGeneratedMediaSources } from '../src/media-preview.ts'
 import { useLazyMedia } from '../src/media-visibility.ts'
+import { RelatedSkins } from '../src/client/RelatedSkins.tsx'
 import type { CatalogSkin } from '../src/client/types.ts'
 import { MARKET_CLI_COMMAND, MARKET_DESKTOP_INPUT, MARKET_PUBLIC_URL, MARKET_REPOSITORY, marketPrompt, skinDesktopInput, skinPrompt, skinWebCommandGroups } from './prompts.ts'
 import type { InstallCommandGroup } from '../src/client/submission.ts'
 import { githubRepoLabel } from '../src/display-title.ts'
 import { localizedSkinDescription } from '../src/localized-copy.ts'
-import { matchesCatalogSearch } from '../src/catalog-search.ts'
+import { createRecommender } from '../src/recommendations.ts'
+import { searchDiscovery, type SearchScope } from '../src/catalog-search.ts'
 import { SitePreferencesProvider, useSitePreferences, type SiteTheme } from './preferences.tsx'
 import { localizedSkinName, type MessageKey, type SiteLanguage, type SiteTranslator } from './messages.ts'
 import { liveStars, withLiveReading, type LiveStarLoader, type LiveStarReading } from './live-stars.ts'
-import { DEFAULT_SITE_VIEW, readSiteView, writeSiteView, SITE_VIEW_CATEGORIES, type SiteViewCategory, type SiteViewState } from './view-state.ts'
+import { closeSiteSkin, DEFAULT_SITE_VIEW, pushSiteSkin, readSiteSkin, readSiteView, writeSiteView, SITE_VIEW_CATEGORIES, type SiteViewCategory, type SiteViewState } from './view-state.ts'
+import { shareUrl, skinSharePath } from './share.ts'
+import { CopyLink } from './CopyLink.tsx'
+import { MarketStar } from './MarketStar.tsx'
+import { StyleOptions, useStyleFilter, type StyleOptionsProps } from '../src/client/StyleOptions.tsx'
+import { PicksLink } from './picks/PicksLink.tsx'
+import { useCarouselTimer } from './useCarouselTimer.ts'
 import './site.css'
 import '../src/client/media-hover.module.css'
 
@@ -38,7 +46,6 @@ function starsTitle(skin: Skin, live: LiveStarReading | undefined, t: SiteTransl
   return Number.isFinite(snapshotAt) ? t('skin.starsSnapshot', { date: starTime(snapshotAt, language) }) : undefined
 }
 
-const GALLERY_INTERVAL_MS = 5600
 const FEED_COMPACT_EXIT_OFFSET = 16
 // Typing should not spend a history operation per keystroke: WebKit throttles
 // replaceState and a throttled call must not be able to break rendering.
@@ -55,10 +62,6 @@ const THEME_OPTIONS: readonly { value: SiteTheme; label: MessageKey; description
   { value: 'light', label: 'preferences.theme.light' },
   { value: 'dark', label: 'preferences.theme.dark' },
 ]
-
-function marketCategory(skin: { category?: string }): SiteViewCategory {
-  return skin.category === 'pet' || skin.category === 'player' || skin.category === 'splash' ? skin.category : 'skin'
-}
 
 
 function StarSpark({ values, from, live, title, language }: { values: number[] | undefined; from: number | undefined; live?: LiveStarReading; title?: string; language: string }) {
@@ -120,14 +123,8 @@ function StarSpark({ values, from, live, title, language }: { values: number[] |
   </figure>
 }
 
-const BRAND_MARK_PATH = 'M128 0 A128 128 0 1 0 128 256 A128 128 0 1 0 128 0 Z M 205.96 68.46 L 185.42 61.62 L 164.89 54.8 L 164.4 54.66 L 163.91 54.6 L 163.41 54.56 L 162.92 54.58 L 162.41 54.65 L 161.91 54.76 L 161.42 54.91 L 160.94 55.11 L 160.47 55.34 L 160.02 55.59 L 159.58 55.89 L 159.16 56.22 L 158.76 56.57 L 158.39 56.95 L 158.06 57.36 L 157.75 57.77 L 157.49 58.21 L 157.26 58.68 L 157.06 59.14 L 156.92 59.63 L 155.94 62.77 L 154.63 65.79 L 153 68.65 L 151.05 71.31 L 148.82 73.74 L 146.35 75.9 L 143.65 77.78 L 140.75 79.35 L 137.7 80.59 L 134.53 81.5 L 131.28 82.04 L 128 82.21 L 124.72 82.04 L 121.47 81.5 L 118.3 80.59 L 115.25 79.35 L 112.35 77.78 L 109.65 75.9 L 107.18 73.74 L 104.95 71.31 L 103 68.65 L 101.37 65.79 L 100.06 62.77 L 99.08 59.63 L 98.94 59.14 L 98.74 58.68 L 98.51 58.21 L 98.25 57.77 L 97.94 57.36 L 97.61 56.95 L 97.24 56.57 L 96.84 56.22 L 96.42 55.89 L 95.98 55.59 L 95.53 55.34 L 95.06 55.11 L 94.58 54.91 L 94.09 54.76 L 93.59 54.65 L 93.08 54.58 L 92.59 54.56 L 92.09 54.6 L 91.6 54.66 L 91.11 54.8 L 70.58 61.62 L 50.04 68.46 L 49.21 68.76 L 48.41 69.11 L 47.62 69.5 L 46.87 69.94 L 46.14 70.43 L 45.43 70.96 L 44.76 71.53 L 44.13 72.13 L 43.53 72.78 L 42.97 73.46 L 42.45 74.16 L 41.97 74.91 L 41.55 75.67 L 41.16 76.46 L 40.83 77.27 L 40.54 78.1 L 40.29 78.94 L 40.11 79.8 L 39.97 80.67 L 39.87 81.54 L 39.84 82.42 L 39.85 83.31 L 39.92 84.18 L 40.04 85.06 L 41.78 95.4 L 43.51 105.76 L 43.59 106.19 L 43.69 106.62 L 43.83 107.04 L 43.98 107.44 L 44.17 107.85 L 44.38 108.23 L 44.6 108.62 L 44.85 108.98 L 45.12 109.32 L 45.41 109.65 L 45.71 109.96 L 46.03 110.25 L 46.38 110.53 L 46.74 110.79 L 47.11 111.02 L 47.5 111.23 L 47.89 111.41 L 48.31 111.57 L 48.71 111.71 L 49.14 111.83 L 49.57 111.91 L 50 111.98 L 50.44 112.02 L 50.88 112.03 L 64.11 112.03 L 77.33 112.03 L 77.33 149.27 L 77.33 186.53 L 77.38 187.75 L 77.53 188.95 L 77.77 190.11 L 78.1 191.23 L 78.51 192.32 L 79 193.37 L 79.57 194.38 L 80.22 195.33 L 80.93 196.22 L 81.72 197.05 L 82.55 197.84 L 83.44 198.55 L 84.4 199.2 L 85.4 199.77 L 86.45 200.26 L 87.54 200.67 L 88.66 201 L 89.82 201.24 L 91.02 201.38 L 92.24 201.44 L 128 201.44 L 163.76 201.44 L 164.74 201.4 L 165.71 201.31 L 166.67 201.15 L 167.63 200.93 L 168.55 200.65 L 169.47 200.3 L 170.35 199.9 L 171.22 199.44 L 172.05 198.92 L 172.83 198.35 L 173.59 197.74 L 174.31 197.07 L 174.97 196.36 L 175.58 195.6 L 176.15 194.82 L 176.67 193.98 L 177.13 193.12 L 177.53 192.24 L 177.88 191.32 L 178.16 190.4 L 178.38 189.45 L 178.54 188.48 L 178.63 187.51 L 178.67 186.53 L 178.67 149.27 L 178.67 112.03 L 191.89 112.03 L 205.12 112.03 L 205.56 112.02 L 206 111.98 L 206.43 111.91 L 206.86 111.83 L 207.29 111.71 L 207.69 111.57 L 208.11 111.41 L 208.5 111.23 L 208.89 111.02 L 209.26 110.79 L 209.62 110.53 L 209.97 110.25 L 210.29 109.96 L 210.59 109.65 L 210.88 109.32 L 211.15 108.98 L 211.4 108.62 L 211.62 108.23 L 211.83 107.85 L 212.02 107.44 L 212.17 107.04 L 212.31 106.62 L 212.41 106.19 L 212.49 105.76 L 214.22 95.4 L 215.96 85.06 L 216.08 84.18 L 216.15 83.31 L 216.16 82.42 L 216.13 81.54 L 216.03 80.67 L 215.89 79.8 L 215.71 78.94 L 215.46 78.1 L 215.17 77.27 L 214.84 76.46 L 214.45 75.67 L 214.03 74.91 L 213.55 74.16 L 213.03 73.46 L 212.47 72.78 L 211.87 72.13 L 211.24 71.53 L 210.57 70.96 L 209.86 70.43 L 209.13 69.94 L 208.38 69.5 L 207.59 69.11 L 206.79 68.76 L 205.96 68.46 Z'
-
 function BrandMark() {
-  return (
-    <svg className="brand-mark" viewBox="0 0 256 256" role="img" aria-label="DSH 皮肤市场">
-      <path d={BRAND_MARK_PATH} fill="currentColor" fillRule="evenodd" />
-    </svg>
-  )
+  return <img className="brand-mark" src={`${import.meta.env.BASE_URL}favicon.svg`} alt="DSH 皮肤市场" />
 }
 
 function terminalMessageKey(key: string): MessageKey | undefined {
@@ -210,15 +207,16 @@ function CatalogSortOptions({ value, onChange }: { value: CatalogSort; onChange:
   </div>
 }
 
-function DiscoverToolbar({ docked = false, placeholderRef, enabledCategories, onToggleCategory, sort, onSort }: {
+function DiscoverToolbar({ docked = false, placeholderRef, enabledCategories, onToggleCategory, sort, onSort, styleOptions }: {
   docked?: boolean
   placeholderRef?: Ref<HTMLDivElement>
   enabledCategories: ReadonlySet<SiteViewCategory>
   onToggleCategory: (category: SiteViewCategory) => void
   sort: CatalogSort
   onSort: (sort: CatalogSort) => void
+  styleOptions: StyleOptionsProps
 }) {
-  const { t } = useSitePreferences()
+  const { t, language } = useSitePreferences()
   return <div className="feed-section-title" ref={placeholderRef} data-header-discover={placeholderRef === undefined ? '' : undefined} data-docked={docked ? 'true' : undefined} aria-hidden={docked ? true : undefined}>
     <div className="discover-heading">
       <div className="filter-options" role="group" aria-label={t('category.label')}>
@@ -226,19 +224,21 @@ function DiscoverToolbar({ docked = false, placeholderRef, enabledCategories, on
       </div>
     </div>
     <CatalogSortOptions value={sort} onChange={onSort} />
+    <StyleOptions {...styleOptions} en={language === 'en'} className="style-options" buttonClassName="sort-option" />
   </div>
 }
 
-function CatalogCard({ skin, live, onOpen, onInstall }: { skin: Skin; live?: LiveStarReading; onOpen: () => void; onInstall: () => void }) {
+function CatalogCard({ skin, live, reason, onOpen, onInstall }: { skin: Skin; live?: LiveStarReading; reason?: string; onOpen: () => void; onInstall: () => void }) {
   const { language, t } = useSitePreferences()
   const repoLabel = githubRepoLabel(skin.repo)
   const title = localizedSkinName(skin, language)
   const description = localizedSkinDescription(skin.description, skin.localizedCopy, language)
   const manualOnly = skin.review?.installation === 'manual-only'
-  return <article className="feed-card">
+  return <article className="feed-card" data-skin-id={skin.id}>
     <button className="feed-card-open dsh-skin-media-hover" aria-label={t('skin.preview', { name: title })} onClick={onOpen}>
       <span className="feed-card-media"><PreviewMedia skin={skin} src={getCatalogListScreenshot(skin)} fallbackSources={getCatalogScreenshotUrls(skin)} alt={t('skin.preview', { name: title })} kind="card" loading="lazy" /></span>
       <span className="feed-card-copy">
+        {reason && <span className="related-reason">{reason}</span>}
         <span className="feed-card-title"><strong title={title}>{title}</strong><span className="feed-card-stats" title={starsTitle(skin, live, t, language)}><StarIcon size={12} /> {live?.stars ?? skin.starsSnapshot}</span></span>
         {description !== undefined && <span className="feed-card-description" title={description}>{description}</span>}
       </span>
@@ -254,10 +254,16 @@ function FeedHeader({ searchSlotRef }: { searchSlotRef?: Ref<HTMLDivElement> }) 
   return <div className="feed-search-slot" ref={searchSlotRef} aria-hidden="true" />
 }
 
+// Local previews use the checked-out screenshots and the local media cache.
+function previewUrl(source: string) {
+  if (import.meta.env.MODE !== 'development' || hasGeneratedMediaBase() || !source.startsWith(MARKET_PUBLIC_URL)) return source
+  return import.meta.env.BASE_URL + source.slice(MARKET_PUBLIC_URL.length)
+}
+
 function GalleryPreloads({ skin, screenshots }: { skin: Skin; screenshots: string[] }) {
   return <>{screenshots.map((source, index) => {
     const media = generatedMediaFor(skin, source, 'gallery')
-    return media === undefined ? null : <link key={`${source}:${index}`} rel="preload" as="image" href={generatedMediaUrl(media.full)} />
+    return media === undefined ? null : <link key={`${source}:${index}`} rel="preload" as="image" href={previewUrl(generatedMediaUrl(media.full))} />
   })}</>
 }
 
@@ -285,9 +291,12 @@ function revealFeedResults(results: HTMLElement | null, topbar: HTMLElement | nu
 
 export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; curves?: Record<string, { from: number; stars: number[] }>; liveStarLoader?: LiveStarLoader }) {
   const { language, t } = useSitePreferences()
-  const [selectedId, setSelectedId] = useState(skins[0]?.id ?? '')
+  const [selectedId, setSelectedId] = useState(() => typeof window === 'undefined' ? null : readSiteSkin(window.location.search))
   const [initialView] = useState<SiteViewState>(() => typeof window === 'undefined' ? DEFAULT_SITE_VIEW : readSiteView(window.location.search))
   const [query, setQuery] = useState(initialView.query)
+  const [styleId, setStyleId] = useState(initialView.style ?? '')
+  const [searchScope, setSearchScope] = useState<SearchScope>('auto')
+  const searchScopeRef = useRef<HTMLDivElement | null>(null)
   const [sort, setSort] = useState<CatalogSort>(initialView.sort)
   const [enabledCategories, setEnabledCategories] = useState<ReadonlySet<SiteViewCategory>>(() => new Set<SiteViewCategory>(initialView.categories))
   const [discoverDocked, setDiscoverDocked] = useState(false)
@@ -298,12 +307,13 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
   const [galleryPaused, setGalleryPaused] = useState(false)
   const [carouselEpoch, setCarouselEpoch] = useState(0)
   const [lightboxOpen, setLightboxOpen] = useState(false)
-  const [detailOpen, setDetailOpen] = useState(false)
   const [visibleCount, setVisibleCount] = useState(24)
   const [feedCompact, setFeedCompact] = useState(false)
   const [copied, setCopied] = useState<string | null>(null)
-  const [installDialog, setInstallDialog] = useState<'market' | 'skin' | null>(null)
+  const [installDialog, setInstallDialog] = useState<'market' | Skin | null>(null)
+  const [guideOpen, setGuideOpen] = useState(false)
   const detailRef = useRef<HTMLElement | null>(null)
+  const headingRef = useRef<HTMLHeadingElement | null>(null)
   const feedResultsRef = useRef<HTMLElement | null>(null)
   const feedRevealReady = useRef(false)
   const bindFeedResults = useCallback((element: HTMLElement | null) => { feedResultsRef.current = element }, [])
@@ -315,7 +325,10 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
   const [searchStyle, setSearchStyle] = useState<CSSProperties | undefined>(undefined)
   const [liveStarsBySkin, setLiveStarsBySkin] = useState<Record<string, LiveStarReading>>({})
 
-  const selected = skins.find(item => item.id === selectedId) ?? skins[0]
+  const selected = skins.find(item => item.id === selectedId)
+  const detailOpen = selected !== undefined
+  const missingSkin = selectedId !== null && !detailOpen
+  const installSkin = installDialog === 'market' ? null : installDialog
   const selectedName = selected === undefined ? '' : localizedSkinName(selected, language)
   const selectedDescription = selected === undefined ? undefined : localizedSkinDescription(selected.description, selected.localizedCopy, language)
   const selectedScreenshots = selected === undefined ? [] : getCatalogScreenshotUrls(selected)
@@ -323,19 +336,16 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
   // the only other place the panel shows it.
   const selectedCurve = selected === undefined ? undefined : curveEntry(curves, selected.repo)
   const shotCount = selectedScreenshots.length
-  const filtered = useMemo(() => skins
-    .filter(skin => matchesCatalogSearch(skin, query) && enabledCategories.has(marketCategory(skin)))
-    .sort((a, b) => comparePublicCatalogOrder(a, b, sort)), [enabledCategories, query, sort])
-  const visibleSkins = filtered.slice(0, visibleCount)
+  const { results: baseSkins, otherCount, expanded, category: searchedCategory } = useMemo(() => {
+    const search = searchDiscovery(skins, query, enabledCategories, searchScope)
+    search.results.sort((a, b) => comparePublicCatalogOrder(a, b, sort))
+    return search
+  }, [enabledCategories, query, searchScope, skins, sort])
+  const { results: filtered, options: styleOptions } = useStyleFilter(baseSkins, styleId, setStyleId)
+  const visibleSkins = useMemo(() => filtered.slice(0, visibleCount), [filtered, visibleCount])
 
-  const recommendations = selected === undefined
-    ? []
-    : skins.filter(item => item.id !== selected.id && item.review?.compatibility === 'verified')
-      .sort((a, b) => {
-        const aMatch = a.tags.filter(tag => selected.tags.includes(tag)).length
-        const bMatch = b.tags.filter(tag => selected.tags.includes(tag)).length
-        return bMatch - aMatch || b.starsSnapshot - a.starsSnapshot
-      }).slice(0, 4)
+  const recommendFor = useMemo(() => createRecommender(skins), [skins])
+  const recommendations = useMemo(() => selected === undefined ? [] : recommendFor(selected, 24), [recommendFor, selected])
 
   // The grid keeps the catalog snapshot, which is what sorting and first paint
   // use. Opening a detail asks GitHub for the current count instead of waiting
@@ -356,13 +366,7 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
     return () => { disposed = true }
   }, [detailOpen, liveStarLoader, selected?.id, selected?.repo])
 
-  const select = (id: string) => {
-    setSelectedId(id)
-    setShot(0)
-    setDetailOpen(true)
-  }
-
-  // The shareable view (query/sort/categories) lives in the URL so a refresh or
+  // The shareable view (query/sort/categories/style) lives in the URL so a refresh or
   // a copied link restores the same list. replaceState never adds a history
   // entry, and writeSiteView keeps parameters this page does not own (dsh-media)
   // as well as the hash intact. A refused update (WebKit throttles replaceState)
@@ -370,7 +374,7 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
   const syncViewUrl = useCallback((next: { query: string; sort: CatalogSort; categories: ReadonlySet<SiteViewCategory> }) => {
     if (typeof window === 'undefined') return
     const url = new URL(window.location.href)
-    const nextSearch = writeSiteView(url.search, { query: next.query, sort: next.sort, categories: [...next.categories] })
+    const nextSearch = writeSiteView(url.search, { query: next.query, sort: next.sort, categories: [...next.categories], style: styleId })
     if (nextSearch === url.search) return
     url.search = nextSearch
     try {
@@ -378,7 +382,7 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
     } catch {
       // The view state still works without a URL snapshot.
     }
-  }, [])
+  }, [styleId])
   useEffect(() => {
     syncViewUrl({ query, sort, categories: enabledCategories })
   }, [sort, enabledCategories, syncViewUrl])
@@ -389,7 +393,44 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
     return () => window.clearTimeout(timer)
   }, [query, sort, enabledCategories, syncViewUrl])
 
-  useEffect(() => { setVisibleCount(24) }, [enabledCategories, query, sort])
+  const showDetail = useCallback((id: string | null) => {
+    setSelectedId(id)
+    setShot(0)
+    setInstallDialog(null)
+    setLightboxOpen(false)
+    setCopied(null)
+  }, [])
+  const select = (id: string) => {
+    // A card can be opened before the debounced search write finishes.
+    syncViewUrl({ query, sort, categories: enabledCategories })
+    pushSiteSkin(id)
+    showDetail(id)
+  }
+  const closeDetail = useCallback(() => {
+    closeSiteSkin()
+    showDetail(null)
+  }, [showDetail])
+  const openInstall = (skin: Skin) => {
+    setCopied(null)
+    setInstallDialog(skin)
+  }
+  useEffect(() => {
+    const restore = () => {
+      const search = window.location.search
+      const view = readSiteView(search)
+      setQuery(view.query)
+      setStyleId(view.style ?? '')
+      setSort(view.sort)
+      // Reusing the same set avoids collapsing a long list on Back.
+      setEnabledCategories(previous => previous.size === view.categories.length && view.categories.every(category => previous.has(category))
+        ? previous : new Set(view.categories))
+      showDetail(readSiteSkin(search))
+    }
+    window.addEventListener('popstate', restore)
+    return () => window.removeEventListener('popstate', restore)
+  }, [showDetail])
+
+  useEffect(() => { setVisibleCount(24) }, [enabledCategories, query, searchScope, sort, styleId])
   // A new query, filter set or sort order describes a new result list: its
   // first row belongs under the sticky topbar, not the old list's depth. The
   // first run only records the initial state, so reloaded scroll stays put.
@@ -398,8 +439,8 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
       feedRevealReady.current = true
       return
     }
-    revealFeedResults(feedResultsRef.current, topbarRef.current)
-  }, [enabledCategories, query, sort])
+    revealFeedResults(searchScopeRef.current ?? feedResultsRef.current, topbarRef.current)
+  }, [enabledCategories, query, searchScope, sort, styleId])
   useLayoutEffect(() => { syncDiscoverDockRef.current() })
   useEffect(() => {
     const update = () => syncDiscoverDockRef.current()
@@ -434,18 +475,16 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
     if (shell === null || slot === null || topbar === null || brand === null || actions === null) return
     const shellRect = shell.getBoundingClientRect()
     const slotRect = slot.getBoundingClientRect()
-    if (!feedCompact) {
+    const gap = window.matchMedia('(max-width: 820px)').matches ? 10 : 24
+    const availableLeft = brand.getBoundingClientRect().right + gap
+    const availableRight = actions.getBoundingClientRect().left - gap
+    if (!feedCompact || availableRight - availableLeft < 128) {
       setSearchStyle({ position: 'absolute', zIndex: 1, visibility: 'visible', top: slotRect.top - shellRect.top, left: slotRect.left - shellRect.left, width: slotRect.width })
       return
     }
     const row = topbar.querySelector('.topbar-main') ?? topbar
     const rowRect = row.getBoundingClientRect()
-    const brandRect = brand.getBoundingClientRect()
-    const actionsRect = actions.getBoundingClientRect()
-    const gap = window.matchMedia('(max-width: 820px)').matches ? 10 : 24
-    const availableLeft = brandRect.right + gap
-    const availableRight = actionsRect.left - gap
-    const width = Math.max(0, Math.min(520, availableRight - availableLeft))
+    const width = Math.min(520, availableRight - availableLeft)
     setSearchStyle({ position: 'fixed', zIndex: 21, visibility: 'visible', top: rowRect.top + (rowRect.height - 38) / 2, left: availableRight - width, width, height: 38 })
   }, [feedCompact, language])
 
@@ -455,9 +494,42 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
     return () => window.removeEventListener('resize', updateSearchGeometry)
   }, [updateSearchGeometry])
 
+  const modalOpen = detailOpen || installDialog !== null
+  useLayoutEffect(() => {
+    const shell = pageShellRef.current
+    if (!modalOpen || !shell) return
+    const trigger = document.activeElement
+    const fallback = brandRef.current
+    const background = shell.querySelectorAll<HTMLElement>('.feed-page, .site-search, .topbar')
+    for (const element of background) element.inert = true
+    return () => {
+      for (const element of background) element.inert = false
+      const target = trigger instanceof HTMLElement && trigger !== document.body && trigger.isConnected ? trigger : fallback
+      target?.focus({ preventScroll: true })
+    }
+  }, [modalOpen])
   useLayoutEffect(() => {
     if (detailRef.current !== null) detailRef.current.scrollTop = 0
+    headingRef.current?.focus({ preventScroll: true })
   }, [selectedId])
+
+  // Keep keyboard navigation in the topmost dialog, including an install
+  // opened from a recommendation, then return focus to the original control.
+  useLayoutEffect(() => {
+    if (installDialog === null && !lightboxOpen) return
+    const shell = pageShellRef.current
+    if (!shell) return
+    const panel = shell.querySelector<HTMLElement>('.browser-overlay')
+    const trigger = document.activeElement
+    if (panel) panel.inert = true
+    shell.querySelector<HTMLButtonElement>(installDialog !== null ? '.install-dialog button' : '.lightbox-close')?.focus({ preventScroll: true })
+    return () => {
+      if (panel) {
+        panel.inert = false
+        if (trigger instanceof HTMLElement && trigger.isConnected) trigger.focus({ preventScroll: true })
+      }
+    }
+  }, [installDialog, lightboxOpen])
 
   useEffect(() => {
     const loadMore = () => {
@@ -470,15 +542,14 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
   }, [filtered.length])
 
   useEffect(() => {
-    if (!detailOpen) return
+    if (!modalOpen) return
     const handleGalleryKeys = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
-        if (lightboxOpen) {
-          event.preventDefault()
-          event.stopPropagation()
-          event.stopImmediatePropagation()
-          setLightboxOpen(false)
-        } else setDetailOpen(false)
+        event.preventDefault()
+        event.stopPropagation()
+        if (installDialog !== null) setInstallDialog(null)
+        else if (lightboxOpen) setLightboxOpen(false)
+        else closeDetail()
         return
       }
       if (!lightboxOpen || shotCount < 2) return
@@ -487,14 +558,10 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
     }
     window.addEventListener('keydown', handleGalleryKeys, true)
     return () => window.removeEventListener('keydown', handleGalleryKeys, true)
-  }, [detailOpen, lightboxOpen, shotCount])
+  }, [closeDetail, modalOpen, installDialog, lightboxOpen, shotCount])
 
-  useEffect(() => {
-    const reduceMotion = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (!detailOpen || galleryPaused || lightboxOpen || shotCount < 2 || reduceMotion) return
-    const timer = window.setTimeout(() => setShot(current => (current + 1) % shotCount), GALLERY_INTERVAL_MS)
-    return () => window.clearTimeout(timer)
-  }, [carouselEpoch, detailOpen, galleryPaused, lightboxOpen, selected?.id, shot, shotCount])
+  useCarouselTimer(detailOpen && !galleryPaused && !lightboxOpen && shotCount > 1,
+    `${selected?.id}:${shot}:${carouselEpoch}`, () => setShot(current => (current + 1) % shotCount))
 
   useEffect(() => {
     setGalleryPaused(false)
@@ -517,12 +584,15 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
     window.setTimeout(() => setCopied(current => current === key ? null : current), 1800)
   }
 
-  const toggleCategory = (category: SiteViewCategory) => setEnabledCategories(current => {
-    const next = new Set(current)
-    if (next.has(category)) next.delete(category)
-    else next.add(category)
-    return next
-  })
+  const toggleCategory = (category: SiteViewCategory) => {
+    setSearchScope('selected')
+    setEnabledCategories(current => {
+      const next = new Set(current)
+      if (next.has(category)) next.delete(category)
+      else next.add(category)
+      return next
+    })
+  }
   syncDiscoverDockRef.current = () => {
     const title = discoverTitleRef.current
     const header = topbarRef.current
@@ -536,9 +606,9 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
     }
   }
 
-  if (selected === undefined) return <main className="empty-page">{t('catalog.empty')}</main>
+  if (skins.length === 0) return <main className="empty-page">{t(missingSkin ? 'skin.notFound' : 'catalog.empty')}</main>
 
-  const verified = selected.review?.compatibility !== 'unverified'
+  const verified = selected?.review?.compatibility !== 'unverified'
 
   return <div className="page-shell" ref={pageShellRef} data-detail={detailOpen ? 'open' : 'closed'}>
     {detailOpen && <GalleryPreloads skin={selected} screenshots={selectedScreenshots} />}
@@ -561,34 +631,51 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
           </a>
         </nav>
       </div>
-      {discoverDocked && <DiscoverToolbar enabledCategories={enabledCategories} onToggleCategory={toggleCategory} sort={sort} onSort={setSort} />}
+      {discoverDocked && <DiscoverToolbar enabledCategories={enabledCategories} onToggleCategory={toggleCategory} sort={sort} onSort={setSort} styleOptions={styleOptions} />}
     </header>
 
     <main className="feed-page">
       <FeedHeader searchSlotRef={feedSearchSlotRef} />
+      {missingSkin && <div className="notice missing-skin">
+        <span role="status">{t('skin.notFound')}</span>
+        <button type="button" className="button outline" aria-label={t('skin.dismiss')} onClick={closeDetail}><X size={16} aria-hidden="true" /></button>
+      </div>}
+      <PicksLink skins={skins} hidden={query.trim() !== '' || !enabledCategories.has('skin')}
+        onOpen={select} detailOpen={modalOpen} onListChange={setGuideOpen} preview={(skin, shot) => {
+        const images = getCatalogScreenshotUrls(skin)
+        const source = images.find(url => shot?.test(url)) ?? images[0]
+        return <PreviewMedia skin={skin} src={source} fallbackSources={images} alt="" kind="thumbnail" loading="lazy" />
+      }} />
       <section className="feed-content" aria-label={t('catalog.section')}>
-        <DiscoverToolbar docked={discoverDocked} placeholderRef={discoverTitleRef} enabledCategories={enabledCategories} onToggleCategory={toggleCategory} sort={sort} onSort={setSort} />
+        <DiscoverToolbar docked={discoverDocked} placeholderRef={discoverTitleRef} enabledCategories={enabledCategories} onToggleCategory={toggleCategory} sort={sort} onSort={setSort} styleOptions={styleOptions} />
+        {otherCount > 0 && <div className="search-scope" ref={searchScopeRef}>
+          <span role="status">{expanded && searchedCategory
+            ? t('search.showingCategory', { category: t(MARKET_CATEGORY_MESSAGE_KEYS[searchedCategory]), count: otherCount })
+            : t(expanded ? 'search.includingOthers' : 'search.otherMatches', { count: otherCount })}</span>
+          <button type="button" aria-expanded={expanded} onClick={() => setSearchScope(expanded ? 'selected' : 'all')}>{t(expanded ? 'search.onlySelected' : 'search.showAll')}</button>
+        </div>}
         {visibleSkins.length > 0 ? <div className="skin-grid" ref={bindFeedResults}>
-          {visibleSkins.map(skin => <CatalogCard key={skin.id} skin={skin} live={liveStarsBySkin[skin.id]} onOpen={() => select(skin.id)} onInstall={() => { setSelectedId(skin.id); setShot(0); setCopied(null); setInstallDialog('skin') }} />)}
-        </div> : <p className="no-results feed-empty" ref={bindFeedResults}>{t('catalog.noResults')}</p>}
+          {visibleSkins.map(skin => <CatalogCard key={skin.id} skin={skin} live={liveStarsBySkin[skin.id]} onOpen={() => select(skin.id)} onInstall={() => openInstall(skin)} />)}
+        </div> : <p className="no-results feed-empty" ref={bindFeedResults}>{t(otherCount > 0 ? 'search.noneSelected' : 'catalog.noResults')}</p>}
         {visibleCount < filtered.length && <div className="feed-loading" aria-hidden="true"><span /><span /></div>}
       </section>
     </main>
 
-    <SearchBox query={query} onQueryChange={setQuery} style={searchStyle} />
+    <SearchBox query={query} onQueryChange={value => { setSearchScope('auto'); setQuery(value) }} style={searchStyle} />
 
     {detailOpen && <div className="browser-overlay" role="presentation">
-      <button className="browser-mask" aria-hidden="true" tabIndex={-1} onClick={() => setDetailOpen(false)} />
+      <button className="browser-mask" aria-hidden="true" tabIndex={-1} onClick={closeDetail} />
       <section className="browser-panel" role="dialog" aria-modal="true" aria-label={t('skin.details')}>
-        <header className="browser-titlebar"><span><strong>{t('skin.details')}</strong></span><button className="button outline" aria-label={t('skin.closeDetails')} title={t('skin.closeDetails')} onClick={() => setDetailOpen(false)}><X size={15} /></button></header>
+        <header className="browser-titlebar"><span><strong>{t('skin.details')}</strong></span><button className="button outline" aria-label={t('skin.closeDetails')} title={t('skin.closeDetails')} onClick={closeDetail}><X size={15} /></button></header>
         <section className="detail" ref={detailRef} aria-label={t('skin.detailsContent')}>
-        <button className="mobile-back" onClick={() => setDetailOpen(false)}><ArrowLeft size={16} /> {t('skin.backToDiscover')}</button>
+        <button className="mobile-back" onClick={closeDetail}><ArrowLeft size={16} /> {t('skin.backToDiscover')}</button>
         <header className="skin-head">
           <div className="avatar"><PreviewMedia key={`${selected.id}:${getCatalogListScreenshot(selected) ?? 'missing'}:avatar`} skin={selected} src={getCatalogListScreenshot(selected)} alt="" kind="avatar" /></div>
           <div className="skin-title-copy">
-            <h2 title={selectedName}>{selectedName}</h2>
+            <h2 ref={headingRef} tabIndex={-1} title={selectedName}>{selectedName}</h2>
             <div className="repo-row">
-              <button className="button primary" onClick={() => { setCopied(null); setInstallDialog('skin') }}>{t('skin.installThis')}</button>
+              <button className="button primary" onClick={() => openInstall(selected)}>{t('skin.installThis')}</button>
+              <CopyLink key={selected.id} link={shareUrl(skinSharePath(selected.id)).href} />
               <a className="repo-line" href={selected.repo} target="_blank" rel="noreferrer"><GithubLogo size={13} aria-hidden="true" /><span>{githubRepoLabel(selected.repo)}</span></a>
             </div>
             {selectedDescription !== undefined && <p className="skin-description" title={selectedDescription}>{selectedDescription}</p>}
@@ -614,12 +701,16 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
           <dl><div><dt>{t('info.license')}</dt><dd>{selected.license.code}</dd></div><div><dt>{t('info.modes')}</dt><dd>{selected.modes.join(' / ')}</dd></div><div><dt>{t('info.platform')}</dt><dd>{selected.compatibility.platform.join(' / ')}</dd></div></dl>
         </div>
 
-        {recommendations.length > 0 && <section className="recommendations"><h3>{t('info.recommendations')}</h3><div>{recommendations.map(skin => <CatalogCard key={skin.id} skin={skin} live={liveStarsBySkin[skin.id]} onOpen={() => { setSelectedId(skin.id); setShot(0) }} onInstall={() => { setSelectedId(skin.id); setShot(0); setCopied(null); setInstallDialog('skin') }} />)}</div></section>}
+        <RelatedSkins key={selected.id} className="recommendations" title={t('info.recommendations')}
+          current={selected} items={recommendations} en={language === 'en'}>
+          {(skin, reason) => <CatalogCard key={skin.id} skin={skin} live={liveStarsBySkin[skin.id]} reason={reason}
+            onOpen={() => select(skin.id)} onInstall={() => openInstall(skin)} />}
+        </RelatedSkins>
         </section>
       </section>
     </div>}
 
-    {lightboxOpen && <section className="lightbox" role="dialog" aria-modal="true" aria-label={t('gallery.fullscreenLabel', { name: selectedName })}>
+    {detailOpen && lightboxOpen && <section className="lightbox" role="dialog" aria-modal="true" aria-label={t('gallery.fullscreenLabel', { name: selectedName })}>
       <button className="lightbox-close" aria-label={t('gallery.close')} onClick={() => setLightboxOpen(false)}><X size={20} /></button>
       {selectedScreenshots.length > 1 && <button className="lightbox-nav lightbox-prev" aria-label={t('gallery.previous')} onClick={() => moveShot(-1)}><ArrowLeft size={26} /></button>}
       <button className="lightbox-stage" aria-label={t('gallery.exit')} onClick={() => setLightboxOpen(false)}><PreviewMedia key={`${selected.id}:${selectedScreenshots[shot] ?? 'missing'}:lightbox`} skin={selected} src={selectedScreenshots[shot]} alt={t('gallery.fullscreen', { name: selectedName, index: shot + 1 })} kind="gallery" /></button>
@@ -629,14 +720,15 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
 
     {installDialog !== null && <div className="install-dialog-backdrop" onMouseDown={event => { if (event.target === event.currentTarget) setInstallDialog(null) }}>
       <section className="install-dialog" role="dialog" aria-modal="true" aria-labelledby="install-dialog-title">
-        <header><div><h2 id="install-dialog-title">{installDialog === 'market' ? t('install.marketTitle') : t('install.skinTitle', { name: selectedName })}</h2><p>{t('install.chooseOne')}</p></div><button aria-label={t('install.close')} onClick={() => setInstallDialog(null)}><X size={18} /></button></header>
+        <header><div><h2 id="install-dialog-title">{installSkin === null ? t('install.marketTitle') : t('install.skinTitle', { name: localizedSkinName(installSkin, language) })}</h2><p>{t('install.chooseOne')}</p></div><button aria-label={t('install.close')} onClick={() => setInstallDialog(null)}><X size={18} /></button></header>
         <div className="install-method-grid" data-single={installDialog === 'market' ? 'true' : 'false'}>
-          {installDialog === 'skin' && <InstallGroup title={t('install.skinSection')} prompt={skinPrompt(selected, language)} desktopInput={skinDesktopInput(selected)} commandGroups={skinWebCommandGroups(selected)} copyKey="skin" copied={copied} onCopy={copyPrompt} note={t('install.skinNote')} />}
-          <InstallGroup title={installDialog === 'skin' ? t('install.marketSection') : undefined} prompt={marketPrompt(language)} desktopInput={MARKET_DESKTOP_INPUT} command={MARKET_CLI_COMMAND} copyKey="market" copied={copied} onCopy={copyPrompt} note={t('install.marketNote')} />
+          {installSkin !== null && <InstallGroup title={t('install.skinSection')} prompt={skinPrompt(installSkin, language)} desktopInput={skinDesktopInput(installSkin)} commandGroups={skinWebCommandGroups(installSkin)} copyKey="skin" copied={copied} onCopy={copyPrompt} note={t('install.skinNote')} />}
+          <InstallGroup title={installSkin !== null ? t('install.marketSection') : undefined} prompt={marketPrompt(language)} desktopInput={MARKET_DESKTOP_INPUT} command={MARKET_CLI_COMMAND} copyKey="market" copied={copied} onCopy={copyPrompt} note={t('install.marketNote')} />
         </div>
       </section>
     </div>}
 
+    <MarketStar detailId={selected?.id} blocked={modalOpen || guideOpen} cards={visibleSkins} />
     <div className="toast" data-visible={copied !== null}>{copied !== null && <><Check size={16} /> {t('toast.copied')}</>}</div>
   </div>
 }
@@ -683,19 +775,25 @@ function Site() {
     const catalogRequest = useLocalPreviewCatalog
       ? fetchLiveCatalog<Skin>(fallbackUrl, fetchCatalog)
       : fetchLiveCatalogWithFallback<Skin>(REMOTE_CATALOG_URL, fallbackUrl, fetchCatalog)
-    setGeneratedMediaSources([])
-    void fetch(generatedMediaManifestUrl(), { cache: 'no-store', signal: controller.signal })
-      .then(async response => response.ok ? parseGeneratedMediaManifest(await response.json()) : undefined)
-      .then(sources => {
-        if (disposed) return
-        setGeneratedMediaSources(sources)
-        setMediaReady(true)
-      })
-      .catch(() => {
-        if (disposed) return
-        setGeneratedMediaSources(undefined)
-        setMediaReady(true)
-      })
+    if (import.meta.env.MODE === 'development' && !hasGeneratedMediaBase()) {
+      // The local cache can span multiple builds. Try the exact indexed
+      // file, then let PreviewMedia fall back to the original URL.
+      setGeneratedMediaSources(undefined)
+    } else {
+      setGeneratedMediaSources([])
+      void fetch(generatedMediaManifestUrl(), { cache: 'no-store', signal: controller.signal })
+        .then(async response => response.ok ? parseGeneratedMediaManifest(await response.json()) : undefined)
+        .then(sources => {
+          if (disposed) return
+          setGeneratedMediaSources(sources)
+          setMediaReady(true)
+        })
+        .catch(() => {
+          if (disposed) return
+          setGeneratedMediaSources(undefined)
+          setMediaReady(true)
+        })
+    }
     void catalogRequest
       .then(skins => {
         if (!disposed) setCatalog({ skins })
@@ -771,14 +869,14 @@ function PreviewMedia({ skin, src, fallbackSources, alt, kind, loading }: { skin
   }
   if (!lazyMedia.visible) return <span ref={lazyMedia.ref} className="media-lazy-placeholder" role="img" aria-label={alt} />
   const media = generatedMediaFor(skin, activeSrc, kind)
-  if (media === undefined) return <img src={activeSrc} alt={alt} loading={loading} decoding="async" onError={tryNextSource} />
+  if (media === undefined) return <img src={previewUrl(activeSrc)} alt={alt} loading={loading} decoding="async" onError={tryNextSource} />
   const showFull = kind === 'gallery'
   if (showFull) {
-    if (fullFailed) return <img src={activeSrc} alt={alt} loading={loading} decoding="async" onError={tryNextSource} />
-    return <img src={generatedMediaUrl(media.full)} alt={alt} loading={loading === 'lazy' ? 'lazy' : 'eager'} decoding="async" onError={() => setFullFailed(true)} />
+    if (fullFailed) return <img src={previewUrl(activeSrc)} alt={alt} loading={loading} decoding="async" onError={tryNextSource} />
+    return <img src={previewUrl(generatedMediaUrl(media.full))} alt={alt} loading={loading === 'lazy' ? 'lazy' : 'eager'} decoding="async" onError={() => setFullFailed(true)} />
   }
   const imageSource = previewFailed ? activeSrc : generatedMediaUrl(media.preview)
-  return <img src={imageSource} alt={alt} loading={loading} decoding="async" onLoad={event => { event.currentTarget.dataset.loaded = 'true' }} onError={() => { if (previewFailed) tryNextSource(); else setPreviewFailed(true) }} />
+  return <img src={previewUrl(imageSource)} alt={alt} loading={loading} decoding="async" onLoad={event => { event.currentTarget.dataset.loaded = 'true' }} onError={() => { if (previewFailed) tryNextSource(); else setPreviewFailed(true) }} />
 }
 
 const rootElement = document.getElementById('root')

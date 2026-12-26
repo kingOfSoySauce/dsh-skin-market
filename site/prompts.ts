@@ -8,7 +8,7 @@ import type { CatalogSkin, MarketHostKind } from '../src/client/types.ts'
 import { translate, type MessageKey, type MessageParamsFor, type SiteLanguage } from './messages.ts'
 
 export const MARKET_REPOSITORY = 'https://github.com/kingOfSoySauce/dsh-skin-market'
-export const MARKET_PUBLIC_URL = 'https://kingofsoysauce.github.io/dsh-skin-market/'
+export { MARKET_PUBLIC_URL } from './share.ts'
 export const MARKET_DESKTOP_INPUT = 'dsh-skin-market'
 export const MARKET_WEB_COMMAND = createDshPluginAddCommand(MARKET_DESKTOP_INPUT)
 export const MARKET_CLI_COMMAND = MARKET_WEB_COMMAND

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>页面不存在 · DSH 皮肤市场</title>
+    <script>
+      // Pages no longer has a static card after a delisting. Let the live
+      // catalog resolve the old link or show its normal unavailable notice.
+      const match = /^\/dsh-skin-market\/s\/([a-z0-9][a-z0-9._-]{0,127})\/?$/i.exec(location.pathname)
+      if (match) location.replace('/dsh-skin-market/?skin=' + encodeURIComponent(match[1]))
+    </script>
+  </head>
+  <body>
+    <p>页面不存在。<a href="/dsh-skin-market/">返回皮肤市场</a></p>
+    <p lang="en">Page not found. <a href="/dsh-skin-market/">Back to Skin Market</a></p>
+  </body>
+</html>
