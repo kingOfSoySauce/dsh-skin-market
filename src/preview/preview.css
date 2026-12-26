@@ -71,13 +71,19 @@ body > [role="presentation"] > [aria-hidden="true"] { position: absolute; inset:
 body > [role="presentation"] [role="dialog"] > div:first-child > div:first-child { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 body > [role="presentation"] h2 { margin: 0; font-size: 18px; }
 body > [role="presentation"] p { font-size: 13px; line-height: 1.6; }
-body > [role="presentation"] [role="dialog"] > div:last-child { display: flex; justify-content: flex-end; gap: 8px; margin-top: 20px; }
+body > [role="presentation"] [role="dialog"] > div + div:last-child { display: flex; justify-content: flex-end; gap: 8px; margin-top: 20px; }
 .stage { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #090a0c; }
-.settings-dialog { display: grid; grid-template-columns: 188px minmax(0, 1fr); width: min(1280px, calc(100vw - 48px)); height: min(860px, calc(100vh - 48px)); overflow: hidden; border-radius: var(--dsw-radius-panel); background: var(--dsw-alias-bg-layer-2); box-shadow: 0 28px 80px rgba(0,0,0,.55); }
+/* Start at the host default so the preview exercises the plugin's width rule. */
+.settings-dialog { display: grid; grid-template-columns: 188px minmax(0, 1fr); width: 800px; max-width: calc(100vw - 48px); height: min(800px, calc(100vh - 48px)); overflow: hidden; border-radius: var(--dsw-radius-panel); background: var(--dsw-alias-bg-layer-2); box-shadow: 0 28px 80px rgba(0,0,0,.55); }
 .settings-nav { display: flex; flex-direction: column; gap: 4px; padding: 22px 12px; background: #28292c; }
 .settings-nav h1 { margin: 0 12px 18px; font-size: 16px; font-weight: 600; line-height: 24px; }
 .settings-nav button { height: 40px; display: flex; align-items: center; gap: 8px; padding: 9px 12px; color: var(--dsw-alias-label-primary); border: 0; border-radius: var(--dsw-radius-md); background: transparent; text-align: left; }
 .settings-nav button.active { background: rgba(255,255,255,.12); }
-.settings-content { min-width: 0; padding: 0; overflow: hidden; }
+.settings-content { min-width: 0; min-height: 0; padding: 54px 24px 24px; overflow-y: auto; }
 .settings-content > section { height: 100%; min-height: 0; }
-@media (max-width: 900px) { .settings-dialog { grid-template-columns: 1fr; } .settings-nav { display: none; } .settings-content { padding: 12px; } }
+@media (max-width: 767px) {
+  .stage { padding: 0; }
+  .settings-dialog { grid-template-columns: minmax(0, 1fr); width: 100%; max-width: none; height: 100vh; border-radius: 0; }
+  .settings-nav { display: none; }
+  .settings-content { padding: 0 16px 24px; }
+}

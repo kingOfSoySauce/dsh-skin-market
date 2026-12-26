@@ -9,6 +9,20 @@
   overflow: hidden;
 }
 
+/* Settings contains the fill layout. The skin detail Modal is a separate
+   portal and owns its own size below. Leave the host rail, vertical frame
+   insets and narrow-screen layout alone. */
+@media (min-width: 768px) {
+  [role="dialog"]:has(.root[data-layout="fill"]) {
+    width: min(1280px, calc(100vw - 48px));
+  }
+}
+
+/* Only this package's page, and only while its configuration is mounted. */
+[data-plugin-body] > [data-plugin-detail="dsh-skin-market"]:has(.root[data-layout="embedded"]) {
+  max-width: 1280px;
+}
+
 /* Plugin details already have a scrolling page. Let the embedded market
    expand with its content and leave scrolling to that page. */
 .root[data-layout="embedded"] {
@@ -117,11 +131,24 @@
 .homeGithubAction:hover .homeGithubLabel,
 .homeGithubAction:focus-visible .homeGithubLabel { display: inline; }
 .homeContent { display: grid; min-height: 0; gap: 30px; margin-top: 12px; padding: 24px 24px 38px; overflow-y: auto; overflow-anchor: none; overscroll-behavior: contain; scrollbar-gutter: stable; -webkit-overflow-scrolling: touch; }
-.homeSection { min-width: 0; }
+.homeSection { min-width: 0; container-type: inline-size; }
 .homeSectionTitle { container-type: inline-size; display: flex; min-height: 28px; align-items: center; justify-content: flex-start; gap: 14px; margin-bottom: 12px; flex-wrap: wrap; }
 .homeSectionTitle h3 { font-size: 15px; font-weight: 600; line-height: 22px; }
 .discoverHeading { display: flex; min-width: 0; flex: 1 1 auto; flex-wrap: wrap; align-items: center; gap: 10px; }
 .homeSectionTitle > .segmented { flex: 0 0 auto; }
+.homeSectionTitle .segmented:not(.styleOptions) button { font-size: 12px; }
+.homeSectionTitle:has(> .styleOptions) { row-gap: 4px; }
+.homeSectionTitle > .segmented.styleOptions {
+  flex: 0 0 100%;
+  min-width: 0;
+  max-width: 100%;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+}
+.segmented.styleOptions button { flex: none; }
+.segmented.styleOptions button:focus-visible { outline-offset: -2px; }
 .homeHeader > .headerDiscover { grid-column: 1 / -1; margin-bottom: 0; }
 .discoverTitle[data-docked="true"] { visibility: hidden; }
 
@@ -211,7 +238,18 @@
 .installedSkeletonCard i:last-child { width: 48%; height: 9px; }
 .installedSkeletonCard > span:first-child,
 .installedSkeletonCard i { background: linear-gradient(90deg, var(--dsw-alias-bg-layer-1) 25%, var(--dsw-alias-interactive-bg-hover) 50%, var(--dsw-alias-bg-layer-1) 75%); background-size: 200% 100%; animation: skeletonShimmer 1.4s ease-in-out infinite; }
+.searchScope { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; margin: 0 0 12px; color: var(--dsw-alias-label-secondary); font-size: 13px; line-height: 20px; }
+.searchScope button { cursor: pointer; padding: 4px 0; border: 0; background: transparent; color: var(--dsw-alias-link); font: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.searchScope button:focus-visible { outline: 2px solid var(--dsw-alias-link); outline-offset: 2px; }
 .discoveryGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+/* The host sidebar and settings rail can leave a narrow content column
+   even on a wide screen. Measure the space available to the cards. */
+@container (max-width: 720px) {
+  .discoveryGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+}
+@container (max-width: 460px) {
+  .discoveryGrid { grid-template-columns: minmax(0, 1fr); }
+}
 .discoveryGrid .homeCard { height: 100%; }
 .homeLoading { display: flex; min-height: 220px; align-items: center; justify-content: center; gap: 7px; color: var(--dsw-alias-label-secondary); font-size: var(--dsw-font-xs-13-font-size); line-height: var(--dsw-font-xs-13-line-height); }
 .homeLoading svg { animation: spin 1s linear infinite; }
@@ -250,6 +288,9 @@
 
 .browserModal.browserModal {
   box-sizing: border-box;
+  /* Constrain the body so the catalog and detail panel can scroll independently. */
+  display: flex;
+  flex-direction: column;
   width: min(1080px, calc(100vw - 48px));
   height: min(720px, calc(100vh - 48px));
   max-width: calc(100vw - 48px);
@@ -571,7 +612,10 @@
 .collectionTitle { margin-top: 18px; padding-top: 14px; border-top: 0.5px solid var(--dsw-alias-border-l3); }
 
 .recommendations { order: 7; padding-top: 18px; border-top: 0.5px solid var(--dsw-alias-border-l2); }
-.recommendations > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.recommendations > header { display: flex; align-items: baseline; justify-content: space-between; }
+.recommendations > header span, .relatedReason { font-size: 12px; line-height: 17px; color: var(--dsw-alias-label-secondary); }
+.relatedReason { max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.recommendations > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 248px), 1fr)); gap: 16px; }
 .recommendations .homeCard { height: 100%; }
 .loading,
 .listLoading,
@@ -649,7 +693,6 @@
   .homeHeader[data-compact="true"] .homeActions .homeSubmitAction { display: none; }
   .homeContent { gap: 24px; padding: 20px 16px 30px; }
   .installedRow { gap: 16px; }
-  .discoveryGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .homeCardCopy { padding: 9px 12px 0; }
   .homeCardFooter { gap: 6px; padding: 8px 12px 10px; }
   .browserModal.browserModal { width: 100vw; height: 100vh; max-width: 100vw; max-height: 100vh; border-radius: 0; }
@@ -678,7 +721,7 @@
   .homeOperations { gap: 6px; }
   .aboutGrid { grid-template-columns: 1fr; }
   .aboutGrid > aside { border-top: 0.5px solid var(--dsw-alias-border-l2); border-left: 0; }
-  .recommendations > div { grid-template-columns: 1fr; }
+  .recommendations > div { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; }
   .lightboxStage { inset: 54px 44px 92px; }
   .lightboxNav { bottom: 82px; width: 44px; }
   .lightboxThumbnails { right: 48px; left: 48px; justify-content: flex-start; }
@@ -692,10 +735,6 @@
 
 @container (max-width: 520px) {
   .homeHeader[data-compact="true"] .homeUpdateAction { display: none; }
-}
-
-@media (max-width: 520px) {
-  .discoveryGrid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) { .operation svg, .loading svg, .listLoading svg { animation: none; } }

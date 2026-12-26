@@ -34,6 +34,7 @@ describe('client market install and use', () => {
     await waitFor(() => expect(requestSent(fetchMock, '/install', 'POST')).toBe(true))
     await waitFor(() => expect(screen.getByRole('group', { name: '测试皮肤 操作' }).textContent).toContain('启用中'))
     await waitFor(() => expect(requestSent(fetchMock, '/activate', 'POST')).toBe(true))
+    expect(screen.queryByRole('button', { name: zh['market.starOnGithub'] })).toBeNull()
   })
   it.each(['desktop', 'dsh'] as const)('keeps install-and-use for a %s host whose completed install does not require restart', async hostKind => {
     let installed = false
@@ -63,6 +64,7 @@ describe('client market install and use', () => {
     fireEvent.click(await screen.findByRole('button', { name: hostKind === 'desktop' ? '安装' : zh['common.installAndUse'] }))
     await waitFor(() => expect(requestSent(fetchMock, '/activate', 'POST')).toBe(true))
     expect(await screen.findAllByRole('button', { name: '停用' })).not.toHaveLength(0)
+    expect(await screen.findByRole('button', { name: zh['market.starOnGithub'] })).toBeTruthy()
     if (hostKind === 'desktop') expect(clientRuntime.setActive).not.toHaveBeenCalled()
     else expect(clientRuntime.setActive).toHaveBeenCalledWith(skin.package, true)
     expect(requestSent(fetchMock, '/restart', 'POST')).toBe(false)
@@ -98,6 +100,7 @@ describe('client market install and use', () => {
 
     fireEvent.click(await screen.findByRole('button', { name: zh['common.installAndUse'] }))
     await waitFor(() => expect(requestSent(fetchMock, '/operations/hot-activate')).toBe(true))
+    expect(await screen.findByRole('button', { name: zh['market.starOnGithub'] })).toBeTruthy()
     expect(screen.queryByRole('button', { name: zh['common.restartToApply'] })).toBeNull()
     expect(screen.queryByRole('dialog', { name: zh['common.restartTargetSkin'] })).toBeNull()
     expect(fetchMock.mock.calls.some(([url, request]) => url.endsWith('/restart') && request?.method === 'POST')).toBe(false)
@@ -159,6 +162,7 @@ describe('client market install and use', () => {
       expect(restartDialog.textContent).toContain('已启用“测试皮肤”')
       fireEvent.click(within(restartDialog).getByRole('button', { name: '知道了' }))
       expect(screen.queryByRole('dialog', { name: zh['common.restartManualTitle'] })).toBeNull()
+      expect(screen.queryByRole('button', { name: zh['market.starOnGithub'] })).toBeNull()
       expect(screen.getAllByText('测试皮肤 已切换，请手动重启 Desktop App 后生效').length).toBeGreaterThan(0)
       if (entry === 'discovery') await openSkinCard()
       fireEvent.click(screen.getAllByRole('button', { name: zh['common.viewRestartHelp'] })[0]!)

@@ -111,6 +111,7 @@ describe('MarketMark', () => {
     expect(MARKET_MARK_PATH).toBe(assetPath)
     // The site header renders the same mark, so the page and its tab icon cannot drift.
     expect(read('site/main.tsx')).toContain('className="brand-mark" src={`${import.meta.env.BASE_URL}favicon.svg`}')
+    expect(read('src/preview/main.tsx')).toContain('<MarketMark size={16} active />')
     expect(MARKET_MARK_PATH).toBe(MARKET_MARK_CIRCLE_D + ' ' + MARKET_MARK_SHIRT_D)
     // Full circle centred at 128,128 then the t-shirt silhouette.
     expect(MARKET_MARK_CIRCLE_D.startsWith('M128 0 A128 128 0 1 0')).toBe(true)

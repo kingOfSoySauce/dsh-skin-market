@@ -82,36 +82,32 @@ describe('catalog', () => {
     expect(result).toHaveLength(Math.min(4, catalog.skins.length - 1))
   })
 
-  it('scores each recommendation candidate once while preserving ranking and stable ties', () => {
+  it('looks up popularity once per entry and ranks specific matches ahead of popularity', () => {
     const seed = loadCatalog().skins[0]
-    const current = { ...seed, id: 'current', tags: ['shared'], modes: ['dark'] } as typeof seed
     const candidate = (id: string, overrides: Partial<typeof seed> = {}) => ({
-      ...seed, id, tags: [], modes: [], starsSnapshot: 0, featuredRank: 0,
-      releaseUpdatedAt: '2020-01-01T00:00:00.000Z', ...overrides,
+      ...seed, id, package: id, repo: `https://github.com/example/${id}`, name: { zh: '', en: '' },
+      description: '', tags: [], modes: ['light'], starsSnapshot: 0, featuredRank: 0,
+      review: { compatibility: 'verified', installation: 'verified', preview: 'verified' }, ...overrides,
     }) as typeof seed
+    const current = candidate('current', { tags: ['shared'], modes: ['dark'] })
     const skins = [
       current,
       candidate('shared-tags', { tags: ['shared'] }),
       candidate('shared-mode', { modes: ['dark'] }),
       candidate('popular'),
-      candidate('tied-a', { releaseUpdatedAt: '2026-10-25T00:00:00.000Z' }),
-      candidate('tied-b', { releaseUpdatedAt: '2026-10-25T00:00:00.000Z' }),
+      candidate('tied-a'),
+      candidate('tied-b'),
     ]
-    const now = vi.spyOn(Date, 'now').mockReturnValue(Date.parse('2026-10-26T00:00:00.000Z'))
-    const parse = vi.spyOn(Date, 'parse')
-    try {
-      expect(recommend(current, skins, new Map([['popular', 999]]))).toEqual([
-        'popular', 'shared-tags', 'shared-mode', 'tied-a',
-      ])
-      expect(parse).toHaveBeenCalledTimes(skins.length - 1)
-    } finally {
-      parse.mockRestore()
-      now.mockRestore()
-    }
+    const stars = new Map([['popular', 999_999]])
+    const read = vi.spyOn(stars, 'get')
+    const results = recommend(current, skins, stars)
+    expect(read).toHaveBeenCalledTimes(skins.length)
+    expect(results.slice(0, 2)).toEqual(['shared-tags', 'shared-mode'])
+    expect(recommend(current, [...skins].reverse(), stars)).toEqual(results)
   })
 
-  // This pass builds the wire catalog for every scheduled entry (recommend()
-  // runs once per skin), so its cost grows with data/catalog.json. Keep an
+  // This pass builds the wire catalog for every scheduled entry, so its
+  // cost grows with data/catalog.json. Keep an
   // explicit budget: the 5s default was already missed at ~1k entries on a
   // loaded CI runner, and the assertion here is about wire behavior, not speed.
   it('serves scheduled Stars snapshots without browser-time GitHub requests', { timeout: 30_000 }, async () => {

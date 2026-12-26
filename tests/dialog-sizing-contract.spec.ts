@@ -1,9 +1,9 @@
+// @vitest-environment jsdom
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 
-const root = new URL('../', import.meta.url)
-const pluginCss = readFileSync(new URL('src/client/SkinMarket.module.css', root), 'utf8')
-const pluginSection = readFileSync(new URL('src/client/SkinMarketSection.tsx', root), 'utf8')
+const pluginCss = readFileSync('src/client/SkinMarket.module.css', 'utf8')
+const pluginSection = readFileSync('src/client/SkinMarketSection.tsx', 'utf8')
 
 interface StyleRule { selector: string, body: string, ancestors: string[] }
 
@@ -81,11 +81,36 @@ describe('market dialog sizing contract', () => {
     expect(declarations(wide!.body)['height']).toBe('min(860px, calc(100vh - 48px))')
   })
 
-  it('does not reintroduce the sizing rule that could never match the portaled dialog', () => {
-    // Modal renders into a document.body portal: the market wrapper attribute
-    // is not inside the dialog, so `[role="dialog"]:has([data-dsh-skin-market])`
-    // never matched and the rule was dead.
-    expect(pluginCss).not.toContain(':has([data-dsh-skin-market])')
+  it('widens only the settings dialog containing the active fill layout', () => {
+    const host = document.createElement('div')
+    host.innerHTML = `
+      <div role="dialog" data-shortcut-modal="settings"><div><section class="root" data-layout="fill"></section></div></div>
+      <div role="dialog" class="browserModal"></div>
+      <div role="dialog"><section class="root" data-layout="embedded"></section></div>`
+    const rule = rules.find(rule => rule.selector.includes(':has(')
+      && rule.ancestors.includes('@media (min-width: 768px)')
+      && declarations(rule.body)['width'] === 'min(1280px, calc(100vw - 48px))')
+    expect(rule, 'settings width must not depend on the skin detail portal').toBeDefined()
+    expect([...host.querySelectorAll(rule!.selector)]).toEqual([host.firstElementChild])
+    host.querySelector('.root')!.remove()
+    expect(host.querySelector(rule!.selector)).toBeNull()
+  })
+
+  it('relaxes the plugin page cap only for the mounted market configuration', () => {
+    const host = document.createElement('div')
+    host.innerHTML = `<div data-plugin-body>
+      <div data-plugin-detail="dsh-skin-market"><section class="root" data-layout="embedded"></section></div>
+      <div data-plugin-detail="other"></div>
+    </div>`
+    const rule = rules.find(rule => rule.selector.includes('[data-plugin-detail')
+      && declarations(rule.body)['max-width'] === '1280px')
+    expect(rule).toBeDefined()
+    expect([...host.querySelectorAll(rule!.selector)]).toEqual([host.querySelector('[data-plugin-detail]')])
+    host.querySelector('[data-plugin-detail="other"]')!.append(host.querySelector('.root')!)
+    expect(host.querySelector(rule!.selector)).toBeNull()
+  })
+
+  it('does not inject a second sizing stylesheet at runtime', () => {
     expect(pluginSection).not.toContain(':has([data-dsh-skin-market])')
     expect(pluginSection).not.toContain('dshSkinMarketWide')
   })

@@ -4,7 +4,7 @@ import Ajv from 'ajv/dist/2020.js'
 import { decodeCatalogWire, encodeCatalogWire } from './catalog-wire.ts'
 import { applyInstallPolicies, installPolicyEnabled } from './install-policy.ts'
 import { githubInstallTarget, parseGithubTarget } from './install-resolution.ts'
-import { localizedSkinNameRecord } from './localized-copy.ts'
+import { catalogRecommendations, createRecommender } from './recommendations.ts'
 import { atomicWriteJson } from './profile.ts'
 import { isVersionRange } from './semver.ts'
 import type { CatalogFile, CatalogSkin, SkinEntry } from './types.ts'
@@ -200,32 +200,9 @@ export function repositorySlug(repo: string): string {
 }
 
 export function recommend(current: SkinEntry, catalog: SkinEntry[], stars: ReadonlyMap<string, number>): string[] {
-  const score = (candidate: SkinEntry): number => {
-    const sharedTags = candidate.tags.filter(tag => current.tags.includes(tag)).length
-    const sharedModes = candidate.modes.filter(mode => current.modes.includes(mode)).length
-    const recent = Date.now() - Date.parse(candidate.releaseUpdatedAt) <= 30 * 86400000 ? 1 : 0
-    return sharedTags * 4 + sharedModes * 2 + Math.log1p(stars.get(candidate.id) ?? candidate.starsSnapshot) + recent - candidate.featuredRank / 100
-  }
-  // Score once per candidate. Recomputing inside sort makes the all-skin
-  // recommendation pass needlessly expensive as the scheduled catalog grows.
-  return catalog.filter(item => item.id !== current.id)
-    .map(item => ({ item, score: score(item) }))
-    .sort((a, b) => b.score - a.score)
-    .slice(0, 4)
-    .map(({ item }) => item.id)
+  return createRecommender(catalog, stars)(current).map(item => item.id)
 }
 
 export async function catalogWithStars(_profileDir: string, catalog = loadCatalog()): Promise<CatalogSkin[]> {
-  const starMap = new Map(catalog.skins.map(skin => [skin.id, skin.starsSnapshot]))
-  return catalog.skins.map(skin => {
-    const localizedCopy = catalog.displayCopy?.skins[skin.id]
-    return {
-    ...skin,
-    ...(localizedCopy === undefined ? {} : { name: localizedSkinNameRecord(skin.name, localizedCopy), localizedCopy }),
-    githubStars: skin.starsSnapshot,
-    starsStale: false,
-    recommendations: recommend(skin, catalog.skins, starMap),
-    ...(catalog.heat?.[skin.id] === undefined ? {} : { heat: catalog.heat[skin.id] }),
-    }
-  })
+  return catalogRecommendations(catalog)
 }

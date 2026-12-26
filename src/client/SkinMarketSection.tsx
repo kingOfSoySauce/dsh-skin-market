@@ -17,6 +17,9 @@ import './media-hover.module.css'
 import { compareCatalogOrder, getCatalogListScreenshot, getCatalogScreenshotUrls, hasCatalogPreview, usesMarketScreenshots, type CatalogSort } from '../catalog-order.ts'
 import { generatedMediaFor, generatedMediaManifestUrl, generatedMediaUrl, parseGeneratedMediaManifest, previewSourceCandidates, setGeneratedMediaSources } from '../media-preview.ts'
 import { useLazyMedia } from '../media-visibility.ts'
+import { createRecommender } from '../recommendations.ts'
+import { RelatedSkins } from './RelatedSkins.tsx'
+import { StyleOptions, useStyleFilter, type StyleOptionsProps } from './StyleOptions.tsx'
 import { browserCatalogCache, type CatalogCache } from './catalog-cache.ts'
 import { blocksInstallRecovery, conflictInstallCopy, createFailureRepairPrompt, existingSourceGuide, interceptNotice, isInterceptFailure, marketUpdateNotice } from './failure-help.ts'
 import { createSkinInstallCommandGroups, createSkinInstallCommands, createSkinInstallInputs, createSkinInstallPrompt, createSubmissionPrompt, REGISTRY_REPOSITORY } from './submission.ts'
@@ -24,7 +27,7 @@ import { probeClientSkinSelection, switchClientSkin, type ClientSkinExpectation,
 import { displayTitle, githubRepoLabel } from '../display-title.ts'
 import { localizedSkinDescription } from '../localized-copy.ts'
 import { assessCompatibility, compatibilityContext as skinCompatibilityContext, type CompatibilityAssessment } from '../compatibility.ts'
-import { matchesCatalogSearch } from '../catalog-search.ts'
+import { marketCategory, matchesCatalogSearch, searchDiscovery, type SearchScope } from '../catalog-search.ts'
 import { desktopInstallPlan, desktopInstallationWarning } from '../desktop-install.ts'
 import { preferredInstallTarget } from '../install-source.ts'
 import { recoveryRoute } from './install-recovery.ts'
@@ -567,12 +570,42 @@ function OperationBanner({ t, title, startedAt, metadata = [], progress, message
 
 const RELOAD_PARAM = 'dsh-skin-reload'
 const ACTIVATION_WARNING_KEY = 'dsh-skin-market:activation-warning-accepted'
+const STAR_INVITATION_KEY = 'dsh-skin-market:star-invitation-shown'
 const RESTART_PROMPTS_KEY = 'dsh-skin-market:restart-prompts'
 const DISMISSED_RESTART_BANNERS_KEY = 'dsh-skin-market:dismissed-restart-banners'
 const DISMISSED_OPERATION_NOTICES_KEY = 'dsh-skin-market:dismissed-operation-notices'
 let clientFailureSequence = 0
 function clientFailureId(scope: string): string {
   return `${scope}-${Date.now()}-${++clientFailureSequence}`
+}
+
+function openMarketRepository() {
+  window.open(REGISTRY_REPOSITORY, '_blank', 'noopener,noreferrer')
+}
+
+function canOfferStarAfterUse(target: RuntimeSkin): boolean {
+  return target.installation === 'installed' && (target.activation === 'active' || target.activation === 'switching')
+}
+
+function MarketStarInvitation({ t }: { t: Translator }) {
+  const [visible, setVisible] = useState(false)
+  useEffect(() => {
+    // Record the impression, even if the user leaves without dismissing it.
+    // Skip the invitation when storage is disabled so it cannot repeat.
+    try {
+      if (window.localStorage.getItem(STAR_INVITATION_KEY) !== null) return
+      window.localStorage.setItem(STAR_INVITATION_KEY, 'true')
+      if (window.localStorage.getItem(STAR_INVITATION_KEY) === 'true') setVisible(true)
+    } catch { /* optional, never block skin activation */ }
+  }, [])
+  if (!visible) return null
+  return <div className={`${css.operation} ${css.homeOperation}`} data-terminal="true">
+    <span>{t('market.starInvitation')}</span>
+    <span className={css.operationActions}>
+      <Button variant="ghost" size="sm" icon={<StarIcon size={14} aria-hidden="true" />} onClick={() => { setVisible(false); openMarketRepository() }}>{t('market.starOnGithub')}</Button>
+      <Button className={css.operationDismiss} variant="ghost" size="sm" icon={<XIcon size={14} />} aria-label={t('market.dismissStarInvitation')} title={t('market.dismissStarInvitation')} onClick={() => setVisible(false)} />
+    </span>
+  </div>
 }
 
 /**
@@ -844,10 +877,7 @@ const MARKET_CATEGORY_KEYS: Record<MarketCategory, MessageKey> = {
   splash: 'common.splash',
 }
 
-/** A plugin that spans several kinds stays a skin. Unknown legacy values do too. */
-export function marketCategory(skin: { category?: string }): MarketCategory {
-  return skin.category === 'pet' || skin.category === 'player' || skin.category === 'splash' ? skin.category : 'skin'
-}
+export { marketCategory }
 
 export function catalogSortLabel(sort: CatalogSort, t: Translator = defaultTranslator): string {
   return t(CATALOG_SORT_KEYS[sort])
@@ -929,7 +959,7 @@ function GalleryPreloads({ skin, screenshots }: { skin: CatalogSkin; screenshots
   })}</>
 }
 
-function DiscoverToolbar({ className, placeholderRef, docked = false, headingId, label, enabledCategories, onToggleCategory, sortBy, onSortBy, t }: {
+function DiscoverToolbar({ className, placeholderRef, docked = false, headingId, label, enabledCategories, onToggleCategory, sortBy, onSortBy, styleOptions, t }: {
   className: string
   placeholderRef?: { current: HTMLDivElement | null }
   docked?: boolean
@@ -939,6 +969,7 @@ function DiscoverToolbar({ className, placeholderRef, docked = false, headingId,
   onToggleCategory: (category: MarketCategory) => void
   sortBy: CatalogSort
   onSortBy: (sort: CatalogSort) => void
+  styleOptions: StyleOptionsProps
   t: Translator
 }) {
   return <div className={`${css.homeSectionTitle} ${className}`} ref={placeholderRef} data-header-discover={placeholderRef === undefined ? '' : undefined} data-docked={docked ? 'true' : undefined} aria-hidden={docked ? true : undefined}>
@@ -949,6 +980,7 @@ function DiscoverToolbar({ className, placeholderRef, docked = false, headingId,
       </div>
     </div>
     <CatalogSortOptions value={sortBy} onChange={onSortBy} t={t} />
+    <StyleOptions {...styleOptions} en={t.locale?.() === 'en'} className={css.segmented + ' ' + css.styleOptions} />
   </div>
 }
 
@@ -1065,6 +1097,9 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
   const [selectedId, setSelectedId] = useState<string>('')
   const [query, setQuery] = useState('')
   const [homeQuery, setHomeQuery] = useState('')
+  const [styleId, setStyleId] = useState<string>('')
+  const [searchScope, setSearchScope] = useState<SearchScope>('auto')
+  const searchScopeRef = useRef<HTMLDivElement | null>(null)
   const [filter, setFilter] = useState<'all' | 'installed'>('all')
   // Explicit user choices are restored on mount. Transient view state (search,
   // range, pagination, selection) stays per-mount by design.
@@ -1078,6 +1113,7 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
     writeMarketViewPreferences(preferences)
   }, [viewPreferences])
   const toggleCategory = useCallback((category: MarketCategory) => {
+    setSearchScope('selected')
     const categories = viewPreferences.categories.includes(category)
       ? viewPreferences.categories.filter(current => current !== category)
       : [...viewPreferences.categories, category]
@@ -1156,6 +1192,7 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
   const [marketUpdating, setMarketUpdating] = useState(false)
   const [restartTarget, setRestartTarget] = useState<RestartTarget | null>(null)
   const [pendingRestart, setPendingRestart] = useState<PendingRestartNotice | null>(null)
+  const [starInvitationFor, setStarInvitationFor] = useState<string | null>(null)
   const [webClientRetryAt, setWebClientRetryAt] = useState<number | null>(null)
   const [completedUninstall, setCompletedUninstall] = useState<{ skinId: string; title: string; startedAt: string } | null>(null)
   const [compatibilityConfirmation, setCompatibilityConfirmation] = useState<CompatibilityConfirmation | null>(null)
@@ -1494,6 +1531,7 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
     runtimeRef.current = state.runtime ?? null
     runtimeReadyRef.current = true
     setStates(state.skins)
+    setStarInvitationFor(id => id !== null && canOfferStarAfterUse(runtimeFor(state.skins, id)) ? id : null)
     setCompletedUninstall(current => {
       if (current === null) return null
       const skinState = runtimeFor(state.skins, current.skinId)
@@ -2097,9 +2135,12 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
   const installedSkins = useMemo(() => skins
     .filter(skin => runtimeFor(states, skin.id).installation !== 'missing')
     .sort((a, b) => compareInstalledSkinOrder(a, b, states)), [skins, states])
-  const discoverySkins = useMemo(() => skins
-    .filter(skin => matchesCatalogSearch(skin, homeQuery) && enabledCategories.has(marketCategory(skin)))
-    .sort((a, b) => compareSkinOrder(a, b, sortBy)), [enabledCategories, homeQuery, skins, sortBy])
+  const { results: baseSkins, otherCount, expanded, category: searchedCategory } = useMemo(() => {
+    const search = searchDiscovery(skins, homeQuery, enabledCategories, searchScope)
+    search.results.sort((a, b) => compareSkinOrder(a, b, sortBy))
+    return search
+  }, [enabledCategories, homeQuery, searchScope, skins, sortBy])
+  const { results: discoverySkins, options: styleOptions } = useStyleFilter(baseSkins, styleId, setStyleId)
   const visibleDiscoverySkins = useMemo(() => discoverySkins.slice(0, homeVisibleCount), [discoverySkins, homeVisibleCount])
   const installedRowSkins = installedSkins.length > installedSlots ? installedSkins.slice(0, Math.max(1, installedSlots - 1)) : installedSkins
   const installedOverflow = installedSkins.length > installedRowSkins.length
@@ -2137,8 +2178,20 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
   useEffect(() => {
     if (!thumbnailScrollRequest.current) return
     thumbnailScrollRequest.current = false
-    const selectedThumbnail = thumbnailStripRef.current?.querySelector<HTMLElement>('[data-selected="true"]')
-    selectedThumbnail?.scrollIntoView?.({ behavior: 'smooth', block: 'nearest', inline: 'nearest' })
+    // Autoplay can advance while the user reads recommendations below the
+    // gallery. Only move the strip, never the enclosing detail scrollport.
+    const strip = thumbnailStripRef.current
+    if (!strip || strip.scrollWidth <= strip.clientWidth) return
+    const thumbnail = strip.querySelector<HTMLElement>('[data-selected="true"]')
+    if (!thumbnail) return
+    const left = strip.getBoundingClientRect().left + strip.clientLeft
+    const right = left + strip.clientWidth
+    const bounds = thumbnail.getBoundingClientRect()
+    const delta = bounds.left < left ? bounds.left - left : Math.max(0, bounds.right - right)
+    if (!delta) return
+    if (typeof strip.scrollBy === 'function' && !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      strip.scrollBy({ left: delta, behavior: 'smooth' })
+    } else strip.scrollLeft += delta
   }, [selected?.id, shotIndex])
 
   useEffect(() => {
@@ -2187,7 +2240,7 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
   }
 
   useEffect(() => { setVisibleCount(CATALOG_BATCH_SIZE) }, [filter, query, sortBy])
-  useEffect(() => { setHomeVisibleCount(HOME_CATALOG_BATCH_SIZE) }, [enabledCategories, homeQuery, sortBy])
+  useEffect(() => { setHomeVisibleCount(HOME_CATALOG_BATCH_SIZE) }, [enabledCategories, homeQuery, searchScope, sortBy, styleId])
   useLayoutEffect(() => {
     // The catalog list answers a different query, filter or order now.
     if (skinListRef.current !== null) skinListRef.current.scrollTop = 0
@@ -2200,8 +2253,8 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
       discoveryRevealReady.current = true
       return
     }
-    if (!browserOpen) revealDiscoveryResults(discoveryResultsRef.current, homeRef.current, homeHeaderRef.current, layout)
-  }, [enabledCategories, homeQuery, layout, sortBy])
+    if (!browserOpen) revealDiscoveryResults(searchScopeRef.current ?? discoveryResultsRef.current, homeRef.current, homeHeaderRef.current, layout)
+  }, [enabledCategories, homeQuery, layout, searchScope, sortBy, styleId])
 
   const copyOperationLog = useCallback(async (operationId: string) => {
     setCopyingLogId(operationId)
@@ -2485,6 +2538,7 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
         }
       }
       options.onHandled?.()
+      setStarInvitationFor(null)
       setError(null)
       setCompletedUninstall(current => current?.skinId === skinId ? null : current)
       inflightSkinIds.current.add(target.id)
@@ -2635,6 +2689,15 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
             }
             if (kind === 'uninstall' && !needsRestart) {
               setCompletedUninstall({ skinId: target.id, title: t('common.skinUninstalled', { name: localizedSkinName(target.name, t) }), startedAt: restartNotice.startedAt })
+            }
+            // Only a user-requested activation can arm the invitation. The
+            // reconciled client may still be settling after the operation ends.
+            if (kind === 'activate' && operation.kind === kind && operation.id === operationId && operation.skinId === target.id
+              && targetState.activation !== 'active' && !needsRestart
+              && (operation.restartRequired !== true || clientApplied && refreshedTarget.activation === 'active')
+              && (operation.application === undefined || operation.application === 'applied')
+              && canOfferStarAfterUse(refreshedTarget) && mounted.current && !options.cancelled?.()) {
+              setStarInvitationFor(target.id)
             }
             if (kind === 'activate' || kind === 'uninstall') installRestartNotices.current.delete(target.id)
             // Install-only stops here; official install-and-use returns above
@@ -2973,7 +3036,8 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
     else void installAndActivateSkin(skin.id)
   }
   const activateCard = (skinId: string) => activateSkin(skinId)
-  const recommendations = selected?.recommendations.map(id => skins.find(skin => skin.id === id)).filter((skin): skin is CatalogSkin => skin !== undefined) ?? []
+  const recommendFor = useMemo(() => createRecommender(skins), [skins])
+  const recommendations = useMemo(() => browserOpen && selected ? recommendFor(selected, 24) : [], [browserOpen, recommendFor, selected])
   const submissionPrompt = createSubmissionPrompt(undefined, t)
   const copySubmissionPrompt = async () => {
     try {
@@ -2990,7 +3054,7 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
     await copyTextToClipboard(content, t)
     setInstallCopied(`${selected.id}:${key}:${content}`)
   }
-  const renderHomeCard = (skin: CatalogSkin, location: 'installed' | 'discover') => {
+  const renderHomeCard = (skin: CatalogSkin, location: 'installed' | 'discover', reason?: string) => {
     const itemState = runtimeFor(states, skin.id)
     const cardMutation = liveOperationFor(operations, skin.id)
     const needsInstall = itemState.installation === 'missing' || itemState.installation === 'broken'
@@ -3034,6 +3098,7 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
       <button type="button" className={`${css.homeCardOpen} dsh-skin-media-hover`} aria-current={itemState.activation === 'active' ? 'true' : undefined} aria-label={installedCard ? t('common.installedCard', { name }) : t('common.interfacePreview', { name })} onClick={open}>
         <span className={css.homeCardMedia}><PreviewMedia t={t} skin={skin} src={getCatalogListScreenshot(skin)} fallbackSources={getCatalogScreenshotUrls(skin)} alt={t('common.interfacePreview', { name })} kind="recommendation" loading="lazy" /></span>
         <span className={css.homeCardCopy}>
+          {reason && <span className={css.relatedReason}>{reason}</span>}
           <span className={css.homeCardTitleRow}><strong title={name}>{name}</strong>{!installedCard && <span className={css.feedMeta}><StarIcon size={12} aria-hidden="true" /> {skin.githubStars}</span>}</span>
           {description !== undefined && <span className={css.homeCardDescription} title={description}>{displayTitle(description)}</span>}
         </span>
@@ -3458,6 +3523,12 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
   useLayoutEffect(() => { syncDiscoverDockRef.current() })
   const selectedName = skinNameLabel(selected, t, t('common.currentSkin'))
   const selectedDescription = selected === undefined ? '' : skinDescriptionLabel(selected, t)
+  const invitationTarget = starInvitationFor === null ? null : runtimeFor(states, starInvitationFor)
+  const starInvitation = invitationTarget?.activation === 'active' && invitationTarget.selectionHostApplied !== false
+    && (invitationTarget.selectionHostStatus === undefined || invitationTarget.selectionHostStatus === 'applied')
+    && (invitationTarget.clientModule !== true || clientRuntime?.probeActive !== undefined)
+    && pendingRestart === null && warningDialog === null && error === null
+    ? <MarketStarInvitation t={t} /> : null
 
   return (
     <section className={css.root} data-dsh-skin-market data-layout={layout} data-detail={showDetail ? 'open' : 'closed'} data-browser-open={browserOpen ? 'true' : 'false'}>
@@ -3477,17 +3548,18 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
                 disabled={marketUpdating || marketUpdateActive || operations.some(isLiveOperation) || marketWriteReason !== undefined}
                 onClick={() => { void updateMarket() }}
               ><span className={css.marketUpdateLabel}>{marketUpdating || marketUpdateActive ? t('market.updating') : t('market.update')}</span></Button>}
-              <Button className={css.homeGithubAction} variant="outline" size="sm" icon={<MarkGithubIcon size={15} aria-hidden="true" />} aria-label={t('market.githubRepository')} title={t('market.githubRepository')} onClick={() => window.open(REGISTRY_REPOSITORY, '_blank', 'noopener,noreferrer')}><span className={css.homeGithubLabel}>GitHub</span></Button>
+              <Button className={css.homeGithubAction} variant="outline" size="sm" icon={<MarkGithubIcon size={15} aria-hidden="true" />} aria-label={t('market.githubRepository')} title={t('market.githubRepository')} onClick={openMarketRepository}><span className={css.homeGithubLabel}>GitHub</span></Button>
               <Button className={css.homeSubmitAction} variant="outline" size="sm" icon={<UploadSimpleIcon size={15} aria-hidden="true" />} onClick={() => { setShowSubmission(true); setSubmissionCopied(false); setSubmissionCopyFailed(false) }}>{t('market.submitSkin')}</Button>
             </div>
           </div>
-          <MarketSearch className={css.homeSearch} value={homeQuery} onChange={setHomeQuery} t={t} />
+          <MarketSearch className={css.homeSearch} value={homeQuery} onChange={value => { setSearchScope('auto'); setHomeQuery(value) }} t={t} />
           <div className={css.homeSearchPlaceholder} aria-hidden="true" />
-          {discoverDocked && <DiscoverToolbar t={t} className={css.headerDiscover} headingId="discover-skins-title" label={homeQuery.trim() === '' ? t('common.discoverMore') : t('common.searchResults')} enabledCategories={enabledCategories} onToggleCategory={toggleCategory} sortBy={sortBy} onSortBy={updateSortBy} />}
+          {discoverDocked && <DiscoverToolbar t={t} className={css.headerDiscover} headingId="discover-skins-title" label={homeQuery.trim() === '' ? t('common.discoverMore') : t('common.searchResults')} enabledCategories={enabledCategories} onToggleCategory={toggleCategory} sortBy={sortBy} onSortBy={updateSortBy} styleOptions={styleOptions} />}
           {renderSkinOperationBanner(css.homeOperation)}
           {renderMarketOperationBanner(css.homeOperation)}
           {renderCompletedUninstallBanner(css.homeOperation)}
           {renderPendingRestartBanner(css.homeOperation)}
+          {!browserOpen && starInvitation}
         </header>
 
         <div className={css.homeContent} ref={homeRef} onScroll={event => {
@@ -3510,10 +3582,16 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
           </section>}
 
           <section className={css.homeSection} aria-labelledby="discover-skins-title">
-            <DiscoverToolbar t={t} className={css.discoverTitle} placeholderRef={discoverTitleRef} docked={discoverDocked} headingId={discoverDocked ? undefined : 'discover-skins-title'} label={homeQuery.trim() === '' ? t('common.discoverMore') : t('common.searchResults')} enabledCategories={enabledCategories} onToggleCategory={toggleCategory} sortBy={sortBy} onSortBy={updateSortBy} />
+            <DiscoverToolbar t={t} className={css.discoverTitle} placeholderRef={discoverTitleRef} docked={discoverDocked} headingId={discoverDocked ? undefined : 'discover-skins-title'} label={homeQuery.trim() === '' ? t('common.discoverMore') : t('common.searchResults')} enabledCategories={enabledCategories} onToggleCategory={toggleCategory} sortBy={sortBy} onSortBy={updateSortBy} styleOptions={styleOptions} />
+            {otherCount > 0 && <div className={css.searchScope} ref={searchScopeRef}>
+              <span role="status">{expanded && searchedCategory
+                ? t('search.showingCategory', { category: t(MARKET_CATEGORY_KEYS[searchedCategory]), count: otherCount })
+                : t(expanded ? 'search.includingOthers' : 'search.otherMatches', { count: otherCount })}</span>
+              <button type="button" aria-expanded={expanded} onClick={() => setSearchScope(expanded ? 'selected' : 'all')}>{t(expanded ? 'search.onlySelected' : 'search.showAll')}</button>
+            </div>}
             {catalogLoading && skins.length === 0 ? <div className={css.homeLoading}><IconLoadingOutline /> {t('common.loadingSkins')}</div> : visibleDiscoverySkins.length > 0 ? <div className={css.discoveryGrid} ref={bindDiscoveryResults}>
               {visibleDiscoverySkins.map(skin => renderHomeCard(skin, 'discover'))}
-            </div> : <p className={css.empty} ref={bindDiscoveryResults}>{t('common.noMatchingSkins')}</p>}
+            </div> : <p className={css.empty} ref={bindDiscoveryResults}>{t(otherCount > 0 ? 'search.noneSelected' : 'common.noMatchingSkins')}</p>}
             {error !== null && !browserOpen && <div className={css.homeError} role="alert">{error}</div>}
             {!catalogLoading && homeVisibleCount < discoverySkins.length && <div className={css.homeLoadMore} ref={homeLoadMoreRef} aria-hidden="true"><span /><span /></div>}
           </section>
@@ -3608,6 +3686,7 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
           {renderMarketOperationBanner()}
           {renderCompletedUninstallBanner(undefined, selected.id)}
           {renderPendingRestartBanner(undefined, selected.id)}
+          {browserOpen && selected.id === starInvitationFor && starInvitation}
           {error !== null && <div className={css.error} role="alert">{error}</div>}
           {state.activation === 'unavailable' && state.error !== undefined && <div className={css.error} role="status">{operationMessage({ message: state.error, messageKey: state.errorKey, messageParams: state.errorParams }, t)}</div>}
 
@@ -3628,7 +3707,10 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
             <aside className={css.changelog}><h3>{t('common.collectionInfo')}</h3><ol><li><strong>{selected.install.version}</strong><span>{t('common.updatedAt', { date: displayDate(selected.releaseUpdatedAt, t) })}</span></li><li><strong>Stars</strong><span>{t('common.starsUpdatedAt', { count: selected.githubStars, date: displayDate(selected.starsUpdatedAt, t) })}</span></li><li><strong>{t('common.compatibility')}</strong><span>{compatibilityUnverified ? t('common.waitingCompatibility') : t('common.supportsDsh', { range: selected.compatibility.dsh })}</span></li></ol><a href={selected.repo} target="_blank" rel="noreferrer">{t('common.repositoryDetails')}</a></aside>
           </div>
 
-          <section className={css.recommendations}><h3>{t('common.moreRecommendations')}</h3><div>{recommendations.map(skin => renderHomeCard(skin, 'discover'))}</div></section>
+          <RelatedSkins key={selected.id} className={css.recommendations} current={selected} items={recommendations}
+            title={t('common.moreRecommendations')} en={t.locale?.() === 'en'}>
+            {(skin, reason) => renderHomeCard(skin, 'discover', reason)}
+          </RelatedSkins>
         </> : <div className={css.loading}>{t('common.noSkinDetails')}</div>}
       </main>
         </div>

@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises'
-import { basename, dirname, resolve } from 'node:path'
+import { basename, dirname, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { transform } from 'lightningcss'
 import { defineConfig } from 'tsdown'
@@ -31,21 +31,25 @@ export default defineConfig({
     name: 'dsh-skin-market-css',
     resolveId(source, importer) {
       if (!source.endsWith('.module.css')) return null
-      return `${cssPrefix}${resolve(dirname(importer ?? ''), source)}${cssSuffix}`
+      // Keep CSS class hashes and bundle annotations independent of the checkout path.
+      const name = relative(root, resolve(dirname(importer ?? ''), source)).split(sep).join('/')
+      return `${cssPrefix}${name}${cssSuffix}`
     },
     async load(virtualId) {
       if (!virtualId.startsWith(cssPrefix)) return null
-      const file = virtualId.slice(cssPrefix.length, -cssSuffix.length)
+      const name = virtualId.slice(cssPrefix.length, -cssSuffix.length)
+      const file = resolve(root, name)
       this.addWatchFile(file)
       const result = transform({
-        filename: file,
+        filename: name,
         code: await readFile(file),
         cssModules: { pattern: '[hash]_[local]' },
         minify: true,
         targets: { chrome: 105 << 16, firefox: 121 << 16, safari: 17 << 16, edge: 105 << 16 },
       })
       const classes: Record<string, string> = {}
-      for (const [key, value] of Object.entries(result.exports ?? {})) classes[key] = value.name
+      const tokens = result.exports ?? {}
+      for (const key of Object.keys(tokens).sort()) classes[key] = tokens[key]!.name
       return [
         `const css=${JSON.stringify(result.code.toString())};`,
         `const tagId=${JSON.stringify(`${id}/${basename(file)}`)};`,
