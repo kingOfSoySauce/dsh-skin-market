@@ -17,18 +17,12 @@ modes:
   - light
   - dark
 install:
-  target: github:under-the-ocean/dsh-plugin-cyrene#24fc665772ae893c2bb5a3465b3fafac45848440&path:/packages/dsh-cyrene
+  target: github:under-the-ocean/dsh-plugin-cyrene#4824aab1ffaf5d3f195ab8b68b32c31e206f99b7&path:/packages/dsh-cyrene
   version: 0.4.2
-  commit: 24fc665772ae893c2bb5a3465b3fafac45848440
+  commit: 4824aab1ffaf5d3f195ab8b68b32c31e206f99b7
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证 npm 安装包，请使用项目说明中的安装方式。
-  npm:
-    name: dsh-cyrene
-    version: 0.4.2
-    integrity: sha512-RkhftFUJYswYwjrykSJy3XkxH31cmqSjEtPU7wNt2mIFoTb2q5yoJw2uUNZY4V1zu8/7RQtTHyvLjwWXGRyNNQ==
-    repository: https://github.com/under-the-ocean/dsh-plugin-cyrene
-    gitHead: 24fc665772ae893c2bb5a3465b3fafac45848440
 compatibility:
   dsh: unverified
   platform:
@@ -50,12 +44,12 @@ health:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 24fc665772ae893c2bb5a3465b3fafac45848440
+    commit: 4824aab1ffaf5d3f195ab8b68b32c31e206f99b7
     packageVersion: 0.4.2
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-24T18:42:49.495Z
+    checkedAt: 2026-10-26T09:09:24.367Z
     findings: []
 license:
   code: MIT
@@ -67,7 +61,7 @@ marketScreenshots:
   - skin-screenshots/under-the-ocean__dsh-plugin-cyrene--packages--dsh-cyrene/4824aab1ffaf5d3f195ab8b68b32c31e206f99b7/conversation.png
   - skin-screenshots/under-the-ocean__dsh-plugin-cyrene--packages--dsh-cyrene/4824aab1ffaf5d3f195ab8b68b32c31e206f99b7/settings.png
 featuredRank: 999
-releaseUpdatedAt: 2026-12-25T18:40:32.049Z
-metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+releaseUpdatedAt: 2026-11-01T00:00:00.000Z
+metadataUpdatedAt: 2026-12-10T23:18:57.871Z
 starsUpdatedAt: 2026-11-01T00:00:00.000Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-10T23:18:57.871Z

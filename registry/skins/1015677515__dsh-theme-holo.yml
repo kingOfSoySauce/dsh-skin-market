@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:1015677515/dsh-theme-holo#750613b81f0488084424359a3e796ba4a2af02ea
-  version: 1.0.13
-  commit: 750613b81f0488084424359a3e796ba4a2af02ea
+  target: github:1015677515/dsh-theme-holo#22257c0c2b7dee303cda9b95db5fb84e1a357102
+  version: 1.0.12
+  commit: 22257c0c2b7dee303cda9b95db5fb84e1a357102
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -49,15 +49,15 @@ health:
     topic: pass
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - DSH 兼容范围待核对：保留的市场范围 0.2.0--rc.1 || >=0.2.0-rc.1 <0.3.0-0 || 0.2.1-rc.2 未被本次检测范围 >=0.2.0-rc.1 完全覆盖（固定版本 750613b81f0488084424359a3e796ba4a2af02ea）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.0--rc.1 || >=0.2.0-rc.1 <0.3.0-0 || 0.2.1-rc.2 未被本次检测范围 ^0.2.0-rc.1 || ^0.3.0-rc.2 完全覆盖（固定版本 22257c0c2b7dee303cda9b95db5fb84e1a357102）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 750613b81f0488084424359a3e796ba4a2af02ea
-    packageVersion: 1.0.13
+    commit: 22257c0c2b7dee303cda9b95db5fb84e1a357102
+    packageVersion: 1.0.12
     scannerVersion: static-v2
-    dshVersion: ">=0.2.0-rc.1"
+    dshVersion: ^0.2.0-rc.1 || ^0.3.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-12-24T18:40:32.775Z
+    checkedAt: 2026-12-19T16:53:25.071Z
     findings: []
 license:
   code: MIT
@@ -66,7 +66,7 @@ starsSnapshot: 21
 marketScreenshots:
   - skin-screenshots/1015677515__dsh-theme-holo/578325dcc8d8d5e23844a526eeab4ceb2d027cc6/launch.gif
 featuredRank: 1199
-releaseUpdatedAt: 2026-12-25T18:40:32.049Z
-metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-12-17T18:01:06.610Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-20T18:06:14.028Z

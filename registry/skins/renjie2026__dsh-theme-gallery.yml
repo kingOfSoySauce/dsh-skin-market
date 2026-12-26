@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:renjie2026/dsh-theme-gallery#eb7e668e6c0dd9c15d8a2cd1a509818c9779a777
-  version: 0.8.4
-  commit: eb7e668e6c0dd9c15d8a2cd1a509818c9779a777
+  target: github:renjie2026/dsh-theme-gallery#d3019ff56ba0e4a97fd5351fd0f6b2443b28d1e2
+  version: 0.8.3
+  commit: d3019ff56ba0e4a97fd5351fd0f6b2443b28d1e2
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-theme-gallery
-    packageVersion: 0.8.4
-    integrity: sha512-C+lKSSyTRpKu6uAyoKJL1TPNc80p4qK+3qOHa1lU62NVGzCPvnGl27LdCkel34u4j4Qp0GO1WUpni5oA8Kr4MQ==
+    packageVersion: 0.8.3
+    integrity: sha512-xXZgEKyTvocD+FFsDU8Q6nqDAG7oHmV+qZZrmB9jrea2/fTe1p4b0rJYFlJ/eu1b27payymmgVr3QRhAeHPqVA==
   npm:
     name: dsh-theme-gallery
-    version: 0.8.4
-    integrity: sha512-C+lKSSyTRpKu6uAyoKJL1TPNc80p4qK+3qOHa1lU62NVGzCPvnGl27LdCkel34u4j4Qp0GO1WUpni5oA8Kr4MQ==
+    version: 0.8.3
+    integrity: sha512-xXZgEKyTvocD+FFsDU8Q6nqDAG7oHmV+qZZrmB9jrea2/fTe1p4b0rJYFlJ/eu1b27payymmgVr3QRhAeHPqVA==
     repository: https://github.com/renjie2026/dsh-theme-gallery
-    gitHead: eb7e668e6c0dd9c15d8a2cd1a509818c9779a777
+    gitHead: d3019ff56ba0e4a97fd5351fd0f6b2443b28d1e2
 compatibility:
   dsh: 0.1.7-rc.2
   platform:
@@ -50,22 +50,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.1.7-rc.2 未被本次检测范围 ^0.3.0 完全覆盖（固定版本 eb7e668e6c0dd9c15d8a2cd1a509818c9779a777）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.1.7-rc.2 未被本次检测范围 ^0.3.0 完全覆盖（固定版本 d3019ff56ba0e4a97fd5351fd0f6b2443b28d1e2）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: eb7e668e6c0dd9c15d8a2cd1a509818c9779a777
-    packageVersion: 0.8.4
+    commit: d3019ff56ba0e4a97fd5351fd0f6b2443b28d1e2
+    packageVersion: 0.8.3
     scannerVersion: static-v2
     dshVersion: ^0.3.0
     mode: static
     result: pass
-    checkedAt: 2026-12-25T18:42:31.071Z
+    checkedAt: 2026-11-14T23:48:31.331Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 999
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-25T18:42:33.372Z
-metadataUpdatedAt: 2026-12-25T18:42:33.372Z
+featuredRank: 999
+releaseUpdatedAt: 2026-11-09T00:16:44.444Z
+metadataUpdatedAt: 2026-11-14T23:48:33.953Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-25T18:42:33.372Z
+updatedAt: 2026-11-14T23:48:33.953Z

@@ -16,56 +16,56 @@ tags:
 modes:
   - light
 install:
-  target: github:elegant01/dsh-workbuddy-theme#e256ecf787b76a486343303732e1a4c4be76bb28
-  version: 2.6.1
-  commit: e256ecf787b76a486343303732e1a4c4be76bb28
+  target: github:elegant01/dsh-workbuddy-theme#8b21edb99d981b3b76bce35dc6fb3307a44957fe
+  version: 2.6.0
+  commit: 8b21edb99d981b3b76bce35dc6fb3307a44957fe
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-workbuddy-theme
-    packageVersion: 2.6.1
-    integrity: sha512-YA/1mzfci6nPJGvrSXugEYddaSFbyJTVeewnq97D9V9CFsB8FbQdyEgYtxKtUVnCLqvk83aLfUuY03H9mZ8WFA==
+    packageVersion: 2.6.0
+    integrity: sha512-NW/k2kHg+nZ2jeVtH5TTzv4l0hWR2o5QPF4cYFxk6dtBF9Sr4zmXV0PGiwO2Aa4HgFjqYlgs3Bj+hE+Ve1r+nQ==
   npm:
     name: dsh-workbuddy-theme
-    version: 2.6.1
-    integrity: sha512-YA/1mzfci6nPJGvrSXugEYddaSFbyJTVeewnq97D9V9CFsB8FbQdyEgYtxKtUVnCLqvk83aLfUuY03H9mZ8WFA==
+    version: 2.6.0
+    integrity: sha512-NW/k2kHg+nZ2jeVtH5TTzv4l0hWR2o5QPF4cYFxk6dtBF9Sr4zmXV0PGiwO2Aa4HgFjqYlgs3Bj+hE+Ve1r+nQ==
     repository: https://github.com/elegant01/dsh-workbuddy-theme
-    gitHead: e256ecf787b76a486343303732e1a4c4be76bb28
+    gitHead: 8b21edb99d981b3b76bce35dc6fb3307a44957fe
 compatibility:
-  dsh: <0.5.0-0
+  dsh: unverified
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/elegant01/dsh-workbuddy-theme/4fb8e50d1d9a9da0443e3f324913e4b866a97172/docs/screenshots/theme.png
 listScreenshot: https://raw.githubusercontent.com/elegant01/dsh-workbuddy-theme/4fb8e50d1d9a9da0443e3f324913e4b866a97172/docs/screenshots/theme.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: e256ecf787b76a486343303732e1a4c4be76bb28
-    packageVersion: 2.6.1
+    commit: 8b21edb99d981b3b76bce35dc6fb3307a44957fe
+    packageVersion: 2.6.0
     scannerVersion: static-v2
-    dshVersion: <0.5.0-0
     mode: static
     result: pass
-    checkedAt: 2026-12-24T18:43:29.250Z
+    checkedAt: 2026-12-22T19:10:54.931Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1556
-releaseUpdatedAt: 2026-12-25T18:40:32.049Z
-metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-22T19:10:55.116Z
+metadataUpdatedAt: 2026-12-22T19:10:55.116Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-22T19:10:55.116Z

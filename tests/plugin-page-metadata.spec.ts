@@ -27,10 +27,6 @@ function hexFills(svg: string): string[] {
   return [...svg.matchAll(/(?:fill|stroke)="(#[0-9A-Fa-f]{3,8})"/g)].map(match => match[1]!.toUpperCase())
 }
 
-function darkModeFill(svg: string): string | undefined {
-  return /@media\s*\(prefers-color-scheme:\s*dark\)[^{]*\{[^}]*?fill:\s*(#[0-9A-Fa-f]{3,8})/i.exec(svg)?.[1]?.toUpperCase()
-}
-
 describe('plugin page metadata', () => {
   it('exports localized display text for the host plugin page', () => {
     for (const language of ['en', 'zh']) {
@@ -62,8 +58,11 @@ describe('plugin page metadata', () => {
     expect(attribute(tag(icon, 'path'), 'fill-rule')).toBe('evenodd')
     expect(attribute(tag(icon, 'path'), 'fill')).toBe(attribute(tag(favicon, 'path'), 'fill'))
     expect(hexFills(icon)).toEqual(hexFills(favicon))
-    expect(darkModeFill(icon)).toBe(darkModeFill(favicon))
-    expect(darkModeFill(icon)).toBe('#E8EAED')
+    expect(icon).toBe(favicon)
+    expect(iconPath).toContain('Q 85 165 85 135')
+    expect(iconPath).toContain('Q 171 165 156 173')
+    expect(icon).not.toMatch(/<linearGradient|<radialGradient|<filter/)
+    expect(icon).toMatch(/prefers-color-scheme: dark\)\s*\{\s*circle\s*\{\s*fill:/)
     expect(attribute(tag(icon, 'svg'), 'viewBox')).toBe('0 0 256 256')
     expect(attribute(tag(icon, 'svg'), 'width')).toBe('256')
   })

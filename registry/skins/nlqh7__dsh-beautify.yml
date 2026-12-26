@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:nlqh7/dsh-beautify#450ba09e8112ed9222659b883631da42faf7bc54
-  version: 0.6.2
-  commit: 450ba09e8112ed9222659b883631da42faf7bc54
+  target: github:nlqh7/dsh-beautify#7899cc77dd3d05b22d9b66fc20ce1d7e3f903508
+  version: 0.5.4
+  commit: 7899cc77dd3d05b22d9b66fc20ce1d7e3f903508
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -39,35 +39,34 @@ screenshots:
   - https://raw.githubusercontent.com/nlqh7/dsh-beautify/7d82c8338a04a37f543d401386efb63293e19c54/docs/screenshots/05-we-wallpaper.png
 listScreenshot: https://raw.githubusercontent.com/nlqh7/dsh-beautify/c7a215c98977454d92414a789b958d6b8077c667/docs/screenshots/01-three-babies.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: improve
     topic: pass
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - DSH 兼容范围待核对：保留的市场范围 >=0.1.6-alpha.2 未被本次检测范围 >=0.2.1-rc.3 完全覆盖（固定版本 450ba09e8112ed9222659b883631da42faf7bc54）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 450ba09e8112ed9222659b883631da42faf7bc54
-    packageVersion: 0.6.2
+    commit: 7899cc77dd3d05b22d9b66fc20ce1d7e3f903508
+    packageVersion: 0.5.4
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.3"
+    dshVersion: ">=0.1.6-alpha.2"
     mode: static
     result: pass
-    checkedAt: 2026-12-24T18:41:22.965Z
+    checkedAt: 2026-11-14T23:46:00.439Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 3
 featuredRank: 184
-releaseUpdatedAt: 2026-12-25T18:40:32.049Z
-metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+releaseUpdatedAt: 2026-10-18T09:46:43.816Z
+metadataUpdatedAt: 2026-11-14T23:46:12.417Z
 starsUpdatedAt: 2026-11-25T21:28:40.788Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-11-25T21:28:40.788Z

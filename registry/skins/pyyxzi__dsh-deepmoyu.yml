@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:pyyxzi/dsh-deepmoyu#0e3f040d658dc492e2b01a011607caa375ccf094
-  version: 4.2.2
-  commit: 0e3f040d658dc492e2b01a011607caa375ccf094
+  target: github:pyyxzi/dsh-deepmoyu#180f42f11a0b002e41602b53fd33800fd26efcf5
+  version: 3.0.5
+  commit: 180f42f11a0b002e41602b53fd33800fd26efcf5
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-deepmoyu
-    packageVersion: 4.2.2
-    integrity: sha512-PPfr+Oi2I+faqgaDNMlzHFQ/wmFLFC4FPMbZ3j3nygTe5xMwtqW2u1ao8AHLTX1+NCel6mCFDamJZZ/fIwm2LQ==
+    packageVersion: 3.0.5
+    integrity: sha512-5XezxBP/jgeNal1imbhtbUj9beermsd3fO7k7IZP4q6IPWKGqq3H5vA/v4TIepsxJB7xShQ+aFntdRNBS0HyPw==
   npm:
     name: dsh-deepmoyu
-    version: 4.2.2
-    integrity: sha512-PPfr+Oi2I+faqgaDNMlzHFQ/wmFLFC4FPMbZ3j3nygTe5xMwtqW2u1ao8AHLTX1+NCel6mCFDamJZZ/fIwm2LQ==
+    version: 3.0.5
+    integrity: sha512-5XezxBP/jgeNal1imbhtbUj9beermsd3fO7k7IZP4q6IPWKGqq3H5vA/v4TIepsxJB7xShQ+aFntdRNBS0HyPw==
     repository: https://github.com/pyyxzi/dsh-deepmoyu
-    gitHead: 0e3f040d658dc492e2b01a011607caa375ccf094
+    gitHead: 180f42f11a0b002e41602b53fd33800fd26efcf5
 compatibility:
   dsh: ">=0.1.7-rc.1"
   platform:
@@ -54,20 +54,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 0e3f040d658dc492e2b01a011607caa375ccf094
-    packageVersion: 4.2.2
+    commit: 180f42f11a0b002e41602b53fd33800fd26efcf5
+    packageVersion: 3.0.5
     scannerVersion: static-v2
     dshVersion: ">=0.1.7-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-24T18:41:08.591Z
+    checkedAt: 2026-12-03T14:59:59.890Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 4
 featuredRank: 1254
-releaseUpdatedAt: 2026-12-25T18:40:32.049Z
-metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+releaseUpdatedAt: 2026-12-03T15:00:00.594Z
+metadataUpdatedAt: 2026-12-03T15:00:00.594Z
 starsUpdatedAt: 2026-12-05T00:16:21.930Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-05T00:16:21.930Z

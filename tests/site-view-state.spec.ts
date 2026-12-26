@@ -59,6 +59,15 @@ describe('site view state', () => {
     expect(writeSiteView('?cat=splash,skin', defaultView)).toBe('')
   })
 
+  it('round-trips a known style and ignores stale keywords without changing the guide', () => {
+    const view = { ...defaultView, style: 'live-wallpaper' }
+    const search = writeSiteView('?guide=industrial', view)
+    expect(readSiteView(search)).toEqual(view)
+    expect(writeSiteView(search, defaultView)).toBe('?guide=industrial')
+    expect(readSiteView('?style=unknown')).toEqual(defaultView)
+    expect(writeSiteView('', { ...view, style: 'not-a-filter' })).toBe('')
+  })
+
   it('preserves unknown parameters while adding and removing its own', () => {
     const withMedia = writeSiteView('?dsh-media=1&utm=share', { query: 'whale', sort: 'stars', categories: ['pet'] })
     const params = new URLSearchParams(withMedia)

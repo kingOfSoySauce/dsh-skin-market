@@ -15,21 +15,21 @@ tags:
 modes:
   - light
 install:
-  target: github:lengduan/dsh-815-skin#ed0f8ddf170646cf100d60a697f7e3a3f714a8c3
-  version: 0.1.57
-  commit: ed0f8ddf170646cf100d60a697f7e3a3f714a8c3
+  target: github:lengduan/dsh-815-skin#2e3761dde43651ce521ba657f63d63a6d57e7ecb
+  version: 0.1.56
+  commit: 2e3761dde43651ce521ba657f63d63a6d57e7ecb
   desktop:
     mode: managed
     registry: npm
     packageName: "@lengduan/dsh-client-ui-skin-815"
-    packageVersion: 0.1.57
-    integrity: sha512-nE1UM/PjvMwJerqopSg/VbVqatpDl4Ue1VjRqqiA96qEKA4VotOAnccNWMnGs71XQ7Ul5lDWiPJmb1bwVatBnQ==
+    packageVersion: 0.1.56
+    integrity: sha512-Rwr3A4PriWThQLxqVRnkp8Ngl36JDwsKz8Pd8xIxBc3UhuGUJ8A/u1VTgNUNviPUHryOklw5RXclM1PEjAWzDA==
   npm:
     name: "@lengduan/dsh-client-ui-skin-815"
-    version: 0.1.57
-    integrity: sha512-nE1UM/PjvMwJerqopSg/VbVqatpDl4Ue1VjRqqiA96qEKA4VotOAnccNWMnGs71XQ7Ul5lDWiPJmb1bwVatBnQ==
+    version: 0.1.56
+    integrity: sha512-Rwr3A4PriWThQLxqVRnkp8Ngl36JDwsKz8Pd8xIxBc3UhuGUJ8A/u1VTgNUNviPUHryOklw5RXclM1PEjAWzDA==
     repository: https://github.com/lengduan/dsh-815-skin
-    gitHead: ed0f8ddf170646cf100d60a697f7e3a3f714a8c3
+    gitHead: 2e3761dde43651ce521ba657f63d63a6d57e7ecb
 compatibility:
   dsh: ^4.0.1
   platform:
@@ -58,13 +58,13 @@ health:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: ed0f8ddf170646cf100d60a697f7e3a3f714a8c3
-    packageVersion: 0.1.57
+    commit: 2e3761dde43651ce521ba657f63d63a6d57e7ecb
+    packageVersion: 0.1.56
     scannerVersion: static-v2
     dshVersion: ^4.0.1
     mode: static
     result: unknown
-    checkedAt: 2026-12-25T18:43:27.836Z
+    checkedAt: 2026-12-08T01:46:20.031Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -73,7 +73,7 @@ license:
   commercialUse: true
 featuredRank: 111
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-25T18:43:30.264Z
-metadataUpdatedAt: 2026-12-25T18:43:30.264Z
+releaseUpdatedAt: 2026-12-08T01:46:22.008Z
+metadataUpdatedAt: 2026-12-08T01:46:22.008Z
 starsUpdatedAt: 2026-09-18T21:39:28.012Z
-updatedAt: 2026-12-25T18:43:30.264Z
+updatedAt: 2026-12-08T01:46:22.008Z

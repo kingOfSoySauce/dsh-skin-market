@@ -1,0 +1,45 @@
+.market-star {
+  position: fixed;
+  z-index: 30;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100vw - 40px);
+  padding: 10px 8px 10px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--dsw-radius-lg);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 6px 28px var(--shadow);
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.market-star .button { padding-inline: 10px; }
+.market-star .button svg { color: color-mix(in srgb, #c78d31 74%, var(--text)); }
+.market-star button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  cursor: pointer;
+  border: 0;
+  border-radius: 50%;
+  color: var(--secondary);
+  background: transparent;
+}
+.market-star button:hover { background: var(--surface-2); color: var(--text); }
+
+@media (max-width: 400px) {
+  .market-star {
+    grid-template-columns: minmax(0, 1fr) auto;
+    right: max(12px, env(safe-area-inset-right));
+    max-width: calc(100vw - 24px);
+  }
+  .market-star .button { grid-column: 1; }
+  .market-star button { grid-area: 1 / 2 / 3; align-self: start; }
+}

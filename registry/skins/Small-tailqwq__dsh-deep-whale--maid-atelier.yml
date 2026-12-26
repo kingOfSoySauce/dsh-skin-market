@@ -20,9 +20,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Small-tailqwq/dsh-deep-whale#85c472dd257d4f04035e98deb8221271b084c378&path:/maid-atelier
-  version: 0.3.0-rc.4
-  commit: 85c472dd257d4f04035e98deb8221271b084c378
+  target: github:Small-tailqwq/dsh-deep-whale#9f61893f6ecd82f8337e868e04a259556e2d9ab4&path:/maid-atelier
+  version: 0.3.0-rc.2
+  commit: 9f61893f6ecd82f8337e868e04a259556e2d9ab4
   desktop:
     mode: manual-only
     reason: npm-version-not-stable
@@ -34,10 +34,10 @@ install:
       rowId: ui-skin-deep-whale-manager
   npm:
     name: "@smalltailqwq/dsh-client-ui-skin-maid-atelier"
-    version: 0.3.0-rc.4
-    integrity: sha512-zEYosoM8E9AHVVoiQRftHXMsFTj35GNzL6cYmCS9DjwFeLCTLS7k/nu0F4VrSsde5L1m2EHgIocwZ3C5wpLteA==
+    version: 0.3.0-rc.2
+    integrity: sha512-nqGDZZT0lplxPy+kEtFL0ZtAnAJvu4tMWmhF9tW6HeX76K3AzY+9hAhKfRu0DyJx0IPMGTcHgRzZVBx66uJAug==
     repository: https://github.com/Small-tailqwq/dsh-deep-whale
-    gitHead: 85c472dd257d4f04035e98deb8221271b084c378
+    gitHead: 9f61893f6ecd82f8337e868e04a259556e2d9ab4
 compatibility:
   dsh: 0.1.0-rc.6
   platform:
@@ -61,20 +61,20 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 85c472dd257d4f04035e98deb8221271b084c378
-    packageVersion: 0.3.0-rc.4
+    commit: 9f61893f6ecd82f8337e868e04a259556e2d9ab4
+    packageVersion: 0.3.0-rc.2
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-25T18:40:32.833Z
+    checkedAt: 2026-12-17T18:01:07.248Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
   notice: 仅限非商业使用；详情页必须保留原仓库 NOTICE 署名链。
-featuredRank: 2
 starsSnapshot: 3224
-releaseUpdatedAt: 2026-12-25T18:40:34.019Z
-metadataUpdatedAt: 2026-12-25T18:40:34.019Z
+featuredRank: 2
+releaseUpdatedAt: 2026-12-17T18:01:08.573Z
+metadataUpdatedAt: 2026-12-17T18:01:08.573Z
 starsUpdatedAt: 2026-12-25T18:40:34.019Z
 updatedAt: 2026-12-25T18:40:34.019Z

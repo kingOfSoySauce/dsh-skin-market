@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:webkubor/dsh-bloom-theme#d28589bab6c61a9f04b3e67fc434c064b5fd8397
-  version: 0.35.3
-  commit: d28589bab6c61a9f04b3e67fc434c064b5fd8397
+  target: github:webkubor/dsh-bloom-theme#d4e8355a543181f8bd232ab90f0e5f6c37bec26c
+  version: 0.34.0
+  commit: d4e8355a543181f8bd232ab90f0e5f6c37bec26c
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-bloom-theme
-    packageVersion: 0.35.3
-    integrity: sha512-CFWkTe6dpCmQDozXlM/GLH8eCLcbhUUlnMOr9i2tevPrkM3YMrR490ldsqN2ADU7gGvu8za9rzMdrw8KPyx8Wg==
+    packageVersion: 0.34.0
+    integrity: sha512-VQ9ncbnfxwrGEHigcKgm77jDyEPQC6ir+NMRgc6Ml/tGcXb75qnaX16IUyz24l4IxRkZySmqyS820825Z9L+Ng==
   npm:
     name: dsh-bloom-theme
-    version: 0.35.3
-    integrity: sha512-CFWkTe6dpCmQDozXlM/GLH8eCLcbhUUlnMOr9i2tevPrkM3YMrR490ldsqN2ADU7gGvu8za9rzMdrw8KPyx8Wg==
+    version: 0.34.0
+    integrity: sha512-VQ9ncbnfxwrGEHigcKgm77jDyEPQC6ir+NMRgc6Ml/tGcXb75qnaX16IUyz24l4IxRkZySmqyS820825Z9L+Ng==
     repository: https://github.com/webkubor/dsh-bloom-theme
-    gitHead: d28589bab6c61a9f04b3e67fc434c064b5fd8397
+    gitHead: d4e8355a543181f8bd232ab90f0e5f6c37bec26c
 compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
@@ -56,20 +56,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: d28589bab6c61a9f04b3e67fc434c064b5fd8397
-    packageVersion: 0.35.3
+    commit: d4e8355a543181f8bd232ab90f0e5f6c37bec26c
+    packageVersion: 0.34.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-25T18:40:36.024Z
+    checkedAt: 2026-12-17T18:01:10.465Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 193
 starsSnapshot: 398
-releaseUpdatedAt: 2026-12-25T18:40:38.204Z
-metadataUpdatedAt: 2026-12-25T18:40:38.204Z
+featuredRank: 193
+releaseUpdatedAt: 2026-12-17T18:01:11.975Z
+metadataUpdatedAt: 2026-12-17T18:01:11.975Z
 starsUpdatedAt: 2026-12-25T18:40:38.204Z
 updatedAt: 2026-12-25T18:40:38.204Z

@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:LeeRolling/dsh-boot-suite#1705b9118f5cea468e9ac67dff7a4275795be040
-  version: 2.16.21
-  commit: 1705b9118f5cea468e9ac67dff7a4275795be040
+  target: github:LeeRolling/dsh-boot-suite#c5b89eea09590c8295c1335ae26a3f973d04f8c5
+  version: 2.16.20
+  commit: c5b89eea09590c8295c1335ae26a3f973d04f8c5
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-boot-suite
-    packageVersion: 2.16.21
-    integrity: sha512-JjkJ0hGlxEQJj4+CHPX4+k+kgYdLVKBzgViaWOUrnXBXhXUs3dxjWPy7570mL2RQLLeufFxX0gE/a0H5toWeGA==
+    packageVersion: 2.16.20
+    integrity: sha512-F/VroDfPhhfJJJibQt9fLCNqd01BKVqKB9Vg6CxmrGzz636kxA3I/u1pO1JDmRSSQDiRfq34zjccvUbBnZULFw==
   npm:
     name: dsh-boot-suite
-    version: 2.16.21
-    integrity: sha512-JjkJ0hGlxEQJj4+CHPX4+k+kgYdLVKBzgViaWOUrnXBXhXUs3dxjWPy7570mL2RQLLeufFxX0gE/a0H5toWeGA==
+    version: 2.16.20
+    integrity: sha512-F/VroDfPhhfJJJibQt9fLCNqd01BKVqKB9Vg6CxmrGzz636kxA3I/u1pO1JDmRSSQDiRfq34zjccvUbBnZULFw==
     repository: https://github.com/LeeRolling/dsh-boot-suite
-    gitHead: 1705b9118f5cea468e9ac67dff7a4275795be040
+    gitHead: c5b89eea09590c8295c1335ae26a3f973d04f8c5
 compatibility:
   dsh: unverified
   platform:
@@ -55,19 +55,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 1705b9118f5cea468e9ac67dff7a4275795be040
-    packageVersion: 2.16.21
+    commit: c5b89eea09590c8295c1335ae26a3f973d04f8c5
+    packageVersion: 2.16.20
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-25T18:40:37.346Z
+    checkedAt: 2026-12-20T17:12:21.900Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1109
 starsSnapshot: 233
-releaseUpdatedAt: 2026-12-25T18:40:38.030Z
-metadataUpdatedAt: 2026-12-25T18:40:38.030Z
+featuredRank: 1109
+releaseUpdatedAt: 2026-12-20T18:06:14.028Z
+metadataUpdatedAt: 2026-12-20T18:06:14.028Z
 starsUpdatedAt: 2026-12-25T18:40:38.030Z
 updatedAt: 2026-12-25T18:40:38.030Z

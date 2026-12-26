@@ -16,9 +16,9 @@ tags:
 modes:
   - dark
 install:
-  target: github:CC-play/dsh-theme-cooldark#bb0db3c82f463ac6e2883eb2a0ef14487b524817
-  version: 0.5.15
-  commit: bb0db3c82f463ac6e2883eb2a0ef14487b524817
+  target: github:CC-play/dsh-theme-cooldark#00f49620a419951149ad013ef3c4e0d20ad025fb
+  version: 0.5.1
+  commit: 00f49620a419951149ad013ef3c4e0d20ad025fb
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -45,19 +45,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: bb0db3c82f463ac6e2883eb2a0ef14487b524817
-    packageVersion: 0.5.15
+    commit: 00f49620a419951149ad013ef3c4e0d20ad025fb
+    packageVersion: 0.5.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-25T18:42:02.813Z
+    checkedAt: 2026-11-14T23:46:59.889Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1308
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-25T18:42:03.426Z
-metadataUpdatedAt: 2026-12-25T18:42:03.426Z
+featuredRank: 1308
+releaseUpdatedAt: 2026-11-14T23:47:00.611Z
+metadataUpdatedAt: 2026-11-14T23:47:00.611Z
 starsUpdatedAt: 2026-11-14T11:55:59.482Z
-updatedAt: 2026-12-25T18:42:03.426Z
+updatedAt: 2026-11-14T23:47:00.611Z
