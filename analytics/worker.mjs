@@ -21,8 +21,10 @@ const incrementSkin = `
 // Fetch only the public list. No inbound headers, URLs or candidate IDs
 // are passed to the site, and even a cache miss uses the same fixed URL.
 async function loadIds() {
+  // Our Workers compatibility date rejects redirect: 'error'. Keep redirects
+  // unfollowed and reject the 3xx response below, before parsing any IDs.
   const response = await fetch('https://kingofsoysauce.github.io/dsh-skin-market/skin-ids.json', {
-    method: 'GET', credentials: 'omit', redirect: 'error', referrerPolicy: 'no-referrer',
+    method: 'GET', credentials: 'omit', redirect: 'manual', referrerPolicy: 'no-referrer',
     cf: { cacheTtl: 900, cacheEverything: true },
   })
   if (!response.ok || response.redirected) return null

@@ -202,7 +202,7 @@ describe('public skin detail counts', () => {
     }), env)))
     expect(responses.map(r => r.status)).toEqual([204, 204, 204, 400, 400])
     expect(fetch).toHaveBeenCalledExactlyOnceWith('https://kingofsoysauce.github.io/dsh-skin-market/skin-ids.json', {
-      method: 'GET', credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'error',
+      method: 'GET', credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'manual',
       cf: { cacheTtl: 900, cacheEverything: true },
     })
     expect(env.LIMITER.limit.mock.calls).toEqual(requests.map(() => [{ key: 'skin' }]))
@@ -236,6 +236,7 @@ describe('public skin detail counts', () => {
   })
 
   it.each([
+    () => new Response('["skin"]', { status: 302, headers: { Location: 'https://example.org/redirect' } }),
     () => new Response('error', { status: 500 }),
     () => new Response('not json'),
     () => Response.json({ ids: ['skin'] }),
