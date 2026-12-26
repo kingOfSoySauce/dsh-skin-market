@@ -1,29 +1,33 @@
-<p align="center">
-  <a href="#manual-update">Install</a> ·
-  <a href="#install-troubleshooting">Common problems</a> ·
-  <a href="#for-skin-authors">Submit or update a skin entry</a> ·
-  <a href="../README.md">中文</a>
-</p>
-
 # DSH Skin Market [![npm version](https://img.shields.io/npm/v/dsh-skin-market.svg?style=flat)](https://www.npmjs.com/package/dsh-skin-market) [![npm downloads](https://img.shields.io/npm/dm/dsh-skin-market.svg?style=flat)](https://www.npmjs.com/package/dsh-skin-market)
 
-A community skin market embedded in DSH settings: browse, search, install, use, disable, pin, update, and uninstall DSH skins.
+Preview community skins for DeepSeek Harness in your browser. See how each looks on the home screen and in a chat, then install, switch, and update skins in DSH.
 
-<p align="center">
-  <img src="./assets/skin-market-liang.png" alt="The skin market discovery page in DSH settings" width="70%">
-</p>
-
-<p align="center">
-  <img src="./assets/skin-market-deep-whale.png" alt="The Deep Whale skin details dialog in DSH Skin Market" width="70%">
-</p>
+**[Browse the market](https://kingofsoysauce.github.io/dsh-skin-market/)** · **[Install the plugin](#manual-update)** · [Troubleshooting](#install-troubleshooting) · [Submit or update a skin](#for-skin-authors) · [中文](../README.md)
 
 ## Online preview
 
-[Open the online skin market](https://kingofsoysauce.github.io/dsh-skin-market/)
+**Skin guides** · [Glass and wallpapers](https://kingofsoysauce.github.io/dsh-skin-market/?guide=glass) · [Coding](https://kingofsoysauce.github.io/dsh-skin-market/?guide=code) · [Retro desktops](https://kingofsoysauce.github.io/dsh-skin-market/?guide=retro) · [Industrial](https://kingofsoysauce.github.io/dsh-skin-market/?guide=industrial)
+
+<p align="center">
+  <a href="https://kingofsoysauce.github.io/dsh-skin-market/?guide=glass&amp;style=live-wallpaper"><img width="100%" src="./assets/market-online.png" alt="Open the online market to explore the glass and wallpaper guide and browse live wallpapers"></a>
+</p>
+
+<details>
+<summary>See the market and skin details in DSH Desktop</summary>
+
+<p align="center">
+  <img src="./assets/market-desktop-discover.png" alt="Skins sorted by GitHub stars in DSH Desktop" width="100%">
+</p>
+
+<p align="center">
+  <img src="./assets/market-desktop-detail.png" alt="DSH Wallpaper Engine details with screenshots, version and activation controls" width="100%">
+</p>
+
+</details>
 
 ### Recently added
 
-- **2026-12-23**: [GPT-style flashy slider skin compatible with Claude Code-style UI skins](https://github.com/ccncana/dsh-effort-gpt-skin) (DeepSeek V4.1 Flash & GPT-6.3 Astra). See the [recent additions log](./docs/recently-added.md#recent-2026-12-23-ccncana-dsh-effort-gpt-skin).
+- **2026-12-23**: [GPT-style flashy slider skin compatible with Claude Code-style UI skins](https://github.com/ccncana/dsh-effort-gpt-skin) (DeepSeek V4.1 Flash & GPT-6.3 Astra). See the [recent additions log](./recently-added.md#recent-2026-12-23-ccncana-dsh-effort-gpt-skin).
 
 See the [recent additions log](./recently-added.md).
 
@@ -32,34 +36,35 @@ See the [recent additions log](./recently-added.md).
 
 Works with DSH Web `>=0.1.0-rc.6` and official Desktop `>=0.2.0-rc.1`.
 
-> If an update fails, follow the reason in the dialog before uninstalling anything: on official Desktop, removing the market unloads the running plugin. Web can reinstall directly; on Desktop, open “Plugins → Add plugin” and add `dsh-skin-market@latest` again. If that still fails, copy the diagnostic log.
-
-### Method 1: Command
-
-Run this in a terminal:
+<a id="method-1-command"></a>
+**Install from a terminal (DSH Web)**
 
 ```sh
 dsh plugin --profile web add "dsh-skin-market@latest"
 ```
 
-### Method 2: In the app
-
-In the upper-left corner, select “Plugins → Add plugin” and enter:
+<a id="method-2-in-the-app"></a>
+**Install in the app** · Open “Plugins → Add plugin” in the upper left and enter the package name below.
 
 ```text
 dsh-skin-market@latest
 ```
 
-### Method 3: Update in the skin market
-
-Click “Update” in Skin Market.
-
-### Method 4: Get help from an Agent
-
-Copy the prompt below to your DSH Agent. It will first determine whether the current DSH is Web or official Desktop. For Web, the Agent runs the commands. For official Desktop, when the current DSH exposes a plugin manager (plugin_manager), the Agent may install/enable after you confirm the exact target and profile; when the tool is unavailable or the app needs your confirmation, the Agent guides you through “Plugins → Add plugin”. You still perform the restart.
+<a id="method-3-update-in-the-skin-market"></a>
+**Update** · Click “Update” in Skin Market. If it fails, follow the message in the dialog before uninstalling anything.
 
 <details>
-<summary><strong>Click to expand the prompts</strong></summary>
+<summary>How do I reinstall after a failed update?</summary>
+
+On Web, you can reinstall directly. Uninstalling Skin Market on official Desktop unloads the running plugin. Open “Plugins → Add plugin” and add `dsh-skin-market@latest` again. If that still fails, copy the diagnostic log.
+
+</details>
+
+<a id="method-4-get-help-from-an-agent"></a>
+<details>
+<summary>Install or update Skin Market with an Agent (copy the prompts)</summary>
+
+Copy the prompt below to your DSH Agent. It will first determine whether the current DSH is Web or official Desktop. For Web, the Agent runs the commands. For official Desktop, when the current DSH exposes a plugin manager (plugin_manager), the Agent may install/enable after you confirm the exact target and profile; when the tool is unavailable or the app needs your confirmation, the Agent guides you through “Plugins → Add plugin”. You still perform the restart.
 
 **Installation prompt**
 
@@ -93,10 +98,10 @@ Open “Settings → Skin Market” or “Plugins → dsh-skin-market”.
 
 Directly installable npm skins use an “Install” or “Install and use” flow. Official Desktop normally installs the package first and then asks for confirmation to use it. If you cancel the use confirmation, the skin package remains installed but is not enabled.
 
-Skins marked “Manual installation required” must receive a complete pinned target from the market. When an npm package is published, use `name@version` (prebuilt); use the complete GitHub commit and `&path:/subdirectory` only when there is no npm package. Do not substitute an unbuilt GitHub source for the npm package, or change the commit/subdirectory to `latest`, the repository’s default branch, or another package name.
-
 <details>
-<summary><strong>Click to expand the manual skin installation flow</strong></summary>
+<summary>How do I install a skin marked “Manual installation required”?</summary>
+
+Skins marked “Manual installation required” must receive a complete pinned target from the market. When an npm package is published, use `name@version` (prebuilt); use the complete GitHub commit and `&path:/subdirectory` only when there is no npm package. Do not substitute an unbuilt GitHub source for the npm package, or change the commit/subdirectory to `latest`, the repository’s default branch, or another package name.
 
 The Agent first uses read-only checks to confirm the current Desktop version and other skins that are enabled. If it finds a conflict, it lists the names, guides you to disable them in the app, and verifies the disabled state before continuing. If it cannot obtain the enabled state, it must ask you for the plugin list or the state shown in the UI; it must not treat “cannot confirm” as “no conflict”.
 
@@ -114,6 +119,9 @@ These instructions do not change the market’s one-click npm installation flow,
 
 First follow the specific reason shown in the market dialog or banner. Do not reinstall just because a package is already installed, and do not uninstall the entire profile just because one enabling attempt failed.
 
+<details>
+<summary>Find a fix for a network, installation, activation, or removal problem</summary>
+
 | Situation | What to do first |
 | --- | --- |
 | Network or download timeout | Retry once. If it continues to fail, copy the market diagnostic log and check the network and install source actually used by DSH. |
@@ -125,10 +133,11 @@ First follow the specific reason shown in the market dialog or banner. Do not re
 | The page cannot be operated because of a skin conflict | Stop the relevant DSH Web process, then use the Web reset command below. |
 | The market disappears from the plugin list after clicking Update | The old Desktop self-update removed the market before reinstalling, and the reinstall could not run. Open “Plugins → Add plugin”, install `dsh-skin-market@latest`, and enable it |
 
-### The market disappeared after an update
+</details>
 
+<a id="the-market-disappeared-after-an-update"></a>
 <details>
-<summary>Expand the cause and repair steps</summary>
+<summary>The market disappeared after an update</summary>
 
 On official Desktop, older builds removed `dsh-skin-market` when you clicked “Update”, then tried to reinstall it. Removing the bundle unloads the running market, so the reinstall never ran and the profile was left without it.
 
@@ -141,12 +150,11 @@ Fixed builds overlay the new package in place with the pnpm DSH publishes, witho
 </details>
 
 <a id="release-wait"></a>
-### Installation blocked by new-package protection
+<a id="installation-blocked-by-new-package-protection"></a>
+<details>
+<summary>Installation blocked by new-package protection (includes an Agent prompt)</summary>
 
 The market tries to merge exact-version exceptions already present in the current profile. If installation is still blocked, allow a version only after confirming that the package name and version came from this error. You can also wait for pnpm’s protection period to end. The market never disables protection for an entire package or for all future versions.
-
-<details>
-<summary><strong>Need an Agent to help with a new-package protection error?</strong></summary>
 
 ```text
 Please handle this DSH Desktop new-package protection error. First confirm the actual Desktop profile name and directory. From the ERR_PNPM_MINIMUM_RELEASE_AGE_VIOLATION diagnostic, confirm the exact package name and version that was blocked; do not assume that the skin currently being installed is the blocked package.
@@ -159,10 +167,9 @@ If you are running inside this DSH, do not modify its active combination configu
 </details>
 
 <a id="profile-dependency-repair"></a>
-### Installation blocked by an unreachable installed dependency
-
+<a id="installation-blocked-by-an-unreachable-installed-dependency"></a>
 <details>
-<summary>Expand the cause, diagnostic commands, and repair steps</summary>
+<summary>Installation or update blocked by an unreachable dependency</summary>
 
 The error looks like `ERR_PNPM_FETCH_404` with a URL under `codeload.github.com/...`, and that repository belongs to a plugin you installed **earlier**, not to the skin you are installing now. pnpm resolves every Git dependency in the profile on each install; once one upstream repository or commit is deleted, every install, update, uninstall, and market self-update fails.
 
@@ -181,6 +188,8 @@ npx -y -p dsh-skin-market@latest dsh-skin-market-repair --profile web --rollback
 
 The repair backs up `package.json` and `pnpm-lock.yaml` inside the profile first, removes only dependencies confirmed unreachable, then runs one `install --no-frozen-lockfile` with the same pnpm generation as the profile. It then verifies the remaining dependencies, lockfile consistency, and the installed market version. The run may need the network because pnpm re-fetches the other Git dependencies; do not disable integrity checks and do not delete the whole lockfile. When the catalog maintainers have moved a skin to a new repository or an npm source and provide the full pinned target, pass `--migrate package=<target>` to keep it instead of removing it (for example `--migrate dsh-dream-skin=dsh-dream-skin@11.7.0`). Migration targets must be confirmed by the maintainers; unreachable dependencies without a confirmed target are removed by default. Start DSH afterwards, verify the page version and the saved enable/disable selection, then retry the original installation. Both diagnosis and repair need `pnpm`; when it is not on PATH, pass `--pnpm <executable>` pointing at the same pnpm generation the profile used.
 
+</details>
+
 <details>
 <summary><strong>Need an Agent to repair profile dependencies?</strong></summary>
 
@@ -196,9 +205,9 @@ This DSH skin install/update failed during pnpm dependency resolution: the error
 
 </details>
 
-</details>
-
-### Reset skins when the Web page is broken
+<a id="reset-skins-when-the-web-page-is-broken"></a>
+<details>
+<summary>Reset skins when the Web page is broken</summary>
 
 If a skin conflict makes the DSH Web page unusable, stop the current DSH Web process first, then run:
 
@@ -207,6 +216,8 @@ If a skin conflict makes the DSH Web page unusable, stop the current DSH Web pro
 ```
 
 This command disables skins managed by Skin Market and restores the default appearance, while keeping the installed skin packages and Skin Market. Then restart DSH Web. Do not run this Web profile command for official Desktop. Disable the conflicting skin in the app’s plugin manager or in the market instead.
+
+</details>
 
 ## For skin authors
 
@@ -297,6 +308,9 @@ Note: merging the PR is the review. CI checks that the PR's own diff contains ex
 
 </details>
 
+<details>
+<summary>Submit or update an entry by hand (fields, screenshots and compatibility)</summary>
+
 A new entry is a thin YAML file; fields and priority are in the table below. `url` is required; the name, author, description, category, tags, modes, preview images, and subpath are optional — fill in what you can confirm and CI derives the rest. CI reads the package, loader id, commit, license, and compatibility range from the skin repository. Do not write them into the YAML. A community PR adds exactly one `registry/skins/<owner>__<repo>.yml`; do not edit `data/catalog.json`, and do not edit `data/catalog-copy.json` in the PR that adds an entry.
 
 <!-- submission-contract:START -->
@@ -331,6 +345,29 @@ To update display copy, the same PR may edit the author's own entry in `data/cat
 Do not change id, repo, subpath, package, rowId, install, license, review, health, featuredRank, star counts, or any timestamp. Do not edit `data/catalog.json`, do not touch another author's entry, and do not invent a commit, rowId, or compatibility evidence. CI checks the PR's own diff: exactly one `registry/skins/*.yml`, optionally one own `data/catalog-copy.json`. This PR does not refresh the pinned version; when a refresh is needed, name the upstream commit in the PR body and maintainers handle it in the release follow-up process. Acceptance is not a security certification.
 
 Local acceptance steps are in [TESTING.md](./TESTING.md).
+
+</details>
+
+To correct a credit, change a listing, or request removal, [open an issue](https://github.com/kingOfSoySauce/dsh-skin-market/issues) with the link to the skin and the change you need.
+
+## WeChat group
+
+Join our Chinese-language WeChat group to share your setup, find skins, or team up on a theme.
+
+<p align="center">
+  <img width="188" src="./assets/wechat-group.png" alt="Scan with WeChat to join the DSH Skin Market group">
+</p>
+
+The invite is valid until January 2, 2027. If it expires, [leave a comment](https://github.com/kingOfSoySauce/dsh-skin-market/discussions/9) to request a new code.
+
+## Buy the market maintainer a coffee
+
+If Skin Market helped you find a skin you love, you can buy me a coffee. These contributions go to the market maintainer to support the catalog and plugin.
+
+<p align="center">
+  <img width="220" src="./assets/support-wechat.png" alt="Support the market maintainer via WeChat Pay">
+  <img width="220" src="./assets/support-alipay.png" alt="Support the market maintainer via Alipay">
+</p>
 
 ## License
 
