@@ -10,6 +10,7 @@ function browser(url = site) {
   const preferences = new Map<string, string>()
   const local = {
     location: new URL(url),
+    setTimeout: globalThis.setTimeout, clearTimeout: globalThis.clearTimeout,
     navigator: { doNotTrack: '0', msDoNotTrack: '0', globalPrivacyControl: false },
     doNotTrack: '0',
     localStorage: {
@@ -23,10 +24,11 @@ function browser(url = site) {
 }
 
 beforeEach(() => {
+  vi.useFakeTimers()
   send.mockClear()
   vi.stubGlobal('fetch', send)
 })
-afterEach(() => vi.unstubAllGlobals())
+afterEach(() => { vi.unstubAllGlobals(); vi.useRealTimers() })
 
 describe('guide and skin counters', () => {
   it('starts enabled without storing a device ID, an enabled state, or any other value', () => {
@@ -45,13 +47,13 @@ describe('guide and skin counters', () => {
     expect(remove).not.toHaveBeenCalled()
   })
 
-  it('sends separate fixed pairs without cookies, referrer, URL or page data', () => {
+  it('sends only the source, action and public ID without cookies, referrer, URL or page data', () => {
     const { preferences } = browser(site + '?guide=ink&q=unrelated&skin=example#panel')
     const counter = createGuideCounter(endpoint)
     counter.count('ink', 'view')
     counter.count('ink', 'open')
-    counter.skin('Author.Skin_2-beta')
-    expect(send.mock.calls).toEqual(['ink:view', 'ink:open', 'skin:Author.Skin_2-beta'].map(body => [endpoint, {
+    counter.skin('home', 'detail', 'Author.Skin_2-beta')
+    expect(send.mock.calls).toEqual(['ink:view', 'ink:open', 's:home:view-detail:Author.Skin_2-beta'].map(body => [endpoint, {
       method: 'POST', headers: { 'Content-Type': 'text/plain' }, body,
       credentials: 'omit', referrerPolicy: 'no-referrer', mode: 'cors', keepalive: true, redirect: 'error',
     }]))
@@ -74,20 +76,20 @@ describe('guide and skin counters', () => {
     expect(bodies()).toEqual(guides.flatMap(id => [`${id}:view`, `${id}:open`]))
   })
 
-  it('accepts only bounded ASCII skin IDs, counted once regardless of the entry point', () => {
+  it('accepts only bounded ASCII skin IDs, counted once per source and action', () => {
     browser()
     const counter = createGuideCounter(endpoint)
     for (const id of ['', 'a'.repeat(97), 'a/b', 'bad:pair', 'url?query', 'two words', '  a', 'a\n', '皮肤', undefined]) {
-      counter.skin(id as string)
+      counter.skin('home', 'detail', id as string)
     }
     expect(send).not.toHaveBeenCalled()
     for (const id of ['x', 'a'.repeat(96), 'a_Z-3.4']) {
-      counter.skin(id)
-      counter.skin(id)
+      counter.skin('home', 'detail', id)
+      counter.skin('home', 'detail', id)
     }
-    expect(bodies()).toEqual(['skin:x', 'skin:' + 'a'.repeat(96), 'skin:a_Z-3.4'])
-    createGuideCounter(endpoint).skin('x')
-    expect(bodies().at(-1)).toBe('skin:x')
+    expect(bodies()).toEqual(['s:home:view-detail:x', 's:home:view-detail:' + 'a'.repeat(96), 's:home:view-detail:a_Z-3.4'])
+    createGuideCounter(endpoint).skin('home', 'detail', 'x')
+    expect(bodies().at(-1)).toBe('s:home:view-detail:x')
   })
 
   it('preserves an earlier explicit opt-out until the user enables counting again', () => {
@@ -97,18 +99,93 @@ describe('guide and skin counters', () => {
     expect(counter.enabled()).toBe(false)
     counter.count('stars', 'view')
     counter.count('stars', 'open')
-    counter.skin('example')
+    counter.skin('home', 'detail', 'example')
     counter.setEnabled(true)
     expect(send).not.toHaveBeenCalled()
     expect(preferences.size).toBe(0)
-    counter.skin('example')
-    expect(bodies()).toEqual(['skin:example'])
+    counter.skin('home', 'detail', 'example')
+    expect(bodies()).toEqual(['s:home:view-detail:example'])
+  })
+
+  it('batches distinct sorted views separately per source with at most 16 IDs in each request', () => {
+    browser()
+    const counter = createGuideCounter(endpoint)
+    const ids = Array.from({ length: 33 }, (_, i) => 'skin-' + String(i).padStart(2, '0'))
+    for (const id of [...ids].reverse()) {
+      counter.skin('search', 'view', id)
+      counter.skin('search', 'view', id)
+    }
+    counter.skin('home', 'view', ids[0])
+    expect(send).not.toHaveBeenCalled()
+    vi.advanceTimersByTime(500)
+    expect(bodies()).toEqual([
+      's:search:view:' + ids.slice(0, 16).join(','),
+      's:search:view:' + ids.slice(16, 32).join(','),
+      's:search:view:skin-32',
+      's:home:view:skin-00',
+    ])
+    counter.skin('search', 'view', ids[1])
+    counter.skin('search', 'detail', ids[1])
+    counter.skin('search', 'install', ids[1])
+    vi.advanceTimersByTime(500)
+    expect(bodies().slice(4)).toEqual(['s:search:detail:skin-01', 's:search:install:skin-01'])
+  })
+
+  it('combines early clicks with exposure exactly once, including when a batch is pending', () => {
+    browser()
+    const counter = createGuideCounter(endpoint)
+    counter.skin('related', 'view', 'first')
+    counter.skin('related', 'view', 'second')
+    counter.skin('related', 'install', 'first')
+    counter.skin('related', 'detail', 'first')
+    counter.skin('related', 'install', 'first')
+    counter.skin('related', 'view', 'first')
+    counter.skin('ink', 'detail', 'first')
+    counter.skin('ink', 'install', 'first')
+    vi.advanceTimersByTime(500)
+    expect(bodies()).toEqual([
+      's:related:view-install:first', 's:related:detail:first',
+      's:ink:view-detail:first', 's:ink:install:first', 's:related:view:second',
+    ])
+  })
+
+  it('rejects unknown sources, forged action names, list injection and non-install direct events', () => {
+    browser()
+    const counter = createGuideCounter(endpoint)
+    for (const source of ['Home', 'unknown', 'q=foo', 'glass:install', 'direct']) {
+      counter.skin(source, 'view', 'x')
+      counter.skin(source, 'detail', 'x')
+    }
+    counter.skin('code', 'view', 'x,y')
+    counter.skin('home', 'view-detail' as 'detail', 'x')
+    counter.skin('direct', 'install', 'x')
+    counter.skin('direct', 'install', 'x')
+    vi.advanceTimersByTime(500)
+    expect(bodies()).toEqual(['s:direct:install:x'])
+  })
+
+  it('drops pending views immediately when disabled and never flushes a batch under GPC', () => {
+    const { navigator } = browser()
+    const counter = createGuideCounter(endpoint)
+    counter.skin('bubble', 'view', 'x')
+    counter.setEnabled(false)
+    counter.skin('stars', 'detail', 'y')
+    counter.setEnabled(true)
+    vi.advanceTimersByTime(500)
+    counter.skin('glass', 'view', 'z')
+    navigator.globalPrivacyControl = true
+    vi.advanceTimersByTime(500)
+    expect(send).not.toHaveBeenCalled()
+    navigator.globalPrivacyControl = false
+    counter.skin('glass', 'view', 'fresh')
+    vi.advanceTimersByTime(500)
+    expect(bodies()).toEqual(['s:glass:view:fresh'])
   })
 
   it('honors revocation across tabs, without replaying or recounting actions on re-enable', () => {
     const { preferences } = browser()
     const counter = createGuideCounter(endpoint)
-    counter.skin('seen')
+    counter.skin('home', 'detail', 'seen')
     const other = createGuideCounter(endpoint)
     expect(other.enabled()).toBe(true)
     other.setEnabled(false)
@@ -116,12 +193,12 @@ describe('guide and skin counters', () => {
     expect([...preferences]).toEqual([['dsh-skin-market:guide-analytics-disabled', 'true']])
     counter.count('retro', 'view')
     counter.count('stars', 'open')
-    counter.skin('not-counted')
+    counter.skin('home', 'detail', 'not-counted')
     counter.setEnabled(true)
     expect(preferences.size).toBe(0)
-    counter.skin('seen')
+    counter.skin('home', 'detail', 'seen')
     counter.count('retro', 'open')
-    expect(bodies()).toEqual(['skin:seen', 'retro:open'])
+    expect(bodies()).toEqual(['s:home:view-detail:seen', 'retro:open'])
   })
 
   it('stays off outside the exact official page or without a valid worker URL', () => {
@@ -131,7 +208,7 @@ describe('guide and skin counters', () => {
       expect(counter.available).toBe(false)
       counter.setEnabled(true)
       counter.count('ink', 'open')
-      counter.skin('example')
+      counter.skin('home', 'detail', 'example')
       expect(preferences.size).toBe(0)
     }
     browser()
@@ -139,7 +216,7 @@ describe('guide and skin counters', () => {
       const counter = createGuideCounter(url)
       expect(counter.available).toBe(false)
       counter.setEnabled(true)
-      counter.skin('example')
+      counter.skin('home', 'detail', 'example')
     }
     expect(send).not.toHaveBeenCalled()
   })
@@ -157,7 +234,7 @@ describe('guide and skin counters', () => {
     counter.setEnabled(true)
     expect(counter.enabled()).toBe(false)
     counter.count('glass', 'view')
-    counter.skin('example')
+    counter.skin('home', 'detail', 'example')
     expect(send).not.toHaveBeenCalled()
   })
 
@@ -177,7 +254,7 @@ describe('guide and skin counters', () => {
     localStorage[method] = () => { throw new Error('denied') }
     if (method !== 'getItem') counter.setEnabled(method === 'removeItem')
     expect(counter.enabled()).toBe(false)
-    counter.skin('example')
+    counter.skin('home', 'detail', 'example')
     expect(send).not.toHaveBeenCalled()
   })
 
@@ -196,10 +273,10 @@ describe('guide and skin counters', () => {
     const counter = createGuideCounter(endpoint)
     send.mockImplementationOnce(() => { throw new Error('blocked') }).mockRejectedValueOnce(new Error('offline'))
     counter.count('glass', 'open')
-    counter.skin('example')
+    counter.skin('home', 'detail', 'example')
     await Promise.resolve()
     counter.count('glass', 'open')
-    counter.skin('example')
-    expect(bodies()).toEqual(['glass:open', 'skin:example'])
+    counter.skin('home', 'detail', 'example')
+    expect(bodies()).toEqual(['glass:open', 's:home:view-detail:example'])
   })
 })

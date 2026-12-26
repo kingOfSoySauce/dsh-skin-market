@@ -26,7 +26,7 @@ import { CopyLink } from './CopyLink.tsx'
 import { MarketStar } from './MarketStar.tsx'
 import { StyleOptions, useStyleFilter, type StyleOptionsProps } from '../src/client/StyleOptions.tsx'
 import { createGuideCounter } from './guide-analytics.ts'
-import { GuidePrivacy } from './picks/guide-statistics.tsx'
+import { GuidePrivacy, useGuideViews } from './picks/guide-statistics.tsx'
 import { PicksLink } from './picks/PicksLink.tsx'
 import { useCarouselTimer } from './useCarouselTimer.ts'
 import './site.css'
@@ -236,7 +236,7 @@ function CatalogCard({ skin, live, reason, onOpen, onInstall }: { skin: Skin; li
   const title = localizedSkinName(skin, language)
   const description = localizedSkinDescription(skin.description, skin.localizedCopy, language)
   const manualOnly = skin.review?.installation === 'manual-only'
-  return <article className="feed-card" data-skin-id={skin.id}>
+  return <article className="feed-card" data-skin-id={skin.id} data-stats-skin={skin.category === 'skin' ? skin.id : undefined}>
     <button className="feed-card-open dsh-skin-media-hover" aria-label={t('skin.preview', { name: title })} onClick={onOpen}>
       <span className="feed-card-media"><PreviewMedia skin={skin} src={getCatalogListScreenshot(skin)} fallbackSources={getCatalogScreenshotUrls(skin)} alt={t('skin.preview', { name: title })} kind="card" loading="lazy" /></span>
       <span className="feed-card-copy">
@@ -317,6 +317,12 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
   const [privacyOpen, setPrivacyOpen] = useState(false)
   const [guideCounter] = useState(() => createGuideCounter(import.meta.env.VITE_GUIDE_STATS === '1'
     ? 'https://dsh-skin-market-guides.kingofsoysauce.workers.dev/count' : ''))
+  useEffect(() => guideCounter.attach(), [guideCounter])
+  // Keep attribution local to this page, including Back/Forward, without
+  // adding the source or a tracking key to a shared URL or browser storage.
+  const entrySources = useRef(new Map<string, string>())
+  const detailSource = useRef('direct')
+  const feedSource = query.trim() ? 'search' : 'home'
   const detailRef = useRef<HTMLElement | null>(null)
   const headingRef = useRef<HTMLHeadingElement | null>(null)
   const feedResultsRef = useRef<HTMLElement | null>(null)
@@ -405,25 +411,25 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
     setLightboxOpen(false)
     setCopied(null)
   }, [])
-  const select = (id: string, guide?: string) => {
+  const select = (id: string, source: string) => {
     // A card can be opened before the debounced search write finishes.
     syncViewUrl({ query, sort, categories: enabledCategories })
     pushSiteSkin(id)
     showDetail(id)
-    if (guide) {
-      guideCounter.count(guide, 'view')
-      guideCounter.count(guide, 'open')
-    }
-    // Count deliberate opens only. Deep links, Back, slides and preload never call select.
+    // Only a deliberate click calls select. Direct links and history do not.
+    detailSource.current = 'direct'
     if (guideCounter.enabled() && skins.some(skin => skin.id === id && skin.category === 'skin')) {
-      guideCounter.skin(id)
+      detailSource.current = source
+      entrySources.current.set(`${window.history.state?.marketDetailDepth}:${id}`, source)
+      guideCounter.skin(source, 'detail', id)
     }
   }
   const closeDetail = useCallback(() => {
     closeSiteSkin()
     showDetail(null)
   }, [showDetail])
-  const openInstall = (skin: Skin) => {
+  const openInstall = (skin: Skin, source = detailSource.current) => {
+    if (skin.category === 'skin') guideCounter.skin(source, 'install', skin.id)
     setCopied(null)
     setInstallDialog(skin)
   }
@@ -437,7 +443,9 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
       // Reusing the same set avoids collapsing a long list on Back.
       setEnabledCategories(previous => previous.size === view.categories.length && view.categories.every(category => previous.has(category))
         ? previous : new Set(view.categories))
-      showDetail(readSiteSkin(search))
+      const id = readSiteSkin(search)
+      detailSource.current = entrySources.current.get(`${window.history.state?.marketDetailDepth}:${id}`) ?? 'direct'
+      showDetail(id)
     }
     window.addEventListener('popstate', restore)
     return () => window.removeEventListener('popstate', restore)
@@ -508,6 +516,10 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
   }, [updateSearchGeometry])
 
   const modalOpen = detailOpen || installDialog !== null
+  const surface = privacyOpen || installDialog || lightboxOpen ? null
+    : detailOpen ? 'related'
+      : guideOpen || !visibleSkins.length ? null : feedSource
+  useGuideViews(pageShellRef, guideCounter, surface, selected?.id)
   useLayoutEffect(() => {
     const shell = pageShellRef.current
     if (!modalOpen || !shell) return
@@ -672,7 +684,7 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
           <button type="button" aria-expanded={expanded} onClick={() => setSearchScope(expanded ? 'selected' : 'all')}>{t(expanded ? 'search.onlySelected' : 'search.showAll')}</button>
         </div>}
         {visibleSkins.length > 0 ? <div className="skin-grid" ref={bindFeedResults}>
-          {visibleSkins.map(skin => <CatalogCard key={skin.id} skin={skin} live={liveStarsBySkin[skin.id]} onOpen={() => select(skin.id)} onInstall={() => openInstall(skin)} />)}
+          {visibleSkins.map(skin => <CatalogCard key={skin.id} skin={skin} live={liveStarsBySkin[skin.id]} onOpen={() => select(skin.id, feedSource)} onInstall={() => openInstall(skin, feedSource)} />)}
         </div> : <p className="no-results feed-empty" ref={bindFeedResults}>{t(otherCount > 0 ? 'search.noneSelected' : 'catalog.noResults')}</p>}
         {visibleCount < filtered.length && <div className="feed-loading" aria-hidden="true"><span /><span /></div>}
       </section>
@@ -721,7 +733,7 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
         <RelatedSkins key={selected.id} className="recommendations" title={t('info.recommendations')}
           current={selected} items={recommendations} en={language === 'en'}>
           {(skin, reason) => <CatalogCard key={skin.id} skin={skin} live={liveStarsBySkin[skin.id]} reason={reason}
-            onOpen={() => select(skin.id)} onInstall={() => openInstall(skin)} />}
+            onOpen={() => select(skin.id, 'related')} onInstall={() => openInstall(skin, 'related')} />}
         </RelatedSkins>
         </section>
       </section>

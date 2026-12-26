@@ -1,6 +1,17 @@
 const guides = ['stars', 'ink', 'comic', 'bubble', 'glass', 'code', 'retro', 'industrial']
 const events = ['view', 'open']
-const maxBytes = 'skin:'.length + 96
+const sources = ['home', 'search', 'related', ...guides]
+// Increments for impressions, details, install intentions respectively.
+const actions = new Map([
+  ['view', [1, 0, 0]],
+  ['detail', [0, 1, 0]],
+  ['install', [0, 0, 1]],
+  ['view-detail', [1, 1, 0]],
+  ['view-install', [1, 0, 1]],
+])
+const maxIds = 16
+const legacyBytes = 'skin:'.length + 96
+const maxBytes = 's:industrial:view:'.length + maxIds * 96 + maxIds - 1
 const validId = /^[a-zA-Z0-9._-]{1,96}$/
 const origin = 'https://kingofsoysauce.github.io'
 
@@ -17,6 +28,20 @@ const incrementSkin = `
   VALUES (date('now', '+8 hours'), ?, 1)
   ON CONFLICT (day, skin) DO UPDATE SET views = views + 1
 `
+
+function incrementSource(count) {
+  // Only the number of placeholders varies. A full batch uses 80 bindings
+  // and one statement, including any updates to the legacy aggregate.
+  const row = "(date('now', '+8 hours'), ?, ?, ?, ?, ?)"
+  return `
+    INSERT INTO skin_source_daily (day, skin, source, impressions, details, installs)
+    VALUES ${Array(count).fill(row).join(', ')}
+    ON CONFLICT (day, skin, source) DO UPDATE SET
+      impressions = impressions + excluded.impressions,
+      details = details + excluded.details,
+      installs = installs + excluded.installs
+  `
+}
 
 // Fetch only the public list. No inbound headers, URLs or candidate IDs
 // are passed to the site, and even a cache miss uses the same fixed URL.
@@ -51,6 +76,27 @@ async function publicIds() {
 
 const reply = status => new Response(null, { status, headers: { 'Access-Control-Allow-Origin': origin } })
 
+async function countSource(body, env) {
+  const [, source, action, list, ...extra] = body.split(':')
+  const counts = actions.get(action)
+  if (!counts || !list || extra.length) return reply(400)
+  if (source === 'direct' ? action !== 'install' : !sources.includes(source)) return reply(400)
+  const skins = list.split(',')
+  if (skins.length > (action === 'view' ? maxIds : 1) || new Set(skins).size !== skins.length
+    || !skins.every(id => validId.test(id))) return reply(400)
+
+  // Separate fixed buckets keep background views from spending click quota.
+  const key = counts[1] ? 's:detail' : counts[2] ? 's:install' : 's:view'
+  if (!(await env.LIMITER.limit({ key })).success) return reply(429)
+  const ids = await publicIds()
+  if (!ids) return reply(503)
+  if (!skins.every(id => ids.has(id))) return reply(400)
+
+  const values = skins.flatMap(id => [id, source, ...counts])
+  const result = await env.DB.prepare(incrementSource(skins.length)).bind(...values).run()
+  return reply(result.success ? 204 : 503)
+}
+
 async function count(request, env) {
   const url = new URL(request.url)
   if (url.href !== url.origin + '/count') return reply(404)
@@ -75,7 +121,9 @@ async function count(request, env) {
     }
     body += String.fromCharCode(...value)
   }
+  if (!body.startsWith('s:') && Math.max(body.length, Number(length)) > legacyBytes) return reply(413)
   if (length !== null && length !== String(body.length)) return reply(400)
+  if (body.startsWith('s:')) return countSource(body, env)
   const [kind, value, ...extra] = body.split(':')
   if (extra.length || !value) return reply(400)
   const skin = kind === 'skin'

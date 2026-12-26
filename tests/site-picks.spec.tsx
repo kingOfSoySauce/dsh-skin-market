@@ -55,7 +55,7 @@ describe('homepage skin guides', () => {
   it('counts a visible cover after one second and cancels pending impressions behind a dialog', () => {
     vi.useFakeTimers()
     const count = vi.fn()
-    const counter = { available: true, blocked: false, enabled: () => true, setEnabled: vi.fn(), skin: vi.fn(), count }
+    const counter = { available: true, blocked: false, enabled: () => true, setEnabled: vi.fn(), attach: vi.fn(), skin: vi.fn(), count }
     let intersect: (ratio: number) => void
     vi.stubGlobal('IntersectionObserver', class {
       constructor(private callback: IntersectionObserverCallback) {}

@@ -3,45 +3,76 @@ import { ShieldCheck, ShieldSlash, X } from '@phosphor-icons/react'
 import type { GuideCounter } from '../guide-analytics.ts'
 import { useSitePreferences } from '../preferences.tsx'
 
-/** Observe only foreground covers. An offscreen slide or a short swipe isn't an impression. */
+type Surface = 'directory' | 'card' | 'collection' | 'home' | 'search' | 'related'
+
+/** Observe one unobscured surface. The directory has guide links, not skin cards. */
 export function useGuideViews(
   root: RefObject<HTMLElement>, counter: GuideCounter | undefined,
-  surface: 'directory' | 'card' | null, active: string | undefined, catalog: readonly { id: string }[],
+  surface: Surface | null, active?: string, catalog?: readonly { id: string }[],
 ) {
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!surface || !counter?.available || !root.current || typeof IntersectionObserver === 'undefined') return
-    const covers = root.current.querySelectorAll<HTMLElement>(surface === 'card' ? '.guide[data-guide]' : '.guide-cover')
+    const grid = surface === 'related' ? '.recommendations > div'
+      : surface === 'home' || surface === 'search' ? '.skin-grid' : null
+    const area = grid ? root.current.querySelector(grid) : root.current
+    if (!area) return
+    const selector = surface === 'card' ? '.guide[data-guide], .guide [data-stats-skin]'
+      : surface === 'directory' ? '.guide-cover[data-guide]'
+      : surface === 'collection' ? '.guide-more [data-stats-skin]' : '[data-stats-skin]'
+    const source = grid ? surface : active
     const timeouts = new Map<Element, number>()
+    let observer: IntersectionObserver | undefined
     const cancel = (target: Element) => {
       window.clearTimeout(timeouts.get(target))
       timeouts.delete(target)
     }
-    const observer = new IntersectionObserver(entries => {
-      for (const { target, isIntersecting, intersectionRatio } of entries) {
-        cancel(target)
-        const id = target.getAttribute('data-guide')
-        if (id && isIntersecting && intersectionRatio >= 0.5 && !document.hidden && counter.enabled()) {
-          timeouts.set(target, window.setTimeout(() => {
-            timeouts.delete(target)
-            if (target.isConnected && !document.hidden) counter.count(id, 'view')
-          }, 1000))
-        }
-      }
-    }, { threshold: 0.5 })
     const stop = () => {
-      observer.disconnect()
+      observer?.disconnect()
+      observer = undefined
       timeouts.forEach(timer => window.clearTimeout(timer))
       timeouts.clear()
     }
     const watch = () => {
       stop()
-      if (!document.hidden) covers.forEach(cover => observer.observe(cover))
+      if (document.hidden || !counter.enabled()) return
+      const current = new IntersectionObserver(entries => {
+        if (observer !== current || document.hidden) return
+        for (const { target, isIntersecting, intersectionRatio } of entries) {
+          cancel(target)
+          if (!isIntersecting || intersectionRatio < 0.5 || !counter.enabled()) continue
+          timeouts.set(target, window.setTimeout(() => {
+            timeouts.delete(target)
+            if (!area.contains(target) || !target.isConnected || document.hidden) return
+            const skin = target.getAttribute('data-stats-skin')
+            const guide = target.getAttribute('data-guide')
+            if (skin && source) counter.skin(source, 'view', skin)
+            else if (guide) counter.count(guide, 'view')
+          }, 1000))
+        }
+      }, { threshold: 0.5 })
+      observer = current
+      area.querySelectorAll(selector).forEach(card => current.observe(card))
     }
+    // The feed and recommendation grid append batches independently.
+    const changes = grid && typeof MutationObserver !== 'undefined' ? new MutationObserver(records => {
+      for (const record of records) {
+        record.removedNodes.forEach(node => {
+          if (node instanceof Element) { cancel(node); observer?.unobserve(node) }
+        })
+        record.addedNodes.forEach(node => {
+          if (node instanceof Element && node.matches(selector)) observer?.observe(node)
+        })
+      }
+    }) : null
+    changes?.observe(area, { childList: true })
     watch()
     document.addEventListener('visibilitychange', watch)
+    window.addEventListener('storage', watch)
     return () => {
       stop()
+      changes?.disconnect()
       document.removeEventListener('visibilitychange', watch)
+      window.removeEventListener('storage', watch)
     }
   }, [root, counter, surface, active, catalog])
 }
@@ -98,11 +129,11 @@ export function GuidePrivacy({ counter, open, onChange }: {
         </label>
         {counter.blocked && <p>{en ? 'Disabled by your browser’s privacy settings.' : '已按浏览器隐私偏好关闭。'}</p>}
         <p>{en
-          ? 'We use Cloudflare to count guide views, guide opens and clicks on public skin details. These daily totals help us choose what to feature.'
-          : '为了挑选值得推荐的皮肤，我们通过 Cloudflare 按天汇总专题曝光、专题打开和每款皮肤的详情点击。'}</p>
+          ? 'We count guide views and opens. For home, search, recommendations and each guide, we count skin card views, detail clicks and opens of the install panel. For direct links, only the panel opens count. We don’t track whether you install a skin.'
+          : '我们统计专题的曝光和打开次数，按首页、搜索、推荐和各专题汇总皮肤卡片曝光、详情点击和安装面板打开次数。直达详情时只统计安装面板的打开次数。我们不追踪安装结果。'}</p>
         <p>{en
-          ? 'The counter sends only the public item ID and action. No cookies, visitor IDs, search terms or browsing history. You can turn it off here at any time.'
-          : '统计只发送公开编号和动作，不使用 Cookie 或访客标识，不记录搜索词和浏览轨迹。随时可以在这里关闭。'}</p>
+          ? 'The counter sends public IDs, the source category and action to Cloudflare for daily totals. No cookies, visitor IDs, search terms or page URLs. You can turn it off here at any time.'
+          : '计数请求只发送公开编号、入口类别和动作，由 Cloudflare 按天汇总。不带 Cookie、访客标识、搜索词或页面网址。可随时关闭。'}</p>
         <a href="https://github.com/kingOfSoySauce/dsh-skin-market/tree/main/analytics" target="_blank" rel="noreferrer">{en ? 'How it works and source code' : '查看统计说明和源码'}</a>
       </div>
     </dialog>}

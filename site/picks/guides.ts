@@ -4,6 +4,7 @@ import type { CatalogSkin } from '../../src/client/types.ts'
 import { matchesGuide } from '../../src/style-filters.ts'
 import { classics } from './classics.ts'
 import { newGuides } from './new-guides.ts'
+import lineup from './lineup.json'
 
 type Copy = [zh: string, en: string]
 type Choice = [id: string, zh: string, en: string, shot?: string]
@@ -28,15 +29,11 @@ export interface ResolvedGuide<T extends CatalogSkin> extends Guide {
 
 export const guides = [...newGuides, ...classics]
 
-// The directory is independent of the home page. Append one approved guide
-// per fortnight, or null to hold a slot. Never rotate back to the start.
-const firstDay = Date.parse('2026-12-26T00:00:00+08:00')
+// The morning brief also reads this calendar. One release per fortnight,
+// or null to hold a slot. Never rotate back to the start.
+const firstDay = Date.parse(lineup.firstDay + 'T00:00:00+08:00')
 const fortnight = 14 * 86400000
-const opening = ['glass', 'code', 'retro', 'industrial']
-const schedule: (string | null)[] = [
-  'stars', // 2027-01-09
-  'ink',   // 2027-01-23
-]
+const { opening, schedule }: { opening: string[]; schedule: (string | null)[] } = lineup
 
 export function homeGuides<T extends { id: string }>(all: T[], now: number, requested: string | null) {
   const byId = new Map(all.map(guide => [guide.id, guide]))

@@ -99,7 +99,7 @@ function GuideList<T extends CatalogSkin>({ guide, skins, preview, onOpen, detai
           const pick = guide.entries.find(entry => entry.skin.id === skin.id)
           const description = pick?.caption[en ? 1 : 0] ?? localizedSkinDescription(skin.description, skin.localizedCopy, language)
           return <li key={skin.id}>
-            <button type="button" data-skin-id={skin.id} onClick={event => {
+            <button type="button" data-skin-id={skin.id} data-stats-skin={skin.category === 'skin' ? skin.id : undefined} onClick={event => {
               selection.current = { button: event.currentTarget, offset: list.current?.scrollTop ?? 0 }
               onOpen(skin.id, guide.id)
             }}>
@@ -190,8 +190,12 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
     counter?.count(id, 'view')
     counter?.count(id, 'open')
   }
+  const openSkin = (skinId: string, guide: string) => {
+    openTopic(guide)
+    onOpen(skinId, guide)
+  }
   useGuideViews(section, counter,
-    !visible || detailOpen ? null : directory ? 'directory' : expanded ? null : 'card',
+    !visible || detailOpen ? null : directory ? 'directory' : expanded ? 'collection' : 'card',
     current?.id, all)
   useEffect(() => {
     // Opening a modal can move the pointer to its backdrop without a
@@ -327,7 +331,8 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
             {lang ? 'View more' : '查看更多'} <ArrowRight size={15} aria-hidden="true" />
           </button>}
         </div>
-        {current.entries.map(({ skin, caption, shot }) => <button type="button" key={skin.id} onClick={() => onOpen(skin.id, current.id)}>
+        {current.entries.map(({ skin, caption, shot }) => <button type="button" key={skin.id}
+          data-stats-skin={skin.category === 'skin' ? skin.id : undefined} onClick={() => openSkin(skin.id, current.id)}>
           <span className="guide-photo" data-skin-id={skin.id}>{coverPreview(skin, shot)}</span>
           <strong>{current.coverNames?.[skin.id]?.[lang] ?? localizedSkinName(skin, language)} <ArrowUpRight size={14} aria-hidden="true" /></strong>
           <small>{caption[lang]}</small>
@@ -344,7 +349,7 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
       }} dismiss={dismiss} />}
     {expanded && current && !directory && <GuideList key={current.id} guide={current}
       skins={collection ? [...current.entries.map(entry => entry.skin), ...related] : related}
-      preview={preview} onOpen={onOpen} detailOpen={detailOpen} dismiss={dismiss}
+      preview={preview} onOpen={openSkin} detailOpen={detailOpen} dismiss={dismiss}
       back={collection ? () => setPanel('directory') : undefined} />}
   </section>
 }

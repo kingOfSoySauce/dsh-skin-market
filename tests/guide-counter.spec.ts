@@ -261,3 +261,121 @@ describe('public skin detail counts', () => {
     expect(db.prepare('SELECT views FROM skin_daily ORDER BY day').all()).toEqual([{ views: 2 }, { views: 1 }])
   })
 })
+
+describe('skin events by discovery source', () => {
+  it('upserts all sixteen impressions in one statement and separates the same skin across sources', async () => {
+    const env = bindings()
+    const ids = Array.from({ length: 16 }, (_, i) => String(i).padStart(96, 'a'))
+    vi.mocked(fetch).mockResolvedValueOnce(Response.json(ids))
+    const body = 's:industrial:view:' + ids.join(',')
+    expect((await worker.fetch(post(body, { 'Content-Length': String(body.length) }), env)).status).toBe(204)
+    expect(env.DB.prepare).toHaveBeenCalledOnce()
+    expect(env.LIMITER.limit).toHaveBeenCalledExactlyOnceWith({ key: 's:view' })
+    const count = db.prepare('SELECT count(*) AS n, sum(impressions) AS impressions FROM skin_source_daily')
+    expect(count.get()).toEqual({ n: 16, impressions: 16 })
+    expect((await worker.fetch(post(body), env)).status).toBe(204)
+    for (const source of ['home', 'search', 'related', ...guides.filter(id => id !== 'industrial')]) {
+      expect((await worker.fetch(post('s:' + source + ':view:' + ids[0]), env)).status).toBe(204)
+    }
+    expect(count.get()).toEqual({ n: 26, impressions: 42 })
+    const rows = db.prepare('SELECT * FROM skin_source_daily WHERE skin = ?').all(ids[0])
+    expect(rows).toHaveLength(11)
+    const day = new Date(Date.now() + 8 * 60 * 60 * 1000).toISOString().slice(0, 10)
+    for (const row of rows) {
+      expect(row).toEqual({
+        day, skin: ids[0], source: row.source, impressions: row.source === 'industrial' ? 2 : 1, details: 0, installs: 0,
+      })
+    }
+    expect(db.prepare('SELECT * FROM skin_daily').all()).toEqual([])
+    expect(fetch).toHaveBeenCalledOnce()
+  })
+
+  it('mirrors only detail increments to the old ranking, preserving existing counts and guide totals', async () => {
+    const env = bindings()
+    vi.mocked(fetch).mockResolvedValueOnce(Response.json(['Theme.v2_1']))
+    for (const body of [
+      'code:open', 'skin:Theme.v2_1', 's:home:view-detail:Theme.v2_1', 's:home:detail:Theme.v2_1',
+      's:home:install:Theme.v2_1', 's:code:view-install:Theme.v2_1', 's:related:detail:Theme.v2_1',
+      's:code:detail:Theme.v2_1', 's:direct:install:Theme.v2_1',
+    ]) expect((await worker.fetch(post(body), env)).status, body).toBe(204)
+
+    const rows = db.prepare('SELECT source, impressions, details, installs FROM skin_source_daily ORDER BY source').all()
+    expect(rows).toEqual([
+      { source: 'code', impressions: 1, details: 1, installs: 1 },
+      { source: 'direct', impressions: 0, details: 0, installs: 1 },
+      { source: 'home', impressions: 1, details: 2, installs: 1 },
+      { source: 'related', impressions: 0, details: 1, installs: 0 },
+    ])
+    expect(db.prepare(heat).all()).toEqual([{ skin: 'Theme.v2_1', clicks: 5 }])
+    expect(db.prepare('SELECT guide, views, opens FROM guide_daily').all()).toEqual([{ guide: 'code', views: 0, opens: 1 }])
+    expect(env.LIMITER.limit.mock.calls.map(([entry]) => entry.key)).toEqual([
+      'code:open', 'skin', 's:detail', 's:detail', 's:install', 's:install', 's:detail', 's:detail', 's:install',
+    ])
+  })
+
+  it('rejects malformed and duplicate IDs, unknown fields and impermissible source/action combinations', async () => {
+    const env = bindings()
+    for (const body of [
+      's:', 's:home:view:', 's:home:view:foo:', 's:home:view:foo,', 's:home:view:,foo', 's:home:view:a,a',
+      's:home:view:a, b', 's:home:view:a\n', 's:home:view:中文', 's:home:view:a/b', 's:home:view:abc?x',
+      's:unknown:detail:foo', 's:/guide:detail:foo', 's:home:open:foo', 's:home:VIEW:foo', 's:home:view:' + 'a'.repeat(97),
+      's:home:view:' + Array.from({ length: 17 }, (_, i) => 'id' + i).join(','),
+      ...['view', 'detail', 'view-install', 'view-detail'].map(event => 's:direct:' + event + ':foo'),
+      ...['install', 'detail', 'view-install', 'view-detail'].map(event => 's:stars:' + event + ':foo,bar'),
+    ]) expect((await worker.fetch(post(body), env)).status, body).toBe(400)
+    expect((await worker.fetch(post('s:industrial:view:' + 'a'.repeat(1552)), env)).status).toBe(413)
+    expect((await worker.fetch(post('s:home:view:a', { Origin: 'null' }), env)).status).toBe(403)
+    expect((await worker.fetch(post('s:home:view:a', {}, '/count?source=home'), env)).status).toBe(404)
+    expect(env.LIMITER.limit).not.toHaveBeenCalled()
+    expect(fetch).not.toHaveBeenCalled()
+    expect(env.DB.prepare).not.toHaveBeenCalled()
+  })
+
+  it('drops a whole unlisted batch before writing and keeps click capacity independent of impressions', async () => {
+    const env = bindings()
+    env.LIMITER.limit.mockResolvedValueOnce({ success: false })
+    expect((await worker.fetch(post('s:home:view:a,b'), env)).status).toBe(429)
+    expect(fetch).not.toHaveBeenCalled()
+    vi.mocked(fetch).mockResolvedValueOnce(Response.json(['a', 'b']))
+    for (const body of ['s:home:view:a,unknown,b', 's:ink:detail:unlisted', 's:direct:install:unlisted']) {
+      expect((await worker.fetch(post(body), env)).status).toBe(400)
+    }
+    expect(env.DB.prepare).not.toHaveBeenCalled()
+    expect((await worker.fetch(post('s:home:view-detail:a'), env)).status).toBe(204)
+    expect(env.LIMITER.limit).toHaveBeenLastCalledWith({ key: 's:detail' })
+    expect(db.prepare('SELECT skin, impressions, details FROM skin_source_daily').all()).toEqual([
+      { skin: 'a', impressions: 1, details: 1 },
+    ])
+  })
+
+  it('rolls back both a new row and an increment if the legacy detail mirror fails', async () => {
+    const env = bindings()
+    vi.mocked(fetch).mockResolvedValueOnce(Response.json(['a']))
+    expect((await worker.fetch(post('s:search:view:a'), env)).status).toBe(204)
+    db.exec("CREATE TRIGGER reject_mirror BEFORE INSERT ON skin_daily BEGIN SELECT RAISE(ABORT, 'blocked'); END")
+    for (const source of ['search', 'home']) {
+      const response = await worker.fetch(post('s:' + source + ':view-detail:a'), env)
+      expect(response.status).toBe(503)
+      expect(response.body).toBeNull()
+    }
+    expect(db.prepare('SELECT source, impressions, details FROM skin_source_daily').all()).toEqual([
+      { source: 'search', impressions: 1, details: 0 },
+    ])
+    expect(db.prepare('SELECT * FROM skin_daily').all()).toEqual([])
+  })
+
+  it('keeps 90 Shanghai dates and refuses unavailable allowlists for source events', async () => {
+    const env = bindings()
+    const seed = db.prepare("INSERT INTO skin_source_daily(day, skin, source) VALUES(date('now', '+8 hours', ?), ?, 'home')")
+    seed.run('-90 days', 'old')
+    seed.run('-89 days', 'kept')
+    vi.mocked(fetch).mockRejectedValueOnce(new Error('unavailable'))
+    expect((await worker.fetch(post('s:home:view:today'), env)).status).toBe(503)
+    expect(env.DB.prepare).not.toHaveBeenCalled()
+    vi.useFakeTimers({ toFake: ['Date'] })
+    vi.advanceTimersByTime(10_001)
+    vi.mocked(fetch).mockResolvedValueOnce(Response.json(['today']))
+    expect((await worker.fetch(post('s:home:view:today'), env)).status).toBe(204)
+    expect(db.prepare('SELECT skin FROM skin_source_daily ORDER BY day').all()).toEqual([{ skin: 'kept' }, { skin: 'today' }])
+  })
+})
