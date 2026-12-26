@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { recommendationReason } from '../recommendations.ts'
 import type { CatalogSkin } from './types.ts'
 
@@ -41,14 +41,30 @@ export function RelatedSkins<T extends CatalogSkin>({ title, current, items, cla
   children: (item: T, reason: string) => ReactNode
 }) {
   const [limit, setLimit] = useState(step)
+  const grid = useRef<HTMLDivElement>(null)
+  const visible = typeof IntersectionObserver === 'undefined' ? items : items.slice(0, limit)
+  const more = visible.length < items.length
+  const lastId = visible.at(-1)?.id
+
+  useEffect(() => {
+    const last = grid.current?.lastElementChild
+    if (!more || !last) return
+    // Observing the last card respects both the panel and any outer host
+    // scrollport. Re-arm only after the next batch has actually rendered.
+    let active = true
+    const observer = new IntersectionObserver(entries => {
+      if (!active || !entries.some(entry => entry.isIntersecting)) return
+      active = false
+      observer.disconnect()
+      setLimit(limit + step)
+    })
+    observer.observe(last)
+    return () => { active = false; observer.disconnect() }
+  }, [limit, lastId, more])
+
   if (!items.length) return null
-  const visible = items.slice(0, limit)
-  const next = Math.min(step, items.length - visible.length)
   return <section className={className} aria-label={title}>
     <header><h3>{title}</h3><span aria-live="polite">{visible.length} / {items.length}</span></header>
-    <div>{visible.map(item => children(item, reasonLabel(current, item, en)))}</div>
-    {next > 0 && <button type="button" data-more onClick={() => setLimit(limit + step)}>
-      {en ? `Show ${next} more` : `再看 ${next} 款`}
-    </button>}
+    <div ref={grid}>{visible.map(item => children(item, reasonLabel(current, item, en)))}</div>
   </section>
 }

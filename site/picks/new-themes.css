@@ -1,0 +1,225 @@
+/* Keep the list on a plain ground. The decorative layers belong to the
+   guide, its index cover and the tucked-away sheets only. */
+.guide-theme:is([data-guide=stars], [data-guide=ink], [data-guide=comic], [data-guide=bubble]) {
+  background: var(--guide-ground);
+  color: var(--guide-ink);
+}
+.guide-theme:is(.guide, .guide-cover, .guide-sheet):is([data-guide=stars], [data-guide=ink], [data-guide=comic], [data-guide=bubble]) {
+  background: var(--guide-art), var(--guide-ground);
+  box-shadow: inset 0 0 0 1px var(--guide-rule);
+}
+.guide-theme:is([data-guide=stars], [data-guide=ink], [data-guide=comic], [data-guide=bubble]) :is(.guide-toggle, .guide-more-copy + svg) {
+  color: var(--guide-accent);
+}
+.guide-theme:is([data-guide=stars], [data-guide=ink], [data-guide=comic], [data-guide=bubble]) :is(.guide-cover-title, header span) {
+  color: var(--guide-muted);
+}
+.guide-more:is([data-guide=stars], [data-guide=ink], [data-guide=comic], [data-guide=bubble]) header {
+  color: var(--guide-ink);
+  background: var(--guide-hover);
+  border-color: var(--guide-rule);
+}
+.guide-more:is([data-guide=stars], [data-guide=ink], [data-guide=comic], [data-guide=bubble]) header button {
+  color: inherit;
+  background: transparent;
+}
+.guide-more:is([data-guide=stars], [data-guide=ink], [data-guide=comic], [data-guide=bubble]) header button:hover {
+  background: var(--guide-rule);
+}
+
+/* A sparse night sky. The small constellation sits behind the copy. */
+.guide-theme[data-guide=stars] {
+  --guide-ground: #10162f;
+  --guide-ink: #f5f6ff;
+  --guide-muted: #cbd4ef;
+  --guide-accent: #c7e4ff;
+  --guide-rule: #9fb5ff38;
+  --guide-hover: #90acff14;
+  --guide-art:
+    radial-gradient(circle, #fff9 .7px, transparent 1.3px) 8px 7px / 109px 79px,
+    radial-gradient(circle, #c6e6ff8c .55px, transparent 1px) 28px 8px / 61px 43px,
+    radial-gradient(circle, #dcd7ff59 .7px, transparent 1.4px) 11px 26px / 73px 67px,
+    radial-gradient(ellipse 54% 130% at 32% 115%, #474987ab, transparent 80%),
+    radial-gradient(ellipse 50% 110% at 98% -15%, #2d4c86ba, transparent 82%),
+    linear-gradient(118deg, #10142c, #191d43 60%, #101930);
+}
+.guide[data-guide=stars]::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  bottom: 3px;
+  left: 12%;
+  width: 136px;
+  height: 48px;
+  --ray: transparent calc(50% - .6px), #becdff6b 50%, transparent calc(50% + .6px);
+  background:
+    radial-gradient(circle at 5px 40px, #fff 1px, transparent 2px),
+    radial-gradient(circle at 42px 15px, #fff 1px, #9ecbff66 2px, transparent 6px),
+    radial-gradient(circle at 77px 27px, #cfdeff 1px, transparent 2px),
+    radial-gradient(circle at 101px 8px, #fff 1px, transparent 2px),
+    radial-gradient(circle at 130px 22px, #cfdeff 1px, transparent 2px),
+    linear-gradient(to bottom right, var(--ray)) 5px 15px / 37px 25px no-repeat,
+    linear-gradient(to top right, var(--ray)) 42px 15px / 35px 12px no-repeat,
+    linear-gradient(to bottom right, var(--ray)) 77px 8px / 24px 19px no-repeat,
+    linear-gradient(to top right, var(--ray)) 101px 8px / 29px 14px no-repeat;
+}
+.guide-theme[data-guide=stars] .guide-photo { box-shadow: 0 4px 14px #04082070, 0 0 0 1px #b9caff47; }
+
+/* Rice paper, distant ridges and a small vermilion seal. */
+.guide-theme[data-guide=ink] {
+  --guide-ground: #f6f3e9;
+  --guide-ink: #1c3736;
+  --guide-muted: #405551;
+  --guide-accent: #9d3524;
+  --guide-rule: #3a645b38;
+  --guide-hover: #467a680e;
+  --ridge: #417e741e;
+  --guide-art:
+    repeating-linear-gradient(12deg, #83673906 0 1px, transparent 1px 4px),
+    radial-gradient(ellipse 66% 90% at 9% 109%, #609b8a2e, transparent 87%),
+    radial-gradient(ellipse 45% 120% at 100% 0%, #95bcb92b, transparent);
+}
+:root[data-theme=dark] .guide-theme[data-guide=ink] {
+  --guide-ground: #192d2d;
+  --guide-ink: #f6f2dc;
+  --guide-muted: #ceded4;
+  --guide-accent: #ffb296;
+  --guide-rule: #a3cfc134;
+  --guide-hover: #9ccab714;
+  --ridge: #8ac3b423;
+}
+.guide-theme[data-guide=ink] :is(.guide-copy h2, header h2, .guide-cover-title),
+.guide-cover[data-guide=ink] > strong {
+  font-family: 'Songti SC', 'STSong', 'Noto Serif CJK SC', Georgia, serif;
+  letter-spacing: .025em;
+}
+.guide[data-guide=ink]::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  inset: 59% 0 0;
+  background: linear-gradient(var(--ridge), transparent 145%);
+  clip-path: polygon(0 41%, 3% 19%, 5% 33%, 7% 28%, 10% 46%, 13% 50%, 18% 70%,
+    22% 53%, 24% 41%, 26% 45%, 32% 8%, 36% 29%, 39% 16%, 44% 48%, 51% 69%,
+    57% 53%, 63% 68%, 73% 32%, 77% 46%, 83% 20%, 87% 36%, 96% 8%, 100% 29%, 100% 100%, 0 100%);
+}
+.guide-theme[data-guide=ink] :is(.guide-copy h2, header h2)::after,
+.guide-cover[data-guide=ink] > strong::after {
+  content: '';
+  display: inline-block;
+  width: .59em;
+  height: .78em;
+  margin-inline-start: .4em;
+  vertical-align: -.015em;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px #bd4936;
+  background: linear-gradient(#fff4de, #fff4de) center / 1px 100% no-repeat,
+    repeating-linear-gradient(#bb432f 0 3px, #fff4de 3px 4px);
+  transform: rotate(-5deg);
+}
+.guide-theme[data-guide=ink] .guide-photo { border-radius: 4px; box-shadow: 0 2px 5px #162f2926; }
+
+/* Flat inked edges and a halftone print in the margins. */
+.guide-theme[data-guide=comic] {
+  --guide-ground: #fff4d8;
+  --guide-ink: #262028;
+  --guide-muted: #503c36;
+  --guide-accent: #9b301b;
+  --guide-rule: #58352245;
+  --guide-hover: #ffb54d32;
+  --comic-line: #27212b;
+  --comic-highlight: #ffbb41;
+  --comic-spot: #d67a4038;
+  --guide-art:
+    radial-gradient(circle at 88% -80px, #ffac3970 0 104px, transparent 105px),
+    radial-gradient(circle at 2% 105%, #fa7e6a40 0 48px, transparent 49px),
+    radial-gradient(circle, var(--comic-spot) 1px, transparent 1.3px) 0 0 / 7px 7px;
+}
+:root[data-theme=dark] .guide-theme[data-guide=comic] {
+  --guide-ground: #302434;
+  --guide-ink: #fff0cd;
+  --guide-muted: #f7d9c8;
+  --guide-accent: #ffcd69;
+  --guide-rule: #ffc98047;
+  --guide-hover: #ffc66a17;
+  --comic-line: #120f19;
+  --comic-highlight: #a33846;
+  --comic-spot: #e9b7c918;
+}
+.guide-theme[data-guide=comic]:is(.guide, .guide-cover, .guide-sheet) {
+  box-shadow: inset 0 0 0 2px var(--comic-line), 2px 3px var(--comic-line);
+}
+.guide-theme[data-guide=comic] :is(.guide-copy h2, header h2), .guide-cover[data-guide=comic] > strong {
+  font-weight: 800;
+  text-shadow: 1px 2px var(--comic-highlight);
+}
+.guide-theme[data-guide=comic] :is(.guide-photo, .guide-more-photo) {
+  border-radius: 5px;
+  box-shadow: 0 0 0 1.5px var(--comic-line), 2px 3px var(--comic-line);
+}
+.guide-more[data-guide=comic] header { border-bottom: 2px solid var(--comic-line); }
+
+/* The small typing bubble is ornamental, never a second action. */
+.guide-theme[data-guide=bubble] {
+  --guide-ground: #ebf7ee;
+  --guide-ink: #153a30;
+  --guide-muted: #33584a;
+  --guide-accent: #006340;
+  --guide-rule: #15674633;
+  --guide-hover: #238b5411;
+  --bubble-fill: #a6edac;
+  --bubble-dot: #247142;
+  --guide-art:
+    radial-gradient(ellipse 40% 120% at 100% 100%, #66dc863b, transparent 84%),
+    radial-gradient(ellipse 48% 165% at 13% -8%, #40c5ae24, transparent 94%);
+}
+:root[data-theme=dark] .guide-theme[data-guide=bubble] {
+  --guide-ground: #142e28;
+  --guide-ink: #ebfff4;
+  --guide-muted: #bbddd0;
+  --guide-accent: #a1f0b2;
+  --guide-rule: #80dbad36;
+  --guide-hover: #7ee7ad17;
+  --bubble-fill: #216046;
+  --bubble-dot: #a8eaba;
+}
+.guide[data-guide=bubble]::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  bottom: 14px;
+  left: 20%;
+  width: 51px;
+  height: 26px;
+  border-radius: 15px 15px 3px 15px;
+  background:
+    radial-gradient(circle at 34% 50%, var(--bubble-dot) 2px, transparent 2.6px),
+    radial-gradient(circle at 50% 50%, var(--bubble-dot) 2px, transparent 2.6px),
+    radial-gradient(circle at 66% 50%, var(--bubble-dot) 2px, transparent 2.6px),
+    var(--bubble-fill);
+}
+.guide-theme[data-guide=bubble] :is(.guide-photo, .guide-more-photo) {
+  border-radius: 12px 12px 12px 3px;
+  box-shadow: 0 0 0 1px var(--guide-rule), 0 2px 4px #1439271a;
+}
+.guide-theme[data-guide=bubble] > button:nth-of-type(even) .guide-photo,
+.guide-cover[data-guide=bubble] .guide-photo:nth-child(even) { border-radius: 12px 12px 3px 12px; }
+.guide-more[data-guide=bubble] header { background: var(--bubble-fill); }
+/* The original bubble artwork is a single line, over eight times as wide as it is tall. */
+.guide-theme [data-skin-id="copyninja123.dsh-bubble-skins"].guide-photo,
+.guide-theme [data-skin-id="copyninja123.dsh-bubble-skins"] .guide-more-photo { background: #d7dee9; }
+.guide-theme [data-skin-id="copyninja123.dsh-bubble-skins"] img { object-fit: contain; padding: 5%; }
+
+/* Preserve the deck's own perspective and hover behaviour. */
+.guide-sheet:is([data-guide=ink], [data-guide=comic], [data-guide=bubble]) { opacity: .68; }
+.guide-side:is(:hover, :focus-visible) .guide-sheet:is([data-guide=ink], [data-guide=comic], [data-guide=bubble]) { opacity: .86; }
+@media (max-width: 990px) {
+  .guide[data-guide=bubble]::before { display: none; }
+  .guide[data-guide=stars]::before { left: auto; right: 5%; bottom: -8px; opacity: .5; }
+}
+@media (max-width: 420px) {
+  .guide[data-guide=ink] .guide-copy h2::after { display: none; }
+}

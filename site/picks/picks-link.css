@@ -295,3 +295,107 @@ html:has(.guide-more[open]) { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .guide button:hover img { transform: none; }
 }
+
+/* Keep the directory separate from the four carousel controls. */
+.picks-top .guide-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+}
+html:has(.guide-directory[open]) { overflow: hidden; }
+.guide-directory {
+  width: min(880px, calc(100% - 48px));
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--dsw-radius-xl);
+  color: var(--text);
+  background: var(--surface);
+  box-shadow: 0 24px 80px var(--shadow-heavy);
+}
+.guide-directory::backdrop { background: var(--overlay); backdrop-filter: blur(3px); }
+.guide-directory-content { display: flex; flex-direction: column; max-height: min(860px, 90dvh); }
+.guide-directory header { display: flex; align-items: center; justify-content: space-between; padding: 17px 22px 12px 24px; }
+.guide-directory h2 { margin: 0; font-size: 19px; font-weight: 600; }
+.guide-directory header button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--secondary);
+  cursor: pointer;
+}
+.guide-directory header button:hover { background: var(--surface-3); color: var(--text); }
+.guide-covers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding: 4px 24px 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-padding: 12px;
+}
+.guide-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 3px 12px;
+  align-items: center;
+  padding: 16px;
+  border: 0;
+  border-radius: var(--dsw-radius-lg);
+  cursor: pointer;
+  text-align: left;
+}
+.guide-cover:is(:hover, :focus-visible) { outline: 2px solid var(--focus); outline-offset: 2px; }
+.guide-cover strong { font-size: 16px; line-height: 1.35; }
+.guide-cover-title { grid-column: 1 / -1; color: var(--guide-muted); font-size: 13px; line-height: 1.5; }
+.guide-cover-thumbs { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+.guide-cover .guide-photo { aspect-ratio: 16 / 9; border-radius: 6px; }
+.guide-cover .preview-placeholder { height: 100%; }
+.guide-cover .preview-placeholder :is(strong,small) { display: none; }
+.guide-more header .guide-back { flex: none; margin-left: 0; }
+.guide-more .guide-advice {
+  margin: 0;
+  padding: 14px 26px;
+  color: var(--guide-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  border-bottom: 1px solid var(--guide-rule);
+}
+.guide-more header button { flex-shrink: 0; }
+.guide-more header span { white-space: nowrap; }
+@media (max-width: 680px) {
+  .guide-more .guide-advice { padding: 12px 16px; }
+  .guide-directory { width: calc(100% - 24px); border-radius: var(--dsw-radius-lg); }
+  .guide-directory header { padding: 12px 14px 8px 16px; }
+  .guide-covers { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 6px 14px 16px; }
+  .guide-cover { padding: 13px; }
+  .guide-cover-thumbs { margin-top: 7px; }
+  .picks-top .guide-all { gap: 4px; }
+}
+@media (max-width: 680px) {
+  .picks-top { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 2px 8px; }
+  .picks-top > div { grid-area: 2 / 1 / 3 / -1; }
+  .picks-top .guide-info { grid-area: 1 / 2; }
+  .picks-top .guide-all { grid-area: 1 / 3; }
+  .guide-more header .guide-back { margin-left: -7px; }
+  .guide-more header:has(.guide-back) { gap: 6px; }
+  .guide-more header:has(.guide-back) h2 { font-size: 16px; }
+}
+
+.picks-top .guide-info { margin-left: auto; font-size: 12px; }
+.picks-top .guide-info + .guide-all { margin-left: 0; }
+.guide-privacy a { color: inherit; }
+.guide-privacy { margin-bottom: 10px; border-radius: 10px; background: var(--surface-2); display: flex; gap: 6px 16px; align-items: center; padding: 12px 16px; color: var(--secondary); }
+.guide-privacy label { display: flex; flex: none; align-items: center; gap: 6px; cursor: pointer; font-size: 13px; }
+.guide-privacy input { margin: 0; accent-color: var(--primary); }
+.guide-privacy small { font-size: 12px; line-height: 1.5; }
+@media (max-width: 680px) {
+  .guide-privacy { flex-direction: column; align-items: flex-start; padding: 10px 16px; }
+}

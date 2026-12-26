@@ -25,6 +25,7 @@ import { shareUrl, skinSharePath } from './share.ts'
 import { CopyLink } from './CopyLink.tsx'
 import { MarketStar } from './MarketStar.tsx'
 import { StyleOptions, useStyleFilter, type StyleOptionsProps } from '../src/client/StyleOptions.tsx'
+import { createGuideCounter } from './guide-analytics.ts'
 import { PicksLink } from './picks/PicksLink.tsx'
 import { useCarouselTimer } from './useCarouselTimer.ts'
 import './site.css'
@@ -312,6 +313,8 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
   const [copied, setCopied] = useState<string | null>(null)
   const [installDialog, setInstallDialog] = useState<'market' | Skin | null>(null)
   const [guideOpen, setGuideOpen] = useState(false)
+  const [guideCounter] = useState(() => createGuideCounter(import.meta.env.VITE_GUIDE_STATS === '1'
+    ? 'https://dsh-skin-market-guides.kingofsoysauce.workers.dev/count' : ''))
   const detailRef = useRef<HTMLElement | null>(null)
   const headingRef = useRef<HTMLHeadingElement | null>(null)
   const feedResultsRef = useRef<HTMLElement | null>(null)
@@ -400,11 +403,19 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
     setLightboxOpen(false)
     setCopied(null)
   }, [])
-  const select = (id: string) => {
+  const select = (id: string, guide?: string) => {
     // A card can be opened before the debounced search write finishes.
     syncViewUrl({ query, sort, categories: enabledCategories })
     pushSiteSkin(id)
     showDetail(id)
+    if (guide) {
+      guideCounter.count(guide, 'view')
+      guideCounter.count(guide, 'open')
+    }
+    // Count deliberate opens only. Deep links, Back, slides and preload never call select.
+    if (guideCounter.enabled() && skins.some(skin => skin.id === id && skin.category === 'skin')) {
+      guideCounter.skin(id)
+    }
   }
   const closeDetail = useCallback(() => {
     closeSiteSkin()
@@ -640,11 +651,12 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
         <span role="status">{t('skin.notFound')}</span>
         <button type="button" className="button outline" aria-label={t('skin.dismiss')} onClick={closeDetail}><X size={16} aria-hidden="true" /></button>
       </div>}
-      <PicksLink skins={skins} hidden={query.trim() !== '' || !enabledCategories.has('skin')}
-        onOpen={select} detailOpen={modalOpen} onListChange={setGuideOpen} preview={(skin, shot) => {
+      <PicksLink skins={skins} counter={guideCounter} hidden={query.trim() !== '' || !enabledCategories.has('skin')}
+        onOpen={select} detailOpen={modalOpen} onListChange={setGuideOpen} preview={(skin, shot, onUnavailable) => {
         const images = getCatalogScreenshotUrls(skin)
-        const source = images.find(url => shot?.test(url)) ?? images[0]
-        return <PreviewMedia skin={skin} src={source} fallbackSources={images} alt="" kind="thumbnail" loading="lazy" />
+        const source = shot ?? images[0]
+        return <PreviewMedia skin={skin} src={source} fallbackSources={shot ? undefined : images}
+          onUnavailable={onUnavailable} alt="" kind="thumbnail" loading="lazy" />
       }} />
       <section className="feed-content" aria-label={t('catalog.section')}>
         <DiscoverToolbar docked={discoverDocked} placeholderRef={discoverTitleRef} enabledCategories={enabledCategories} onToggleCategory={toggleCategory} sort={sort} onSort={setSort} styleOptions={styleOptions} />
@@ -839,7 +851,7 @@ function Site() {
   return <App skins={catalog.skins} curves={curves} liveStarLoader={liveStars} />
 }
 
-function PreviewMedia({ skin, src, fallbackSources, alt, kind, loading }: { skin: Skin; src?: string; fallbackSources?: readonly string[]; alt: string; kind: 'list' | 'avatar' | 'gallery' | 'thumbnail' | 'recommendation' | 'card'; loading?: 'eager' | 'lazy' }) {
+function PreviewMedia({ skin, src, fallbackSources, alt, kind, loading, onUnavailable }: { skin: Skin; src?: string; fallbackSources?: readonly string[]; alt: string; kind: 'list' | 'avatar' | 'gallery' | 'thumbnail' | 'recommendation' | 'card'; loading?: 'eager' | 'lazy'; onUnavailable?: () => void }) {
   const { language, t } = useSitePreferences()
   const candidates = previewSourceCandidates(src, fallbackSources)
   const candidateKey = candidates.join('\u0001')
@@ -861,7 +873,10 @@ function PreviewMedia({ skin, src, fallbackSources, alt, kind, loading }: { skin
       setSourceIndex(activeIndex + 1)
       setPreviewFailed(false)
       setFullFailed(false)
-    } else setFailed(true)
+    } else {
+      setFailed(true)
+      onUnavailable?.()
+    }
   }
   if (!shouldRenderPublicPreview(skin, activeSrc, failed)) {
     const name = localizedSkinName(skin, language)

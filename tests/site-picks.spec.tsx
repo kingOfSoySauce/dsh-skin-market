@@ -4,7 +4,10 @@ import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vite
 import { skinPage } from '../config/site-pages.ts'
 import type { SkinEntry } from '../src/types.ts'
 import { MARKET_PUBLIC_URL, skinSharePath } from '../site/share.ts'
-import { guides, PicksLink } from '../site/picks/PicksLink.tsx'
+import { PicksLink } from '../site/picks/PicksLink.tsx'
+import { classics as guides } from '../site/picks/classics.ts'
+import { newGuides } from '../site/picks/new-guides.ts'
+import { homeGuides, resolveGuides, moreSkins, type Guide } from '../site/picks/guides.ts'
 import { SitePreferencesProvider } from '../site/preferences.tsx'
 import type { CatalogSkin } from '../src/client/types.ts'
 import { skin } from './fixtures/client-market.tsx'
@@ -37,13 +40,142 @@ describe('homepage skin guides', () => {
     }
   })
 
-  const entries = guides.flatMap(guide => guide.choices.map(([id]) => ({
+  const pick = ([id, , , shot]: Guide['choices'][number]): CatalogSkin => ({
     ...skin, id, package: id, name: { zh: id, en: id },
-  })))
+    screenshots: [`https://example.com/${shot ?? 'preview.png'}`],
+  })
+  const entries = guides.flatMap(guide => guide.choices.map(pick))
+  const complete = [...newGuides, ...guides].flatMap(guide => [...guide.choices, ...guide.reserves].map(pick))
   const extra = (n: number, changes: Partial<CatalogSkin> = {}): CatalogSkin => ({
     ...skin, id: 'glass-' + n, name: { zh: '主题 ' + n, en: 'Theme ' + n }, author: 'author' + n,
     description: '玻璃效果', package: 'extra-' + n, repo: 'https://github.com/team/extra-' + n,
     screenshots: [`https://example.com/${n}.png`], ...changes,
+  })
+
+  it('counts a visible cover after one second and cancels pending impressions behind a dialog', () => {
+    vi.useFakeTimers()
+    const count = vi.fn()
+    const counter = { available: true, blocked: false, enabled: () => true, setEnabled: vi.fn(), skin: vi.fn(), count }
+    let intersect: (ratio: number) => void
+    vi.stubGlobal('IntersectionObserver', class {
+      constructor(private callback: IntersectionObserverCallback) {}
+      observe(target: Element) {
+        if (target.matches('.guide')) {
+          intersect = ratio => this.callback([{ target, isIntersecting: ratio > 0, intersectionRatio: ratio } as IntersectionObserverEntry], this as unknown as IntersectionObserver)
+        }
+      }
+      disconnect() {}
+    })
+    window.history.replaceState(null, '', '/?guide=stars')
+    const view = (detailOpen: boolean) => <PicksLink skins={complete} detailOpen={detailOpen} counter={counter}
+      onOpen={vi.fn()} preview={() => null} />
+    const { rerender } = render(view(false))
+    act(() => {
+      intersect(0.49)
+      vi.advanceTimersByTime(1200)
+      intersect(0.5)
+      vi.advanceTimersByTime(999)
+    })
+    rerender(view(true))
+    act(() => vi.advanceTimersByTime(1500))
+    expect(count).not.toHaveBeenCalled()
+    rerender(view(false))
+    act(() => { intersect(1); vi.advanceTimersByTime(1000) })
+    expect(count).toHaveBeenCalledExactlyOnceWith('stars', 'view')
+    fireEvent.click(screen.getByRole('button', { name: '查看更多' }))
+    expect(count).toHaveBeenLastCalledWith('stars', 'open')
+  })
+
+  it('keeps three picks, replacing missing, failed or changed covers without reusing their copy', () => {
+    const glass = guides[0]!
+    const [first, second, third] = glass.choices.map(pick)
+    const [spare, last] = glass.reserves.map(pick)
+    const resolve = (stock: CatalogSkin[]) => resolveGuides(stock, new Set())[0]
+    for (const changed of [
+      [], [{ ...first, screenshots: ['https://example.com/other.png'] }], [{ ...first, category: 'pet' }],
+      [{ ...first, health: { scan: { result: 'fail' } } as CatalogSkin['health'] }],
+    ]) {
+      const available = resolve([...changed, second, third, spare, last])!
+      expect(available.entries.map(e => e.skin.id)).toEqual([second.id, third.id, spare.id])
+      expect(available.advice).toEqual(glass.fallbackAdvice)
+      expect(available.entries[2].caption[0]).toBe(glass.reserves[0][1])
+    }
+    expect(resolve([third, spare, last])!.entries.map(e => e.skin.id)).toEqual([third.id, spare.id, last.id])
+    expect(resolve([third, spare, { ...last, package: spare.package }])).toBeUndefined()
+    expect(resolve([third, spare, { ...last, screenshots: [] }])).toBeUndefined()
+  })
+
+  it('limits rotation to four, changes one guide per fortnight and honors off-rotation links', () => {
+    const at = Date.parse('2026-12-26T00:00:00+08:00')
+    const all = resolveGuides(complete, new Set())
+    const period = 14 * 86400000
+    expect(all).toHaveLength(8)
+    const start = homeGuides(all, at, null)
+    expect(start).toHaveLength(4)
+    expect(homeGuides(all, at + period - 1, null)).toEqual(start)
+    const next = homeGuides(all, at + period, null)
+    expect(next.slice(0, 3)).toEqual(start.slice(1))
+    expect(start).not.toContain(next[3])
+    expect(homeGuides(all, at + period * 8, null)).toEqual(start)
+    expect(homeGuides(all, at, 'retro').map(g => g.id)).toEqual(['stars', 'ink', 'comic', 'retro'])
+    expect(homeGuides(all, at, 'unknown')).toEqual(start)
+    expect(homeGuides(all.filter(g => g.id !== 'ink'), at, null)).toHaveLength(4)
+  })
+
+  it.each(newGuides)('keeps the curated $id collection on topic and removes promoted reserves', guide => {
+    const unavailable = new Set(guide.choices.slice(0, 2).map(([id]) => id))
+    const resolved = resolveGuides(complete, unavailable).find(g => g.id === guide.id)!
+    expect(resolved.entries.map(e => e.skin.id)).toEqual([guide.choices[2][0], ...guide.reserves.map(([id]) => id)])
+    const related = guide.related!.map((id, index) => extra(index, { id }))
+    const pool = [...complete, ...related, extra(99, { description: guide.label[0] })]
+    expect(moreSkins(pool, resolved, unavailable)).toEqual(related)
+  })
+
+  it('replaces a failed preview during a visit without dropping the active guide', () => {
+    window.history.replaceState(null, '', '/?guide=stars')
+    const [first] = newGuides[0].choices
+    render(<PicksLink skins={complete} onOpen={vi.fn()} preview={(item, _, fail) =>
+      <img alt={item.id} onError={fail} />} />)
+    fireEvent.error(screen.getByAltText(first[0]))
+    expect(screen.queryByAltText(first[0])).toBeNull()
+    expect(screen.getByAltText(newGuides[0].reserves[0][0])).toBeTruthy()
+    expect(screen.getByRole('button', { name: '星空', pressed: true })).toBeTruthy()
+  })
+
+  it('browses all guides, pauses autoplay and returns to the collection and the directory', () => {
+    vi.useFakeTimers()
+    vi.setSystemTime(new Date('2026-12-26T01:00:00+08:00'))
+    window.history.replaceState(null, '', '/?sort=latest&style=glass#picks')
+    const onOpen = vi.fn(), onListChange = vi.fn()
+    const view = (detailOpen = false) => <PicksLink skins={complete} onOpen={onOpen} onListChange={onListChange}
+      preview={() => null} detailOpen={detailOpen} />
+    const { rerender } = render(view())
+    const trigger = screen.getByRole('button', { name: '全部专题' })
+    const tabs = within(screen.getByRole('group', { name: '选择专题' }))
+    expect(tabs.getAllByRole('button')).toHaveLength(4)
+    fireEvent.click(trigger)
+    const directory = within(screen.getByRole('dialog', { name: '全部专题' }))
+    expect(directory.getAllByRole('button', { name: /.+/ })).toHaveLength(9)
+    act(() => vi.advanceTimersByTime(14000))
+    expect(tabs.getByRole('button', { pressed: true }).textContent).toBe('星空')
+    fireEvent.click(directory.getByRole('button', { name: /聊天气泡/ }))
+    expect(window.location.search).toBe('?sort=latest&style=glass&guide=bubble')
+    expect(window.location.hash).toBe('#picks')
+    const collection = () => within(screen.getByRole('dialog', { name: '聊天气泡' }))
+    expect(collection().getAllByRole('listitem')).toHaveLength(5)
+    fireEvent.click(collection().getByRole('button', { name: /copyninja123/ }))
+    expect(onOpen).toHaveBeenCalledWith('copyninja123.dsh-bubble-skins', 'bubble')
+    rerender(view(true))
+    expect(screen.queryByRole('dialog')).toBeNull()
+    rerender(view())
+    fireEvent.click(collection().getByRole('button', { name: '返回全部专题' }))
+    expect(document.activeElement?.textContent).toContain('聊天气泡')
+    fireEvent(screen.getByRole('dialog'), new Event('cancel', { cancelable: true }))
+    expect(screen.queryByRole('dialog')).toBeNull()
+    expect(document.activeElement).toBe(trigger)
+    expect(tabs.getByRole('button', { pressed: true }).textContent).toBe('聊天气泡')
+    expect(tabs.getAllByRole('button')).toHaveLength(4)
+    expect(onListChange.mock.calls).toEqual([[true], [false]])
   })
 
   describe('automatic guide rotation', () => {
@@ -200,7 +332,7 @@ describe('homepage skin guides', () => {
     expect(window.location.search).toBe('?sort=latest&guide=code')
     expect(window.location.hash).toBe('#picks')
     fireEvent.click(screen.getByRole('button', { name: /formalistblue/ }))
-    expect(open).toHaveBeenCalledWith('formalistblue.dsh-everforest')
+    expect(open).toHaveBeenCalledWith('formalistblue.dsh-everforest', 'code')
   })
 
   it('cycles through the deck in both directions and opens skins from the foreground guide', () => {
@@ -232,7 +364,7 @@ describe('homepage skin guides', () => {
     expect(open).not.toHaveBeenCalled()
     const first = guides.find(guide => guide.id === 'industrial')!.choices[0]![0]
     fireEvent.click(industrial.getByText(first))
-    expect(open).toHaveBeenCalledExactlyOnceWith(first)
+    expect(open).toHaveBeenCalledExactlyOnceWith(first, 'industrial')
     fireEvent.click(industrial.getByRole('button', { name: '查看更多' }))
     const panel = within(screen.getByRole('dialog', { name: '工业风' }))
     expect(panel.getByRole('button', { name: /主题 2/ }).dataset.skinId).toBe('industrial-extra')
@@ -314,7 +446,7 @@ describe('homepage skin guides', () => {
     expect(current()).toBe('glass')
     fireEvent.pointerDown(preview())
     fireEvent.click(preview(), { detail: 1 })
-    expect(onOpen).toHaveBeenCalledExactlyOnceWith(guides[0]!.choices[0]![0])
+    expect(onOpen).toHaveBeenCalledExactlyOnceWith(guides[0]!.choices[0]![0], 'glass')
   })
 
   it('labels the adjacent guides in English and updates both labels on a direct selection', () => {
@@ -377,7 +509,7 @@ describe('homepage skin guides', () => {
     list.scrollTop = 520
     const selected = panel.getByRole('button', { name: /主题 8/ })
     fireEvent.click(selected)
-    expect(open).toHaveBeenCalledWith('glass-8')
+    expect(open).toHaveBeenCalledWith('glass-8', 'glass')
     rerender(view(true))
     expect(screen.queryByRole('dialog')).toBeNull()
     list.scrollTop = 0

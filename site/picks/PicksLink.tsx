@@ -1,107 +1,65 @@
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type ReactNode, type TouchEvent } from 'react'
-import { ArrowRight, ArrowUpRight, CaretLeft, CaretRight, X } from '@phosphor-icons/react'
-import { getCatalogScreenshotUrls, hasCatalogPreview } from '../../src/catalog-order.ts'
+import { ArrowRight, ArrowUpRight, CaretLeft, CaretRight, SquaresFour, X } from '@phosphor-icons/react'
 import type { CatalogSkin } from '../../src/client/types.ts'
 import { localizedSkinDescription } from '../../src/localized-copy.ts'
-import { matchesGuide, type GuideId } from '../../src/style-filters.ts'
+import { homeGuides, moreSkins, resolveGuides, type ResolvedGuide } from './guides.ts'
 import { localizedSkinName } from '../messages.ts'
 import { useSitePreferences } from '../preferences.tsx'
 import { useCarouselTimer } from '../useCarouselTimer.ts'
+import type { GuideCounter } from '../guide-analytics.ts'
+import { GuidePrivacy, useGuideViews } from './guide-statistics.tsx'
 import './picks-link.css'
-
-interface Guide {
-  id: GuideId
-  label: [string, string]
-  title: [string, string]
-  advice: [string, string]
-  choices: [id: string, zh: string, en: string, shot?: RegExp][]
-}
-
-export const guides: Guide[] = [
-  {
-    id: 'glass',
-    label: ['玻璃与壁纸', 'Glass'],
-    title: ['想让背景动起来？', 'How much motion?'],
-    advice: ['喜欢海浪，先看 Open Sea。想让文字更清楚，试试能调磨砂强度或分区透明度的两款。', 'Start with Open Sea for moving waves. For a quieter backdrop, try adjusting blur or panel opacity.'],
-    choices: [
-      ['d-dev0101.open-sea-skin', '调波浪、日照和昼夜变化', 'Waves and daylight controls', /open-sea-harness-cover\.png$/],
-      ['wyh66666666.dsh-transparent-ui-plugin', '给自己的壁纸加一层磨砂', 'Add frost to a custom wallpaper', /\/2\.png$/],
-      ['mantonlove.dsh-prism-plugin', '六个区域分别调透明度', 'Set opacity for six areas'],
-    ],
-  },
-  {
-    id: 'code',
-    label: ['读代码', 'Coding'],
-    title: ['代码多，还是日志多？', 'Code or logs?'],
-    advice: ['读代码先比较注释和关键字的颜色。工具输出太长时，可以把思考过程和调用记录折起来。', 'Check how keywords stand out from comments. For long logs, look for collapsible reasoning and tool calls.'],
-    choices: [
-      ['formalistblue.dsh-everforest', '深浅两套，三档对比强度', 'Light and dark, three contrast levels'],
-      ['featherhunter.dsh-opencode-palette', '按色系选色，字体单独调', 'Pick colors and fonts separately'],
-      ['jiangnanquan.dsh-ux', '紧凑排版，折叠工具调用', 'Compact layout with foldable calls'],
-    ],
-  },
-  {
-    id: 'retro',
-    label: ['千禧桌面', 'Retro'],
-    title: ['回到拨号上网的年代', 'Dial-up days'],
-    advice: ['从任务栏到聊天窗口，想换哪一层？最后一款会插入虚构广告和弹窗，适合尝鲜。', 'Choose between a desktop, an old chat window or a portal. The last one adds fictional ads and pop-ups.'],
-    choices: [
-      ['samizuhm.dsh-client-ui-theme-xp', '蓝色任务栏和多窗口桌面', 'Blue taskbar and desktop windows'],
-      ['laplaceyoung.dsh-qq2006', '把对话装进老版聊天窗口', 'A classic messenger window'],
-      ['nagi-ovo.dsh-ads', '可关闭的仿门户广告', 'Dismissible mock portal ads'],
-    ],
-  },
-  {
-    id: 'industrial',
-    label: ['工业风', 'Industrial'],
-    title: ['工业风也有轻重之分', 'A touch of industry'],
-    advice: ['只想换个切角边框，选莱茵生命。喜欢强烈色块或整套终端布局，再看另外两款。', 'Try Rhine for subtle cut corners. For a bigger change, compare bold color blocks with a full terminal layout.'],
-    choices: [
-      ['respawn.id.dsh.rhine.splash', '开屏和边框可独立开关', 'Separate splash and border toggles', /home-light\.png$/],
-      ['yasneg616.marathon-like-deepseek-harness-skin', '硬边色块配每日用量图', 'Bold blocks and a daily usage chart'],
-      ['ash-qw.dsh-theme-prts', '整套设施终端，可减少动效', 'Terminal layout with reduced motion'],
-    ],
-  },
-]
-
-function moreSkins<T extends CatalogSkin>(skins: T[], guide: Guide, featured: T[]): T[] {
-  const ids = new Set(featured.map(item => item.id))
-  const packages = new Set(featured.map(item => item.package))
-  const authors = new Set(featured.map(item => item.author.toLowerCase()))
-  const ranked = skins.flatMap(skin => {
-    if (!matchesGuide(skin, guide.id) || !hasCatalogPreview(skin)) return []
-    const images = getCatalogScreenshotUrls(skin)
-    if (!images.some(image => /^https?:\/\//i.test(image))) return []
-    const quality = Number(skin.review?.compatibility === 'verified')
-      + Number(skin.review?.installation === 'verified') + Number(skin.health?.scan?.result === 'pass')
-      + Number(images.length > 1)
-    return [{ skin, quality }]
-  }).sort((a, b) => b.quality - a.quality)
-
-  // Give each creator one place before showing more work by the same author.
-  const first: T[] = [], rest: T[] = []
-  for (const { skin } of ranked) {
-    if (ids.has(skin.id) || packages.has(skin.package)) continue
-    ids.add(skin.id)
-    packages.add(skin.package)
-    const author = skin.author.toLowerCase()
-    if (authors.has(author)) rest.push(skin)
-    else first.push(skin)
-    authors.add(author)
-  }
-  return first.concat(rest)
-}
+import './new-themes.css'
 
 interface PicksProps<T extends CatalogSkin> {
   skins: T[]
-  onOpen: (id: string) => void
-  preview: (skin: T, shot?: RegExp) => ReactNode
+  onOpen: (id: string, guide: string) => void
+  preview: (skin: T, shot?: string, onUnavailable?: () => void) => ReactNode
   detailOpen?: boolean
 }
 
-function GuideList<T extends CatalogSkin>({ guide, skins, preview, onOpen, detailOpen, dismiss }: PicksProps<T> & {
-  guide: Guide
+function GuideDirectory<T extends CatalogSkin>({ all, active, preview, select, dismiss }: {
+  all: ResolvedGuide<T>[]
+  active: string
+  preview: PicksProps<T>['preview']
+  select: (id: string) => void
   dismiss: () => void
+}) {
+  const lang = useSitePreferences().language === 'zh' ? 0 : 1
+  const titleId = useId()
+  const dialog = useRef<HTMLDialogElement>(null)
+  useLayoutEffect(() => {
+    const panel = dialog.current!
+    panel.showModal()
+    panel.querySelector<HTMLButtonElement>('[aria-current="true"]')?.focus()
+    return () => panel.close()
+  }, [])
+  return <dialog className="guide-directory" ref={dialog} aria-labelledby={titleId}
+    onCancel={event => { event.preventDefault(); dismiss() }}
+    onClick={event => { if (event.target === event.currentTarget) dismiss() }}>
+    <div className="guide-directory-content">
+      <header>
+        <h2 id={titleId}>{lang ? 'All guides' : '全部专题'}</h2>
+        <button type="button" aria-label={lang ? 'Close' : '关闭'} onClick={dismiss}><X size={18} /></button>
+      </header>
+      <div className="guide-covers">
+        {all.map(guide => <button type="button" key={guide.id} className="guide-cover guide-theme" data-guide={guide.id}
+          aria-current={guide.id === active || undefined} aria-haspopup="dialog" onClick={() => select(guide.id)}>
+          <strong>{guide.label[lang]}</strong>
+          <CaretRight size={16} aria-hidden="true" />
+          <span className="guide-cover-title">{guide.title[lang]}</span>
+          <span className="guide-cover-thumbs" aria-hidden="true">{guide.entries.map(({ skin, shot }) =>
+            <span className="guide-photo" key={skin.id} data-skin-id={skin.id}>{preview(skin, shot)}</span>)}</span>
+        </button>)}
+      </div>
+    </div>
+  </dialog>
+}
+
+function GuideList<T extends CatalogSkin>({ guide, skins, preview, onOpen, detailOpen, dismiss, back }: PicksProps<T> & {
+  guide: ResolvedGuide<T>
+  dismiss: () => void
+  back?: () => void
 }) {
   const { language } = useSitePreferences()
   const en = language === 'en'
@@ -129,20 +87,23 @@ function GuideList<T extends CatalogSkin>({ guide, skins, preview, onOpen, detai
     onClick={event => { if (event.target === event.currentTarget) dismiss() }}>
     <div className="guide-more-content">
       <header>
+        {back && <button type="button" className="guide-back" aria-label={en ? 'Back to all guides' : '返回全部专题'} onClick={back}><CaretLeft size={18} /></button>}
         <h2 id={titleId}>{guide.label[en ? 1 : 0]}</h2>
         <span>{en ? `${skins.length} ${skins.length === 1 ? 'skin' : 'skins'}` : `${skins.length} 款`}</span>
         <button type="button" aria-label={en ? 'Close' : '关闭'} onClick={dismiss}><X size={18} /></button>
       </header>
+      {back && <p className="guide-advice">{guide.advice[en ? 1 : 0]}</p>}
       <ul ref={list}>
         {skins.map(skin => {
           const name = localizedSkinName(skin, language)
-          const description = localizedSkinDescription(skin.description, skin.localizedCopy, language)
+          const pick = guide.entries.find(entry => entry.skin.id === skin.id)
+          const description = pick?.caption[en ? 1 : 0] ?? localizedSkinDescription(skin.description, skin.localizedCopy, language)
           return <li key={skin.id}>
             <button type="button" data-skin-id={skin.id} onClick={event => {
               selection.current = { button: event.currentTarget, offset: list.current?.scrollTop ?? 0 }
-              onOpen(skin.id)
+              onOpen(skin.id, guide.id)
             }}>
-              <span className="guide-more-photo">{preview(skin)}</span>
+              <span className="guide-more-photo">{preview(skin, pick?.shot)}</span>
               <span className="guide-more-copy">
                 <strong title={name}>{name}</strong>
                 <small>@{skin.author}</small>
@@ -163,7 +124,7 @@ function requestedGuide() {
   return typeof window === 'undefined' ? null : new URLSearchParams(window.location.search).get('guide')
 }
 
-function initialGuide(available: Guide[]) {
+function initialGuide(available: { id: string }[]) {
   const requested = requestedGuide()
   if (available.some(guide => guide.id === requested)) return requested
   if (!available.length) return null
@@ -173,25 +134,29 @@ function initialGuide(available: Guide[]) {
   return available[(index + 1) % available.length]!.id
 }
 
-export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detailOpen, hidden, onListChange }: PicksProps<T> & {
+export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detailOpen, hidden, onListChange, counter }: PicksProps<T> & {
+  counter?: GuideCounter
   hidden?: boolean
   onListChange?: (open: boolean) => void
 }) {
   const { language } = useSitePreferences()
   const lang = language === 'zh' ? 0 : 1
-  const [openGuide, setOpenGuide] = useState<GuideId | null>(null)
+  const [panel, setPanel] = useState<'directory' | 'collection' | 'more' | null>(null)
+  const [privacyOpen, setPrivacyOpen] = useState(false)
+  const privacyId = useId()
+  const directoryButton = useRef<HTMLButtonElement>(null)
   const toggle = useRef<HTMLButtonElement>(null)
   const [direction, setDirection] = useState(0)
   const gesture = useRef<{ x: number; y: number } | null>(null)
   const swiped = useRef(false)
-  const available = useMemo(() => guides.flatMap(guide => {
-    const entries = guide.choices.flatMap(([id, zh, en, shot]) => {
-      const skin = skins.find(s => s.id === id)
-      return skin && skin.health?.scan?.result !== 'fail' ? [{ skin, caption: lang ? en : zh, shot }] : []
-    })
-    // Hide a whole guide if a delisting would invalidate its comparison.
-    return entries.length === guide.choices.length ? [{ ...guide, entries }] : []
-  }), [skins, lang])
+  const [unavailable, setUnavailable] = useState(() => new Set<string>())
+  const coverPreview = (skin: T, shot?: string) => preview(skin, shot, () => {
+    setUnavailable(ids => ids.has(skin.id) ? ids : new Set([...ids, skin.id]))
+  })
+  const all = useMemo(() => resolveGuides(skins, unavailable), [skins, unavailable])
+  const [visit] = useState(Date.now)
+  const [guest, setGuest] = useState(requestedGuide)
+  const available = useMemo(() => homeGuides(all, visit, guest), [all, visit, guest])
   const [active, setActive] = useState(() => initialGuide(available))
   const requested = useRef(requestedGuide())
   const coverSaved = useRef(false)
@@ -200,7 +165,11 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
     // autoplay has moved on from the guide named in the original link.
     const restore = () => {
       const id = requestedGuide()
-      if (id !== requested.current) setActive(id)
+      if (id !== requested.current) {
+        setPanel(null)
+        setGuest(id)
+        setActive(id)
+      }
       requested.current = id
     }
     window.addEventListener('popstate', restore)
@@ -208,14 +177,23 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
   }, [])
   const index = Math.max(0, available.findIndex(guide => guide.id === active))
   const current = available[index]
-  const related = useMemo(() => current ? moreSkins(skins, current, current.entries.map(item => item.skin)) : [], [skins, current])
-  const expanded = !hidden && related.length > 0 && openGuide === current?.id
+  const related = useMemo(() => current ? moreSkins(skins, current, unavailable) : [], [skins, current, unavailable])
+  const directory = panel === 'directory'
+  const collection = panel === 'collection'
+  const expanded = !!current && !hidden && (directory || collection || (panel === 'more' && related.length > 0))
   const section = useRef<HTMLElement>(null)
   const [inView, setInView] = useState(true)
   const [hovered, setHovered] = useState(false)
   const [focused, setFocused] = useState(false)
   const [touching, setTouching] = useState(false)
   const visible = !hidden && !!current
+  const openTopic = (id: string) => {
+    counter?.count(id, 'view')
+    counter?.count(id, 'open')
+  }
+  useGuideViews(section, counter,
+    !visible || detailOpen || privacyOpen ? null : directory ? 'directory' : expanded ? null : 'card',
+    current?.id, all)
   useEffect(() => {
     // Opening a modal can move the pointer to its backdrop without a
     // mouseleave on the guide. Discard the old hover when it takes over.
@@ -235,7 +213,7 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
     coverSaved.current = true
     try { window.localStorage.setItem(COVER_KEY, current.id) } catch { /* Keep rotating in this tab. */ }
   }, [current, hidden, detailOpen])
-  const autoplay = visible && available.length > 1 && inView && !expanded && !detailOpen && !hovered && !focused && !touching
+  const autoplay = visible && available.length > 1 && inView && !expanded && !privacyOpen && !detailOpen && !hovered && !focused && !touching
   useCarouselTimer(autoplay, current?.id ?? '', () => {
     setDirection(1)
     setActive(available[(index + 1) % available.length]!.id)
@@ -245,12 +223,11 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
     onListChange(true)
     return () => onListChange(false)
   }, [expanded, onListChange])
-  useEffect(() => { setOpenGuide(null) }, [current?.id, hidden])
+  useEffect(() => {
+    if (hidden || !current || (!directory && active && current.id !== active)) setPanel(null)
+  }, [current, active, hidden, directory])
   const wrap = (target: number) => (target + available.length) % available.length
-  const change = (target: number) => {
-    if (available.length < 2) return
-    const id = available[wrap(target)]!.id
-    setDirection(Math.sign(target - index))
+  const selectGuide = (id: string) => {
     setActive(id)
     const url = new URL(window.location.href)
     url.searchParams.set('guide', id)
@@ -258,6 +235,12 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
       window.history.replaceState(window.history.state, '', url)
       requested.current = id
     } catch { /* The tabs work without URL writes. */ }
+  }
+
+  const change = (target: number) => {
+    if (available.length < 2) return
+    setDirection(Math.sign(target - index))
+    selectGuide(available[wrap(target)]!.id)
   }
 
   if (!current || hidden) return null
@@ -283,8 +266,9 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
     change(index + (dx < 0 ? 1 : -1))
   }
   const dismiss = () => {
-    setOpenGuide(null)
-    toggle.current?.focus({ preventScroll: true })
+    const trigger = panel === 'more' ? toggle : directoryButton
+    setPanel(null)
+    trigger.current?.focus({ preventScroll: true })
   }
 
   return <section className="picks" ref={section} aria-label={lang ? 'Skin guides' : '选款指南'}
@@ -310,7 +294,16 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
         {available.map((guide, i) => <button type="button" className="sort-option" key={guide.id} aria-pressed={current.id === guide.id}
           onClick={() => change(i)}>{guide.label[lang]}</button>)}
       </div>
+      {counter?.available && <button type="button" className="sort-option guide-info" aria-expanded={privacyOpen}
+        aria-controls={privacyId} onClick={() => setPrivacyOpen(open => !open)}>
+        {lang ? 'Privacy' : '统计与隐私'}
+      </button>}
+      {all.length > 1 && <button type="button" className="sort-option guide-all" ref={directoryButton} aria-haspopup="dialog"
+        aria-expanded={directory || collection} onClick={() => { setPrivacyOpen(false); setPanel('directory') }}>
+        <SquaresFour size={15} aria-hidden="true" />{lang ? 'All guides' : '全部专题'}
+      </button>}
     </div>
+    {counter?.available && <div hidden={!privacyOpen} id={privacyId}><GuidePrivacy counter={counter} /></div>}
     <span aria-live={autoplay ? 'off' : 'polite'} className="visually-hidden">{current.label[lang]} · {current.title[lang]}</span>
     <div className="guide-deck" data-direction={direction} data-stacked={available.length > 1}
       onPointerDown={() => { swiped.current = false }}
@@ -332,19 +325,31 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
           <h2>{current.title[lang]}</h2>
           <p>{current.advice[lang]}</p>
           {related.length > 0 && <button className="guide-toggle" type="button" ref={toggle}
-            aria-haspopup="dialog" aria-expanded={expanded && !detailOpen} onClick={() => setOpenGuide(current.id)}>
+            aria-haspopup="dialog" aria-expanded={panel === 'more' && !detailOpen} onClick={() => {
+              openTopic(current.id)
+              setPanel('more')
+            }}>
             {lang ? 'View more' : '查看更多'} <ArrowRight size={15} aria-hidden="true" />
           </button>}
         </div>
-        {current.entries.map(({ skin, caption, shot }) => <button type="button" key={skin.id} onClick={() => onOpen(skin.id)}>
-          <span className="guide-photo">{preview(skin, shot)}</span>
+        {current.entries.map(({ skin, caption, shot }) => <button type="button" key={skin.id} onClick={() => onOpen(skin.id, current.id)}>
+          <span className="guide-photo" data-skin-id={skin.id}>{coverPreview(skin, shot)}</span>
           <strong>{localizedSkinName(skin, language)} <ArrowUpRight size={14} aria-hidden="true" /></strong>
-          <small>{caption}</small>
+          <small>{caption[lang]}</small>
         </button>)}
       </div>
       {available.length > 1 && renderSide(1)}
     </div>
-    {expanded && <GuideList guide={current} skins={related} preview={preview} onOpen={onOpen}
-      detailOpen={detailOpen} dismiss={dismiss} />}
+    {expanded && directory && !detailOpen && <GuideDirectory all={all} active={current.id} preview={coverPreview}
+      select={id => {
+        openTopic(id)
+        setGuest(id)
+        selectGuide(id)
+        setPanel('collection')
+      }} dismiss={dismiss} />}
+    {expanded && !directory && <GuideList key={current.id} guide={current}
+      skins={collection ? [...current.entries.map(entry => entry.skin), ...related] : related}
+      preview={preview} onOpen={onOpen} detailOpen={detailOpen} dismiss={dismiss}
+      back={collection ? () => setPanel('directory') : undefined} />}
   </section>
 }

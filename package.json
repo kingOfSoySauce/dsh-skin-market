@@ -19,6 +19,7 @@
   "scripts": {
     "dev": "vite --config config/vite.preview.config.ts",
     "dev:site": "vite --config config/vite.site.config.ts",
+    "stats": "node analytics/stats.mjs",
     "registry": "node scripts/build-registry.mjs && node scripts/build-star-curves.mjs",
     "stars:curves": "node scripts/build-star-curves.mjs",
     "registry:check": "node scripts/build-registry.mjs --check",

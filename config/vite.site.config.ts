@@ -50,6 +50,9 @@ export default defineConfig({
       copyFileSync(catalogFile, resolve(dir, 'catalog.json'))
       if (existsSync(curvesFile)) copyFileSync(curvesFile, resolve(dir, 'star-curves.json'))
       const catalog = readCatalog()
+      // The counter accepts only public skins. No visitor-supplied data enters this list.
+      const ids = catalog.skins.filter(skin => skin.category === 'skin').map(skin => skin.id)
+      writeFileSync(resolve(dir, 'skin-ids.json'), JSON.stringify(ids.sort()))
       for (const skin of catalog.skins) {
         const page = skinPage(skin, catalog.displayCopy?.skins[skin.id])
         if (!page) continue

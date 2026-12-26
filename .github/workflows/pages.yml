@@ -36,6 +36,8 @@ jobs:
             skin-media-v1-${{ runner.os }}-
       - run: npm run media:build
       - run: npm run build:site
+        env:
+          VITE_GUIDE_STATS: ${{ vars.GUIDE_STATS }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
