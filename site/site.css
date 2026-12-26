@@ -442,3 +442,44 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 @media (hover: hover) and (pointer: fine) {
 }
+
+.privacy-button.preference-icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: auto;
+  padding-inline: 4px;
+  border-radius: var(--dsw-radius-sm);
+  white-space: nowrap;
+  font-size: 11px;
+}
+.privacy-button span { color: var(--secondary); }
+.privacy-tooltip { width: 128px; font-size: 12px; text-align: center; }
+html:has(.guide-privacy[open]) { overflow: hidden; }
+.guide-privacy {
+  width: min(390px, calc(100vw - 32px));
+  max-width: none;
+  max-height: 88dvh;
+  padding: 0;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--dsw-radius-lg);
+  box-shadow: 0 24px 80px var(--shadow-heavy);
+}
+.guide-privacy::backdrop { background: var(--overlay); backdrop-filter: blur(3px); }
+.guide-privacy > div { padding: 18px 20px 22px; }
+.guide-privacy :is(header, label) { display: flex; align-items: center; justify-content: space-between; }
+.guide-privacy h2 { margin: 0; font-size: 17px; }
+.guide-privacy label { margin: 14px 0; padding: 12px; font-size: 14px; font-weight: 500; cursor: pointer; background: var(--surface-2); border-radius: var(--dsw-radius-md); }
+.guide-privacy input { appearance: none; display: grid; align-items: center; width: 34px; height: 20px; padding: 2px; margin: 0; border: 0; border-radius: 12px; background: var(--caption); cursor: pointer; }
+.guide-privacy input::before { content: ''; width: 16px; height: 16px; border-radius: 50%; background: var(--surface); }
+.guide-privacy input:checked { background: var(--success); }
+.guide-privacy input:checked::before { transform: translateX(14px); }
+.guide-privacy input:disabled { opacity: .6; cursor: not-allowed; }
+.guide-privacy :is(p,a) { color: var(--secondary); font-size: 13px; line-height: 1.65; }
+.guide-privacy a { text-underline-offset: 3px; }
+@media (max-width: 385px) {
+  .topbar-main:has(.privacy-button) .brand > span { display: none; }
+}

@@ -26,6 +26,7 @@ import { CopyLink } from './CopyLink.tsx'
 import { MarketStar } from './MarketStar.tsx'
 import { StyleOptions, useStyleFilter, type StyleOptionsProps } from '../src/client/StyleOptions.tsx'
 import { createGuideCounter } from './guide-analytics.ts'
+import { GuidePrivacy } from './picks/guide-statistics.tsx'
 import { PicksLink } from './picks/PicksLink.tsx'
 import { useCarouselTimer } from './useCarouselTimer.ts'
 import './site.css'
@@ -313,6 +314,7 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
   const [copied, setCopied] = useState<string | null>(null)
   const [installDialog, setInstallDialog] = useState<'market' | Skin | null>(null)
   const [guideOpen, setGuideOpen] = useState(false)
+  const [privacyOpen, setPrivacyOpen] = useState(false)
   const [guideCounter] = useState(() => createGuideCounter(import.meta.env.VITE_GUIDE_STATS === '1'
     ? 'https://dsh-skin-market-guides.kingofsoysauce.workers.dev/count' : ''))
   const detailRef = useRef<HTMLElement | null>(null)
@@ -631,6 +633,9 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
         </a>
         <nav className="top-actions" ref={topActionsRef} aria-label={t('site.platformActions')}>
           <SitePreferencesControls />
+          {guideCounter.available && <ControlPopover width={128}>
+            <GuidePrivacy counter={guideCounter} open={privacyOpen} onChange={setPrivacyOpen} />
+          </ControlPopover>}
           <ControlPopover width={72}>
             <a className="icon-action-button" href={MARKET_REPOSITORY} target="_blank" rel="noreferrer" aria-label={t('site.github')}><GithubLogo size={17} aria-hidden="true" /></a>
             <div className="control-popover github-popover" role="tooltip">{t('preferences.github.description')}</div>
@@ -652,7 +657,7 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
         <button type="button" className="button outline" aria-label={t('skin.dismiss')} onClick={closeDetail}><X size={16} aria-hidden="true" /></button>
       </div>}
       <PicksLink skins={skins} counter={guideCounter} hidden={query.trim() !== '' || !enabledCategories.has('skin')}
-        onOpen={select} detailOpen={modalOpen} onListChange={setGuideOpen} preview={(skin, shot, onUnavailable) => {
+        onOpen={select} detailOpen={modalOpen || privacyOpen} onListChange={setGuideOpen} preview={(skin, shot, onUnavailable) => {
         const images = getCatalogScreenshotUrls(skin)
         const source = shot ?? images[0]
         return <PreviewMedia skin={skin} src={source} fallbackSources={shot ? undefined : images}
@@ -740,7 +745,7 @@ export function App({ skins, curves = {}, liveStarLoader }: { skins: Skin[]; cur
       </section>
     </div>}
 
-    <MarketStar detailId={selected?.id} blocked={modalOpen || guideOpen} cards={visibleSkins} />
+    <MarketStar detailId={selected?.id} blocked={modalOpen || guideOpen || privacyOpen} cards={visibleSkins} />
     <div className="toast" data-visible={copied !== null}>{copied !== null && <><Check size={16} /> {t('toast.copied')}</>}</div>
   </div>
 }

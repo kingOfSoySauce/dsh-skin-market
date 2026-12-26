@@ -1,8 +1,8 @@
 const guides = new Set(['stars', 'ink', 'comic', 'bubble', 'glass', 'code', 'retro', 'industrial'])
 export type GuideEvent = 'view' | 'open'
 
-// A previous opt-out value (or its absence) cannot grant consent.
-const OPT_IN = 'dsh-skin-market:guide-analytics-enabled'
+// Preserve earlier opt-outs. The default never needs a stored value.
+const OPT_OUT = 'dsh-skin-market:guide-analytics-disabled'
 
 function privacyBlocked(): boolean {
   if (typeof window === 'undefined') return false
@@ -21,7 +21,7 @@ export function createGuideCounter(endpoint: string) {
 
   function enabled(): boolean {
     if (!available() || privacyBlocked() || storageFailed) return false
-    try { return window.localStorage.getItem(OPT_IN) === 'true' }
+    try { return window.localStorage.getItem(OPT_OUT) !== 'true' }
     catch { return false }
   }
 
@@ -31,9 +31,9 @@ export function createGuideCounter(endpoint: string) {
     storageFailed = true
     try {
       const storage = window.localStorage
-      if (value === true) storage.setItem(OPT_IN, 'true')
-      else storage.removeItem(OPT_IN)
-      storageFailed = storage.getItem(OPT_IN) !== (value === true ? 'true' : null)
+      if (value) storage.removeItem(OPT_OUT)
+      else storage.setItem(OPT_OUT, 'true')
+      storageFailed = storage.getItem(OPT_OUT) !== (value ? null : 'true')
     } catch { /* Stay off until the preference can be saved. */ }
   }
 

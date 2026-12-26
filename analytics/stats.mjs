@@ -40,5 +40,5 @@ if (process.argv.includes('--json')) {
       排名: i + 1, 皮肤: titles.get(skin) ?? skin, 公开编号: skin, 点击: clicks,
     })))
   }
-  console.log('仅含自愿参与的访问。同一页面对同款皮肤只计一次。点击不代表喜欢或安装。')
+  console.log('仅含统计开启期间的访问。同一页面对同款皮肤只计一次。点击不代表喜欢或安装。')
 }

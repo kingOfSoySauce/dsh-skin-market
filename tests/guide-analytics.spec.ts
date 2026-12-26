@@ -28,29 +28,26 @@ beforeEach(() => {
 })
 afterEach(() => vi.unstubAllGlobals())
 
-describe('opt-in guide and skin counters', () => {
-  it('starts off, discards earlier actions and never infers an exposure from an open', () => {
-    const { preferences } = browser()
+describe('guide and skin counters', () => {
+  it('starts enabled without storing a device ID, an enabled state, or any other value', () => {
+    const { preferences, localStorage } = browser()
+    const write = vi.spyOn(localStorage, 'setItem')
+    const remove = vi.spyOn(localStorage, 'removeItem')
     const counter = createGuideCounter(endpoint)
     expect(counter.available).toBe(true)
     expect(counter.blocked).toBe(false)
-    expect(counter.enabled()).toBe(false)
-    counter.count('ink', 'view')
-    counter.count('stars', 'open')
-    counter.skin('before.opt-in')
-    expect(send).not.toHaveBeenCalled()
-    expect(preferences.size).toBe(0)
-    counter.setEnabled(true)
     expect(counter.enabled()).toBe(true)
     expect(send).not.toHaveBeenCalled()
     counter.count('ink', 'open')
     expect(bodies()).toEqual(['ink:open'])
+    expect(preferences.size).toBe(0)
+    expect(write).not.toHaveBeenCalled()
+    expect(remove).not.toHaveBeenCalled()
   })
 
   it('sends separate fixed pairs without cookies, referrer, URL or page data', () => {
     const { preferences } = browser(site + '?guide=ink&q=unrelated&skin=example#panel')
     const counter = createGuideCounter(endpoint)
-    counter.setEnabled(true)
     counter.count('ink', 'view')
     counter.count('ink', 'open')
     counter.skin('Author.Skin_2-beta')
@@ -58,13 +55,12 @@ describe('opt-in guide and skin counters', () => {
       method: 'POST', headers: { 'Content-Type': 'text/plain' }, body,
       credentials: 'omit', referrerPolicy: 'no-referrer', mode: 'cors', keepalive: true, redirect: 'error',
     }]))
-    expect([...preferences]).toEqual([['dsh-skin-market:guide-analytics-enabled', 'true']])
+    expect(preferences.size).toBe(0)
   })
 
   it('allows only the eight guides and two guide events, once each per page', () => {
     browser()
     const counter = createGuideCounter(endpoint)
-    counter.setEnabled(true)
     for (const id of ['', 'code:open', 'retro ', 'Ink', '__proto__', 'skin', 'unknown']) counter.count(id, 'open')
     for (const event of ['detail', 'install', 'skin', 'other']) counter.count('stars', event as GuideEvent)
     expect(send).not.toHaveBeenCalled()
@@ -81,7 +77,6 @@ describe('opt-in guide and skin counters', () => {
   it('accepts only bounded ASCII skin IDs, counted once regardless of the entry point', () => {
     browser()
     const counter = createGuideCounter(endpoint)
-    counter.setEnabled(true)
     for (const id of ['', 'a'.repeat(97), 'a/b', 'bad:pair', 'url?query', 'two words', '  a', 'a\n', '皮肤', undefined]) {
       counter.skin(id as string)
     }
@@ -95,29 +90,35 @@ describe('opt-in guide and skin counters', () => {
     expect(bodies().at(-1)).toBe('skin:x')
   })
 
-  it('does not treat older preferences or malformed values as permission', () => {
+  it('preserves an earlier explicit opt-out until the user enables counting again', () => {
     const { preferences } = browser()
-    preferences.set('dsh-skin-market:guide-analytics-disabled', 'false')
-    preferences.set('dsh-skin-market:guide-analytics-enabled', '1')
+    preferences.set('dsh-skin-market:guide-analytics-disabled', 'true')
     const counter = createGuideCounter(endpoint)
     expect(counter.enabled()).toBe(false)
+    counter.count('stars', 'view')
+    counter.count('stars', 'open')
     counter.skin('example')
+    counter.setEnabled(true)
     expect(send).not.toHaveBeenCalled()
+    expect(preferences.size).toBe(0)
+    counter.skin('example')
+    expect(bodies()).toEqual(['skin:example'])
   })
 
   it('honors revocation across tabs, without replaying or recounting actions on re-enable', () => {
     const { preferences } = browser()
     const counter = createGuideCounter(endpoint)
-    counter.setEnabled(true)
     counter.skin('seen')
     const other = createGuideCounter(endpoint)
     expect(other.enabled()).toBe(true)
     other.setEnabled(false)
     expect(counter.enabled()).toBe(false)
-    expect(preferences.size).toBe(0)
+    expect([...preferences]).toEqual([['dsh-skin-market:guide-analytics-disabled', 'true']])
     counter.count('retro', 'view')
+    counter.count('stars', 'open')
     counter.skin('not-counted')
     counter.setEnabled(true)
+    expect(preferences.size).toBe(0)
     counter.skin('seen')
     counter.count('retro', 'open')
     expect(bodies()).toEqual(['skin:seen', 'retro:open'])
@@ -143,10 +144,10 @@ describe('opt-in guide and skin counters', () => {
     expect(send).not.toHaveBeenCalled()
   })
 
-  it.each(['doNotTrack', 'msDoNotTrack', 'globalPrivacyControl'] as const)('honors %s over both stored and attempted opt-in', key => {
+  it.each(['doNotTrack', 'msDoNotTrack', 'globalPrivacyControl'] as const)('honors %s over both default and manual enabling', key => {
     const { navigator } = browser()
     const counter = createGuideCounter(endpoint)
-    counter.setEnabled(true)
+    expect(counter.enabled()).toBe(true)
     if (key === 'globalPrivacyControl') navigator.globalPrivacyControl = true
     else navigator[key] = '1'
     expect(counter.available).toBe(true)
@@ -172,9 +173,9 @@ describe('opt-in guide and skin counters', () => {
   it.each(['getItem', 'setItem', 'removeItem'] as const)('fails closed on a storage.%s exception', method => {
     const { localStorage } = browser()
     const counter = createGuideCounter(endpoint)
-    if (method === 'removeItem') counter.setEnabled(true)
+    if (method === 'removeItem') counter.setEnabled(false)
     localStorage[method] = () => { throw new Error('denied') }
-    counter.setEnabled(method !== 'removeItem')
+    if (method !== 'getItem') counter.setEnabled(method === 'removeItem')
     expect(counter.enabled()).toBe(false)
     counter.skin('example')
     expect(send).not.toHaveBeenCalled()
@@ -183,8 +184,7 @@ describe('opt-in guide and skin counters', () => {
   it('stops locally when storage silently ignores a revocation', () => {
     const { localStorage } = browser()
     const counter = createGuideCounter(endpoint)
-    counter.setEnabled(true)
-    localStorage.removeItem = () => {}
+    localStorage.setItem = () => {}
     counter.setEnabled(false)
     expect(counter.enabled()).toBe(false)
     counter.count('stars', 'open')
@@ -194,7 +194,6 @@ describe('opt-in guide and skin counters', () => {
   it('silently ignores thrown and rejected requests without retry loops', async () => {
     browser()
     const counter = createGuideCounter(endpoint)
-    counter.setEnabled(true)
     send.mockImplementationOnce(() => { throw new Error('blocked') }).mockRejectedValueOnce(new Error('offline'))
     counter.count('glass', 'open')
     counter.skin('example')

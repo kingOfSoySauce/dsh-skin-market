@@ -7,7 +7,7 @@ import { localizedSkinName } from '../messages.ts'
 import { useSitePreferences } from '../preferences.tsx'
 import { useCarouselTimer } from '../useCarouselTimer.ts'
 import type { GuideCounter } from '../guide-analytics.ts'
-import { GuidePrivacy, useGuideViews } from './guide-statistics.tsx'
+import { useGuideViews } from './guide-statistics.tsx'
 import './picks-link.css'
 import './new-themes.css'
 
@@ -142,8 +142,6 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
   const { language } = useSitePreferences()
   const lang = language === 'zh' ? 0 : 1
   const [panel, setPanel] = useState<'directory' | 'collection' | 'more' | null>(null)
-  const [privacyOpen, setPrivacyOpen] = useState(false)
-  const privacyId = useId()
   const directoryButton = useRef<HTMLButtonElement>(null)
   const toggle = useRef<HTMLButtonElement>(null)
   const [direction, setDirection] = useState(0)
@@ -192,7 +190,7 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
     counter?.count(id, 'open')
   }
   useGuideViews(section, counter,
-    !visible || detailOpen || privacyOpen ? null : directory ? 'directory' : expanded ? null : 'card',
+    !visible || detailOpen ? null : directory ? 'directory' : expanded ? null : 'card',
     current?.id, all)
   useEffect(() => {
     // Opening a modal can move the pointer to its backdrop without a
@@ -213,7 +211,7 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
     coverSaved.current = true
     try { window.localStorage.setItem(COVER_KEY, current.id) } catch { /* Keep rotating in this tab. */ }
   }, [current, hidden, detailOpen])
-  const autoplay = visible && available.length > 1 && inView && !expanded && !privacyOpen && !detailOpen && !hovered && !focused && !touching
+  const autoplay = visible && available.length > 1 && inView && !expanded && !detailOpen && !hovered && !focused && !touching
   useCarouselTimer(autoplay, current?.id ?? '', () => {
     setDirection(1)
     setActive(available[(index + 1) % available.length]!.id)
@@ -294,16 +292,11 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
         {available.map((guide, i) => <button type="button" className="sort-option" key={guide.id} aria-pressed={current.id === guide.id}
           onClick={() => change(i)}>{guide.label[lang]}</button>)}
       </div>
-      {counter?.available && <button type="button" className="sort-option guide-info" aria-expanded={privacyOpen}
-        aria-controls={privacyId} onClick={() => setPrivacyOpen(open => !open)}>
-        {lang ? 'Privacy' : '统计与隐私'}
-      </button>}
       {all.length > 1 && <button type="button" className="sort-option guide-all" ref={directoryButton} aria-haspopup="dialog"
-        aria-expanded={directory || collection} onClick={() => { setPrivacyOpen(false); setPanel('directory') }}>
+        aria-expanded={directory || collection} onClick={() => setPanel('directory')}>
         <SquaresFour size={15} aria-hidden="true" />{lang ? 'All guides' : '全部专题'}
       </button>}
     </div>
-    {counter?.available && <div hidden={!privacyOpen} id={privacyId}><GuidePrivacy counter={counter} /></div>}
     <span aria-live={autoplay ? 'off' : 'polite'} className="visually-hidden">{current.label[lang]} · {current.title[lang]}</span>
     <div className="guide-deck" data-direction={direction} data-stacked={available.length > 1}
       onPointerDown={() => { swiped.current = false }}
