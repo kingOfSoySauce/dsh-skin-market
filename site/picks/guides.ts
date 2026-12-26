@@ -14,6 +14,8 @@ export interface Guide {
   title: Copy
   advice: Copy
   fallbackAdvice?: Copy
+  /** Short display names for the compact guide cover, keyed by catalog ID. */
+  coverNames?: Record<string, Copy>
   choices: [Choice, Choice, Choice]
   reserves: Choice[]
   /** Explicit picks for visual themes. Older guides use their catalog matcher. */
@@ -26,21 +28,26 @@ export interface ResolvedGuide<T extends CatalogSkin> extends Guide {
 
 export const guides = [...newGuides, ...classics]
 
-// Removing an id from this rotation keeps its directory entry and shared links.
-// The first four eligible guides are on the home page. Advance one slot per fortnight.
-const rotation = ['stars', 'ink', 'comic', 'glass', 'bubble', 'code', 'retro', 'industrial']
+// The directory is independent of the home page. Append one approved guide
+// per fortnight, or null to hold a slot. Never rotate back to the start.
 const firstDay = Date.parse('2026-12-26T00:00:00+08:00')
 const fortnight = 14 * 86400000
-const slots = 4
+const opening = ['glass', 'code', 'retro', 'industrial']
+const schedule: (string | null)[] = [
+  'stars', // 2027-01-09
+  'ink',   // 2027-01-23
+]
 
 export function homeGuides<T extends { id: string }>(all: T[], now: number, requested: string | null) {
   const byId = new Map(all.map(guide => [guide.id, guide]))
-  const eligible = rotation.flatMap(id => byId.get(id) ?? [])
-  const start = eligible.length > slots ? Math.max(0, Math.floor((now - firstDay) / fortnight)) % eligible.length : 0
-  const deck = [...eligible.slice(start), ...eligible.slice(0, start)].slice(0, slots)
+  const elapsed = Math.max(0, Math.floor((now - firstDay) / fortnight))
+  // Apply the date cutoff before checking images. A missing cover can keep
+  // an earlier guide on display but cannot advance a future release.
+  const released = [...opening, ...schedule.slice(0, elapsed)]
+  const deck = released.flatMap(id => id === null ? [] : byId.get(id) ?? []).slice(-opening.length)
   const selected = requested && byId.get(requested)
   if (selected && !deck.includes(selected)) {
-    if (deck.length === slots) deck.pop()
+    if (deck.length === opening.length) deck.pop()
     deck.push(selected)
   }
   return deck

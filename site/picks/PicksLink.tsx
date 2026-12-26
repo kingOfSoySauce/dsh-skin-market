@@ -20,7 +20,7 @@ interface PicksProps<T extends CatalogSkin> {
 
 function GuideDirectory<T extends CatalogSkin>({ all, active, preview, select, dismiss }: {
   all: ResolvedGuide<T>[]
-  active: string
+  active: string | undefined
   preview: PicksProps<T>['preview']
   select: (id: string) => void
   dismiss: () => void
@@ -178,13 +178,14 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
   const related = useMemo(() => current ? moreSkins(skins, current, unavailable) : [], [skins, current, unavailable])
   const directory = panel === 'directory'
   const collection = panel === 'collection'
-  const expanded = !!current && !hidden && (directory || collection || (panel === 'more' && related.length > 0))
+  const visible = !hidden && all.length > 0
+  const hasList = !!current && (collection || (panel === 'more' && related.length > 0))
+  const expanded = visible && (directory || hasList)
   const section = useRef<HTMLElement>(null)
   const [inView, setInView] = useState(true)
   const [hovered, setHovered] = useState(false)
   const [focused, setFocused] = useState(false)
   const [touching, setTouching] = useState(false)
-  const visible = !hidden && !!current
   const openTopic = (id: string) => {
     counter?.count(id, 'view')
     counter?.count(id, 'open')
@@ -222,8 +223,8 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
     return () => onListChange(false)
   }, [expanded, onListChange])
   useEffect(() => {
-    if (hidden || !current || (!directory && active && current.id !== active)) setPanel(null)
-  }, [current, active, hidden, directory])
+    if (!visible || (!directory && active && current?.id !== active)) setPanel(null)
+  }, [current, active, visible, directory])
   const wrap = (target: number) => (target + available.length) % available.length
   const selectGuide = (id: string) => {
     setActive(id)
@@ -241,7 +242,7 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
     selectGuide(available[wrap(target)]!.id)
   }
 
-  if (!current || hidden) return null
+  if (!visible) return null
   const renderSide = (step: -1 | 1) => {
     const neighbor = available[wrap(index + step)]!
     const next = step === 1
@@ -281,7 +282,7 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
     onTouchCancel={() => setTouching(false)}>
     <div className="picks-top">
       <span>{lang ? 'Skin guides' : '选款指南'}</span>
-      <div role="group" aria-label={lang ? 'Choose a guide' : '选择专题'} onKeyDown={event => {
+      {current && <div role="group" aria-label={lang ? 'Choose a guide' : '选择专题'} onKeyDown={event => {
         if (event.altKey || event.metaKey || event.ctrlKey || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return
         event.preventDefault()
         const buttons = [...event.currentTarget.querySelectorAll('button')]
@@ -291,14 +292,15 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
       }}>
         {available.map((guide, i) => <button type="button" className="sort-option" key={guide.id} aria-pressed={current.id === guide.id}
           onClick={() => change(i)}>{guide.label[lang]}</button>)}
-      </div>
-      {all.length > 1 && <button type="button" className="sort-option guide-all" ref={directoryButton} aria-haspopup="dialog"
+      </div>}
+      {(!current || all.length > 1) && <button type="button" className="sort-option guide-all" ref={directoryButton} aria-haspopup="dialog"
         aria-expanded={directory || collection} onClick={() => setPanel('directory')}>
         <SquaresFour size={15} aria-hidden="true" />{lang ? 'All guides' : '全部专题'}
       </button>}
     </div>
-    <span aria-live={autoplay ? 'off' : 'polite'} className="visually-hidden">{current.label[lang]} · {current.title[lang]}</span>
-    <div className="guide-deck" data-direction={direction} data-stacked={available.length > 1}
+    {current && <span aria-live={autoplay ? 'off' : 'polite'} className="visually-hidden">{current.label[lang]} · {current.title[lang]}</span>}
+    {current && <div className="guide-deck" data-direction={direction} data-stacked={available.length > 1}
+      data-illustrated={available.some(guide => guide.id === 'stars' || guide.id === 'ink')}
       onPointerDown={() => { swiped.current = false }}
       onTouchStart={event => {
         const first = event.touches[0]
@@ -327,20 +329,20 @@ export function PicksLink<T extends CatalogSkin>({ skins, onOpen, preview, detai
         </div>
         {current.entries.map(({ skin, caption, shot }) => <button type="button" key={skin.id} onClick={() => onOpen(skin.id, current.id)}>
           <span className="guide-photo" data-skin-id={skin.id}>{coverPreview(skin, shot)}</span>
-          <strong>{localizedSkinName(skin, language)} <ArrowUpRight size={14} aria-hidden="true" /></strong>
+          <strong>{current.coverNames?.[skin.id]?.[lang] ?? localizedSkinName(skin, language)} <ArrowUpRight size={14} aria-hidden="true" /></strong>
           <small>{caption[lang]}</small>
         </button>)}
       </div>
       {available.length > 1 && renderSide(1)}
-    </div>
-    {expanded && directory && !detailOpen && <GuideDirectory all={all} active={current.id} preview={coverPreview}
+    </div>}
+    {expanded && directory && !detailOpen && <GuideDirectory all={all} active={current?.id} preview={coverPreview}
       select={id => {
         openTopic(id)
         setGuest(id)
         selectGuide(id)
         setPanel('collection')
       }} dismiss={dismiss} />}
-    {expanded && !directory && <GuideList key={current.id} guide={current}
+    {expanded && current && !directory && <GuideList key={current.id} guide={current}
       skins={collection ? [...current.entries.map(entry => entry.skin), ...related] : related}
       preview={preview} onOpen={onOpen} detailOpen={detailOpen} dismiss={dismiss}
       back={collection ? () => setPanel('directory') : undefined} />}

@@ -4,12 +4,14 @@ export const newGuides: Guide[] = [
   {
     id: 'stars',
     label: ['星空', 'Stars'],
-    title: ['从点点星光到整片银河', 'Where do the stars shine?'],
-    advice: ['读长文，选星光散在四周的。喜欢看满屏星云，先试试深色壁纸上的白字够不够清楚。', 'For long reads, look for light around the edges. For a striking start screen, try a sky with stronger contrast.'],
+    title: ['从点点星光到整片银河', 'Stars to galaxies'],
+    advice: ['喜欢暗一点，选细线星座。\n想看满屏银河，试试 Nebula Core。', 'For faint stars, try Starry Sky. For a galaxy, try Nebula Core.'],
+    fallbackAdvice: ['看看星光落在角落，还是铺满了整片夜空。', 'Compare a few lights at the edges with a sky full of stars.'],
+    coverNames: { 'sayzwx.dsh-xingkong-theme': ['Nebula Core', 'Nebula Core'] },
     choices: [
-      ['nektropy.dsh-starry-sky-theme', '星点微闪，细线勾出星座', 'Faint constellations', 'home.png'],
-      ['sayzwx.dsh-xingkong-theme', '深空与黎明，明暗各一张壁纸', 'Deep space or dawn', 'dark.jpg'],
-      ['xmnathan.dsh-skin-galactic-opera', '行星分居两角，中间留给对话', 'Planets at the edges', 'home.png'],
+      ['nektropy.dsh-starry-sky-theme', '细线连起微光', 'Fine star lines', 'home.png'],
+      ['xmnathan.dsh-skin-galactic-opera', '行星悬在右上角', 'Planets in the upper right', 'home.png'],
+      ['sayzwx.dsh-xingkong-theme', '银河斜过夜空', 'A sweep of the Milky Way', 'dark.jpg'],
     ],
     reserves: [
       ['longgege-cd.dsh-skin-pixel-anime', '像素星空配五套明暗色板', 'Pixel stars with five palettes', '1.jpg'],
@@ -26,12 +28,13 @@ export const newGuides: Guide[] = [
   {
     id: 'ink',
     label: ['东方留白', 'Ink & paper'],
-    title: ['给正文留多少空白？', 'How much room for text?'],
-    advice: ['喜欢纸张的素净，先看底色和字体。想多一点景致，留意画面最浓的一笔落在正文里还是页边。', 'Start with the type and paper color. For painted scenes, check how much art sits behind the text.'],
+    title: ['一纸山水，浓淡之间', 'Ink in light and shade'],
+    advice: ['喜欢素净的纸面，选宋律。\n想看水波荡开，试试锦鲤池塘。', 'Choose Songgrid for a quiet paper backdrop. Tap the water in Koi Pond to see ripples.'],
+    fallbackAdvice: ['从淡墨到浓墨，看看喜欢哪一种纸上风景。', 'Compare delicate washes with bold strokes of ink.'],
     choices: [
-      ['yefengliu1.dsh-theme-songgrid', '宣纸底色，天青点出选中项', 'Celadon on paper', 'xuanzhi.png'],
-      ['luckzhangfengbo.dsh-web-theme', '烟雨江南，壁纸浓淡可调', 'Adjustable ink wash', 'jiangnan-hero.png'],
-      ['kogisune.dsh-skin-koi-pond', '点一下，荷叶间泛起涟漪', 'Tap for ripples', 'light.png'],
+      ['yefengliu1.dsh-theme-songgrid', '远山淡如烟', 'Hills in the mist', 'xuanzhi.png'],
+      ['kogisune.dsh-skin-koi-pond', '点水起涟漪', 'Tap for ripples', 'light.png'],
+      ['luckzhangfengbo.dsh-web-theme', '月下侠客入画', 'A warrior in moonlight', 'pine-hero.png'],
     ],
     reserves: [
       ['cngtn.dsh.cngtn.pond', '纸上游着能投喂的字符锦鲤', 'Feed the koi drawn in text characters', 'home.gif'],

@@ -105,21 +105,59 @@ describe('homepage skin guides', () => {
     expect(resolve([third, spare, { ...last, screenshots: [] }])).toBeUndefined()
   })
 
-  it('limits rotation to four, changes one guide per fortnight and honors off-rotation links', () => {
-    const at = Date.parse('2026-12-26T00:00:00+08:00')
+  it('introduces one scheduled guide at Shanghai midnight every fortnight and holds the last lineup', () => {
     const all = resolveGuides(complete, new Set())
-    const period = 14 * 86400000
     expect(all).toHaveLength(8)
-    const start = homeGuides(all, at, null)
-    expect(start).toHaveLength(4)
-    expect(homeGuides(all, at + period - 1, null)).toEqual(start)
-    const next = homeGuides(all, at + period, null)
-    expect(next.slice(0, 3)).toEqual(start.slice(1))
-    expect(start).not.toContain(next[3])
-    expect(homeGuides(all, at + period * 8, null)).toEqual(start)
-    expect(homeGuides(all, at, 'retro').map(g => g.id)).toEqual(['stars', 'ink', 'comic', 'retro'])
-    expect(homeGuides(all, at, 'unknown')).toEqual(start)
-    expect(homeGuides(all.filter(g => g.id !== 'ink'), at, null)).toHaveLength(4)
+    const lineup = (date: string) => homeGuides(all, Date.parse(date), null).map(g => g.id)
+    const initial = ['glass', 'code', 'retro', 'industrial']
+    const second = ['code', 'retro', 'industrial', 'stars']
+    const final = ['retro', 'industrial', 'stars', 'ink']
+    expect(lineup('2026-12-26T00:00:00+08:00')).toEqual(initial)
+    expect(lineup('2027-01-08T15:59:59.999Z')).toEqual(initial)
+    expect(lineup('2027-01-08T16:00:00Z')).toEqual(second)
+    expect(lineup('2027-01-22T15:59:59.999Z')).toEqual(second)
+    expect(lineup('2027-01-22T16:00:00Z')).toEqual(final)
+    expect(lineup('2030-01-01T00:00:00+08:00')).toEqual(final)
+  })
+
+  it('never borrows a future or directory-only guide when covers are unavailable', () => {
+    const missing = (id: string) => {
+      const guide = [...guides, ...newGuides].find(item => item.id === id)!
+      return resolveGuides(complete, new Set(guide.choices.map(([skinId]) => skinId)))
+    }
+    const start = Date.parse('2026-12-26T12:00:00+08:00')
+    const january = Date.parse('2027-01-09T12:00:00+08:00')
+    expect(homeGuides(missing('glass'), start, null).map(g => g.id)).toEqual(['code', 'retro', 'industrial'])
+    expect(homeGuides(missing('stars'), january, null).map(g => g.id)).toEqual(['glass', 'code', 'retro', 'industrial'])
+    expect(homeGuides(missing('retro'), january, null).map(g => g.id)).toEqual(['glass', 'code', 'industrial', 'stars'])
+  })
+
+  it('allows old and off-schedule links without changing the regular lineup', () => {
+    const all = resolveGuides(complete, new Set())
+    const at = Date.parse('2027-01-23T00:00:00+08:00')
+    const linked = (id: string | null) => homeGuides(all, at, id).map(g => g.id)
+    for (const id of ['glass', 'code', 'comic', 'bubble']) {
+      expect(linked(id)).toEqual(['retro', 'industrial', 'stars', id])
+    }
+    expect(linked('unknown')).toEqual(['retro', 'industrial', 'stars', 'ink'])
+    expect(linked('stars')).toEqual(linked(null))
+  })
+
+  it('keeps the directory accessible when only an unscheduled guide has usable covers', () => {
+    const comic = newGuides.find(g => g.id === 'comic')!
+    const skins = comic.choices.map(pick)
+    const all = resolveGuides(skins, new Set())
+    expect(homeGuides(all, Date.now(), null)).toEqual([])
+    const { container } = render(<PicksLink skins={skins} onOpen={vi.fn()} preview={() => null} />)
+    expect(container.querySelector('.guide[data-guide]')).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: '全部专题' }))
+    const directory = within(screen.getByRole('dialog', { name: '全部专题' }))
+    fireEvent.click(directory.getByRole('button', { name: /漫画贴纸/ }))
+    expect(new URLSearchParams(window.location.search).get('guide')).toBe('comic')
+    const list = within(screen.getByRole('dialog', { name: '漫画贴纸' }))
+    expect(list.getAllByRole('listitem')).toHaveLength(3)
+    fireEvent.click(list.getByRole('button', { name: '关闭' }))
+    expect(container.querySelector('.guide[data-guide]')?.getAttribute('data-guide')).toBe('comic')
   })
 
   it.each(newGuides)('keeps the curated $id collection on topic and removes promoted reserves', guide => {
@@ -157,7 +195,7 @@ describe('homepage skin guides', () => {
     const directory = within(screen.getByRole('dialog', { name: '全部专题' }))
     expect(directory.getAllByRole('button', { name: /.+/ })).toHaveLength(9)
     act(() => vi.advanceTimersByTime(14000))
-    expect(tabs.getByRole('button', { pressed: true }).textContent).toBe('星空')
+    expect(tabs.getByRole('button', { pressed: true }).textContent).toBe('玻璃与壁纸')
     fireEvent.click(directory.getByRole('button', { name: /聊天气泡/ }))
     expect(window.location.search).toBe('?sort=latest&style=glass&guide=bubble')
     expect(window.location.hash).toBe('#picks')

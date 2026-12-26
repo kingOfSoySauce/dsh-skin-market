@@ -27,99 +27,115 @@
   background: var(--guide-rule);
 }
 
-/* A sparse night sky. The small constellation sits behind the copy. */
+/* The two illustrated covers keep the landscape away from the previews. */
 .guide-theme[data-guide=stars] {
-  --guide-ground: #10162f;
-  --guide-ink: #f5f6ff;
-  --guide-muted: #cbd4ef;
-  --guide-accent: #c7e4ff;
+  --guide-ground: #091324;
+  --guide-ink: #fbfaf6;
+  --guide-muted: #bdcde0;
+  --guide-accent: #edd5ac;
   --guide-rule: #9fb5ff38;
   --guide-hover: #90acff14;
-  --guide-art:
-    radial-gradient(circle, #fff9 .7px, transparent 1.3px) 8px 7px / 109px 79px,
-    radial-gradient(circle, #c6e6ff8c .55px, transparent 1px) 28px 8px / 61px 43px,
-    radial-gradient(circle, #dcd7ff59 .7px, transparent 1.4px) 11px 26px / 73px 67px,
-    radial-gradient(ellipse 54% 130% at 32% 115%, #474987ab, transparent 80%),
-    radial-gradient(ellipse 50% 110% at 98% -15%, #2d4c86ba, transparent 82%),
-    linear-gradient(118deg, #10142c, #191d43 60%, #101930);
+  --guide-art: none;
+  --scene: url('./art/horizon.svg');
 }
-.guide[data-guide=stars]::before {
-  content: '';
-  position: absolute;
-  pointer-events: none;
-  z-index: -1;
-  bottom: 3px;
-  left: 12%;
-  width: 136px;
-  height: 48px;
-  --ray: transparent calc(50% - .6px), #becdff6b 50%, transparent calc(50% + .6px);
-  background:
-    radial-gradient(circle at 5px 40px, #fff 1px, transparent 2px),
-    radial-gradient(circle at 42px 15px, #fff 1px, #9ecbff66 2px, transparent 6px),
-    radial-gradient(circle at 77px 27px, #cfdeff 1px, transparent 2px),
-    radial-gradient(circle at 101px 8px, #fff 1px, transparent 2px),
-    radial-gradient(circle at 130px 22px, #cfdeff 1px, transparent 2px),
-    linear-gradient(to bottom right, var(--ray)) 5px 15px / 37px 25px no-repeat,
-    linear-gradient(to top right, var(--ray)) 42px 15px / 35px 12px no-repeat,
-    linear-gradient(to bottom right, var(--ray)) 77px 8px / 24px 19px no-repeat,
-    linear-gradient(to top right, var(--ray)) 101px 8px / 29px 14px no-repeat;
-}
-.guide-theme[data-guide=stars] .guide-photo { box-shadow: 0 4px 14px #04082070, 0 0 0 1px #b9caff47; }
-
-/* Rice paper, distant ridges and a small vermilion seal. */
 .guide-theme[data-guide=ink] {
-  --guide-ground: #f6f3e9;
-  --guide-ink: #1c3736;
-  --guide-muted: #405551;
-  --guide-accent: #9d3524;
+  --guide-ground: #faf7ef;
+  --guide-ink: #252b27;
+  --guide-muted: #505952;
+  --guide-accent: #9e3320;
   --guide-rule: #3a645b38;
   --guide-hover: #467a680e;
-  --ridge: #417e741e;
-  --guide-art:
-    repeating-linear-gradient(12deg, #83673906 0 1px, transparent 1px 4px),
-    radial-gradient(ellipse 66% 90% at 9% 109%, #609b8a2e, transparent 87%),
-    radial-gradient(ellipse 45% 120% at 100% 0%, #95bcb92b, transparent);
+  --guide-art: url('./art/paper.svg');
+  --scene: url('./art/landscape.svg');
 }
 :root[data-theme=dark] .guide-theme[data-guide=ink] {
-  --guide-ground: #192d2d;
+  --guide-ground: #182b2a;
   --guide-ink: #f6f2dc;
   --guide-muted: #ceded4;
   --guide-accent: #ffb296;
   --guide-rule: #a3cfc134;
   --guide-hover: #9ccab714;
-  --ridge: #8ac3b423;
+}
+:root[data-theme=dark] :is(.guide, .guide-cover)[data-guide=ink]::before {
+  filter: brightness(1.75) saturate(.75);
 }
 .guide-theme[data-guide=ink] :is(.guide-copy h2, header h2, .guide-cover-title),
 .guide-cover[data-guide=ink] > strong {
   font-family: 'Songti SC', 'STSong', 'Noto Serif CJK SC', Georgia, serif;
-  letter-spacing: .025em;
+  letter-spacing: .04em;
 }
-.guide[data-guide=ink]::before {
+.guide[data-guide=ink] { border-radius: 8px; }
+.guide-theme[data-guide=ink] .guide-photo { border-radius: 4px; box-shadow: 0 0 0 1px #2c382625; }
+.guide-theme[data-guide=ink] .guide-photo::after { border: 0; }
+.guide-theme[data-guide=stars] .guide-photo { border-radius: 8px; box-shadow: 0 1px 4px #0209184d; }
+.guide-theme[data-guide=stars] .guide-photo img { object-position: 50% 20%; }
+.guide-theme[data-guide=ink] .guide-photo img { object-position: center 25%; }
+.guide-theme .guide-photo[data-skin-id="xmnathan.dsh-skin-galactic-opera"] img { object-position: 96% top; }
+
+.guide-cover:is([data-guide=stars], [data-guide=ink]) {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+:is(.guide, .guide-cover):is([data-guide=stars], [data-guide=ink])::before {
   content: '';
   position: absolute;
-  pointer-events: none;
   z-index: -1;
-  inset: 59% 0 0;
-  background: linear-gradient(var(--ridge), transparent 145%);
-  clip-path: polygon(0 41%, 3% 19%, 5% 33%, 7% 28%, 10% 46%, 13% 50%, 18% 70%,
-    22% 53%, 24% 41%, 26% 45%, 32% 8%, 36% 29%, 39% 16%, 44% 48%, 51% 69%,
-    57% 53%, 63% 68%, 73% 32%, 77% 46%, 83% 20%, 87% 36%, 96% 8%, 100% 29%, 100% 100%, 0 100%);
+  pointer-events: none;
+  background: var(--scene) left bottom / contain no-repeat;
 }
-.guide-theme[data-guide=ink] :is(.guide-copy h2, header h2)::after,
-.guide-cover[data-guide=ink] > strong::after {
-  content: '';
-  display: inline-block;
-  width: .59em;
-  height: .78em;
-  margin-inline-start: .4em;
-  vertical-align: -.015em;
-  border-radius: 2px;
-  box-shadow: inset 0 0 0 1px #bd4936;
-  background: linear-gradient(#fff4de, #fff4de) center / 1px 100% no-repeat,
-    repeating-linear-gradient(#bb432f 0 3px, #fff4de 3px 4px);
-  transform: rotate(-5deg);
+.guide-cover:is([data-guide=stars], [data-guide=ink])::before {
+  inset: 0 0 auto auto;
+  width: 50%;
+  height: 52%;
+  background-position: right bottom;
+  mask-image: linear-gradient(90deg, transparent, #000 55%);
 }
-.guide-theme[data-guide=ink] .guide-photo { border-radius: 4px; box-shadow: 0 2px 5px #162f2926; }
+.guide:is([data-guide=stars], [data-guide=ink]) .guide-copy p { white-space: pre-line; }
+.guide:is([data-guide=stars], [data-guide=ink]) .guide-photo { aspect-ratio: 1.96; }
+@media (min-width: 991px) {
+  .guide-deck[data-illustrated=true] .guide { min-height: 198px; }
+  .guide:is([data-guide=stars], [data-guide=ink]) {
+    grid-template-columns: minmax(0, 1.28fr) repeat(3, minmax(0, 1fr));
+    padding-inline: 21px;
+  }
+  .guide:is([data-guide=stars], [data-guide=ink])::before {
+    inset: 0 auto 0 0;
+    width: 33%;
+    mask-image: linear-gradient(90deg, #000 68%, transparent 94%);
+  }
+  .guide:is([data-guide=stars], [data-guide=ink]) .guide-copy {
+    align-self: start;
+    padding: 7px 12px 0 4px;
+  }
+  .guide:is([data-guide=stars], [data-guide=ink]) .guide-copy h2 {
+    font-size: clamp(18px, 1.7vw, 22px);
+    margin-bottom: 9px;
+  }
+  .guide[data-guide=ink] .guide-copy h2 { letter-spacing: .08em; }
+  .guide:is([data-guide=stars], [data-guide=ink]) .guide-toggle { margin-top: 10px; }
+}
+@media (max-width: 990px) {
+  .guide:is([data-guide=stars], [data-guide=ink])::before {
+    inset: 0 0 auto;
+    height: 127px;
+    background-position: right bottom;
+    mask-image: linear-gradient(90deg, transparent 45%, #000 86%);
+  }
+  .guide:is([data-guide=stars], [data-guide=ink]) .guide-copy p {
+    min-height: 60px;
+    padding-right: min(26%, 180px);
+  }
+}
+@media (max-width: 600px) {
+  .guide:is([data-guide=stars], [data-guide=ink]) { gap: 10px 7px; padding: 11px 10px 13px; }
+  .guide:is([data-guide=stars], [data-guide=ink]) .guide-copy { gap: 5px 7px; }
+  .guide:is([data-guide=stars], [data-guide=ink]) .guide-copy h2 { font-size: 16px; }
+  .guide[data-guide=ink]::before { background-position: calc(100% + 36px) bottom; }
+  .guide:is([data-guide=stars], [data-guide=ink]) .guide-photo { aspect-ratio: 1.32; border-radius: 5px; }
+  .guide:is([data-guide=stars], [data-guide=ink]) button strong { letter-spacing: -.015em; }
+  .guide:is([data-guide=stars], [data-guide=ink]) .guide-photo:not([data-skin-id="xmnathan.dsh-skin-galactic-opera"]) img { object-position: 60% 50%; }
+}
 
 /* Flat inked edges and a halftone print in the margins. */
 .guide-theme[data-guide=comic] {
@@ -218,8 +234,4 @@
 .guide-side:is(:hover, :focus-visible) .guide-sheet:is([data-guide=ink], [data-guide=comic], [data-guide=bubble]) { opacity: .86; }
 @media (max-width: 990px) {
   .guide[data-guide=bubble]::before { display: none; }
-  .guide[data-guide=stars]::before { left: auto; right: 5%; bottom: -8px; opacity: .5; }
-}
-@media (max-width: 420px) {
-  .guide[data-guide=ink] .guide-copy h2::after { display: none; }
 }
