@@ -32,20 +32,19 @@ screenshots:
   - https://raw.githubusercontent.com/hakudi-a/Eva_dsh_Asuka_Rei/8f13154f311a145b895f56a606f36b90193f75d0/assets/screenshot-light.png
 listScreenshot: https://raw.githubusercontent.com/hakudi-a/Eva_dsh_Asuka_Rei/8f13154f311a145b895f56a606f36b90193f75d0/assets/screenshot-dark.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: improve
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
     topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - DSH 兼容范围待核对：保留的市场范围 >=0.2.2-rc.1 || 0.2.2-rc.3 未被本次检测范围 >=0.3.0-rc.4 <0.4.0-0 完全覆盖（固定版本 26fb3ca7cacad33f2c5419e459a26a50fa51d08d）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
     commit: 26fb3ca7cacad33f2c5419e459a26a50fa51d08d
     packageVersion: 1.1.0
@@ -58,9 +57,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
+starsSnapshot: 1
 featuredRank: 1560
 releaseUpdatedAt: 2026-12-22T19:08:22.078Z
-metadataUpdatedAt: 2026-12-22T19:08:22.078Z
-starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-22T19:08:22.078Z
+metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+starsUpdatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-25T18:40:32.049Z

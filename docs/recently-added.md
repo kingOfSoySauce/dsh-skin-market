@@ -10822,17 +10822,6 @@ GitHub：[xiaoqiezi-china/dsh-music-player](https://github.com/xiaoqiezi-china/d
 
 <img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/xiaoqiezi-china__dsh-music-player/6213deadd7323647dd32134d8fe67c520d1c171b/home.png" width="60%" alt="dsh-music-player-xiaoqiez">
 
-<!-- dsh-auto-entry:xuelin632.dsh-aris-glass -->
-### 2026-12-11 · dsh-aris-glass
-
-作者：xuelin632
-
-DSH 液态玻璃插件：给助手（爱丽丝）的消息、左侧栏（会话列表与插件/任务看板等面板行）以及标题栏菜单加一层毛玻璃底色。纯客户端插件，只注入样式表，不改动官方代码。
-
-GitHub：[xuelin632/dsh-aris-glass](https://github.com/xuelin632/dsh-aris-glass)
-
-<img src="https://kingofsoysauce.github.io/dsh-skin-market/skin-screenshots/xuelin632__dsh-aris-glass/f863114140e590d9b68f73d877c5a652d21dc098/home.png" width="60%" alt="dsh-aris-glass">
-
 <!-- dsh-auto-entry:xxue-z.deepseek-harness-skin -->
 ### 2026-12-11 · deepseek-harness-skin
 
@@ -12797,17 +12786,6 @@ GitHub：[weibaohui/dsh-matrix](https://github.com/weibaohui/dsh-matrix)
 GitHub：[xjg12345/DeepSeek-Harness-Bocchi-UI](https://github.com/xjg12345/DeepSeek-Harness-Bocchi-UI)
 
 <img src="https://raw.githubusercontent.com/xjg12345/DeepSeek-Harness-Bocchi-UI/8db16c00422d89451a045b6887c9bffa75ba5743/assets/image-20260816193230630.png" width="60%" alt="DeepSeek-Harness-Bocchi-UI">
-
-<!-- dsh-auto-entry:yaanlaan.deepseek-colorful -->
-### 2026-11-16 · deepseek-colorful
-
-作者：yaanlaan
-
-DeepSeek Colorful - A comprehensive UI theme and customizer plugin for DeepSeek Harness (Custom theme palettes, frosted glass & live video/wallpapers)
-
-GitHub：[yaanlaan/deepseek-colorful](https://github.com/yaanlaan/deepseek-colorful)
-
-<img src="https://raw.githubusercontent.com/yaanlaan/deepseek-colorful/e8f0172d212a1d705d8a5090bbbc08b134f34513/assets/screenshots/preview-lonely-cat.png" width="60%" alt="deepseek-colorful">
 
 <!-- dsh-auto-entry:zhoucourier.dsh-theme-whalegirl -->
 ### 2026-11-16 · dsh-theme-whalegirl

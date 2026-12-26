@@ -41,19 +41,18 @@ screenshots:
   - https://raw.githubusercontent.com/Yyyyyylor/dsh-asuka-school-theme/905423054241cd3c5200b23387f9f7d4b7314d9d/docs/images/theme-asuka-preview.png
 listScreenshot: https://raw.githubusercontent.com/Yyyyyylor/dsh-asuka-school-theme/905423054241cd3c5200b23387f9f7d4b7314d9d/docs/images/theme-asuka-preview.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
-  status: improvements
+  status: healthy
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.1.1-rc.2 未被本次检测范围 0.3.0-rc.4 完全覆盖（固定版本 ddaaa2a75c0039a46cf6c45f03a832e6992c6722）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  suggestions: []
   scan:
     commit: ddaaa2a75c0039a46cf6c45f03a832e6992c6722
     packageVersion: 3.4.1
@@ -66,9 +65,9 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1105
 starsSnapshot: 0
+featuredRank: 1105
 releaseUpdatedAt: 2026-12-22T19:12:00.759Z
-metadataUpdatedAt: 2026-12-22T19:12:00.759Z
+metadataUpdatedAt: 2026-12-25T18:40:32.049Z
 starsUpdatedAt: 2026-09-07T21:59:06.230Z
-updatedAt: 2026-12-22T19:12:00.759Z
+updatedAt: 2026-12-25T18:40:32.049Z
