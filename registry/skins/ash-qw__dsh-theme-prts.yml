@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:ash-qw/dsh-theme-prts#1676844255edd4e85fd564217d065da8c5c9cb3b
-  version: 5.3.2
-  commit: 1676844255edd4e85fd564217d065da8c5c9cb3b
+  target: github:ash-qw/dsh-theme-prts#178395ce9e83d23bb7235616b62f780427d14828
+  version: 5.4.0
+  commit: 178395ce9e83d23bb7235616b62f780427d14828
   desktop:
     mode: managed
     registry: npm
     packageName: "@ash-qw/dsh-theme-prts"
-    packageVersion: 5.3.2
-    integrity: sha512-3/uIFtHlfgy/9D/NrIdbcXN6CW+vc0wXff5/s7gQPumk4fsQ4OBmTXnpn4tYtok+5rfKp0ZO273e+m/ZkwGaUQ==
+    packageVersion: 5.4.0
+    integrity: sha512-vv/7yNbtjO0lFANOGyQq4mcGqtmcKz3pZjOgD9e9hs1Mt8iwiYPcz4GHOOqbT0+4t3XqMaybQk5CzX95FleIew==
   npm:
     name: "@ash-qw/dsh-theme-prts"
-    version: 5.3.2
-    integrity: sha512-3/uIFtHlfgy/9D/NrIdbcXN6CW+vc0wXff5/s7gQPumk4fsQ4OBmTXnpn4tYtok+5rfKp0ZO273e+m/ZkwGaUQ==
+    version: 5.4.0
+    integrity: sha512-vv/7yNbtjO0lFANOGyQq4mcGqtmcKz3pZjOgD9e9hs1Mt8iwiYPcz4GHOOqbT0+4t3XqMaybQk5CzX95FleIew==
     repository: https://github.com/ash-qw/dsh-theme-prts
-    gitHead: 1676844255edd4e85fd564217d065da8c5c9cb3b
+    gitHead: 178395ce9e83d23bb7235616b62f780427d14828
 compatibility:
   dsh: 0.2.2-rc.2 || 0.2.2-rc.3
   platform:
@@ -52,22 +52,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.2 || 0.2.2-rc.3 未被本次检测范围 >=0.3.0-rc.1 <0.3.0 完全覆盖（固定版本 1676844255edd4e85fd564217d065da8c5c9cb3b）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.2 || 0.2.2-rc.3 未被本次检测范围 >=0.3.0-rc.1 <0.3.0 完全覆盖（固定版本 178395ce9e83d23bb7235616b62f780427d14828）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 1676844255edd4e85fd564217d065da8c5c9cb3b
-    packageVersion: 5.3.2
+    commit: 178395ce9e83d23bb7235616b62f780427d14828
+    packageVersion: 5.4.0
     scannerVersion: static-v2
     dshVersion: ">=0.3.0-rc.1 <0.3.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-21T21:09:46.622Z
+    checkedAt: 2026-12-26T17:41:56.433Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
-starsSnapshot: 27
 featuredRank: 1090
-releaseUpdatedAt: 2026-12-22T19:08:22.078Z
-metadataUpdatedAt: 2026-12-22T19:08:22.078Z
+starsSnapshot: 27
+releaseUpdatedAt: 2026-12-26T17:41:57.097Z
+metadataUpdatedAt: 2026-12-26T17:41:57.097Z
 starsUpdatedAt: 2026-12-16T05:54:09.576Z
-updatedAt: 2026-12-22T19:08:22.078Z
+updatedAt: 2026-12-26T17:41:57.097Z

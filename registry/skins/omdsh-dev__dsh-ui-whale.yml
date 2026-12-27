@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:omdsh-dev/dsh-ui-whale#db8b230fe48200499c06b9f5e3bf04e6cf97e6f3
+  target: github:omdsh-dev/dsh-ui-whale#9a72e2029fa0b5a986762023d414a38cd4b22bca
   version: 0.3.39
-  commit: db8b230fe48200499c06b9f5e3bf04e6cf97e6f3
+  commit: 9a72e2029fa0b5a986762023d414a38cd4b22bca
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -51,20 +51,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: db8b230fe48200499c06b9f5e3bf04e6cf97e6f3
+    commit: 9a72e2029fa0b5a986762023d414a38cd4b22bca
     packageVersion: 0.3.39
     scannerVersion: static-v2
     dshVersion: 0.1.2-alpha.1 ~0.2.1-alpha.1
     mode: static
     result: pass
-    checkedAt: 2026-12-25T18:42:27.864Z
+    checkedAt: 2026-12-26T17:43:46.551Z
     findings: []
 license:
   code: BSD-3-Clause
   commercialUse: true
 featuredRank: 1249
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-25T18:42:29.543Z
-metadataUpdatedAt: 2026-12-25T18:42:29.543Z
+releaseUpdatedAt: 2026-12-26T17:43:48.445Z
+metadataUpdatedAt: 2026-12-26T17:43:48.445Z
 starsUpdatedAt: 2026-11-14T07:56:31.671Z
-updatedAt: 2026-12-25T18:42:29.543Z
+updatedAt: 2026-12-26T17:43:48.445Z

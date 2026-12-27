@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Yyyyyylor/dsh-asuka-school-theme#ddaaa2a75c0039a46cf6c45f03a832e6992c6722
-  version: 3.4.1
-  commit: ddaaa2a75c0039a46cf6c45f03a832e6992c6722
+  target: github:Yyyyyylor/dsh-asuka-school-theme#77f5932e2a66791f8f37dc082d9d8de191cd8aae
+  version: 3.5.0
+  commit: 77f5932e2a66791f8f37dc082d9d8de191cd8aae
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-asuka-school-theme
-    packageVersion: 3.4.1
-    integrity: sha512-gsTDzrin/ix0tkAGmRM9yQUYHtDwYnaZDJhY5QPhztdiLd4J+KyGMLUbPA74a2FcKbP2Flf2H4q1iD5Ek8kLug==
+    packageVersion: 3.5.0
+    integrity: sha512-ABoarEhKVzaARl/ksk6zAQjj7nNTWvub1XtAhgtJcTTcR6IpDh6pJq73GOGQqLx5nT6d7lBP0nYwUOTN76Cq3w==
   npm:
     name: dsh-asuka-school-theme
-    version: 3.4.1
-    integrity: sha512-gsTDzrin/ix0tkAGmRM9yQUYHtDwYnaZDJhY5QPhztdiLd4J+KyGMLUbPA74a2FcKbP2Flf2H4q1iD5Ek8kLug==
+    version: 3.5.0
+    integrity: sha512-ABoarEhKVzaARl/ksk6zAQjj7nNTWvub1XtAhgtJcTTcR6IpDh6pJq73GOGQqLx5nT6d7lBP0nYwUOTN76Cq3w==
     repository: https://github.com/Yyyyyylor/dsh-asuka-school-theme
-    gitHead: ddaaa2a75c0039a46cf6c45f03a832e6992c6722
+    gitHead: 77f5932e2a66791f8f37dc082d9d8de191cd8aae
 compatibility:
   dsh: 0.3.0-rc.4
   platform:
@@ -41,33 +41,34 @@ screenshots:
   - https://raw.githubusercontent.com/Yyyyyylor/dsh-asuka-school-theme/905423054241cd3c5200b23387f9f7d4b7314d9d/docs/images/theme-asuka-preview.png
 listScreenshot: https://raw.githubusercontent.com/Yyyyyylor/dsh-asuka-school-theme/905423054241cd3c5200b23387f9f7d4b7314d9d/docs/images/theme-asuka-preview.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 0.3.0-rc.4 未被本次检测范围 0.4.0-alpha.1 完全覆盖（固定版本 77f5932e2a66791f8f37dc082d9d8de191cd8aae）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: ddaaa2a75c0039a46cf6c45f03a832e6992c6722
-    packageVersion: 3.4.1
+    commit: 77f5932e2a66791f8f37dc082d9d8de191cd8aae
+    packageVersion: 3.5.0
     scannerVersion: static-v2
-    dshVersion: 0.3.0-rc.4
+    dshVersion: 0.4.0-alpha.1
     mode: static
     result: pass
-    checkedAt: 2026-12-22T19:12:00.457Z
+    checkedAt: 2026-12-26T17:45:30.053Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1105
-releaseUpdatedAt: 2026-12-22T19:12:00.759Z
-metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-26T17:45:30.497Z
+metadataUpdatedAt: 2026-12-26T17:45:30.497Z
 starsUpdatedAt: 2026-09-07T21:59:06.230Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-26T17:45:30.497Z

@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:haohaozi328-arch/dsh-skin-luoxiaohei#6d6a00859730d1a6f962475c7b9edecb423e0c75
-  version: 0.3.0
-  commit: 6d6a00859730d1a6f962475c7b9edecb423e0c75
+  target: github:haohaozi328-arch/dsh-skin-luoxiaohei#7b7f98c94d51aa8ae71ea204bd1646112ae41728
+  version: 0.3.1
+  commit: 7b7f98c94d51aa8ae71ea204bd1646112ae41728
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -50,20 +50,20 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
   scan:
-    commit: 6d6a00859730d1a6f962475c7b9edecb423e0c75
-    packageVersion: 0.3.0
+    commit: 7b7f98c94d51aa8ae71ea204bd1646112ae41728
+    packageVersion: 0.3.1
     scannerVersion: static-v2
     dshVersion: 0.2.2-rc.1 || 0.1.7-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-12-25T18:41:10.524Z
+    checkedAt: 2026-12-26T17:42:21.283Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1225
 starsSnapshot: 5
-releaseUpdatedAt: 2026-12-25T18:41:11.260Z
-metadataUpdatedAt: 2026-12-25T18:41:11.260Z
+releaseUpdatedAt: 2026-12-26T17:42:22.245Z
+metadataUpdatedAt: 2026-12-26T17:42:22.245Z
 starsUpdatedAt: 2026-12-08T01:43:26.572Z
-updatedAt: 2026-12-25T18:41:11.260Z
+updatedAt: 2026-12-26T17:42:22.245Z
