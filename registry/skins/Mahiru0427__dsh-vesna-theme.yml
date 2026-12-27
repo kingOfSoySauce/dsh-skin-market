@@ -25,10 +25,6 @@ compatibility:
   dsh: 0.2.0-rc.2
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/home.png
-  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/conversation.png
-  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/settings.png
 screenshots: []
 review:
   compatibility: verified
@@ -58,9 +54,13 @@ health:
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1616
 starsSnapshot: 5
+marketScreenshots:
+  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/home.png
+  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/conversation.png
+  - skin-screenshots/Mahiru0427__dsh-vesna-theme/1852deef122467180d76c32fb86ad62308f5f09f/settings.png
+featuredRank: 1616
 releaseUpdatedAt: 2026-12-26T17:42:22.343Z
-metadataUpdatedAt: 2026-12-26T17:42:22.343Z
+metadataUpdatedAt: 2026-12-27T18:06:04.248Z
 starsUpdatedAt: 2026-12-02T10:37:08.792Z
-updatedAt: 2026-12-26T17:42:22.343Z
+updatedAt: 2026-12-27T18:06:04.248Z

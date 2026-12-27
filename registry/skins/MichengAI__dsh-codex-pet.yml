@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:MichengAI/dsh-codex-pet#d1a33c73b312a13698f75087d8771272a701adaf
-  version: 1.1.11
-  commit: d1a33c73b312a13698f75087d8771272a701adaf
+  target: github:MichengAI/dsh-codex-pet#57ac8abc9386bd8feb31c513e133004687632773
+  version: 1.1.12
+  commit: 57ac8abc9386bd8feb31c513e133004687632773
   desktop:
     mode: managed
     registry: npm
     packageName: "@michengai/dsh-codex-pet"
-    packageVersion: 1.1.11
-    integrity: sha512-1cz0j3VONPIQBxJ4YTlAolqYlYiIk73mqnRrO+tI6VEu0X6qtcNClPEc77TOCEN4gpfGcezcy17kaurgDJ0cuQ==
+    packageVersion: 1.1.12
+    integrity: sha512-Tm7bJ34HP7fGKFkyR81WZgpSJahHHGF20QT0S+sys2OZoEZiNseynB3Ngh5JvczhaCcF4pSYi6tG+n9n2hB+1A==
   npm:
     name: "@michengai/dsh-codex-pet"
-    version: 1.1.11
-    integrity: sha512-1cz0j3VONPIQBxJ4YTlAolqYlYiIk73mqnRrO+tI6VEu0X6qtcNClPEc77TOCEN4gpfGcezcy17kaurgDJ0cuQ==
+    version: 1.1.12
+    integrity: sha512-Tm7bJ34HP7fGKFkyR81WZgpSJahHHGF20QT0S+sys2OZoEZiNseynB3Ngh5JvczhaCcF4pSYi6tG+n9n2hB+1A==
     repository: https://github.com/MichengAI/dsh-codex-pet
-    gitHead: d1a33c73b312a13698f75087d8771272a701adaf
+    gitHead: 57ac8abc9386bd8feb31c513e133004687632773
 compatibility:
   dsh: 0.2.0-rc.1 || 0.1.2-rc.1
   platform:
@@ -55,22 +55,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.0-rc.1 || 0.1.2-rc.1 未被本次检测范围 >=0.2.2-rc.1 <0.5.0-0 完全覆盖（固定版本 d1a33c73b312a13698f75087d8771272a701adaf）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.0-rc.1 || 0.1.2-rc.1 未被本次检测范围 >=0.2.2-rc.1 <0.5.0-0 完全覆盖（固定版本 57ac8abc9386bd8feb31c513e133004687632773）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: d1a33c73b312a13698f75087d8771272a701adaf
-    packageVersion: 1.1.11
+    commit: 57ac8abc9386bd8feb31c513e133004687632773
+    packageVersion: 1.1.12
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1 <0.5.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-26T17:42:06.406Z
+    checkedAt: 2026-12-27T18:06:24.998Z
     findings: []
 license:
   code: Apache-2.0
   commercialUse: true
 featuredRank: 1241
 starsSnapshot: 12
-releaseUpdatedAt: 2026-12-26T17:42:07.742Z
-metadataUpdatedAt: 2026-12-26T17:42:07.742Z
+releaseUpdatedAt: 2026-12-27T18:06:25.791Z
+metadataUpdatedAt: 2026-12-27T18:06:25.791Z
 starsUpdatedAt: 2026-11-26T23:38:30.016Z
-updatedAt: 2026-12-26T17:42:07.742Z
+updatedAt: 2026-12-27T18:06:25.791Z

@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:phoenixlucky/dsh-theme#888810aad4f94c35ec42560a116c8ae09b430a8b
-  version: 1.2.8
-  commit: 888810aad4f94c35ec42560a116c8ae09b430a8b
+  target: github:phoenixlucky/dsh-theme#fd1f2894483696ae404f50b3d1ff2fcb1f3eeff4
+  version: 1.2.9
+  commit: fd1f2894483696ae404f50b3d1ff2fcb1f3eeff4
   desktop:
     mode: managed
     registry: npm
     packageName: "@tinyforge/dsh-theme"
-    packageVersion: 1.2.8
-    integrity: sha512-1MP4Ne/xzr0mIfy0YSV8OZp6TkIqupakOFtA8Jgg3Zz+Wr2z5PSrFYE5dUPBOWx5fK6kYq+5B9tsNpVljlK+MQ==
+    packageVersion: 1.2.9
+    integrity: sha512-2S4nhLH/3ioofNdhT53vyCtEEdr9OHaBqCArIwFxLgR5jPST7RZ9iZ/fGw7ShLMyrRRiAy6ucTQCWa2kqjvSpQ==
   npm:
     name: "@tinyforge/dsh-theme"
-    version: 1.2.8
-    integrity: sha512-1MP4Ne/xzr0mIfy0YSV8OZp6TkIqupakOFtA8Jgg3Zz+Wr2z5PSrFYE5dUPBOWx5fK6kYq+5B9tsNpVljlK+MQ==
+    version: 1.2.9
+    integrity: sha512-2S4nhLH/3ioofNdhT53vyCtEEdr9OHaBqCArIwFxLgR5jPST7RZ9iZ/fGw7ShLMyrRRiAy6ucTQCWa2kqjvSpQ==
     repository: https://github.com/phoenixlucky/dsh-theme
-    gitHead: 888810aad4f94c35ec42560a116c8ae09b430a8b
+    gitHead: fd1f2894483696ae404f50b3d1ff2fcb1f3eeff4
 compatibility:
   dsh: 0.2.1-rc.3
   platform:
@@ -58,20 +58,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 888810aad4f94c35ec42560a116c8ae09b430a8b
-    packageVersion: 1.2.8
+    commit: fd1f2894483696ae404f50b3d1ff2fcb1f3eeff4
+    packageVersion: 1.2.9
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.3 <0.4.0-0"
+    dshVersion: ">=0.2.1-rc.3 <0.5.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:57:05.523Z
+    checkedAt: 2026-12-27T18:08:55.607Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1183
-releaseUpdatedAt: 2026-12-15T09:57:08.582Z
-metadataUpdatedAt: 2026-12-15T09:57:08.582Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-27T18:08:58.341Z
+metadataUpdatedAt: 2026-12-27T18:08:58.341Z
 starsUpdatedAt: 2026-11-14T06:29:10.128Z
-updatedAt: 2026-12-15T09:57:08.582Z
+updatedAt: 2026-12-27T18:08:58.341Z

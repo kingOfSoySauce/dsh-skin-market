@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:ShenpingDD/wooden-fish-dsh#e435928fad0bfdaab2f33696127d83daff639333
-  version: 2.0.2
-  commit: e435928fad0bfdaab2f33696127d83daff639333
+  target: github:ShenpingDD/wooden-fish-dsh#c9be9698d059449a66f26bd7d4142457ab8000e2
+  version: 2.1.0
+  commit: c9be9698d059449a66f26bd7d4142457ab8000e2
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -43,20 +43,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: e435928fad0bfdaab2f33696127d83daff639333
-    packageVersion: 2.0.2
+    commit: c9be9698d059449a66f26bd7d4142457ab8000e2
+    packageVersion: 2.1.0
     scannerVersion: static-v2
-    dshVersion: ">=0.2.2-rc.1 <0.3.0-0"
+    dshVersion: ">=0.2.2-rc.1 <0.5.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-26T17:45:08.043Z
+    checkedAt: 2026-12-27T18:09:01.439Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1000
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-26T17:45:08.634Z
-metadataUpdatedAt: 2026-12-26T17:45:08.634Z
+releaseUpdatedAt: 2026-12-27T18:09:01.748Z
+metadataUpdatedAt: 2026-12-27T18:09:01.748Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-26T17:45:08.634Z
+updatedAt: 2026-12-27T18:09:01.748Z

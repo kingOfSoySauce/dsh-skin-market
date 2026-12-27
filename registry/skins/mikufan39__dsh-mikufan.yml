@@ -19,9 +19,9 @@ modes:
   - light
   - dark
 install:
-  target: github:mikufan39/dsh-mikufan#dd9805cc3c9f9c095c5088809cb9ea10629c93f9
-  version: 1.3.0
-  commit: dd9805cc3c9f9c095c5088809cb9ea10629c93f9
+  target: github:mikufan39/dsh-mikufan#5fe5c8d13774e7adeca372aa24b9071beb05a91c
+  version: 1.3.1
+  commit: 5fe5c8d13774e7adeca372aa24b9071beb05a91c
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -48,22 +48,22 @@ health:
     topic: pass
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - DSH 兼容范围待核对：保留的市场范围 >=0.2.2-rc.1 未被本次检测范围 ^0.2.3-alpha.4 || ^0.3.0-alpha.1 完全覆盖（固定版本 dd9805cc3c9f9c095c5088809cb9ea10629c93f9）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.2-rc.1 未被本次检测范围 ^0.2.3-alpha.4 || ^0.3.0-alpha.1 || ^0.4.0-rc.1 完全覆盖（固定版本 5fe5c8d13774e7adeca372aa24b9071beb05a91c）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: dd9805cc3c9f9c095c5088809cb9ea10629c93f9
-    packageVersion: 1.3.0
+    commit: 5fe5c8d13774e7adeca372aa24b9071beb05a91c
+    packageVersion: 1.3.1
     scannerVersion: static-v2
-    dshVersion: ^0.2.3-alpha.4 || ^0.3.0-alpha.1
+    dshVersion: ^0.2.3-alpha.4 || ^0.3.0-alpha.1 || ^0.4.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-12-26T17:43:42.335Z
+    checkedAt: 2026-12-27T18:07:42.326Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1243
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-26T17:43:42.695Z
-metadataUpdatedAt: 2026-12-26T17:43:42.695Z
+releaseUpdatedAt: 2026-12-27T18:07:42.546Z
+metadataUpdatedAt: 2026-12-27T18:07:42.546Z
 starsUpdatedAt: 2026-11-14T07:56:31.671Z
-updatedAt: 2026-12-26T17:43:42.695Z
+updatedAt: 2026-12-27T18:07:42.546Z
