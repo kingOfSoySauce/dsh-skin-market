@@ -16,12 +16,21 @@ tags:
 modes:
   - dark
 install:
-  target: github:Iris-change/dsh-eva-skins#228ed056c8b7d54b1fa14e2831d553524185b89e
-  version: 3.0.4
-  commit: 228ed056c8b7d54b1fa14e2831d553524185b89e
+  target: github:Iris-change/dsh-eva-skins#5826fe48b368f091c0cf68953d0078d24842c28f
+  version: 3.0.1
+  commit: 5826fe48b368f091c0cf68953d0078d24842c28f
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-eva-skins
+    packageVersion: 3.0.1
+    integrity: sha512-3O9yFCasEejf40IDUoGicSneWCLKJPqNreQlzZAyNMS3RNC7pLa9nBaPGXURIduar3hJSqSX9FIpOdkJDCLanQ==
+  npm:
+    name: dsh-eva-skins
+    version: 3.0.1
+    integrity: sha512-3O9yFCasEejf40IDUoGicSneWCLKJPqNreQlzZAyNMS3RNC7pLa9nBaPGXURIduar3hJSqSX9FIpOdkJDCLanQ==
+    repository: https://github.com/Iris-change/dsh-eva-skins
+    gitHead: 5826fe48b368f091c0cf68953d0078d24842c28f
 compatibility:
   dsh: ">=0.2.0-rc.1 <0.3.0-0"
   platform:
@@ -46,22 +55,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 >=0.2.0-rc.1 <0.3.0-0 未被本次检测范围 ^0.3.0-rc.3 || ^0.4.0-rc.1 完全覆盖（固定版本 228ed056c8b7d54b1fa14e2831d553524185b89e）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.0-rc.1 <0.3.0-0 未被本次检测范围 ^0.3.0-rc.3 完全覆盖（固定版本 5826fe48b368f091c0cf68953d0078d24842c28f）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 228ed056c8b7d54b1fa14e2831d553524185b89e
-    packageVersion: 3.0.4
+    commit: 5826fe48b368f091c0cf68953d0078d24842c28f
+    packageVersion: 3.0.1
     scannerVersion: static-v2
-    dshVersion: ^0.3.0-rc.3 || ^0.4.0-rc.1
+    dshVersion: ^0.3.0-rc.3
     mode: static
     result: pass
-    checkedAt: 2026-12-27T18:06:17.759Z
+    checkedAt: 2026-12-26T17:41:55.839Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1228
 starsSnapshot: 30
-releaseUpdatedAt: 2026-12-27T18:06:18.164Z
-metadataUpdatedAt: 2026-12-27T18:06:18.164Z
+releaseUpdatedAt: 2026-12-26T17:41:56.667Z
+metadataUpdatedAt: 2026-12-26T17:41:56.667Z
 starsUpdatedAt: 2026-12-25T18:40:32.049Z
-updatedAt: 2026-12-27T18:06:18.164Z
+updatedAt: 2026-12-26T17:41:56.667Z

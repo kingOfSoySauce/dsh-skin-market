@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T18:09:37.256Z",
+  "generatedAt": "2026-12-28T07:06:15.618Z",
   "policies": {
     "01virex.dsh-deepshub": {
       "schema": "install-policy-v1",
@@ -4166,12 +4166,14 @@
     },
     "iris.change.dsh.eva.skins": {
       "schema": "install-policy-v1",
-      "mode": "github",
+      "mode": "npm",
       "package": "dsh-eva-skins",
       "resolved": {
-        "version": "3.0.4",
-        "commit": "228ed056c8b7d54b1fa14e2831d553524185b89e",
-        "observedAt": "2026-12-27T18:09:37.256Z"
+        "version": "3.0.1",
+        "commit": "5826fe48b368f091c0cf68953d0078d24842c28f",
+        "integrity": "sha512-3O9yFCasEejf40IDUoGicSneWCLKJPqNreQlzZAyNMS3RNC7pLa9nBaPGXURIduar3hJSqSX9FIpOdkJDCLanQ==",
+        "gitHead": "5826fe48b368f091c0cf68953d0078d24842c28f",
+        "observedAt": "2026-12-26T17:45:45.011Z"
       }
     },
     "iroha1145.modern.ui": {
@@ -4667,9 +4669,9 @@
       "mode": "github",
       "package": "dsh-zcode-ui",
       "resolved": {
-        "version": "2.4.0",
-        "commit": "fbca5e307970c146b8a730deb42ed7f985b68710",
-        "observedAt": "2026-12-27T18:09:37.256Z"
+        "version": "2.3.16",
+        "commit": "6c134ce52828a781f040d6571251fbc828f64838",
+        "observedAt": "2026-12-17T18:05:08.662Z"
       }
     },
     "juryorca.isaac.basement": {
@@ -7695,11 +7697,11 @@
       "mode": "npm",
       "package": "dsh-division-ui",
       "resolved": {
-        "version": "1.2.1",
-        "commit": "4aa2e2be42c33d255a3d80c5d433022e409c205f",
-        "integrity": "sha512-jz6ATgHfubvALtrsXplgJjLlKsaE/87X8CqV4nPizbP2QmgR7vKHXZq+HFkcSj1MxRQtKkpVq+Km5GKKxESXew==",
-        "gitHead": "4aa2e2be42c33d255a3d80c5d433022e409c205f",
-        "observedAt": "2026-12-22T19:12:17.594Z"
+        "version": "1.2.2",
+        "commit": "801ef98622dc8e6caecdd454f5938c8c5145aac2",
+        "integrity": "sha512-xPVmIvqSJA39sGa71RjPVAeur/b6t9PvptULScR5QQKEDarU55lfahKk0FcSXBfs9s3wMoHj3ATGnM9f+5MkGA==",
+        "gitHead": "801ef98622dc8e6caecdd454f5938c8c5145aac2",
+        "observedAt": "2026-12-28T07:06:15.618Z"
       }
     },
     "respawn.id.dsh.rhine.splash": {
