@@ -1,0 +1,50 @@
+id: dawnfz.dsh.antigravity.theme
+name:
+  zh: Antigravity 主题
+  en: Antigravity Theme
+author: DawnFz
+description: 把 DSH 换成 Google Antigravity 风格：浅/深双色外壳配悬浮圆角画布、顶部标题栏会话标题与视图页签、250px 可记忆宽度侧栏、同心四边嵌套输入框与 34 组模型厂商图标，内置离线 Inter 与 JetBrains Mono 字体，并提供 12 项可实时开关的视觉与布局特性；禁用即还原。
+repo: https://github.com/DawnFz/dsh-antigravity-theme
+package: dsh-antigravity-theme
+rowId: antigravity-theme
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:DawnFz/dsh-antigravity-theme#ee905a2ecdc85f0e3ac1b9ebde05d0b44502e81b
+  version: 1.0.6
+  commit: ee905a2ecdc85f0e3ac1b9ebde05d0b44502e81b
+compatibility:
+  dsh: ^0.3.0-rc.1
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/DawnFz/dsh-antigravity-theme/ee905a2ecdc85f0e3ac1b9ebde05d0b44502e81b/assets/screenshot-1-light-expanded.png
+  - https://raw.githubusercontent.com/DawnFz/dsh-antigravity-theme/ee905a2ecdc85f0e3ac1b9ebde05d0b44502e81b/assets/screenshot-2-light-collapsed.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1658
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/DawnFz/dsh-antigravity-theme/ee905a2ecdc85f0e3ac1b9ebde05d0b44502e81b/assets/screenshot-1-light-expanded.png

@@ -1,0 +1,50 @@
+id: 7tkt9zvyv7.cyber.lime.signal.theme
+name:
+  zh: 荧光信号
+  en: Lime Signal
+author: 7tkt9zvyv7-cyber
+description: 以工业风界面搭配霓虹色。
+repo: https://github.com/7tkt9zvyv7-cyber/lime-signal-theme
+package: "@local/lime-signal-theme"
+rowId: lime-signal-theme
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:7tkt9zvyv7-cyber/lime-signal-theme#b9d7a5aad0476a54fd7a4dee98bc06d1bbf0e8f6
+  version: 1.26.0
+  commit: b9d7a5aad0476a54fd7a4dee98bc06d1bbf0e8f6
+compatibility:
+  dsh: 0.3.0-rc.4
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/7tkt9zvyv7-cyber/lime-signal-theme/b9d7a5aad0476a54fd7a4dee98bc06d1bbf0e8f6/docs/screenshots/hero.png
+  - https://raw.githubusercontent.com/7tkt9zvyv7-cyber/lime-signal-theme/b9d7a5aad0476a54fd7a4dee98bc06d1bbf0e8f6/docs/screenshots/star-boot.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1651
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/7tkt9zvyv7-cyber/lime-signal-theme/b9d7a5aad0476a54fd7a4dee98bc06d1bbf0e8f6/docs/screenshots/hero.png

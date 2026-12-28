@@ -1,0 +1,52 @@
+id: qifanai.dsh.startup.abyss
+name:
+  zh: 深海回响 ABYSS
+  en: Abyss Startup
+author: QIFANAI
+description: 18 秒深海冷启动动画加全界面深海皮肤，设置页可分别控制开屏、动态背景、HUD 与视差。
+repo: https://github.com/QIFANAI/dsh-startup-abyss
+package: dsh-startup-abyss
+rowId: dsh-startup-abyss
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:QIFANAI/dsh-startup-abyss#baed176839ebcb7474cff10bb0478f8260e2ca40
+  version: 0.8.1
+  commit: baed176839ebcb7474cff10bb0478f8260e2ca40
+compatibility:
+  dsh: 0.2.2-rc.5
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/QIFANAI/dsh-startup-abyss/baed176839ebcb7474cff10bb0478f8260e2ca40/docs/screenshots/splash.png
+  - https://raw.githubusercontent.com/QIFANAI/dsh-startup-abyss/baed176839ebcb7474cff10bb0478f8260e2ca40/docs/screenshots/ui.png
+  - https://raw.githubusercontent.com/QIFANAI/dsh-startup-abyss/baed176839ebcb7474cff10bb0478f8260e2ca40/docs/screenshots/settings.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1678
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/QIFANAI/dsh-startup-abyss/baed176839ebcb7474cff10bb0478f8260e2ca40/docs/screenshots/splash.png

@@ -1,0 +1,52 @@
+id: ste1lifex.dsh.fam.pet
+name:
+  zh: 梵·醺儿
+  en: Femme Soule
+author: ste1lifex
+description: 把《酒鬼女神的酒诡》中的梵·醺儿带到桌面。
+repo: https://github.com/ste1lifex/dsh-fam-pet
+package: dsh-fam-pet
+rowId: dsh-fam-pet
+category: pet
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:ste1lifex/dsh-fam-pet#33d914d39607ee1461120765d94187dfd86bc1ea
+  version: 1.3.0
+  commit: 33d914d39607ee1461120765d94187dfd86bc1ea
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/ste1lifex/dsh-fam-pet/33d914d39607ee1461120765d94187dfd86bc1ea/docs/preview/pet-hero.png
+  - https://raw.githubusercontent.com/ste1lifex/dsh-fam-pet/33d914d39607ee1461120765d94187dfd86bc1ea/docs/preview/panel-ui.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1683
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/ste1lifex/dsh-fam-pet/33d914d39607ee1461120765d94187dfd86bc1ea/docs/preview/pet-hero.png

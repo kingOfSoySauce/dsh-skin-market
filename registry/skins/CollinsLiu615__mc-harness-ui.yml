@@ -1,0 +1,52 @@
+id: collinsliu615.mc.harness.ui
+name:
+  zh: MC 方块世界
+  en: MC Block World
+author: CollinsLiu615
+description: 把 Web 界面换成 Minecraft 方块世界：深色像洞穴、浅色像平原，重写 126 个主题令牌，圆角归零、阴影改硬偏移，边框用四角四边拼成九宫格刻痕。工作区是箱子，每个运行中的任务挂一把会挥动的工具，推理强度用矿物表示，权限档位显示成游戏模式，底部状态行换成一排像素数值；只覆盖 Web UI，终端不变。
+repo: https://github.com/CollinsLiu615/mc-harness-ui
+package: dsh-plugin-mc-harness-ui
+rowId: mc-harness-ui
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:CollinsLiu615/mc-harness-ui#d226da22d2d48946ae9606e7fd74a43e8107dad2
+  version: 0.3.31
+  commit: d226da22d2d48946ae9606e7fd74a43e8107dad2
+compatibility:
+  dsh: 0.2.2-rc.3
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/CollinsLiu615/mc-harness-ui/d226da22d2d48946ae9606e7fd74a43e8107dad2/docs/app-hero.png
+  - https://raw.githubusercontent.com/CollinsLiu615/mc-harness-ui/d226da22d2d48946ae9606e7fd74a43e8107dad2/docs/app-chat.png
+  - https://raw.githubusercontent.com/CollinsLiu615/mc-harness-ui/d226da22d2d48946ae9606e7fd74a43e8107dad2/docs/app-model-menu.png
+  - https://raw.githubusercontent.com/CollinsLiu615/mc-harness-ui/d226da22d2d48946ae9606e7fd74a43e8107dad2/docs/drawn-tools.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: CC-BY-NC-4.0
+  commercialUse: false
+featuredRank: 1659
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/CollinsLiu615/mc-harness-ui/d226da22d2d48946ae9606e7fd74a43e8107dad2/docs/app-hero.png

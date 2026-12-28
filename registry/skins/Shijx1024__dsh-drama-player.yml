@@ -1,0 +1,50 @@
+id: shijx1024.dsh.drama.player
+name:
+  zh: DeepSeek娘播放器
+  en: DeepSeek Girl Player
+author: Shijx1024
+description: 在右侧栏扫码登录红果短剧，选集播放或从上次的位置续看。任务成功完成时自动暂停。需要 Windows x64 和 Desktop 0.2.2-rc.5。
+repo: https://github.com/Shijx1024/dsh-drama-player
+package: dsh-plugin-djplayer
+rowId: djplayer
+category: player
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:Shijx1024/dsh-drama-player#5881681d81973df33d8a27738baa178956af8352
+  version: 0.1.0
+  commit: 5881681d81973df33d8a27738baa178956af8352
+compatibility:
+  dsh: 0.2.2-rc.5
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/Shijx1024/dsh-drama-player/5881681d81973df33d8a27738baa178956af8352/docs/media/player-preview.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: PolyForm-Noncommercial-1.0.0
+  commercialUse: false
+featuredRank: 1682
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/Shijx1024/dsh-drama-player/5881681d81973df33d8a27738baa178956af8352/docs/media/player-preview.png

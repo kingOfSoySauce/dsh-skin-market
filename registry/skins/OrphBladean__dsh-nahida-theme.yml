@@ -1,0 +1,51 @@
+id: orphbladean.dsh.nahida.theme
+name:
+  zh: 纳西妲主题
+  en: Nahida Theme
+author: OrphBladean
+description: 以纳西妲为主角的界面主题。
+repo: https://github.com/OrphBladean/dsh-nahida-theme
+package: dsh-nahida-theme
+rowId: ui-nahida-theme
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:OrphBladean/dsh-nahida-theme#09725a57c1693a2be5d19c68087d6794407a28b9
+  version: 0.3.0
+  commit: 09725a57c1693a2be5d19c68087d6794407a28b9
+compatibility:
+  dsh: 0.2.2-rc.2
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/OrphBladean/dsh-nahida-theme/09725a57c1693a2be5d19c68087d6794407a28b9/docs/screenshots/light.png
+  - https://raw.githubusercontent.com/OrphBladean/dsh-nahida-theme/09725a57c1693a2be5d19c68087d6794407a28b9/docs/screenshots/dark.png
+  - https://raw.githubusercontent.com/OrphBladean/dsh-nahida-theme/09725a57c1693a2be5d19c68087d6794407a28b9/docs/social-preview.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1675
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/OrphBladean/dsh-nahida-theme/09725a57c1693a2be5d19c68087d6794407a28b9/docs/screenshots/light.png

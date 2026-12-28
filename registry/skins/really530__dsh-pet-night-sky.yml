@@ -1,0 +1,52 @@
+id: really530.dsh.pet.night.sky
+name:
+  zh: 星夜桌宠
+  en: Starry Night Companion
+author: really530
+description: 用 35 张插画呈现不同姿态，默认在主窗口外独立显示。
+repo: https://github.com/really530/dsh-pet-night-sky
+package: dsh-pet-night-sky
+rowId: night-sky-pet
+category: pet
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:really530/dsh-pet-night-sky#79dfd343c236d83115d390ef2aabc3f35e8f7dc5
+  version: 0.1.0
+  commit: 79dfd343c236d83115d390ef2aabc3f35e8f7dc5
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/really530/dsh-pet-night-sky/79dfd343c236d83115d390ef2aabc3f35e8f7dc5/docs/screenshots/01-greet.png
+  - https://raw.githubusercontent.com/really530/dsh-pet-night-sky/79dfd343c236d83115d390ef2aabc3f35e8f7dc5/docs/screenshots/poses-contact-sheet.jpg
+  - https://raw.githubusercontent.com/really530/dsh-pet-night-sky/79dfd343c236d83115d390ef2aabc3f35e8f7dc5/docs/screenshots/02-thinking.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1679
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/really530/dsh-pet-night-sky/79dfd343c236d83115d390ef2aabc3f35e8f7dc5/docs/screenshots/01-greet.png
