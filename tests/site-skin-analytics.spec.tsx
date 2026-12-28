@@ -75,6 +75,30 @@ afterEach(() => {
   vi.useRealTimers()
 })
 
+describe('anonymous page views', () => {
+  it('waits for first visibility and sends only a fixed body once', () => {
+    const hidden = vi.spyOn(document, 'hidden', 'get').mockReturnValue(true)
+    show('?q=private')
+    expect(send).not.toHaveBeenCalled()
+    for (const value of [false, true, false]) {
+      hidden.mockReturnValue(value)
+      fireEvent(document, new Event('visibilitychange'))
+    }
+    expect(bodies()).toEqual(['page:view'])
+    expect(send.mock.calls[0]![1]).toMatchObject({ credentials: 'omit', referrerPolicy: 'no-referrer' })
+  })
+
+  it.each(['opt-out', 'doNotTrack', 'globalPrivacyControl'])('respects %s on load', signal => {
+    if (signal === 'opt-out') window.localStorage.setItem('dsh-skin-market:guide-analytics-disabled', 'true')
+    else vi.stubGlobal('navigator', { [signal]: signal === 'doNotTrack' ? '1' : true })
+    show()
+    expect(send).not.toHaveBeenCalled()
+    window.localStorage.clear()
+    fireEvent(document, new Event('visibilitychange'))
+    expect(send).not.toHaveBeenCalled()
+  })
+})
+
 describe('skin source attribution', () => {
   it('keeps recommendation clicks separate from a search and restores the original source on Back', async () => {
     show('?q=alpha')
@@ -86,14 +110,14 @@ describe('skin source attribution', () => {
     window.history.back()
     await screen.findByRole('heading', { name: 'alpha' })
     click('.skin-head .primary')
-    expect(bodies()).toEqual(['s:search:view-detail:alpha', 's:related:view-install:beta', 's:related:detail:beta', 's:search:install:alpha'])
+    expect(bodies()).toEqual(['page:view', 's:search:view-detail:alpha', 's:related:view-install:beta', 's:related:detail:beta', 's:search:install:alpha'])
   })
 
-  it('counts only the installation panel from a shared detail, even when there is a search query', () => {
+  it('counts a shared detail as a page view without a detail click, even when there is a search query', () => {
     show('?skin=alpha&q=beta')
-    expect(send).not.toHaveBeenCalled()
+    expect(bodies()).toEqual(['page:view'])
     click('.skin-head .primary')
-    expect(bodies()).toEqual(['s:direct:install:alpha'])
+    expect(bodies()).toEqual(['page:view', 's:direct:install:alpha'])
   })
 
   it('excludes the marketplace and non-skins from all events', () => {
@@ -108,7 +132,7 @@ describe('skin source attribution', () => {
     escape()
     click(intro + ' .feed-card-open')
     click('.skin-head .primary')
-    expect(bodies()).toEqual(['s:home:view-install:alpha'])
+    expect(bodies()).toEqual(['page:view', 's:home:view-install:alpha'])
   })
 
   it('requires a continuous second at 50% in the foreground, excluding covered cards', () => {
@@ -129,16 +153,16 @@ describe('skin source attribution', () => {
     advance(999)
     click('.market-install-button')
     advance(1500)
-    expect(send).not.toHaveBeenCalled()
+    expect(bodies()).toEqual(['page:view'])
     escape()
     intersect(alpha, 0.5)
     advance(1400)
-    expect(bodies()).toEqual(['s:home:view:alpha'])
+    expect(bodies()).toEqual(['page:view', 's:home:view:alpha'])
     intersect('.skin-grid [data-skin-id="beta"]')
     click(alpha + ' .feed-card-open')
     intersect('.recommendations [data-skin-id="beta"]')
     advance(1400)
-    expect(bodies()).toEqual(['s:home:view:alpha', 's:home:detail:alpha', 's:related:view:beta'])
+    expect(bodies()).toEqual(['page:view', 's:home:view:alpha', 's:home:detail:alpha', 's:related:view:beta'])
   })
 
   it('discards queued views on opt-out and starts a fresh exposure after opting back in', () => {
@@ -153,10 +177,10 @@ describe('skin source attribution', () => {
     fireEvent.click(dialog.getByRole('switch'))
     fireEvent.click(dialog.getByRole('button', { name: '关闭' }))
     advance(1500)
-    expect(send).not.toHaveBeenCalled()
+    expect(bodies()).toEqual(['page:view'])
     intersect(alpha)
     advance(1400)
-    expect(bodies()).toEqual(['s:home:view:alpha'])
+    expect(bodies()).toEqual(['page:view', 's:home:view:alpha'])
   })
 
   it('cancels a pending batch on another tab’s opt-out and flushes fresh views on page exit', () => {
@@ -171,11 +195,11 @@ describe('skin source attribution', () => {
     window.localStorage.removeItem(key)
     fireEvent(window, new StorageEvent('storage', { key, newValue: null }))
     advance(500)
-    expect(send).not.toHaveBeenCalled()
+    expect(bodies()).toEqual(['page:view'])
     intersect(card)
     advance(1000)
     fireEvent(window, new Event('pagehide'))
-    expect(bodies()).toEqual(['s:search:view:alpha'])
+    expect(bodies()).toEqual(['page:view', 's:search:view:alpha'])
   })
 
   it('counts actionable picks and guide rows under their own guide, excluding the directory thumbnails', () => {
@@ -189,14 +213,14 @@ describe('skin source attribution', () => {
     for (const [id] of stars.choices) intersect(`.guide [data-stats-skin="${id}"]`)
     advance(1400)
     const starsBatch = 's:stars:view:' + stars.choices.map(([id]) => id).sort().join(',')
-    expect(bodies()).toEqual([starsBatch])
+    expect(bodies()).toEqual(['page:view', starsBatch])
     intersect('.skin-grid .feed-card')
     fireEvent.click(screen.getByRole('button', { name: '全部专题' }))
     const cover = '.guide-cover[data-guide="ink"]'
     intersect(cover)
     intersect(cover + ' [data-skin-id]')
     advance(1400)
-    expect(bodies()).toEqual([starsBatch, 'ink:view'])
+    expect(bodies()).toEqual(['page:view', starsBatch, 'ink:view'])
     click(cover)
     const [id] = ink.choices[0]
     const row = `.guide-more [data-skin-id="${id}"]`
@@ -204,6 +228,6 @@ describe('skin source attribution', () => {
     advance(1400)
     click(row)
     click('.skin-head .primary')
-    expect(bodies()).toEqual([starsBatch, 'ink:view', 'ink:open', 's:ink:view:' + id, 's:ink:detail:' + id, 's:ink:install:' + id])
+    expect(bodies()).toEqual(['page:view', starsBatch, 'ink:view', 'ink:open', 's:ink:view:' + id, 's:ink:detail:' + id, 's:ink:install:' + id])
   })
 })

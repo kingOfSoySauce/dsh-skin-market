@@ -123,6 +123,15 @@ async function count(request, env) {
   }
   if (!body.startsWith('s:') && Math.max(body.length, Number(length)) > legacyBytes) return reply(413)
   if (length !== null && length !== String(body.length)) return reply(400)
+  if (body === 'page:view') {
+    if (request.headers.get('DNT') === '1' || request.headers.get('Sec-GPC') === '1') return reply(204)
+    if (!(await env.LIMITER.limit({ key: body })).success) return reply(429)
+    const result = await env.DB.prepare(`
+      INSERT INTO page_daily (day, views) VALUES (date('now', '+8 hours'), 1)
+      ON CONFLICT (day) DO UPDATE SET views = views + 1
+    `).run()
+    return reply(result.success ? 204 : 503)
+  }
   if (body.startsWith('s:')) return countSource(body, env)
   const [kind, value, ...extra] = body.split(':')
   if (extra.length || !value) return reply(400)
@@ -147,6 +156,7 @@ async function count(request, env) {
 export default {
   // Shanghai midnight. Expire old slots even when the site has no traffic.
   async scheduled(_event, env) {
+    await env.DB.prepare("DELETE FROM page_daily WHERE day < date('now', '+8 hours', '-89 days')").run()
     await env.DB.prepare("DELETE FROM market_quarter WHERE day < date('now', '+8 hours', '-29 days')").run()
   },
 

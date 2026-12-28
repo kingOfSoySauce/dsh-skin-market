@@ -82,7 +82,14 @@ export function createGuideCounter(endpoint: string) {
     const storage = (event: StorageEvent) => {
       if (event.key === OPT_OUT && event.newValue === 'true') cancel()
     }
-    const visibility = () => { if (document.hidden) flush() }
+    const visibility = () => {
+      if (document.hidden) return flush()
+      // Decide once, even when disabled. Never replay a visit after opting in.
+      if (counted.has('page:view')) return
+      counted.add('page:view')
+      if (enabled()) send('page:view')
+    }
+    visibility()
     window.addEventListener('storage', storage)
     window.addEventListener('pagehide', flush)
     document.addEventListener('visibilitychange', visibility)

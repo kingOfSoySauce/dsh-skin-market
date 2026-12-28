@@ -110,3 +110,13 @@ describe('seven-day analytics CLI', () => {
     expect(() => runStats(['--json'], execute)).toThrow(/有效报表/)
   })
 })
+
+it('reports only recorded days in the seven-day PV window', () => {
+  expect(JSON.parse(report('--json').log.mock.calls[0]![0]).pageViews).toEqual([])
+  for (const offset of [-7, -6, 0]) {
+    db.prepare("INSERT INTO page_daily VALUES (date('now', '+8 hours', ?), ?)").run(offset + ' days', offset + 10)
+  }
+  expect(JSON.parse(report('--json').log.mock.calls[0]![0]).pageViews)
+    .toEqual([{ day: expect.any(String), views: 10 }, { day: expect.any(String), views: 4 }])
+  expect(report().log).toHaveBeenCalledWith('累计 14 次')
+})

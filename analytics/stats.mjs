@@ -43,19 +43,25 @@ export function runStats(args, execute = queryD1, output = console) {
   // Wrangler's --command does not bind parameters. Encode the validated ID
   // as a SQLite text value, keeping even retired IDs queryable by exact match.
   const value = skin === undefined ? 'NULL' : `CAST(X'${Buffer.from(skin).toString('hex')}' AS TEXT)`
-  const sql = [read('./report.sql'), read('./heat.sql'), read('./sources.sql').replaceAll(':skin', value)]
+  const sql = [read('./report.sql'), read('./heat.sql'), read('./sources.sql').replaceAll(':skin', value),
+    "SELECT day, views FROM page_daily WHERE day BETWEEN date('now', '+8 hours', '-6 days') AND date('now', '+8 hours') ORDER BY day DESC;"]
     .join('\n').replace(/^--.*$/gm, '').trim()
   const data = execute(sql)
-  if (!Array.isArray(data) || data.length !== 3 || !data.every(item => item?.success && Array.isArray(item.results))) {
+  if (!Array.isArray(data) || data.length !== 4 || !data.every(item => item?.success && Array.isArray(item.results))) {
     throw new Error('Cloudflare 未返回有效报表')
   }
-  const [guides, skins, rows] = data.map(item => item.results)
-  if (json) return output.log(JSON.stringify({ guides, skins, skin, sources: rows }))
+  const [guides, skins, rows, pageViews] = data.map(item => item.results)
+  if (json) return output.log(JSON.stringify({ guides, skins, skin, sources: rows, pageViews }))
 
   const catalog = JSON.parse(read('../data/catalog.json'))
   const titles = new Map(catalog.skins.map(item => [item.id, catalog.displayCopy?.skins?.[item.id]?.name?.zh ?? item.name.zh]))
   output.log('在线皮肤市场 · 最近 7 天（含今天，上海时间）')
   if (skin === undefined) {
+    output.log('全站页面浏览量（PV） · 仅列有记录的日期')
+    if (pageViews.length) {
+      output.log('累计 ' + pageViews.reduce((sum, row) => sum + row.views, 0) + ' 次')
+      output.table(pageViews.map(row => ({ 日期: row.day, 浏览量: row.views })))
+    } else output.log('暂无页面浏览记录。')
     output.log('选款指南')
     output.table(Object.fromEntries(guides.map(row => [names[row.guide] ?? row.guide, {
       曝光: row.views, 主动打开: row.opens, 打开率: percent(row.open_rate_pct),

@@ -14,6 +14,10 @@ function bindings() {
   return {
     DB: {
       prepare: vi.fn((sql: string) => ({
+        run: async () => {
+          db.prepare(sql).run()
+          return { success: true }
+        },
         bind: (...values: (string | number)[]) => ({
           run: async () => {
             db.prepare(sql).run(...values)
@@ -428,4 +432,22 @@ describe('site-wide quarter-hour counts', () => {
     insert.run('0 days')
     expect(db.prepare('SELECT count(*) AS n FROM market_quarter').get()).toEqual({ n: 2 })
   })
+})
+
+it('stores only daily page totals, with no skin, guide or quarter-hour attribution', async () => {
+  const env = bindings()
+  for (const body of ['page:view:x', 'page:view ', 'page:open']) {
+    expect((await worker.fetch(post(body), env)).status).toBe(400)
+  }
+  for (const key of ['Sec-GPC', 'DNT']) await worker.fetch(post('page:view', { [key]: '1' }), env)
+  expect(env.DB.prepare).not.toHaveBeenCalled()
+  db.exec("INSERT INTO page_daily VALUES (date('now', '+8 hours', '-90 days'), 1)")
+  for (let i = 0; i < 2; i++) expect((await worker.fetch(post('page:view'), env)).status).toBe(204)
+  env.LIMITER.limit.mockResolvedValueOnce({ success: false })
+  expect((await worker.fetch(post('page:view'), env)).status).toBe(429)
+  expect(db.prepare('SELECT * FROM page_daily').all()).toEqual([{ day: expect.any(String), views: 2 }])
+  for (const table of ['guide_daily', 'skin_daily', 'skin_source_daily', 'market_quarter']) {
+    expect(db.prepare('SELECT * FROM ' + table).all()).toEqual([])
+  }
+  expect(fetch).not.toHaveBeenCalled()
 })

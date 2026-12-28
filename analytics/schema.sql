@@ -151,3 +151,14 @@ BEGIN
     impressions = impressions + excluded.impressions,
     installs = installs + excluded.installs;
 END;
+
+CREATE TABLE IF NOT EXISTS page_daily (
+  day TEXT PRIMARY KEY,
+  views INTEGER NOT NULL CHECK (views >= 0)
+) WITHOUT ROWID;
+
+CREATE TRIGGER IF NOT EXISTS prune_page_daily
+AFTER INSERT ON page_daily
+BEGIN
+  DELETE FROM page_daily WHERE day < date(NEW.day, '-89 days');
+END;
