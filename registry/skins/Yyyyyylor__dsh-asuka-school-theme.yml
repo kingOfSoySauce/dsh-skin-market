@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Yyyyyylor/dsh-asuka-school-theme#77f5932e2a66791f8f37dc082d9d8de191cd8aae
-  version: 3.5.0
-  commit: 77f5932e2a66791f8f37dc082d9d8de191cd8aae
+  target: github:Yyyyyylor/dsh-asuka-school-theme#2372b84231b4c10916f8ae3dfbdd93039c2e0667
+  version: 3.5.1
+  commit: 2372b84231b4c10916f8ae3dfbdd93039c2e0667
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-asuka-school-theme
-    packageVersion: 3.5.0
-    integrity: sha512-ABoarEhKVzaARl/ksk6zAQjj7nNTWvub1XtAhgtJcTTcR6IpDh6pJq73GOGQqLx5nT6d7lBP0nYwUOTN76Cq3w==
+    packageVersion: 3.5.1
+    integrity: sha512-SygKvLZn3XoU3M9DOq/5We9o9slxMlN3wHmo4ZDzxiFam5Em50eKAjCbNvt92Iy0YCDfq3YE0kdZVeG0kMN29A==
   npm:
     name: dsh-asuka-school-theme
-    version: 3.5.0
-    integrity: sha512-ABoarEhKVzaARl/ksk6zAQjj7nNTWvub1XtAhgtJcTTcR6IpDh6pJq73GOGQqLx5nT6d7lBP0nYwUOTN76Cq3w==
+    version: 3.5.1
+    integrity: sha512-SygKvLZn3XoU3M9DOq/5We9o9slxMlN3wHmo4ZDzxiFam5Em50eKAjCbNvt92Iy0YCDfq3YE0kdZVeG0kMN29A==
     repository: https://github.com/Yyyyyylor/dsh-asuka-school-theme
-    gitHead: 77f5932e2a66791f8f37dc082d9d8de191cd8aae
+    gitHead: 2372b84231b4c10916f8ae3dfbdd93039c2e0667
 compatibility:
   dsh: 0.3.0-rc.4
   platform:
@@ -53,22 +53,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.3.0-rc.4 未被本次检测范围 0.4.0-alpha.1 完全覆盖（固定版本 77f5932e2a66791f8f37dc082d9d8de191cd8aae）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.3.0-rc.4 未被本次检测范围 0.4.0-rc.1 完全覆盖（固定版本 2372b84231b4c10916f8ae3dfbdd93039c2e0667）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 77f5932e2a66791f8f37dc082d9d8de191cd8aae
-    packageVersion: 3.5.0
+    commit: 2372b84231b4c10916f8ae3dfbdd93039c2e0667
+    packageVersion: 3.5.1
     scannerVersion: static-v2
-    dshVersion: 0.4.0-alpha.1
+    dshVersion: 0.4.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-12-26T17:45:30.053Z
+    checkedAt: 2026-12-27T18:09:23.950Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1105
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-26T17:45:30.497Z
-metadataUpdatedAt: 2026-12-26T17:45:30.497Z
+releaseUpdatedAt: 2026-12-27T18:09:24.300Z
+metadataUpdatedAt: 2026-12-27T18:09:24.300Z
 starsUpdatedAt: 2026-09-07T21:59:06.230Z
-updatedAt: 2026-12-26T17:45:30.497Z
+updatedAt: 2026-12-27T18:09:24.300Z

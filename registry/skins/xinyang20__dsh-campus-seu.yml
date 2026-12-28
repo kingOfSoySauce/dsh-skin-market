@@ -17,12 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:xinyang20/dsh-campus-seu#f32ab9b0490a2d8dfa875eff0637557dc8a2da9e
-  version: 0.4.0
-  commit: f32ab9b0490a2d8dfa875eff0637557dc8a2da9e
+  target: github:xinyang20/dsh-campus-seu#5978892f9c3db20086a5dacd96182794b8ffeaab
+  version: 0.4.2
+  commit: 5978892f9c3db20086a5dacd96182794b8ffeaab
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-campus-seu
+    packageVersion: 0.4.2
+    integrity: sha512-RFGFf8TxihiwaNpic+T9a27eQ+gFzmzQ0B7Yq05HGZFp5tZDdOpvVgJya8JvFYIwebX3PUHQvvmVKpl5RR5QKw==
+  npm:
+    name: dsh-campus-seu
+    version: 0.4.2
+    integrity: sha512-RFGFf8TxihiwaNpic+T9a27eQ+gFzmzQ0B7Yq05HGZFp5tZDdOpvVgJya8JvFYIwebX3PUHQvvmVKpl5RR5QKw==
+    repository: https://github.com/xinyang20/dsh-campus-seu
+    gitHead: 5978892f9c3db20086a5dacd96182794b8ffeaab
 compatibility:
   dsh: 0.2.3-alpha.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.0-rc.2
   platform:
@@ -45,22 +54,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.3-alpha.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.0-rc.2 未被本次检测范围 >=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.2 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 完全覆盖（固定版本 f32ab9b0490a2d8dfa875eff0637557dc8a2da9e）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.3-alpha.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.0-rc.2 未被本次检测范围 >=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.2 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1 完全覆盖（固定版本 5978892f9c3db20086a5dacd96182794b8ffeaab）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: f32ab9b0490a2d8dfa875eff0637557dc8a2da9e
-    packageVersion: 0.4.0
+    commit: 5978892f9c3db20086a5dacd96182794b8ffeaab
+    packageVersion: 0.4.2
     scannerVersion: static-v2
-    dshVersion: ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.2 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
+    dshVersion: ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.2 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-12T23:18:39.567Z
+    checkedAt: 2026-12-27T18:07:55.658Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1589
-releaseUpdatedAt: 2026-12-12T23:18:41.001Z
-metadataUpdatedAt: 2026-12-12T23:18:41.001Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-27T18:07:56.198Z
+metadataUpdatedAt: 2026-12-27T18:07:56.198Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-12-12T23:18:41.001Z
+updatedAt: 2026-12-27T18:07:56.198Z

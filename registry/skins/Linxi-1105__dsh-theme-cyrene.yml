@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Linxi-1105/dsh-theme-cyrene#8bfff750cd320e843bed1846439017eb075d3a4b
+  target: github:Linxi-1105/dsh-theme-cyrene#86c4ebc3d87ca80cf337b939ea8b0cba02f0e17f
   version: 0.37.0
-  commit: 8bfff750cd320e843bed1846439017eb075d3a4b
+  commit: 86c4ebc3d87ca80cf337b939ea8b0cba02f0e17f
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -45,20 +45,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 8bfff750cd320e843bed1846439017eb075d3a4b
+    commit: 86c4ebc3d87ca80cf337b939ea8b0cba02f0e17f
     packageVersion: 0.37.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.5"
     mode: static
     result: pass
-    checkedAt: 2026-11-17T20:51:29.521Z
+    checkedAt: 2026-12-27T18:06:43.267Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 4
 featuredRank: 1238
-releaseUpdatedAt: 2026-11-17T20:51:30.097Z
-metadataUpdatedAt: 2026-11-17T20:51:30.097Z
+starsSnapshot: 4
+releaseUpdatedAt: 2026-12-27T18:06:43.604Z
+metadataUpdatedAt: 2026-12-27T18:06:43.604Z
 starsUpdatedAt: 2026-12-15T09:53:38.280Z
-updatedAt: 2026-12-15T09:53:38.280Z
+updatedAt: 2026-12-27T18:06:43.604Z
