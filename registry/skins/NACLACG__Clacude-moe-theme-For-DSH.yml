@@ -1,0 +1,51 @@
+id: naclacg.clacude.moe.theme.for.dsh
+name:
+  zh: Claude Moe 主题
+  en: Claude Moe Theme
+author: NACLACG
+description: 把上游 claude-moe-theme 移植到 DSH Web：聊天区后方循环播放背景视频，启动/刷新时播放线稿上色与睁眼开场动画（静音，可跳过），暖琥珀/奶油色配色跟随 DSH 明暗，侧栏账户菜单可自定义头像与显示名并保存在本机 profile。
+repo: https://github.com/NACLACG/Clacude-moe-theme-For-DSH
+package: "@local/claude-moe-theme"
+rowId: claude-moe-theme
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:NACLACG/Clacude-moe-theme-For-DSH#f4b58636cbf025ed06f2d5065f92e9fe7a09dcb8
+  version: 1.0.0
+  commit: f4b58636cbf025ed06f2d5065f92e9fe7a09dcb8
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/NACLACG/Clacude-moe-theme-For-DSH/f4b58636cbf025ed06f2d5065f92e9fe7a09dcb8/lib/assets/chat-background-d4e6ac62f6e3.jpg
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1676
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/NACLACG/Clacude-moe-theme-For-DSH/f4b58636cbf025ed06f2d5065f92e9fe7a09dcb8/lib/assets/chat-background-d4e6ac62f6e3.jpg

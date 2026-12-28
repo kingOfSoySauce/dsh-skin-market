@@ -1,0 +1,50 @@
+id: chen.en.run.dsh.whale.cursor
+name:
+  zh: 鲸鱼娘鼠标皮肤
+  en: Whale Cursor
+author: Chen-en-run
+description: 白色箭头配上鲸尾和气泡，也可以用角色立绘做指针。
+repo: https://github.com/Chen-en-run/dsh-whale-cursor
+package: dsh-whale-cursor
+rowId: dsh-whale-cursor
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:Chen-en-run/dsh-whale-cursor#e316ffe5848aaf75e78604c71bade225af4eb80e
+  version: 0.2.0
+  commit: e316ffe5848aaf75e78604c71bade225af4eb80e
+compatibility:
+  dsh: ">=0.1.5-rc.1"
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/Chen-en-run/dsh-whale-cursor/e316ffe5848aaf75e78604c71bade225af4eb80e/assets/screenshot-1.png
+  - https://raw.githubusercontent.com/Chen-en-run/dsh-whale-cursor/e316ffe5848aaf75e78604c71bade225af4eb80e/assets/screenshot-2.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1657
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/Chen-en-run/dsh-whale-cursor/e316ffe5848aaf75e78604c71bade225af4eb80e/assets/screenshot-1.png

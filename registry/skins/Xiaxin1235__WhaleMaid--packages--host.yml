@@ -1,0 +1,51 @@
+id: xiaxin1235.host
+name:
+  zh: 鲸鱼助手 WhaleMaid
+  en: WhaleMaid
+author: Xiaxin1235
+description: 搭配兼容桌宠显示待办提醒。可在授权范围内执行项目任务，实验性的宅邸视图用房间和摆件显示任务进度，默认关闭。
+repo: https://github.com/Xiaxin1235/WhaleMaid
+subpath: packages/host
+package: dsh-whalemaid
+rowId: whaledot
+category: pet
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:Xiaxin1235/WhaleMaid#c86ca0e65c70325c8ba7a712f48d9d5c171c781e&path:/packages/host
+  version: 1.7.0
+  commit: c86ca0e65c70325c8ba7a712f48d9d5c171c781e
+compatibility:
+  dsh: 0.2.1-rc.2
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/Xiaxin1235/WhaleMaid/c86ca0e65c70325c8ba7a712f48d9d5c171c781e/packages/host/welcome/dafeiyu.gif
+review:
+  compatibility: verified
+  preview: verified
+  installation: manual-only
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: improve
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1689
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/Xiaxin1235/WhaleMaid/c86ca0e65c70325c8ba7a712f48d9d5c171c781e/packages/host/welcome/dafeiyu.gif

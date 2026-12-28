@@ -1,0 +1,51 @@
+id: zhu101111.dsh.cyber.obsidian
+name:
+  zh: Cyber Obsidian · 赛博黑曜石
+  en: Cyber Obsidian
+author: zhu101111
+description: 暗黑极客主题：完整重绘设计令牌、侧栏、气泡、代码块与工具步骤卡片，空白处点击会扩散暖金/冰蓝 ASCII 字符波纹，底部流光输入框；首页右上角有本地会话统计仪表盘，还能养一只可拖拽的原创像素小蓝鲸（9 种工作动作与点击互动）。
+repo: https://github.com/zhu101111/dsh-cyber-obsidian
+package: dsh-cyber-obsidian
+rowId: cyber-obsidian
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:zhu101111/dsh-cyber-obsidian#a87dfdb2f6155970649694375ea29302fe5e92a7
+  version: 1.0.0
+  commit: a87dfdb2f6155970649694375ea29302fe5e92a7
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/zhu101111/dsh-cyber-obsidian/a87dfdb2f6155970649694375ea29302fe5e92a7/docs/whale.gif
+  - https://raw.githubusercontent.com/zhu101111/dsh-cyber-obsidian/a87dfdb2f6155970649694375ea29302fe5e92a7/docs/preview.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1690
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/zhu101111/dsh-cyber-obsidian/a87dfdb2f6155970649694375ea29302fe5e92a7/docs/whale.gif

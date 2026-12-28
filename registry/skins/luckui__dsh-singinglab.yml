@@ -1,0 +1,53 @@
+id: luckui.dsh.singinglab
+name:
+  zh: 大肥鱼唱歌实验室
+  en: SingingLab
+author: luckui
+description: 点一首歌，让大肥鱼在本机学唱。播放时歌词映在窗上，海面随音乐闪光，切到夜间模式还能看到雨景。
+repo: https://github.com/luckui/dsh-singinglab
+package: dsh-singinglab
+rowId: dsh-singinglab
+category: player
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:luckui/dsh-singinglab#487495c3d76d321e25bcf9ecf1ed73de79869267
+  version: 0.0.2
+  commit: 487495c3d76d321e25bcf9ecf1ed73de79869267
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/luckui/dsh-singinglab/487495c3d76d321e25bcf9ecf1ed73de79869267/docs/hero.jpg
+  - https://raw.githubusercontent.com/luckui/dsh-singinglab/487495c3d76d321e25bcf9ecf1ed73de79869267/docs/player-day.jpg
+  - https://raw.githubusercontent.com/luckui/dsh-singinglab/487495c3d76d321e25bcf9ecf1ed73de79869267/docs/player-night.jpg
+review:
+  compatibility: unverified
+  preview: verified
+  installation: manual-only
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: improve
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明（Web 与官方 Desktop 共用）、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1672
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/luckui/dsh-singinglab/487495c3d76d321e25bcf9ecf1ed73de79869267/docs/hero.jpg

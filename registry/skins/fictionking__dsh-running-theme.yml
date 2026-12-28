@@ -1,0 +1,52 @@
+id: fictionking.dsh.running.theme
+name:
+  zh: 小镇工坊
+  en: Town Workshop
+author: fictionking
+description: 八个角色用工作和待机动画显示对话进度。
+repo: https://github.com/fictionking/dsh-running-theme
+package: "@fictionking/dsh-running-theme"
+rowId: dsh-running-theme
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:fictionking/dsh-running-theme#1c1c14a432191aff9e9c92816625a397441d9a91
+  version: 0.6.1
+  commit: 1c1c14a432191aff9e9c92816625a397441d9a91
+compatibility:
+  dsh: 0.2.2-rc.1
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/fictionking/dsh-running-theme/1c1c14a432191aff9e9c92816625a397441d9a91/assets/preview-theme.webp
+  - https://raw.githubusercontent.com/fictionking/dsh-running-theme/1c1c14a432191aff9e9c92816625a397441d9a91/assets/preview-office.webp
+  - https://raw.githubusercontent.com/fictionking/dsh-running-theme/1c1c14a432191aff9e9c92816625a397441d9a91/assets/screenshots/running-scene-office.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: PolyForm-Noncommercial-1.0.0
+  commercialUse: false
+featuredRank: 1661
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/fictionking/dsh-running-theme/1c1c14a432191aff9e9c92816625a397441d9a91/assets/preview-theme.webp

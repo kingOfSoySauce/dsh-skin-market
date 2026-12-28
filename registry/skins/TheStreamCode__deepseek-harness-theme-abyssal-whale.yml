@@ -1,0 +1,52 @@
+id: thestreamcode.deepseek.harness.theme.abyssal.whale
+name:
+  zh: Abyssal Whale 深海鲸
+  en: Abyssal Whale
+author: TheStreamCode
+description: OLED 优先的静态像素风深色主题：纯黑底与钴蓝光感，首页与插件图标用原创像素鲸鱼、星野与像素月，会话区背后叠一层半透明海床（海带、珊瑚、水母、蝠鲼、海星）；不运行 canvas/WebGL 循环、不发网络请求，素材内嵌在客户端。
+repo: https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale
+package: dsh-abyssal-whale
+rowId: abyssal-whale
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:TheStreamCode/deepseek-harness-theme-abyssal-whale#588ed3e22b64b08f96a096ec2b8fd35cd1c4d845
+  version: 1.2.0
+  commit: 588ed3e22b64b08f96a096ec2b8fd35cd1c4d845
+compatibility:
+  dsh: 0.3.0-rc.2
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/TheStreamCode/deepseek-harness-theme-abyssal-whale/588ed3e22b64b08f96a096ec2b8fd35cd1c4d845/docs/preview.webp
+  - https://raw.githubusercontent.com/TheStreamCode/deepseek-harness-theme-abyssal-whale/588ed3e22b64b08f96a096ec2b8fd35cd1c4d845/docs/seabed-preview.webp
+  - https://raw.githubusercontent.com/TheStreamCode/deepseek-harness-theme-abyssal-whale/588ed3e22b64b08f96a096ec2b8fd35cd1c4d845/art/hero.webp
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1686
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/TheStreamCode/deepseek-harness-theme-abyssal-whale/588ed3e22b64b08f96a096ec2b8fd35cd1c4d845/docs/preview.webp

@@ -1,0 +1,50 @@
+id: linfz0.dshbearbuddy
+name:
+  zh: 小熊伙伴
+  en: Bear Buddy
+author: linfz0
+description: 蜂蜜纸配色加等宽正文字体，三套护眼配色（蜂蜜米黄/暖白/浅豆绿）各有亮暗版和一张卡通壁纸，壁纸浓度三档可调；另附一只可拖动的像素小熊，跟随 agent 状态切换 8 种场景并随机说台词，尊重「减少动态效果」。
+repo: https://github.com/linfz0/dshbearbuddy
+package: dsh-bear-buddy
+rowId: bear-buddy
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:linfz0/dshbearbuddy#32b938e1c984a55d2840e0abc9f41d9f4f7e82ff
+  version: 1.0.0
+  commit: 32b938e1c984a55d2840e0abc9f41d9f4f7e82ff
+compatibility:
+  dsh: 0.2.2-rc.5
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/linfz0/dshbearbuddy/32b938e1c984a55d2840e0abc9f41d9f4f7e82ff/assets/preview-palettes.jpg
+  - https://raw.githubusercontent.com/linfz0/dshbearbuddy/32b938e1c984a55d2840e0abc9f41d9f4f7e82ff/assets/preview-bear.jpg
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1668
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/linfz0/dshbearbuddy/32b938e1c984a55d2840e0abc9f41d9f4f7e82ff/assets/preview-palettes.jpg

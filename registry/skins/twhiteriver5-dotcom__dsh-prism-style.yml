@@ -1,0 +1,51 @@
+id: twhiteriver5.dotcom.dsh.prism.style
+name:
+  zh: 黑曜棱镜
+  en: DeepSeek Prism
+author: twhiteriver5-dotcom
+description: 基于 Obsidian Prism 移植的 DSH 光学界面主题：3D 蓝鲸品牌位、字符波纹与星尘 HUD、四套深浅配色和七位像素伙伴。
+repo: https://github.com/twhiteriver5-dotcom/dsh-prism-style
+package: dsh-prism-style
+rowId: ui-skin-prism-style
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:twhiteriver5-dotcom/dsh-prism-style#249f200f880174ad5354af4d876c30a0dae4454f
+  version: 1.0.0
+  commit: 249f200f880174ad5354af4d876c30a0dae4454f
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/twhiteriver5-dotcom/dsh-prism-style/249f200f880174ad5354af4d876c30a0dae4454f/docs/images/live-plugin-preview.png
+  - https://raw.githubusercontent.com/twhiteriver5-dotcom/dsh-prism-style/249f200f880174ad5354af4d876c30a0dae4454f/docs/images/hero-lockup.png
+  - https://raw.githubusercontent.com/twhiteriver5-dotcom/dsh-prism-style/249f200f880174ad5354af4d876c30a0dae4454f/docs/images/hud-closeup.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: GPL-3.0
+  commercialUse: true
+featuredRank: 1687
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/twhiteriver5-dotcom/dsh-prism-style/249f200f880174ad5354af4d876c30a0dae4454f/docs/images/live-plugin-preview.png

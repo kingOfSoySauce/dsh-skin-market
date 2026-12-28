@@ -1,0 +1,49 @@
+id: cheeseagent.dsh.whale.office
+name:
+  zh: 鲸鱼工位
+  en: Whale Desks
+author: CheeseAgent
+description: 在主窗口外显示独立的无边框像素工位。
+repo: https://github.com/CheeseAgent/dsh-whale-office
+package: dsh-whale-office
+rowId: whale-office
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:CheeseAgent/dsh-whale-office#3aaeb7186347e5668479f8b26d07fcfb90ba08ea
+  version: 0.4.3
+  commit: 3aaeb7186347e5668479f8b26d07fcfb90ba08ea
+compatibility:
+  dsh: 0.3.0-rc.2
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/CheeseAgent/dsh-whale-office/3aaeb7186347e5668479f8b26d07fcfb90ba08ea/docs/preview.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1656
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/CheeseAgent/dsh-whale-office/3aaeb7186347e5668479f8b26d07fcfb90ba08ea/docs/preview.png

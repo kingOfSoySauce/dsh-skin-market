@@ -1,0 +1,51 @@
+id: charles.fin.leo.mc.dsh.skin.liquid.pistachio
+name:
+  zh: 液态玻璃 · 双材质
+  en: Liquid Glass Duo
+author: charles-fin-leo-mc
+description: 可在清透水光和奶油磨砂两种界面质感之间切换。
+repo: https://github.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio
+package: dsh-skin-liquid-pistachio
+rowId: ui-skin-liquid-pistachio
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:charles-fin-leo-mc/dsh-skin-liquid-pistachio#213df669da94523532b5d175cd900b2c354555fa
+  version: 3.0.2
+  commit: 213df669da94523532b5d175cd900b2c354555fa
+compatibility:
+  dsh: 0.2.0-rc.2
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio/213df669da94523532b5d175cd900b2c354555fa/assets/screenshots/01-crystal-pistachio-light.png
+  - https://raw.githubusercontent.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio/213df669da94523532b5d175cd900b2c354555fa/assets/screenshots/03-crystal-taro-dark.png
+  - https://raw.githubusercontent.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio/213df669da94523532b5d175cd900b2c354555fa/assets/screenshots/05-frost-pistachio-light.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1655
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio/213df669da94523532b5d175cd900b2c354555fa/assets/screenshots/01-crystal-pistachio-light.png

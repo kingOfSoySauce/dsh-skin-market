@@ -1,0 +1,54 @@
+id: lixinyue1218.dsh.theme.four.gentlemen
+name:
+  zh: 四君子
+  en: Four Gentlemen
+author: lixinyue1218
+description: 梅、兰、竹、菊四套主题各有配色、纹样和印色。可单独设置正文、控件和标题字体，也可开关纸纹、背景、题款和闲章。
+repo: https://github.com/lixinyue1218/dsh-theme-four-gentlemen
+package: "@lixinyue1218/dsh-theme-four-gentlemen"
+rowId: theme-paper-ink
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:lixinyue1218/dsh-theme-four-gentlemen#65f17408f308cc54518bf36f5630074022a9130a
+  version: 2.2.1
+  commit: 65f17408f308cc54518bf36f5630074022a9130a
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/lixinyue1218/dsh-theme-four-gentlemen/65f17408f308cc54518bf36f5630074022a9130a/assets/screenshot-mei.jpg
+  - https://raw.githubusercontent.com/lixinyue1218/dsh-theme-four-gentlemen/65f17408f308cc54518bf36f5630074022a9130a/assets/screenshot-lan.jpg
+  - https://raw.githubusercontent.com/lixinyue1218/dsh-theme-four-gentlemen/65f17408f308cc54518bf36f5630074022a9130a/assets/screenshot-zhu.jpg
+  - https://raw.githubusercontent.com/lixinyue1218/dsh-theme-four-gentlemen/65f17408f308cc54518bf36f5630074022a9130a/assets/screenshot-ju.jpg
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1670
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/lixinyue1218/dsh-theme-four-gentlemen/65f17408f308cc54518bf36f5630074022a9130a/assets/screenshot-mei.jpg

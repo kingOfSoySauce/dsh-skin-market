@@ -1,0 +1,52 @@
+id: jerry.hub26.dsh.claude.pet
+name:
+  zh: Claude 桌宠
+  en: Claude Companion
+author: JERRY-hub26
+description: 可在 Q 版、青年和成年三种形象之间切换。
+repo: https://github.com/JERRY-hub26/dsh-claude-pet
+package: dsh-claude-pet
+rowId: claude-pet
+category: pet
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:JERRY-hub26/dsh-claude-pet#e24c4e834546e2ac6d7f9e328c850436bb821db1
+  version: 0.5.8
+  commit: e24c4e834546e2ac6d7f9e328c850436bb821db1
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/e24c4e834546e2ac6d7f9e328c850436bb821db1/docs/pet-demo.gif
+  - https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/e24c4e834546e2ac6d7f9e328c850436bb821db1/docs/screenshots/cover.png
+  - https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/e24c4e834546e2ac6d7f9e328c850436bb821db1/docs/screenshots/settings-page.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1665
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/e24c4e834546e2ac6d7f9e328c850436bb821db1/docs/pet-demo.gif

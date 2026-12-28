@@ -1,0 +1,51 @@
+id: lczment.dsh.theme.endfield
+name:
+  zh: 终末地主题
+  en: Endfield Theme
+author: lczment
+description: 按 Alt + W 打开地图，点击信标回到近期会话。
+repo: https://github.com/lczment/dsh-theme-endfield
+package: "@lczment/dsh-theme-endfield"
+rowId: dsh-theme-endfield
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:lczment/dsh-theme-endfield#e3f4d7b721a320482062105b0503b405260f2989
+  version: 0.1.0
+  commit: e3f4d7b721a320482062105b0503b405260f2989
+compatibility:
+  dsh: 0.2.1-rc.5
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/lczment/dsh-theme-endfield/e3f4d7b721a320482062105b0503b405260f2989/docs/images/watch-orbit.gif
+  - https://raw.githubusercontent.com/lczment/dsh-theme-endfield/e3f4d7b721a320482062105b0503b405260f2989/docs/images/watch-panels.gif
+  - https://raw.githubusercontent.com/lczment/dsh-theme-endfield/e3f4d7b721a320482062105b0503b405260f2989/docs/images/settings-dark.jpg
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1669
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/lczment/dsh-theme-endfield/e3f4d7b721a320482062105b0503b405260f2989/docs/images/watch-orbit.gif

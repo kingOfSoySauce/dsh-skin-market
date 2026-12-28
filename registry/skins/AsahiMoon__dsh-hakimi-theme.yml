@@ -1,0 +1,52 @@
+id: asahimoon.dsh.hakimi.theme
+name:
+  zh: 哈基米星轨
+  en: Hakimi Star Trails
+author: AsahiMoon
+description: 移植自 Antigravity 桌面版的动态星轨主题。
+repo: https://github.com/AsahiMoon/dsh-hakimi-theme
+package: dsh-hakimi-theme
+rowId: hakimi-theme
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:AsahiMoon/dsh-hakimi-theme#db1ea8543c884514b1cfaa77aa7932a1af1bf9c9
+  version: 1.2.4
+  commit: db1ea8543c884514b1cfaa77aa7932a1af1bf9c9
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/AsahiMoon/dsh-hakimi-theme/db1ea8543c884514b1cfaa77aa7932a1af1bf9c9/docs/preview-readme.jpg
+  - https://raw.githubusercontent.com/AsahiMoon/dsh-hakimi-theme/db1ea8543c884514b1cfaa77aa7932a1af1bf9c9/assets/hero.webp
+  - https://raw.githubusercontent.com/AsahiMoon/dsh-hakimi-theme/db1ea8543c884514b1cfaa77aa7932a1af1bf9c9/docs/preview.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1653
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/AsahiMoon/dsh-hakimi-theme/db1ea8543c884514b1cfaa77aa7932a1af1bf9c9/docs/preview-readme.jpg

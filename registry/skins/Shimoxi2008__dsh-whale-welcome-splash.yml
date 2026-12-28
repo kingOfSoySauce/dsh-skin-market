@@ -1,0 +1,51 @@
+id: shimoxi2008.dsh.whale.welcome.splash
+name:
+  zh: 蓝鲸霓虹开场
+  en: Neon Whale Intro
+author: Shimoxi2008
+description: 启动时以霓虹手写动画呈现蓝鲸主题。
+repo: https://github.com/Shimoxi2008/dsh-whale-welcome-splash
+package: dsh-whale-welcome-splash
+rowId: dsh-whale-welcome-splash
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:Shimoxi2008/dsh-whale-welcome-splash#16bc66f48684e2d14aff289dbc951666fec6ebda
+  version: 1.2.0
+  commit: 16bc66f48684e2d14aff289dbc951666fec6ebda
+compatibility:
+  dsh: 0.3.0-rc.4
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/Shimoxi2008/dsh-whale-welcome-splash/16bc66f48684e2d14aff289dbc951666fec6ebda/docs/media/settings-live-preview.png
+  - https://raw.githubusercontent.com/Shimoxi2008/dsh-whale-welcome-splash/16bc66f48684e2d14aff289dbc951666fec6ebda/docs/media/settings-font-and-size.png
+  - https://raw.githubusercontent.com/Shimoxi2008/dsh-whale-welcome-splash/16bc66f48684e2d14aff289dbc951666fec6ebda/docs/media/dsh-whale-splash-demo-poster.jpg
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1681
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/Shimoxi2008/dsh-whale-welcome-splash/16bc66f48684e2d14aff289dbc951666fec6ebda/docs/media/settings-live-preview.png

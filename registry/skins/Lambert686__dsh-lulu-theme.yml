@@ -1,0 +1,51 @@
+id: lambert686.dsh.lulu.theme
+name:
+  zh: 水豚噜噜主题
+  en: Capybara Lulu
+author: Lambert686
+description: 保留 DSH 原生浅色/深色底色与文字对比，只在 9 个 UI 槽位注入冰蓝/薄荷青动态边框与 13 组 71 帧无缝循环的 3D 水豚动画，并随对话运行状态切换。
+repo: https://github.com/Lambert686/dsh-lulu-theme
+package: dsh-lulu-theme
+rowId: lulu-theme
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:Lambert686/dsh-lulu-theme#095890550868ff6b549b84d1389b91963f649e1e
+  version: 1.0.0
+  commit: 095890550868ff6b549b84d1389b91963f649e1e
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/Lambert686/dsh-lulu-theme/095890550868ff6b549b84d1389b91963f649e1e/docs/preview.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1667
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/Lambert686/dsh-lulu-theme/095890550868ff6b549b84d1389b91963f649e1e/docs/preview.png

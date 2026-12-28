@@ -1,0 +1,51 @@
+id: luumoss.dsh.yache.pet
+name:
+  zh: 雅澈语音桌宠
+  en: Yache Voice Companion
+author: LuuMoss
+description: 常驻桌面的语音助手，可用唤醒词呼叫。
+repo: https://github.com/LuuMoss/dsh-yache-pet
+package: dsh-yache-pet
+rowId: dsh-yache-pet
+category: pet
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:LuuMoss/dsh-yache-pet#4d5be9784e2e2a543f2086b1e62d1e5735f581a5
+  version: 0.2.0
+  commit: 4d5be9784e2e2a543f2086b1e62d1e5735f581a5
+compatibility:
+  dsh: ^0.2.0-rc.1 || ^0.3.0-rc.1
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/LuuMoss/dsh-yache-pet/4d5be9784e2e2a543f2086b1e62d1e5735f581a5/docs/screenshots/cover.png
+  - https://raw.githubusercontent.com/LuuMoss/dsh-yache-pet/4d5be9784e2e2a543f2086b1e62d1e5735f581a5/docs/screenshots/settings-pet-appearance.png
+  - https://raw.githubusercontent.com/LuuMoss/dsh-yache-pet/4d5be9784e2e2a543f2086b1e62d1e5735f581a5/docs/screenshots/settings-desktop-appearance.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1671
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/LuuMoss/dsh-yache-pet/4d5be9784e2e2a543f2086b1e62d1e5735f581a5/docs/screenshots/cover.png

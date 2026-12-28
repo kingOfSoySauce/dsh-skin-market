@@ -1,0 +1,51 @@
+id: doya16.dsh.selena
+name:
+  zh: 赛琳娜桌宠
+  en: Selena Companion
+author: Doya16
+description: 《战双帕弥什》的赛琳娜随任务切换表情，并用语音回应。
+repo: https://github.com/Doya16/dsh-selena
+package: dsh-selena
+rowId: selena
+category: pet
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:Doya16/dsh-selena#1462c0e3a59500787f043e5d95596803165252f8
+  version: 1.0.9
+  commit: 1462c0e3a59500787f043e5d95596803165252f8
+compatibility:
+  dsh: 0.2.1-rc.5
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/Doya16/dsh-selena/1462c0e3a59500787f043e5d95596803165252f8/docs/social/cover-landscape.jpg
+  - https://raw.githubusercontent.com/Doya16/dsh-selena/1462c0e3a59500787f043e5d95596803165252f8/docs/images/pet-lock.png
+  - https://raw.githubusercontent.com/Doya16/dsh-selena/1462c0e3a59500787f043e5d95596803165252f8/docs/images/balance-refresh.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: improve
+  suggestions:
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1660
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-28T07:23:21.886Z
+listScreenshot: https://raw.githubusercontent.com/Doya16/dsh-selena/1462c0e3a59500787f043e5d95596803165252f8/docs/social/cover-landscape.jpg
