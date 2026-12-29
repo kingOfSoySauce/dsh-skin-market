@@ -14,40 +14,51 @@ modes:
   - light
   - dark
 install:
-  target: github:project-felys/dsh-background-image#87d2b3a49ee942cbc4442295724ca8ef58f9c898
+  target: github:project-felys/dsh-background-image#0d4ae89865c6c8068b0cca9915ed4ba661b75c0b
   version: 2.0.0
-  commit: 87d2b3a49ee942cbc4442295724ca8ef58f9c898
+  commit: 0d4ae89865c6c8068b0cca9915ed4ba661b75c0b
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
-  dsh: unverified
+  dsh: ^0.4.0-rc.1
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/project-felys/dsh-background-image/87d2b3a49ee942cbc4442295724ca8ef58f9c898/assets/elysia.jpg
   - https://raw.githubusercontent.com/project-felys/dsh-background-image/87d2b3a49ee942cbc4442295724ca8ef58f9c898/assets/cyrene.jpg
   - https://raw.githubusercontent.com/project-felys/dsh-background-image/87d2b3a49ee942cbc4442295724ca8ef58f9c898/assets/remielle.jpg
+listScreenshot: https://raw.githubusercontent.com/project-felys/dsh-background-image/87d2b3a49ee942cbc4442295724ca8ef58f9c898/assets/elysia.jpg
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
-    readmeScreenshots: pass
-    compatibility: improve
+    readmeScreenshots: improve
+    compatibility: pass
     installation: pass
     installCommand: improve
-    topic: improve
+    topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: 0d4ae89865c6c8068b0cca9915ed4ba661b75c0b
+    packageVersion: 2.0.0
+    scannerVersion: static-v2
+    dshVersion: ^0.4.0-rc.1
+    mode: static
+    result: pass
+    checkedAt: 2026-12-28T22:22:56.321Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1677
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+featuredRank: 1677
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
 starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/project-felys/dsh-background-image/87d2b3a49ee942cbc4442295724ca8ef58f9c898/assets/elysia.jpg
+updatedAt: 2026-12-29T19:58:16.679Z

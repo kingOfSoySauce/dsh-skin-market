@@ -24,27 +24,35 @@ compatibility:
 screenshots:
   - https://raw.githubusercontent.com/linfz0/dshbearbuddy/32b938e1c984a55d2840e0abc9f41d9f4f7e82ff/assets/preview-palettes.jpg
   - https://raw.githubusercontent.com/linfz0/dshbearbuddy/32b938e1c984a55d2840e0abc9f41d9f4f7e82ff/assets/preview-bear.jpg
+listScreenshot: https://raw.githubusercontent.com/linfz0/dshbearbuddy/32b938e1c984a55d2840e0abc9f41d9f4f7e82ff/assets/preview-palettes.jpg
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
-    topic: improve
+    topic: pass
   suggestions:
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 32b938e1c984a55d2840e0abc9f41d9f4f7e82ff
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-21T21:12:24.719Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1668
 starsSnapshot: 0
+featuredRank: 1668
 releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
 starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/linfz0/dshbearbuddy/32b938e1c984a55d2840e0abc9f41d9f4f7e82ff/assets/preview-palettes.jpg
+updatedAt: 2026-12-29T19:58:16.679Z

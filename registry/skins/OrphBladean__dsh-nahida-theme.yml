@@ -14,9 +14,12 @@ modes:
   - light
   - dark
 install:
-  target: github:OrphBladean/dsh-nahida-theme#09725a57c1693a2be5d19c68087d6794407a28b9
-  version: 0.3.0
-  commit: 09725a57c1693a2be5d19c68087d6794407a28b9
+  target: github:OrphBladean/dsh-nahida-theme#7a0ba7b2f198f9d420491d85e9ea2c6a4c82ce9a
+  version: 0.3.1
+  commit: 7a0ba7b2f198f9d420491d85e9ea2c6a4c82ce9a
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: 0.2.2-rc.2
   platform:
@@ -25,6 +28,7 @@ screenshots:
   - https://raw.githubusercontent.com/OrphBladean/dsh-nahida-theme/09725a57c1693a2be5d19c68087d6794407a28b9/docs/screenshots/light.png
   - https://raw.githubusercontent.com/OrphBladean/dsh-nahida-theme/09725a57c1693a2be5d19c68087d6794407a28b9/docs/screenshots/dark.png
   - https://raw.githubusercontent.com/OrphBladean/dsh-nahida-theme/09725a57c1693a2be5d19c68087d6794407a28b9/docs/social-preview.png
+listScreenshot: https://raw.githubusercontent.com/OrphBladean/dsh-nahida-theme/09725a57c1693a2be5d19c68087d6794407a28b9/docs/screenshots/light.png
 review:
   compatibility: verified
   preview: verified
@@ -33,19 +37,27 @@ health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
-    topic: improve
+    topic: pass
   suggestions:
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 7a0ba7b2f198f9d420491d85e9ea2c6a4c82ce9a
+    packageVersion: 0.3.1
+    scannerVersion: static-v2
+    dshVersion: 0.2.2-rc.2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-29T19:58:56.903Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1675
-starsSnapshot: 0
-releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
-starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/OrphBladean/dsh-nahida-theme/09725a57c1693a2be5d19c68087d6794407a28b9/docs/screenshots/light.png
+starsSnapshot: 6
+releaseUpdatedAt: 2026-12-29T19:58:58.166Z
+metadataUpdatedAt: 2026-12-29T19:58:58.166Z
+starsUpdatedAt: 2026-12-29T19:58:58.166Z
+updatedAt: 2026-12-29T19:58:58.166Z

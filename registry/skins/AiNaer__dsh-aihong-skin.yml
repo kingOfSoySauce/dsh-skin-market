@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:AiNaer/dsh-aihong-skin#088a4292b8cf19ef9659c5a84421e38dca95102c
-  version: 1.0.2
-  commit: 088a4292b8cf19ef9659c5a84421e38dca95102c
+  target: github:AiNaer/dsh-aihong-skin#b9953bf1ffa064ab2922cb0dffd45581ff09f941
+  version: 1.0.3
+  commit: b9953bf1ffa064ab2922cb0dffd45581ff09f941
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -51,20 +51,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 088a4292b8cf19ef9659c5a84421e38dca95102c
-    packageVersion: 1.0.2
+    commit: b9953bf1ffa064ab2922cb0dffd45581ff09f941
+    packageVersion: 1.0.3
     scannerVersion: static-v2
-    dshVersion: 0.2.2-rc.5 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5
+    dshVersion: 0.2.2-rc.5 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5 || 0.4.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-12-24T18:41:31.066Z
+    checkedAt: 2026-12-29T19:59:31.511Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
-starsSnapshot: 2
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-25T18:40:32.049Z
-metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-29T19:59:34.027Z
+metadataUpdatedAt: 2026-12-29T19:59:34.027Z
 starsUpdatedAt: 2026-12-15T11:49:02.251Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-29T19:59:34.027Z

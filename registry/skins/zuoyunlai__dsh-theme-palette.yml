@@ -14,12 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:zuoyunlai/dsh-theme-palette#67c7afd944fe5a905af0105d4c4b1f3be5948a7c
-  version: 1.13.8
-  commit: 67c7afd944fe5a905af0105d4c4b1f3be5948a7c
+  target: github:zuoyunlai/dsh-theme-palette#0df68a7e60c52943093aa39f9e180083715fbeea
+  version: 1.13.9
+  commit: 0df68a7e60c52943093aa39f9e180083715fbeea
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-theme-palette
+    packageVersion: 1.13.9
+    integrity: sha512-pvuz6YkpXVUvTR8OZAxy/OrGe6turOyEniThpunmIzIlX76hAtBOzyI5zV6zRRax91LVc9ATq7+BbNgp0y7vtQ==
+  npm:
+    name: dsh-theme-palette
+    version: 1.13.9
+    integrity: sha512-pvuz6YkpXVUvTR8OZAxy/OrGe6turOyEniThpunmIzIlX76hAtBOzyI5zV6zRRax91LVc9ATq7+BbNgp0y7vtQ==
+    repository: https://github.com/zuoyunlai/dsh-theme-palette
+    gitHead: 0df68a7e60c52943093aa39f9e180083715fbeea
 compatibility:
   dsh: ">=0.2.1-rc.1"
   platform:
@@ -45,20 +54,20 @@ health:
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 67c7afd944fe5a905af0105d4c4b1f3be5948a7c
-    packageVersion: 1.13.8
+    commit: 0df68a7e60c52943093aa39f9e180083715fbeea
+    packageVersion: 1.13.9
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-11-28T23:24:40.223Z
+    checkedAt: 2026-12-29T19:59:28.939Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 3
 featuredRank: 999
-releaseUpdatedAt: 2026-11-28T23:24:41.110Z
-metadataUpdatedAt: 2026-11-28T23:24:41.110Z
+starsSnapshot: 3
+releaseUpdatedAt: 2026-12-29T19:59:30.458Z
+metadataUpdatedAt: 2026-12-29T19:59:30.458Z
 starsUpdatedAt: 2026-12-22T19:08:22.078Z
-updatedAt: 2026-12-22T19:08:22.078Z
+updatedAt: 2026-12-29T19:59:30.458Z

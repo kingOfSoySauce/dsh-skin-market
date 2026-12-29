@@ -17,22 +17,22 @@ modes:
   - light
   - dark
 install:
-  target: github:Sddft97/dsh-client-ui-skin-verdandi#f8cbcb10ddcd845de32924374c9420c33ca8d053
-  version: 0.2.0
-  commit: f8cbcb10ddcd845de32924374c9420c33ca8d053
+  target: github:Sddft97/dsh-client-ui-skin-verdandi#be6a95e16e52f38c3e48722b41eb7906f7739592
+  version: 0.2.1
+  commit: be6a95e16e52f38c3e48722b41eb7906f7739592
   desktop:
     mode: managed
     registry: npm
     packageName: "@hjbztlbr/dsh-client-ui-skin-verdandi"
-    packageVersion: 0.2.0
-    integrity: sha512-1WRa7Av2aj3/IYlmdN9inxH8oI2U8/rrmkUxrH5egF3bbe/VhmekGHh4SRh5/dnjWd6JrnGLLwD8ypfyQilaQA==
-  allowBuild: "@hjbztlbr/dsh-client-ui-skin-verdandi@https://codeload.github.com/Sddft97/dsh-client-ui-skin-verdandi/tar.gz/f8cbcb10ddcd845de32924374c9420c33ca8d053"
+    packageVersion: 0.2.1
+    integrity: sha512-EtQbsD2pgLyi5OuSJJVhtqkBcdx1r1VBBiC5QW+tgxOJfDW0HoXfOClMgdtzkXijckxlABp9oGZ8iHz+ot7lvw==
+  allowBuild: "@hjbztlbr/dsh-client-ui-skin-verdandi@https://codeload.github.com/Sddft97/dsh-client-ui-skin-verdandi/tar.gz/be6a95e16e52f38c3e48722b41eb7906f7739592"
   npm:
     name: "@hjbztlbr/dsh-client-ui-skin-verdandi"
-    version: 0.2.0
-    integrity: sha512-1WRa7Av2aj3/IYlmdN9inxH8oI2U8/rrmkUxrH5egF3bbe/VhmekGHh4SRh5/dnjWd6JrnGLLwD8ypfyQilaQA==
+    version: 0.2.1
+    integrity: sha512-EtQbsD2pgLyi5OuSJJVhtqkBcdx1r1VBBiC5QW+tgxOJfDW0HoXfOClMgdtzkXijckxlABp9oGZ8iHz+ot7lvw==
     repository: https://github.com/Sddft97/dsh-client-ui-skin-verdandi
-    gitHead: f8cbcb10ddcd845de32924374c9420c33ca8d053
+    gitHead: be6a95e16e52f38c3e48722b41eb7906f7739592
 compatibility:
   dsh: unverified
   platform:
@@ -57,19 +57,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: f8cbcb10ddcd845de32924374c9420c33ca8d053
-    packageVersion: 0.2.0
+    commit: be6a95e16e52f38c3e48722b41eb7906f7739592
+    packageVersion: 0.2.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-23T19:03:40.849Z
+    checkedAt: 2026-12-29T19:58:57.284Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 6
 featuredRank: 1031
-releaseUpdatedAt: 2026-12-25T18:40:32.049Z
-metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+starsSnapshot: 6
+releaseUpdatedAt: 2026-12-29T19:58:59.910Z
+metadataUpdatedAt: 2026-12-29T19:58:59.910Z
 starsUpdatedAt: 2026-11-27T21:03:42.214Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-29T19:58:59.910Z

@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:vianvio/dsh-assistant#0858c4ecd8d194f67b13a3a78a1e2f89ba259794
+  target: github:vianvio/dsh-assistant#cdf2eeeceae0ebbc7c59666e9f940c466d013fa9
   version: 0.5.2
-  commit: 0858c4ecd8d194f67b13a3a78a1e2f89ba259794
+  commit: cdf2eeeceae0ebbc7c59666e9f940c466d013fa9
   desktop:
     mode: managed
     registry: npm
@@ -32,7 +32,7 @@ install:
     version: 0.5.2
     integrity: sha512-+X2e6KJEyX2qMquV9aRhJ/C8bUPpFxIh2+uJeeNSFvNG5goPNjnpqyf5NTFp3KROLPzi64B+lFngeC9SoaKG2Q==
     repository: https://github.com/vianvio/dsh-assistant
-    gitHead: 0858c4ecd8d194f67b13a3a78a1e2f89ba259794
+    gitHead: cdf2eeeceae0ebbc7c59666e9f940c466d013fa9
 compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
@@ -59,20 +59,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 0858c4ecd8d194f67b13a3a78a1e2f89ba259794
+    commit: cdf2eeeceae0ebbc7c59666e9f940c466d013fa9
     packageVersion: 0.5.2
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-26T17:43:05.850Z
+    checkedAt: 2026-12-29T20:00:07.327Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
 featuredRank: 1272
-releaseUpdatedAt: 2026-12-26T17:43:09.155Z
-metadataUpdatedAt: 2026-12-26T17:43:09.155Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-29T20:00:10.768Z
+metadataUpdatedAt: 2026-12-29T20:00:10.768Z
 starsUpdatedAt: 2026-12-25T18:42:40.241Z
-updatedAt: 2026-12-26T17:43:09.155Z
+updatedAt: 2026-12-29T20:00:10.768Z

@@ -14,15 +14,19 @@ modes:
   - light
   - dark
 install:
-  target: github:NACLACG/Clacude-moe-theme-For-DSH#f4b58636cbf025ed06f2d5065f92e9fe7a09dcb8
+  target: github:NACLACG/Clacude-moe-theme-For-DSH#08cb95a7e635dfd527d2e4edb99ae37488ff9739
   version: 1.0.0
-  commit: f4b58636cbf025ed06f2d5065f92e9fe7a09dcb8
+  commit: 08cb95a7e635dfd527d2e4edb99ae37488ff9739
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/NACLACG/Clacude-moe-theme-For-DSH/f4b58636cbf025ed06f2d5065f92e9fe7a09dcb8/lib/assets/chat-background-d4e6ac62f6e3.jpg
+listScreenshot: https://raw.githubusercontent.com/NACLACG/Clacude-moe-theme-For-DSH/f4b58636cbf025ed06f2d5065f92e9fe7a09dcb8/lib/assets/chat-background-d4e6ac62f6e3.jpg
 review:
   compatibility: unverified
   preview: verified
@@ -30,22 +34,30 @@ review:
 health:
   status: improvements
   checks:
-    readmeScreenshots: pass
+    readmeScreenshots: improve
     compatibility: improve
     installation: pass
     installCommand: improve
     topic: improve
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: 08cb95a7e635dfd527d2e4edb99ae37488ff9739
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-28T22:22:50.988Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 1
 featuredRank: 1676
-starsSnapshot: 0
-releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
-starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/NACLACG/Clacude-moe-theme-For-DSH/f4b58636cbf025ed06f2d5065f92e9fe7a09dcb8/lib/assets/chat-background-d4e6ac62f6e3.jpg
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

@@ -18,13 +18,22 @@ modes:
   - light
   - dark
 install:
-  target: github:laoduu/DeepSeek-Harness-yizi-themes#3a2c7b79ba59845a69f82c202b98a60075709b5a
-  version: 0.5.9
-  commit: 3a2c7b79ba59845a69f82c202b98a60075709b5a
+  target: github:laoduu/DeepSeek-Harness-yizi-themes#d50166129a44bc6b9186792ca78ab258f7a1fde6
+  version: 0.5.10
+  commit: d50166129a44bc6b9186792ca78ab258f7a1fde6
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
-  allowBuild: dsh-yizi-themes@https://codeload.github.com/laoduu/DeepSeek-Harness-yizi-themes/tar.gz/3a2c7b79ba59845a69f82c202b98a60075709b5a
+    mode: managed
+    registry: npm
+    packageName: dsh-yizi-themes
+    packageVersion: 0.5.10
+    integrity: sha512-keiJP92atNao26BGe4b8WG2GdXpQnCQSB+lSGDaEw8wiAm//kMRfjR+pitBdA00Y9l5j8LT4T+fkIgTJbSidUA==
+  allowBuild: dsh-yizi-themes@https://codeload.github.com/laoduu/DeepSeek-Harness-yizi-themes/tar.gz/d50166129a44bc6b9186792ca78ab258f7a1fde6
+  npm:
+    name: dsh-yizi-themes
+    version: 0.5.10
+    integrity: sha512-keiJP92atNao26BGe4b8WG2GdXpQnCQSB+lSGDaEw8wiAm//kMRfjR+pitBdA00Y9l5j8LT4T+fkIgTJbSidUA==
+    repository: https://github.com/laoduu/DeepSeek-Harness-yizi-themes
+    gitHead: d50166129a44bc6b9186792ca78ab258f7a1fde6
 compatibility:
   dsh: 0.1.0-rc.8
   platform:
@@ -49,15 +58,15 @@ health:
   suggestions:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
-    - DSH 兼容范围待核对：保留的市场范围 0.1.0-rc.8 未被本次检测范围 >=0.1.2-alpha.1 完全覆盖（固定版本 3a2c7b79ba59845a69f82c202b98a60075709b5a）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.1.0-rc.8 未被本次检测范围 >=0.1.2-alpha.1 完全覆盖（固定版本 d50166129a44bc6b9186792ca78ab258f7a1fde6）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 3a2c7b79ba59845a69f82c202b98a60075709b5a
-    packageVersion: 0.5.9
+    commit: d50166129a44bc6b9186792ca78ab258f7a1fde6
+    packageVersion: 0.5.10
     scannerVersion: static-v2
     dshVersion: ">=0.1.2-alpha.1"
     mode: static
     result: unknown
-    checkedAt: 2026-12-22T19:08:53.994Z
+    checkedAt: 2026-12-29T19:58:55.811Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -66,7 +75,7 @@ license:
   commercialUse: true
 featuredRank: 83
 starsSnapshot: 6
-releaseUpdatedAt: 2026-12-22T19:08:54.333Z
-metadataUpdatedAt: 2026-12-22T19:08:54.333Z
+releaseUpdatedAt: 2026-12-29T19:58:56.322Z
+metadataUpdatedAt: 2026-12-29T19:58:56.322Z
 starsUpdatedAt: 2026-11-09T00:13:50.614Z
-updatedAt: 2026-12-22T19:08:54.333Z
+updatedAt: 2026-12-29T19:58:56.322Z

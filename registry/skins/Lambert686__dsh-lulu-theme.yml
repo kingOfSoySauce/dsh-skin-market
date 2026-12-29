@@ -14,15 +14,19 @@ modes:
   - light
   - dark
 install:
-  target: github:Lambert686/dsh-lulu-theme#095890550868ff6b549b84d1389b91963f649e1e
-  version: 1.0.0
-  commit: 095890550868ff6b549b84d1389b91963f649e1e
+  target: github:Lambert686/dsh-lulu-theme#fdb380b440d9221293c254ef3c90c9723f38087a
+  version: 1.1.0
+  commit: fdb380b440d9221293c254ef3c90c9723f38087a
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/Lambert686/dsh-lulu-theme/095890550868ff6b549b84d1389b91963f649e1e/docs/preview.png
+listScreenshot: https://raw.githubusercontent.com/Lambert686/dsh-lulu-theme/095890550868ff6b549b84d1389b91963f649e1e/docs/preview.png
 review:
   compatibility: unverified
   preview: verified
@@ -36,16 +40,23 @@ health:
     installCommand: improve
     topic: improve
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: fdb380b440d9221293c254ef3c90c9723f38087a
+    packageVersion: 1.1.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-28T22:22:38.852Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1667
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
+featuredRank: 1667
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
 starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/Lambert686/dsh-lulu-theme/095890550868ff6b549b84d1389b91963f649e1e/docs/preview.png
+updatedAt: 2026-12-29T19:58:16.679Z
