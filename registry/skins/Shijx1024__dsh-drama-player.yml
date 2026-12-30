@@ -23,6 +23,7 @@ compatibility:
     - web
 screenshots:
   - https://raw.githubusercontent.com/Shijx1024/dsh-drama-player/5881681d81973df33d8a27738baa178956af8352/docs/media/player-preview.png
+listScreenshot: https://raw.githubusercontent.com/Shijx1024/dsh-drama-player/5881681d81973df33d8a27738baa178956af8352/docs/media/player-preview.png
 review:
   compatibility: verified
   preview: verified
@@ -34,17 +35,24 @@ health:
     compatibility: pass
     installation: pass
     installCommand: improve
-    topic: improve
+    topic: pass
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: 5881681d81973df33d8a27738baa178956af8352
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    dshVersion: 0.2.2-rc.5
+    mode: static
+    result: pass
+    checkedAt: 2026-12-08T23:33:14.867Z
+    findings: []
 license:
   code: PolyForm-Noncommercial-1.0.0
   commercialUse: false
+starsSnapshot: 3
 featuredRank: 1682
-starsSnapshot: 0
 releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
-starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/Shijx1024/dsh-drama-player/5881681d81973df33d8a27738baa178956af8352/docs/media/player-preview.png
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

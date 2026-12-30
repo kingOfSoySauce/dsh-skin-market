@@ -5,7 +5,7 @@ name:
 author: TheStreamCode
 description: OLED 优先的静态像素风深色主题：纯黑底与钴蓝光感，首页与插件图标用原创像素鲸鱼、星野与像素月，会话区背后叠一层半透明海床（海带、珊瑚、水母、蝠鲼、海星）；不运行 canvas/WebGL 循环、不发网络请求，素材内嵌在客户端。
 repo: https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale
-package: dsh-abyssal-whale
+package: "@thestreamcode/dsh-abyssal-whale"
 rowId: abyssal-whale
 category: skin
 tags:
@@ -14,9 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:TheStreamCode/deepseek-harness-theme-abyssal-whale#588ed3e22b64b08f96a096ec2b8fd35cd1c4d845
-  version: 1.2.0
-  commit: 588ed3e22b64b08f96a096ec2b8fd35cd1c4d845
+  target: github:TheStreamCode/deepseek-harness-theme-abyssal-whale#95ec351d09794e843c06051803bda0718752a771
+  version: 1.9.1
+  commit: 95ec351d09794e843c06051803bda0718752a771
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: "@thestreamcode/dsh-abyssal-whale"
+    packageVersion: 1.9.1
+    integrity: sha512-2dlKaxhEGfvlYmTp9kSbbKCiOZ9ZhaRe00SnOB+l3HjFTnhY5g0wmbaYUAEMgsa3mzIpU8yafBFAyuTz9oKDkQ==
+  npm:
+    name: "@thestreamcode/dsh-abyssal-whale"
+    version: 1.9.1
+    integrity: sha512-2dlKaxhEGfvlYmTp9kSbbKCiOZ9ZhaRe00SnOB+l3HjFTnhY5g0wmbaYUAEMgsa3mzIpU8yafBFAyuTz9oKDkQ==
+    repository: https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale
+    gitHead: 95ec351d09794e843c06051803bda0718752a771
 compatibility:
   dsh: 0.3.0-rc.2
   platform:
@@ -25,28 +37,37 @@ screenshots:
   - https://raw.githubusercontent.com/TheStreamCode/deepseek-harness-theme-abyssal-whale/588ed3e22b64b08f96a096ec2b8fd35cd1c4d845/docs/preview.webp
   - https://raw.githubusercontent.com/TheStreamCode/deepseek-harness-theme-abyssal-whale/588ed3e22b64b08f96a096ec2b8fd35cd1c4d845/docs/seabed-preview.webp
   - https://raw.githubusercontent.com/TheStreamCode/deepseek-harness-theme-abyssal-whale/588ed3e22b64b08f96a096ec2b8fd35cd1c4d845/art/hero.webp
+listScreenshot: https://raw.githubusercontent.com/TheStreamCode/deepseek-harness-theme-abyssal-whale/588ed3e22b64b08f96a096ec2b8fd35cd1c4d845/docs/preview.webp
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: improve
-    topic: improve
+    topic: pass
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - DSH 兼容范围待核对：保留的市场范围 0.3.0-rc.2 未被本次检测范围 ^0.4.0-rc.1 完全覆盖（固定版本 95ec351d09794e843c06051803bda0718752a771）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 95ec351d09794e843c06051803bda0718752a771
+    packageVersion: 1.9.1
+    scannerVersion: static-v2
+    dshVersion: ^0.4.0-rc.1
+    mode: static
+    result: pass
+    checkedAt: 2026-12-29T19:58:57.734Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1686
-starsSnapshot: 0
-releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
-starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/TheStreamCode/deepseek-harness-theme-abyssal-whale/588ed3e22b64b08f96a096ec2b8fd35cd1c4d845/docs/preview.webp
+starsSnapshot: 6
+releaseUpdatedAt: 2026-12-29T19:58:59.013Z
+metadataUpdatedAt: 2026-12-29T19:58:59.013Z
+starsUpdatedAt: 2026-12-29T19:58:59.013Z
+updatedAt: 2026-12-29T19:58:59.013Z

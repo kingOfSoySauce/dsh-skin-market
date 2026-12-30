@@ -14,9 +14,15 @@ modes:
   - light
   - dark
 install:
-  target: github:LuuMoss/dsh-yache-pet#4d5be9784e2e2a543f2086b1e62d1e5735f581a5
-  version: 0.2.0
-  commit: 4d5be9784e2e2a543f2086b1e62d1e5735f581a5
+  target: github:LuuMoss/dsh-yache-pet#9d40eaa5e3a5dae825729fab919114c9e71a1053
+  version: 0.2.4
+  commit: 9d40eaa5e3a5dae825729fab919114c9e71a1053
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-yache-pet
+    packageVersion: 0.2.4
+    integrity: sha512-182K/KYTSYp8cCdbbRKAKLbzI2gC2umSw0YuXNDz39jKJgyKf8qUA1UZqfU/v1fArqIrmssSVHHu7u/QMOESdQ==
 compatibility:
   dsh: ^0.2.0-rc.1 || ^0.3.0-rc.1
   platform:
@@ -25,27 +31,36 @@ screenshots:
   - https://raw.githubusercontent.com/LuuMoss/dsh-yache-pet/4d5be9784e2e2a543f2086b1e62d1e5735f581a5/docs/screenshots/cover.png
   - https://raw.githubusercontent.com/LuuMoss/dsh-yache-pet/4d5be9784e2e2a543f2086b1e62d1e5735f581a5/docs/screenshots/settings-pet-appearance.png
   - https://raw.githubusercontent.com/LuuMoss/dsh-yache-pet/4d5be9784e2e2a543f2086b1e62d1e5735f581a5/docs/screenshots/settings-desktop-appearance.png
+listScreenshot: https://raw.githubusercontent.com/LuuMoss/dsh-yache-pet/4d5be9784e2e2a543f2086b1e62d1e5735f581a5/docs/screenshots/cover.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
-    topic: improve
+    topic: pass
   suggestions:
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - DSH 兼容范围待核对：保留的市场范围 ^0.2.0-rc.1 || ^0.3.0-rc.1 未被本次检测范围 >=0.2.2-rc.5 完全覆盖（固定版本 9d40eaa5e3a5dae825729fab919114c9e71a1053）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 9d40eaa5e3a5dae825729fab919114c9e71a1053
+    packageVersion: 0.2.4
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.5"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-27T18:07:06.595Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 2
 featuredRank: 1671
-starsSnapshot: 0
-releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
-starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/LuuMoss/dsh-yache-pet/4d5be9784e2e2a543f2086b1e62d1e5735f581a5/docs/screenshots/cover.png
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

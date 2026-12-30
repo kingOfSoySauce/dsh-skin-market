@@ -26,6 +26,7 @@ screenshots:
   - https://raw.githubusercontent.com/5ysy5/warm-note-dsh/b32a3a70f8d91d65367dd38e6ca097fee1a225c7/docs/preview-motion.gif
   - https://raw.githubusercontent.com/5ysy5/warm-note-dsh/b32a3a70f8d91d65367dd38e6ca097fee1a225c7/docs/preview.webp
   - https://raw.githubusercontent.com/5ysy5/warm-note-dsh/b32a3a70f8d91d65367dd38e6ca097fee1a225c7/docs/preview-cream.webp
+listScreenshot: https://raw.githubusercontent.com/5ysy5/warm-note-dsh/b32a3a70f8d91d65367dd38e6ca097fee1a225c7/docs/preview-motion.gif
 review:
   compatibility: verified
   preview: verified
@@ -34,19 +35,28 @@ health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: improve
   suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: b32a3a70f8d91d65367dd38e6ca097fee1a225c7
+    packageVersion: 0.8.8
+    scannerVersion: static-v2
+    dshVersion: 0.2.2-rc.1
+    mode: static
+    result: pass
+    checkedAt: 2026-12-28T22:22:00.523Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 1
 featuredRank: 1654
-starsSnapshot: 0
 releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
-starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/5ysy5/warm-note-dsh/b32a3a70f8d91d65367dd38e6ca097fee1a225c7/docs/preview-motion.gif
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

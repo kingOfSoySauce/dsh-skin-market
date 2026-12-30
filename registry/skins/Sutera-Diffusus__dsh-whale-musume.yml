@@ -15,25 +15,28 @@ tags:
 modes:
   - dark
 install:
-  target: github:Sutera-Diffusus/dsh-whale-musume#db4e11162978205a9211aca3b0a5ea190fdaf2b9
-  version: 2.5.4
-  commit: db4e11162978205a9211aca3b0a5ea190fdaf2b9
+  target: github:Sutera-Diffusus/dsh-whale-musume#4424aad8c8d74333bfe3a6c945b12fbf4eb35dad
+  version: 2.5.5
+  commit: 4424aad8c8d74333bfe3a6c945b12fbf4eb35dad
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-whale-musume
-    packageVersion: 2.5.4
-    integrity: sha512-T/0j5QWLL15ujIOSVlMg4Xk0t6xT7uhfwwNTBB3HZ/ceyaTUDNaVuq/aY5JWf74JbwIi1SOMfexFnFrnyk8fbg==
+    packageVersion: 2.5.5
+    integrity: sha512-EH0jVdeONUKPP4rUrfqQCtIWNTdL+omMCNj3qn5YCT9rwJ5ACmBcRXXgbIrF4BydbdBtAKfJWg1MUTb5cZpV0g==
   npm:
     name: dsh-whale-musume
-    version: 2.5.4
-    integrity: sha512-T/0j5QWLL15ujIOSVlMg4Xk0t6xT7uhfwwNTBB3HZ/ceyaTUDNaVuq/aY5JWf74JbwIi1SOMfexFnFrnyk8fbg==
+    version: 2.5.5
+    integrity: sha512-EH0jVdeONUKPP4rUrfqQCtIWNTdL+omMCNj3qn5YCT9rwJ5ACmBcRXXgbIrF4BydbdBtAKfJWg1MUTb5cZpV0g==
     repository: https://github.com/Sutera-Diffusus/dsh-whale-musume
-    gitHead: db4e11162978205a9211aca3b0a5ea190fdaf2b9
+    gitHead: 4424aad8c8d74333bfe3a6c945b12fbf4eb35dad
 compatibility:
   dsh: 0.1.0-rc.6
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Sutera-Diffusus__dsh-whale-musume/120b6e244fab2a7c841b768b98d3aebae22ec8de/home.png
+  - skin-screenshots/Sutera-Diffusus__dsh-whale-musume/120b6e244fab2a7c841b768b98d3aebae22ec8de/conversation.png
 screenshots:
   - https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/ba9c69480ec4e606ff654160348eb3682a483dd7/docs/images/homepage-promo.png
   - https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/ba9c69480ec4e606ff654160348eb3682a483dd7/docs/images/preview-idle-coffee.png
@@ -53,23 +56,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: db4e11162978205a9211aca3b0a5ea190fdaf2b9
-    packageVersion: 2.5.4
+    commit: 4424aad8c8d74333bfe3a6c945b12fbf4eb35dad
+    packageVersion: 2.5.5
     scannerVersion: static-v2
-    dshVersion: ">=0.1.0-rc.6 <0.3.0-0"
+    dshVersion: ">=0.1.0-rc.6 <=0.4.0-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-17T18:01:11.978Z
+    checkedAt: 2026-12-29T19:58:22.809Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 243
-marketScreenshots:
-  - skin-screenshots/Sutera-Diffusus__dsh-whale-musume/120b6e244fab2a7c841b768b98d3aebae22ec8de/home.png
-  - skin-screenshots/Sutera-Diffusus__dsh-whale-musume/120b6e244fab2a7c841b768b98d3aebae22ec8de/conversation.png
 featuredRank: 1033
-releaseUpdatedAt: 2026-12-17T18:01:13.034Z
-metadataUpdatedAt: 2026-12-18T17:45:10.840Z
+starsSnapshot: 243
+releaseUpdatedAt: 2026-12-29T19:58:24.463Z
+metadataUpdatedAt: 2026-12-29T19:58:24.463Z
 starsUpdatedAt: 2026-12-25T18:40:32.049Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-29T19:58:24.463Z

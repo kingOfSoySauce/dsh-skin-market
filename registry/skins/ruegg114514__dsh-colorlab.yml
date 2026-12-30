@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:ruegg114514/dsh-colorlab#7c6a857da5d44a36c3b5b484c44a7b5fb5a63e48
-  version: 1.1.14
-  commit: 7c6a857da5d44a36c3b5b484c44a7b5fb5a63e48
+  target: github:ruegg114514/dsh-colorlab#1b7619b28d5565c36c2b258676894df4d9bb46c1
+  version: 1.2.0
+  commit: 1b7619b28d5565c36c2b258676894df4d9bb46c1
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -43,12 +43,12 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 7c6a857da5d44a36c3b5b484c44a7b5fb5a63e48
-    packageVersion: 1.1.14
+    commit: 1b7619b28d5565c36c2b258676894df4d9bb46c1
+    packageVersion: 1.2.0
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-10-27T23:01:17.607Z
+    checkedAt: 2026-12-28T22:20:39.372Z
     findings: []
 license:
   code: MIT
@@ -56,7 +56,7 @@ license:
   notice: 代码MIT；字体、图标及各主题来源按随包第三方声明保留。
 starsSnapshot: 3
 featuredRank: 999
-releaseUpdatedAt: 2026-10-27T23:01:19.155Z
-metadataUpdatedAt: 2026-10-27T23:01:19.155Z
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
 starsUpdatedAt: 2026-12-12T05:32:28.542Z
-updatedAt: 2026-12-12T05:32:28.542Z
+updatedAt: 2026-12-29T19:58:16.679Z

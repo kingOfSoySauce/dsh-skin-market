@@ -15,15 +15,19 @@ modes:
   - light
   - dark
 install:
-  target: github:fourzkw/four-seasons-train#049d8ce56276cbdf3984bf6d65902595b5e2dd76&path:/platforms/dsh
+  target: github:fourzkw/four-seasons-train#855cf840ab04fb156d41a0b9b665e255f053f6d0&path:/platforms/dsh
   version: 1.0.0
-  commit: 049d8ce56276cbdf3984bf6d65902595b5e2dd76
+  commit: 855cf840ab04fb156d41a0b9b665e255f053f6d0
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: unverified
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/fourzkw/four-seasons-train/049d8ce56276cbdf3984bf6d65902595b5e2dd76/docs/previews/train.jpg
+listScreenshot: https://raw.githubusercontent.com/fourzkw/four-seasons-train/049d8ce56276cbdf3984bf6d65902595b5e2dd76/docs/previews/train.jpg
 review:
   compatibility: unverified
   preview: verified
@@ -35,17 +39,23 @@ health:
     compatibility: improve
     installation: pass
     installCommand: pass
-    topic: improve
+    topic: pass
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  scan:
+    commit: 855cf840ab04fb156d41a0b9b665e255f053f6d0
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-20T17:13:17.851Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 10
 featuredRank: 1663
-starsSnapshot: 0
-releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
-starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/fourzkw/four-seasons-train/049d8ce56276cbdf3984bf6d65902595b5e2dd76/docs/previews/train.jpg
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

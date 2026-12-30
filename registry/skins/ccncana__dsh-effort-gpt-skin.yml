@@ -17,12 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:ccncana/dsh-effort-gpt-skin#f31d26d87bf247462aa73e5247529f5e4752e6d2
-  version: 2.0.1
-  commit: f31d26d87bf247462aa73e5247529f5e4752e6d2
+  target: github:ccncana/dsh-effort-gpt-skin#10ff45ff37d6ca3d73efa180527a4f2acaf3b711
+  version: 2.0.2
+  commit: 10ff45ff37d6ca3d73efa180527a4f2acaf3b711
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-effort-gpt-skin
+    packageVersion: 2.0.2
+    integrity: sha512-AUN5bDGGyS5QC6CVWro3198Ab61qF5exinkhjjeSjubsRxvnFivZCksUcy1hKoLpd6fDOPtLTvwgrIW4rWSarQ==
+  npm:
+    name: dsh-effort-gpt-skin
+    version: 2.0.2
+    integrity: sha512-AUN5bDGGyS5QC6CVWro3198Ab61qF5exinkhjjeSjubsRxvnFivZCksUcy1hKoLpd6fDOPtLTvwgrIW4rWSarQ==
+    repository: https://github.com/ccncana/dsh-effort-gpt-skin
+    gitHead: 10ff45ff37d6ca3d73efa180527a4f2acaf3b711
 compatibility:
   dsh: ^0.3.0-rc.4
   platform:
@@ -48,20 +57,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: f31d26d87bf247462aa73e5247529f5e4752e6d2
-    packageVersion: 2.0.1
+    commit: 10ff45ff37d6ca3d73efa180527a4f2acaf3b711
+    packageVersion: 2.0.2
     scannerVersion: static-v2
     dshVersion: ^0.3.0-rc.4 || ^0.4.0-alpha.1
     mode: static
     result: pass
-    checkedAt: 2026-12-25T18:42:58.998Z
+    checkedAt: 2026-12-28T22:22:11.370Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
 starsSnapshot: 0
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-25T18:43:00.204Z
-metadataUpdatedAt: 2026-12-25T18:43:00.204Z
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
 starsUpdatedAt: 2026-12-22T05:36:51.458Z
-updatedAt: 2026-12-25T18:43:00.204Z
+updatedAt: 2026-12-29T19:58:16.679Z

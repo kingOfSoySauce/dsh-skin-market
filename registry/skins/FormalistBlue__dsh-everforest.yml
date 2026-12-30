@@ -14,18 +14,18 @@ modes:
   - light
   - dark
 install:
-  target: github:FormalistBlue/dsh-everforest#1a466a332cc53ece6dcc66142d249a62e175cddc
-  version: 1.7.7
-  commit: 1a466a332cc53ece6dcc66142d249a62e175cddc
+  target: github:FormalistBlue/dsh-everforest#dfef0d9fa13ba184e16b9813acc41e50ccda764f
+  version: 1.7.8
+  commit: dfef0d9fa13ba184e16b9813acc41e50ccda764f
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
   npm:
     name: dsh-everforest
-    version: 1.7.7
-    integrity: sha512-5g6q8SdzgJZPqgWNl7DJN0F6aGwl32X737jzUaKKRPkLYEMEsA6jNAtZomxM2Vccq+4cj454AYsH3sV6ADlX9Q==
+    version: 1.7.8
+    integrity: sha512-Z+1mQFHZb23s2izh69U25xApx0hHfEpRGzO1CHgnK7ZMIb83GKb3ktgiMkSMpP4njf8B97crJT7konzKRReS1Q==
     repository: https://github.com/FormalistBlue/dsh-everforest
-    gitHead: 1a466a332cc53ece6dcc66142d249a62e175cddc
+    gitHead: dfef0d9fa13ba184e16b9813acc41e50ccda764f
 compatibility:
   dsh: ">=0.2.1-rc.2 <0.3.0-0"
   platform:
@@ -49,20 +49,20 @@ health:
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 1a466a332cc53ece6dcc66142d249a62e175cddc
-    packageVersion: 1.7.7
+    commit: dfef0d9fa13ba184e16b9813acc41e50ccda764f
+    packageVersion: 1.7.8
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.2"
     mode: static
     result: pass
-    checkedAt: 2026-12-27T18:06:28.572Z
+    checkedAt: 2026-12-29T19:58:47.220Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 998
 starsSnapshot: 10
-releaseUpdatedAt: 2026-12-27T18:06:29.136Z
-metadataUpdatedAt: 2026-12-27T18:06:29.136Z
+releaseUpdatedAt: 2026-12-29T19:58:48.055Z
+metadataUpdatedAt: 2026-12-29T19:58:48.055Z
 starsUpdatedAt: 2026-12-27T18:06:29.136Z
-updatedAt: 2026-12-27T18:06:29.136Z
+updatedAt: 2026-12-29T19:58:48.055Z

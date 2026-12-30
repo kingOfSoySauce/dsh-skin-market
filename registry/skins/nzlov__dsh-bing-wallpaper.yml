@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:nzlov/dsh-bing-wallpaper#9175c947b0f367a87ab49cbf6ce2a5b5a8ec5c7f
-  version: 1.13.2
-  commit: 9175c947b0f367a87ab49cbf6ce2a5b5a8ec5c7f
+  target: github:nzlov/dsh-bing-wallpaper#3a9e5f023ade24addfd416b51a4887668fd03523
+  version: 1.14.0
+  commit: 3a9e5f023ade24addfd416b51a4887668fd03523
   desktop:
     mode: managed
     registry: npm
     packageName: "@nzlov/dsh-bing-wallpaper"
-    packageVersion: 1.13.2
-    integrity: sha512-zbaXTJ/AEciyauwfWVZ1XsNyd58UgG491VWIYelx1BN1nEdhbbn8GB7IL58hW5Eh+5NHJ9TMiCfdgX6FY/e4AQ==
+    packageVersion: 1.14.0
+    integrity: sha512-Nky6qK2yIy7sMSD2BdpPNKNVlSRvPR13UycmlOma6wneZefcO3UEsri7yQuMmkfc952v4u8KEolL/mjXwU7O5Q==
   npm:
     name: "@nzlov/dsh-bing-wallpaper"
-    version: 1.13.2
-    integrity: sha512-zbaXTJ/AEciyauwfWVZ1XsNyd58UgG491VWIYelx1BN1nEdhbbn8GB7IL58hW5Eh+5NHJ9TMiCfdgX6FY/e4AQ==
+    version: 1.14.0
+    integrity: sha512-Nky6qK2yIy7sMSD2BdpPNKNVlSRvPR13UycmlOma6wneZefcO3UEsri7yQuMmkfc952v4u8KEolL/mjXwU7O5Q==
     repository: https://github.com/nzlov/dsh-bing-wallpaper
-    gitHead: 9175c947b0f367a87ab49cbf6ce2a5b5a8ec5c7f
+    gitHead: 3a9e5f023ade24addfd416b51a4887668fd03523
 compatibility:
   dsh: ">=0.2.2-rc.4 <0.3.0"
   platform:
@@ -56,13 +56,13 @@ health:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: 9175c947b0f367a87ab49cbf6ce2a5b5a8ec5c7f
-    packageVersion: 1.13.2
+    commit: 3a9e5f023ade24addfd416b51a4887668fd03523
+    packageVersion: 1.14.0
     scannerVersion: static-v2
-    dshVersion: ">=0.2.2-rc.4 <0.3.0"
+    dshVersion: ">=0.2.2-rc.4"
     mode: static
     result: unknown
-    checkedAt: 2026-12-10T02:50:00.984Z
+    checkedAt: 2026-12-29T20:00:01.705Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -71,7 +71,7 @@ license:
   commercialUse: true
 featuredRank: 1577
 starsSnapshot: 2
-releaseUpdatedAt: 2026-12-10T02:50:01.261Z
-metadataUpdatedAt: 2026-12-10T02:50:01.261Z
+releaseUpdatedAt: 2026-12-29T20:00:02.443Z
+metadataUpdatedAt: 2026-12-29T20:00:02.443Z
 starsUpdatedAt: 2026-12-22T19:09:32.063Z
-updatedAt: 2026-12-22T19:09:32.063Z
+updatedAt: 2026-12-29T20:00:02.443Z

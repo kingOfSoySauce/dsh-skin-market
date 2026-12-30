@@ -18,33 +18,40 @@ install:
   version: 1.0.0
   commit: b2c02786b7af646aba51c75f098a3fef21f518db
 compatibility:
-  dsh: unverified
+  dsh: ">=0.2.0-rc.2 <0.3.0-0"
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/JAKE1266/dsh-qq-ui/b2c02786b7af646aba51c75f098a3fef21f518db/assets/preview.png
+listScreenshot: https://raw.githubusercontent.com/JAKE1266/dsh-qq-ui/b2c02786b7af646aba51c75f098a3fef21f518db/assets/preview.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
-  status: improvements
+  status: healthy
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
-    topic: improve
-  suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
-    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    topic: pass
+  suggestions: []
+  scan:
+    commit: b2c02786b7af646aba51c75f098a3fef21f518db
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.0-rc.2 <0.3.0-0"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-24T18:42:21.253Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 1
 featuredRank: 1664
-starsSnapshot: 0
 releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
-starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/JAKE1266/dsh-qq-ui/b2c02786b7af646aba51c75f098a3fef21f518db/assets/preview.png
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

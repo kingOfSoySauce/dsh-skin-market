@@ -14,56 +14,56 @@ modes:
   - light
   - dark
 install:
-  target: github:lidaiyue/dsh-eye-theme#1b334dd60c170b9bb0b7a676d5690aa17b4e2f0b
-  version: 2.3.4
-  commit: 1b334dd60c170b9bb0b7a676d5690aa17b4e2f0b
+  target: github:lidaiyue/dsh-eye-theme#e2f2b83114e08d03fb7b7b64d7f9509d9c6ba9c5
+  version: 2.3.6
+  commit: e2f2b83114e08d03fb7b7b64d7f9509d9c6ba9c5
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-eye-theme
-    packageVersion: 2.3.4
-    integrity: sha512-T4HNJz1cXHGnyH18GatSXogb0A9VjnwK3yhXQQu4UQefCnuLQoln+Xdl7T/SARl3DSzhwyY9VM8x02OaC6on3w==
+    packageVersion: 2.3.6
+    integrity: sha512-QWdrtYkf6X6NAbfiEo7XxjDIpV0XZRZOLMAMwmDIlPgkqtlGPuZ+55vt3e0bMt73PV5jBNr+9lCXdeVxlf4eWg==
   npm:
     name: dsh-eye-theme
-    version: 2.3.4
-    integrity: sha512-T4HNJz1cXHGnyH18GatSXogb0A9VjnwK3yhXQQu4UQefCnuLQoln+Xdl7T/SARl3DSzhwyY9VM8x02OaC6on3w==
+    version: 2.3.6
+    integrity: sha512-QWdrtYkf6X6NAbfiEo7XxjDIpV0XZRZOLMAMwmDIlPgkqtlGPuZ+55vt3e0bMt73PV5jBNr+9lCXdeVxlf4eWg==
     repository: https://github.com/lidaiyue/dsh-eye-theme
-    gitHead: 1b334dd60c170b9bb0b7a676d5690aa17b4e2f0b
+    gitHead: e2f2b83114e08d03fb7b7b64d7f9509d9c6ba9c5
 compatibility:
-  dsh: unverified
+  dsh: ^0.1.5-rc.2 || ^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.4.0-rc.1
   platform:
     - web
 screenshots:
   - https://raw.githubusercontent.com/lidaiyue/dsh-eye-theme/29bf11b0d1514548c979845427b126b24466bd51/screenshots/eye-theme.png
 listScreenshot: https://raw.githubusercontent.com/lidaiyue/dsh-eye-theme/29bf11b0d1514548c979845427b126b24466bd51/screenshots/eye-theme.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
-  status: improvements
+  status: healthy
   checks:
     readmeScreenshots: pass
-    compatibility: improve
+    compatibility: pass
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+  suggestions: []
   scan:
-    commit: 1b334dd60c170b9bb0b7a676d5690aa17b4e2f0b
-    packageVersion: 2.3.4
+    commit: e2f2b83114e08d03fb7b7b64d7f9509d9c6ba9c5
+    packageVersion: 2.3.6
     scannerVersion: static-v2
+    dshVersion: ^0.1.5-rc.2 || ^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.4.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-12-21T21:12:23.893Z
+    checkedAt: 2026-12-29T20:00:46.254Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1569
-releaseUpdatedAt: 2026-12-22T19:08:22.078Z
-metadataUpdatedAt: 2026-12-22T19:08:22.078Z
+starsSnapshot: 1
+releaseUpdatedAt: 2026-12-29T20:00:46.520Z
+metadataUpdatedAt: 2026-12-29T20:00:46.520Z
 starsUpdatedAt: 2026-12-25T18:43:28.307Z
-updatedAt: 2026-12-25T18:43:28.307Z
+updatedAt: 2026-12-29T20:00:46.520Z

@@ -16,21 +16,21 @@ tags:
 modes:
   - light
 install:
-  target: github:elegant01/dsh-workbuddy-theme#e256ecf787b76a486343303732e1a4c4be76bb28
-  version: 2.6.1
-  commit: e256ecf787b76a486343303732e1a4c4be76bb28
+  target: github:elegant01/dsh-workbuddy-theme#c5b8c625daf9f79d61eb86d89ef0e910a05344a6
+  version: 2.8.0
+  commit: c5b8c625daf9f79d61eb86d89ef0e910a05344a6
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-workbuddy-theme
-    packageVersion: 2.6.1
-    integrity: sha512-YA/1mzfci6nPJGvrSXugEYddaSFbyJTVeewnq97D9V9CFsB8FbQdyEgYtxKtUVnCLqvk83aLfUuY03H9mZ8WFA==
+    packageVersion: 2.8.0
+    integrity: sha512-GQEWZL5HH/PK5qtNfz/jq+Geaf9Ur10Nk2PTW1e+0L/BDJuGbQea/MVtY1iuIBJtDQCEYvnSiLe5250BHDcHWQ==
   npm:
     name: dsh-workbuddy-theme
-    version: 2.6.1
-    integrity: sha512-YA/1mzfci6nPJGvrSXugEYddaSFbyJTVeewnq97D9V9CFsB8FbQdyEgYtxKtUVnCLqvk83aLfUuY03H9mZ8WFA==
+    version: 2.8.0
+    integrity: sha512-GQEWZL5HH/PK5qtNfz/jq+Geaf9Ur10Nk2PTW1e+0L/BDJuGbQea/MVtY1iuIBJtDQCEYvnSiLe5250BHDcHWQ==
     repository: https://github.com/elegant01/dsh-workbuddy-theme
-    gitHead: e256ecf787b76a486343303732e1a4c4be76bb28
+    gitHead: c5b8c625daf9f79d61eb86d89ef0e910a05344a6
 compatibility:
   dsh: <0.5.0-0
   platform:
@@ -52,20 +52,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: e256ecf787b76a486343303732e1a4c4be76bb28
-    packageVersion: 2.6.1
+    commit: c5b8c625daf9f79d61eb86d89ef0e910a05344a6
+    packageVersion: 2.8.0
     scannerVersion: static-v2
     dshVersion: <0.5.0-0
     mode: static
     result: pass
-    checkedAt: 2026-12-24T18:43:29.250Z
+    checkedAt: 2026-12-29T20:01:50.669Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
 featuredRank: 1556
-releaseUpdatedAt: 2026-12-25T18:40:32.049Z
-metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+starsSnapshot: 0
+releaseUpdatedAt: 2026-12-29T20:01:50.950Z
+metadataUpdatedAt: 2026-12-29T20:01:50.950Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-29T20:01:50.950Z

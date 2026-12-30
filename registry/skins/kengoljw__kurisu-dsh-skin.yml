@@ -25,6 +25,7 @@ screenshots:
   - https://raw.githubusercontent.com/kengoljw/kurisu-dsh-skin/4313a246f2e9e5f705c6711ebb78394df2228457/preview/preview-dark.png
   - https://raw.githubusercontent.com/kengoljw/kurisu-dsh-skin/4313a246f2e9e5f705c6711ebb78394df2228457/preview/preview-light.png
   - https://raw.githubusercontent.com/kengoljw/kurisu-dsh-skin/4313a246f2e9e5f705c6711ebb78394df2228457/preview/splash-themed.png
+listScreenshot: https://raw.githubusercontent.com/kengoljw/kurisu-dsh-skin/4313a246f2e9e5f705c6711ebb78394df2228457/preview/preview-dark.png
 review:
   compatibility: unverified
   preview: verified
@@ -38,16 +39,23 @@ health:
     installCommand: improve
     topic: improve
   suggestions:
-    - 建议在 README 或 package.json 中明确声明支持的 DSH 版本范围（Web 与官方 Desktop，例如 >=0.1.0-rc.6、>=0.2.0-rc.1 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: 4313a246f2e9e5f705c6711ebb78394df2228457
+    packageVersion: 1.12.7
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-08T23:33:53.182Z
+    findings: []
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 2
 featuredRank: 1666
-starsSnapshot: 0
 releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-28T07:23:21.886Z
-starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-28T07:23:21.886Z
-listScreenshot: https://raw.githubusercontent.com/kengoljw/kurisu-dsh-skin/4313a246f2e9e5f705c6711ebb78394df2228457/preview/preview-dark.png
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z
