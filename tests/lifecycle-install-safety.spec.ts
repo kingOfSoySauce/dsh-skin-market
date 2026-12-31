@@ -1,3 +1,4 @@
+import { NpmLatest } from '../src/npm-latest.ts'
 import { existsSync, mkdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { afterEach, describe, expect, it, vi } from 'vitest'
@@ -35,6 +36,30 @@ const until = conditionWaiter({ attempts: 100, intervalMs: 1, message: 'installa
 
 describe('installation boundaries', () => {
   afterEach(() => { vi.restoreAllMocks(); vi.useRealTimers() })
+
+  it('uses the same live npm version in the Web prefetch and profile install', async () => {
+    const { dir, skin } = fixture()
+    skin.install.npm = { name: skin.package, version: '1.0.0', integrity: 'sha512-reviewed', repository: skin.repo, gitHead: skin.install.commit }
+    const integrity = 'sha512-' + Buffer.alloc(64, 1).toString('base64')
+    const npmLatest = new NpmLatest(dir, async () => Response.json({
+      name: skin.package, repository: skin.repo, version: '2.1.0', dist: { integrity },
+    }))
+    const targets: string[] = []
+    const runner: PluginRunner = async (_profile, args) => {
+      if (args.includes('add')) {
+        targets.push(args[args.indexOf('add') + 1]!)
+        const target = args.includes('--dir') ? args[args.indexOf('--dir') + 1]! : dir
+        materialize(target, { ...skin, install: { ...skin.install, version: '2.1.0' } }, integrity)
+      }
+      return ok()
+    }
+    const lifecycle = new SkinLifecycle({ loader: { entries: () => [] } }, { profile: 'test', profileDir: dir, runner, npmLatest }, [skin])
+    const operation = lifecycle.begin('install', skin.id)
+    await until(() => ['done', 'failed'].includes(operation.phase))
+    expect(operation.phase, operation.message).toBe('done')
+    expect(targets).toEqual(['test-npm-skin@2.1.0', 'test-npm-skin@2.1.0'])
+    await lifecycle.dispose()
+  })
 
   it('rejects a mismatched npm artifact before any live install or recovery', async () => {
     const { dir, skin } = fixture()

@@ -1,3 +1,4 @@
+import { followsNpm, type NpmLatest } from './npm-latest.ts'
 import { createHash, randomUUID } from 'node:crypto'
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir, totalmem } from 'node:os'
@@ -84,6 +85,7 @@ export interface LifecycleHost {
 }
 
 export interface LifecycleOptions {
+  npmLatest?: NpmLatest
   profile: string
   profileDir: string
   runner: PluginRunner
@@ -321,7 +323,11 @@ export class SkinLifecycle {
 
   /** Installed loader ids are authoritative; the catalog value remains a hint. */
   private setCatalog(catalog: readonly SkinEntry[]): void {
-    this.catalogEntries = reconcileCatalogLoaderIds(this.options.profileDir, catalog)
+    const latest = this.options.npmLatest
+    const deps = readDependencies(this.options.profileDir)
+    const resolved = latest ? catalog.map(skin => deps[skin.package] && followsNpm(skin, deps[skin.package], this.hostKind === 'desktop')
+      ? latest.restore(skin) : skin) : catalog
+    this.catalogEntries = reconcileCatalogLoaderIds(this.options.profileDir, resolved)
     this.skinById = new Map(this.catalogEntries.map(skin => [skin.id, skin]))
   }
 
@@ -1883,8 +1889,47 @@ export class SkinLifecycle {
     }
   }
 
+  private nextNpmCheck = 0
+
+  // Catalog requests never wait for npm. Only look up installed registry packages.
+  async checkInstalledReleases(): Promise<void> {
+    if (!this.options.npmLatest || Date.now() < this.nextNpmCheck) return
+    this.nextNpmCheck = Date.now() + 15 * 60_000
+    const dependencies = readDependencies(this.options.profileDir)
+    for (const skin of this.catalogEntries) {
+      if (this.disposed) return
+      if (!dependencies[skin.package] || this.liveOperations().length) continue
+      try { await this.resolveNpm(skin) } catch { /* Keep existing state usable offline. */ }
+    }
+  }
+
+  private async resolveNpm(skin: SkinEntry, operation?: Operation): Promise<void> {
+    const latest = this.options.npmLatest
+    if (!latest) return
+    const spec = readDependencies(this.options.profileDir)[skin.package]
+    if (operation?.kind === 'install' ? spec !== undefined : spec === undefined) return
+    if (!followsNpm(skin, spec, this.hostKind === 'desktop')) return
+    const next = await latest.lookup(skin, operation && this.abortControllers.get(operation.id)?.signal)
+    if (operation) this.checkDeadline(operation)
+    if (this.disposed || this.skinById.get(skin.id) !== skin || readDependencies(this.options.profileDir)[skin.package] !== spec) {
+      throw new Error('安装来源已变化，请刷新后重试')
+    }
+    if (!operation && this.liveOperations().length) return
+    const installed = spec && packageManifest(this.options.profileDir, skin.package)?.version
+    if (typeof installed === 'string' && compareVersions(next.install.version, installed) < 0) {
+      throw new Error('本地版本高于 npm 最新版，已取消降级')
+    }
+    if (next === skin) return
+    latest.remember(next)
+    this.catalogEntries = this.catalogEntries.map(item => item === skin ? next : item)
+    this.skinById.set(skin.id, next)
+  }
+
   private async execute(operation: Operation): Promise<void> {
     try {
+      if (this.options.npmLatest && (operation.kind === 'install' || operation.kind === 'update')) {
+        await this.resolveNpm(this.skin(operation.skinId), operation)
+      }
       if (operation.kind === 'install') await this.install(operation)
       else if (operation.kind === 'activate') await this.activate(operation)
       else if (operation.kind === 'deactivate') await this.deactivate(operation)

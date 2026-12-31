@@ -273,6 +273,7 @@ export function restoreListScroll(list: HTMLElement | null, anchor: ListScrollAn
 }
 
 interface MarketStateResponse {
+  npmLatest?: boolean
   instanceId?: string
   restartNoticeId?: string
   marketUpdateNoticeId?: string
@@ -1076,6 +1077,7 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
   useEffect(() => { mounted.current = true; return () => { mounted.current = false } }, [])
   const [skins, setSkins] = useState<CatalogSkin[]>([])
   const [states, setStates] = useState<RuntimeSkin[]>([])
+  const [npmLatest, setNpmLatest] = useState(false)
   const [hostKind, setHostKind] = useState<MarketHostKind>('dsh')
   const [installEnvironment, setInstallEnvironment] = useState<MarketStateResponse['installEnvironment']>()
   const [windowsTerminal, setWindowsTerminal] = useState<'powershell' | 'cmd'>('powershell')
@@ -1537,6 +1539,7 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
       const skinState = runtimeFor(state.skins, current.skinId)
       return skinState.installation === 'missing' && skinState.activation !== 'restart-required' ? current : null
     })
+    setNpmLatest(state.npmLatest === true)
     setHostKind(state.hostKind ?? 'dsh')
     setInstallEnvironment(state.installEnvironment)
     setRuntime(state.runtime ?? null)
@@ -3651,7 +3654,9 @@ export function SkinMarketSection({ t: providedT, layout = 'fill', clientRuntime
               <h2 title={selectedName}>{selectedName}</h2>
               <a className={css.repoLine} href={selected.repo} target="_blank" rel="noreferrer"><MarkGithubIcon size={13} aria-hidden="true" /><span>{githubRepoLabel(selected.repo)}</span></a>
               {selectedDescription !== undefined && <p className={css.description} title={selectedDescription}>{displayTitle(selectedDescription)}</p>}
-              <p className={css.version}>{t('common.version', { version: selected.install.version })}<span aria-hidden="true"> · </span>{compatibilityUnverified ? t('common.compatibilityPending') : t('common.compatibleWithDsh', { range: selected.compatibility.dsh })}</p>
+              <p className={css.version}>{npmLatest && state.installation === 'missing' && !selected.install.companions?.length
+                && (hostKind === 'desktop' ? selected.install.desktop?.mode === 'managed' : selected.install.npm !== undefined)
+                ? t('common.npmLatestInstall') : t('common.version', { version: selected.install.version })}<span aria-hidden="true"> · </span>{compatibilityUnverified ? t('common.compatibilityPending') : t('common.compatibleWithDsh', { range: selected.compatibility.dsh })}</p>
             </div>
             <SkinSpark values={curveEntry(starCurves, selected.repo)?.stars} from={curveEntry(starCurves, selected.repo)?.from} language={providedT.locale?.() ?? 'zh'} />
           </header>

@@ -15,6 +15,19 @@ import { dshRuntime, incompatibleDesktopSkin, incompatibleSkin, managedDesktopSk
 registerMarketTestDom()
 
 describe('client market install and use', () => {
+  it.each([true, undefined])('opens details with npmLatest capability %s, including legacy hosts', async npmLatest => {
+    stubMarketFetch(async (url: string) => {
+      if (url.endsWith('/catalog')) return { skins: [managedDesktopSkin] }
+      if (url.endsWith('/state')) return { skins: [], hostKind: 'desktop', runtime: dshRuntime, management: officialManagement,
+        ...(npmLatest ? { npmLatest } : {}) }
+      throw new Error('Unexpected request: ' + url)
+    })
+    render(<SkinMarketSection t={key => key} />)
+    await openSkinCard()
+    const detail = screen.getByRole('main')
+    expect(detail.textContent).toContain(npmLatest ? zh['common.npmLatestInstall'] : '版本 ' + managedDesktopSkin.install.version)
+  })
+
   it('installs and activates from the discovery card action', async () => {
     const fetchMock = stubMarketFetch(async (url: string, init?: RequestInit) => {
       if (url.endsWith('/catalog')) return { skins: [skin] }

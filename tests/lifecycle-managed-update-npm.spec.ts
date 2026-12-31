@@ -1,3 +1,5 @@
+import { followsNpm, NpmLatest, resolveRelease } from '../src/npm-latest.ts'
+import { preferredInstallTarget, reviewedNpmSourceError } from '../src/install-resolution.ts'
 import { createHash } from 'node:crypto'
 import { mkdirSync, mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -59,13 +61,13 @@ function npmSkin(): SkinEntry {
   }
 }
 
-function fixture() {
+function fixture(request?: typeof fetch) {
   const item = npmSkin()
   const directory = mkdtempSync(join(tmpdir(), 'dsh-desktop-npm-lifecycle-'))
   directories.push(directory)
   atomicWriteJson(join(directory, 'package.json'), { dependencies: { [item.package]: '0.9.0' }, dsh: { profile: { bundles: [] } } })
   const manifest = () => JSON.parse(readFileSync(join(directory, 'package.json'), 'utf8')) as { dependencies: Record<string, string>; dsh: { profile: { bundles: string[] } } }
-  const integrityFor = (version: string) => version === item.install.version ? INTEGRITY_1_0_0 : INTEGRITY_0_9_0
+  const integrityFor = (version: string) => version === '2.1.0' ? release.dist.integrity : version === item.install.version ? INTEGRITY_1_0_0 : INTEGRITY_0_9_0
   /** Write the registry artifact the Host leaves behind; 0.9.0 carries its own reviewed SRI. */
   const materialize = (version: string) => {
     const value = manifest()
@@ -115,7 +117,7 @@ function fixture() {
     listPlugins: vi.fn(async (): Promise<unknown> => []),
   } satisfies OfficialPluginManagerLike
   const runner = officialDesktopRunner(() => manager, RUNTIME)
-  const lifecycle = new SkinLifecycle({ loader: { entries: () => [] } }, { profile: 'desktop', profileDir: directory, hostKind: 'desktop', runner, runtime: RUNTIME, lifecycleWaitMs: 5 }, [item])
+  const lifecycle = new SkinLifecycle({ loader: { entries: () => [] } }, { profile: 'desktop', profileDir: directory, npmLatest: request && new NpmLatest(directory, request), hostKind: 'desktop', runner, runtime: RUNTIME, lifecycleWaitMs: 5 }, [item])
   lifecycles.push(lifecycle)
   return { item, directory, manager, lifecycle, materialize }
 }
@@ -158,5 +160,66 @@ describe('official Desktop registry update for an npm-installed skin', () => {
     expect(f.manager.installBundle.mock.calls[0]?.[0]).toBe(`${f.item.package}@1.0.0`)
     expect(readDependencies(f.directory)[f.item.package]).toBe('1.0.0')
     expect(f.lifecycle.states()[0]).toMatchObject({ installation: 'installed', installedVersion: '1.0.0' })
+  })
+})
+
+const release = {
+  name: PACKAGE, version: '2.1.0', repository: { url: 'git+https://github.com/Fixture/Skin.git' },
+  dist: { integrity: 'sha512-' + createHash('sha512').update('new').digest('base64') },
+}
+
+describe('npm latest with a legacy catalog', () => {
+  it('installs the current tag without changing the old catalog or requiring gitHead', async () => {
+    const request = vi.fn(async () => Response.json(release))
+    const f = fixture(request)
+    atomicWriteJson(join(f.directory, 'package.json'), { dependencies: {}, dsh: { profile: { bundles: [] } } })
+    f.manager.installBundle.mockImplementationOnce(async () => {
+      f.materialize(release.version)
+      return { application: 'applied', changed: true, version: release.version }
+    })
+    const op = await finished(f.lifecycle.begin('install', f.item.id))
+    expect(request.mock.calls[0]?.[0]).toBe('https://registry.npmjs.org/dsh-npm-test/latest')
+    expect(f.manager.installBundle.mock.calls[0]?.[0]).toBe(PACKAGE + '@2.1.0')
+    expect(op.phase, op.message).toBe('done')
+    expect(f.item).toEqual(npmSkin())
+    expect(f.lifecycle.states()[0]).toMatchObject({ installedVersion: '2.1.0', updateAvailable: false })
+    const restored = new NpmLatest(f.directory, request).restore(npmSkin())
+    expect(preferredInstallTarget(restored)).toBe(PACKAGE + '@2.1.0')
+    expect(reviewedNpmSourceError(restored)).toBeNull()
+    expect(reviewedNpmSourceError(JSON.parse(JSON.stringify(restored)))).not.toBeNull()
+  })
+
+  it('detects newer npm releases and rechecks before updating an installed copy', async () => {
+    const request = vi.fn(async () => Response.json(release))
+    const f = fixture(request)
+    f.materialize('1.0.0')
+    await f.lifecycle.checkInstalledReleases()
+    expect(f.lifecycle.states()[0]?.updateAvailable).toBe(true)
+    const op = await finished(f.lifecycle.begin('update', f.item.id))
+    expect(op.phase, op.message).toBe('done')
+    expect(request).toHaveBeenCalledTimes(2)
+    expect(f.manager.updateBundle.mock.calls[0]?.[1]).toBe('2.1.0')
+    expect(f.lifecycle.states()[0]?.updateAvailable).toBe(false)
+  })
+
+  it('keeps installed skins readable offline and makes no write on failed update', async () => {
+    const f = fixture(async () => { throw Error('offline') })
+    f.materialize('0.9.0')
+    await f.lifecycle.checkInstalledReleases()
+    expect((await finished(f.lifecycle.begin('update', f.item.id))).phase).toBe('failed')
+    expect(f.lifecycle.states()[0]?.installation).toBe('installed')
+    expect(f.manager.updateBundle).not.toHaveBeenCalled()
+    expect(f.manager.installBundle).not.toHaveBeenCalled()
+  })
+
+  it('preserves custom and Git sources, rejects exceptions and wrong package identities', () => {
+    const skin = npmSkin()
+    expect(followsNpm(skin, skin.install.target, true)).toBe(false)
+    expect(followsNpm(skin, 'file:../other', false)).toBe(false)
+    expect(followsNpm(skin, undefined, false)).toBe(true)
+    expect(() => resolveRelease(skin, release, new Set([PACKAGE + '@2.1.0']))).toThrow()
+    for (const invalid of [{ name: 'other' }, { repository: 'github:other/repo' }, { dist: {} }, { deprecated: 'bad' }]) {
+      expect(() => resolveRelease(skin, { ...release, ...invalid })).toThrow()
+    }
   })
 })

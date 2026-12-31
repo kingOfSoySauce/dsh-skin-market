@@ -1,3 +1,5 @@
+import { NpmLatest } from './npm-latest.ts'
+import { marketFetch } from './market-fetch.ts'
 import type { IncomingMessage, ServerResponse } from 'node:http'
 import { randomUUID } from 'node:crypto'
 import { CatalogStore, catalogWithStars } from './catalog.ts'
@@ -154,7 +156,7 @@ export function mountRoutes(host: SkinMarketHost, options: RouteOptions): () => 
       writable: true,
     })
   }
-  const lifecycle = new SkinLifecycle(routeHost, { ...options, profileDir, hostKind }, initialCatalog.skins)
+  const lifecycle = new SkinLifecycle(routeHost, { ...options, profileDir, hostKind, npmLatest: new NpmLatest(profileDir, marketFetch) }, initialCatalog.skins)
   lifecycle.start()
   let lifecycleCatalogGeneratedAt = initialCatalog.generatedAt
   const instanceId = randomUUID()
@@ -188,10 +190,11 @@ export function mountRoutes(host: SkinMarketHost, options: RouteOptions): () => 
       await lifecycle.replaceCatalog(snapshot.catalog.skins)
       lifecycleCatalogGeneratedAt = snapshot.catalog.generatedAt
     }
+    void lifecycle.checkInstalledReleases().catch(() => undefined)
     return {
       schemaVersion: snapshot.catalog.schemaVersion,
       generatedAt: snapshot.catalog.generatedAt,
-      skins: await catalogWithStars(profileDir, snapshot.catalog),
+      skins: await catalogWithStars(profileDir, { ...snapshot.catalog, skins: lifecycle.catalog }),
       catalogSource: snapshot.source,
       catalogLastCheckedAt: snapshot.lastCheckedAt,
       ...(snapshot.error ? { catalogError: snapshot.error } : {}),
@@ -262,6 +265,7 @@ export function mountRoutes(host: SkinMarketHost, options: RouteOptions): () => 
         const profileBusyFields = profileBusy === undefined ? {} : routeMessageFields(profileBusy)
         sendJson(response, 200, {
           hostKind,
+          npmLatest: true,
           installEnvironment: getInstallEnvironment(options.profile, profileDir),
           selectionPlanAvailable: options.runner.management !== undefined,
           management: options.runner.management === undefined ? undefined : { official: true, installRequiresRestart: options.runner.management.installRequiresRestart, capabilities: options.runner.management.capabilities() },
