@@ -15,6 +15,7 @@ export declare function parseGithubTarget(target: string): GithubTargetParts | n
 export declare function companionAsSkin(skin: SkinEntry, companion: SkinCompanion): SkinEntry;
 export declare function isNpmInstallTarget(skin: SkinEntry, target: string): boolean;
 export declare function repositoryIdentity(value: unknown): string | null;
+export declare const runtimeNpmSources: WeakSet<object>;
 /** Validate the provenance fields before trusting a catalog's npm alternative. */
 export declare function reviewedNpmSourceError(skin: SkinEntry): string | null;
 export declare function isNpmDependencySpec(spec: string, packageName: string): boolean;

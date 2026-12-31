@@ -182,6 +182,7 @@ export declare const messageCatalog: {
         readonly 'common.openAddPlugin': '打开「插件 → 添加插件」，输入：';
         readonly 'common.copyLabel': '复制{label}';
         readonly 'common.githubStarsSnapshot': 'GitHub Stars 快照，更新于 {date}';
+        readonly 'common.npmLatestInstall': '安装时获取 npm 最新版';
         readonly 'common.version': '版本 {version}';
         readonly 'common.currentDsh': '当前 DSH {version}';
         readonly 'common.compatibilityPending': 'DSH 兼容性待验证';
@@ -935,6 +936,7 @@ export declare const messageCatalog: {
         readonly 'common.openAddPlugin': 'Open “Plugins → Add plugin” and enter:';
         readonly 'common.copyLabel': 'Copy {label}';
         readonly 'common.githubStarsSnapshot': 'GitHub Stars snapshot, updated {date}';
+        readonly 'common.npmLatestInstall': 'Latest npm version at install time';
         readonly 'common.version': 'Version {version}';
         readonly 'common.currentDsh': 'Current DSH {version}';
         readonly 'common.compatibilityPending': 'DSH compatibility pending verification';

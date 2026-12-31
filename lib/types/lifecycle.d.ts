@@ -1,3 +1,4 @@
+import { type NpmLatest } from './npm-latest.ts';
 import type { PluginRunner } from './commands.ts';
 import { type ConfigurationOverrideOptions } from './configuration-override.ts';
 import type { ConfigurationOverrideBatchPlan } from './configuration-override-types.ts';
@@ -17,6 +18,7 @@ export interface LifecycleHost {
     }) => void): () => void;
 }
 export interface LifecycleOptions {
+    npmLatest?: NpmLatest;
     profile: string;
     profileDir: string;
     runner: PluginRunner;
@@ -188,6 +190,9 @@ export declare class SkinLifecycle {
     cancel(id: string): Operation;
     private withProfileLock;
     private withDownloadSlot;
+    private nextNpmCheck;
+    checkInstalledReleases(): Promise<void>;
+    private resolveNpm;
     private execute;
     private run;
     private remainingTime;
