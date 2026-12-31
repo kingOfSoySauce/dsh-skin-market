@@ -1,0 +1,20 @@
+url: https://github.com/emeryxu1-blip/dsh-matrix-skin
+name:
+  zh: Matrix 代码雨
+  en: Matrix Skin
+author: emeryxu1-blip
+description: Characters from your current DSH conversation fall as green code rain around the text and controls in Desktop and Web.
+category: skin
+tags:
+  - appearance
+  - matrix
+  - code-rain
+  - animation
+modes:
+  - light
+  - dark
+screenshots:
+  - https://raw.githubusercontent.com/emeryxu1-blip/dsh-matrix-skin/v0.3.4/docs/images/matrix-rain.gif
+  - https://raw.githubusercontent.com/emeryxu1-blip/dsh-matrix-skin/v0.3.4/docs/images/matrix-chat.png
+  - https://raw.githubusercontent.com/emeryxu1-blip/dsh-matrix-skin/v0.3.4/docs/images/matrix-home.png
+  - https://raw.githubusercontent.com/emeryxu1-blip/dsh-matrix-skin/v0.3.4/docs/images/matrix-settings.png
