@@ -1,9 +1,9 @@
 id: ccncana.dsh.effort.gpt.skin
 name:
-  zh: DSH 推理强度三主题皮肤 · 独立 Effort 入口与草稿确认
-  en: DSH reasoning-effort three-theme skin with standalone Effort entry and draft confirmation
+  zh: DSH 推理强度三主题皮肤 · 独立 Effort 入口、GPT 闪电与黑洞吸积盘
+  en: DSH reasoning-effort three-theme skin with standalone Effort entry, GPT lightning modes and black-hole accretion disk
 author: ccncana、DeepSeek V4.1 Flash、GPT (ChatGPT / OpenAI)
-description: 独立 Effort 入口，不启用 Claude 皮肤也能直接在输入框底部打开推理强度弹层，同时兼容并增强 dsh-claude-style。入口只显示当前档位，选择只更新预览，点击 Confirm 才提交；支持只读、冲突与未确认提示、同会话共享写锁。三套主题 GPT / Aurora / Nebula 可原地切换，支持连续跟手滑块与离散吸附、键盘与减少动态效果，亮暗跟随 DSH。
+description: 独立 Effort 入口，不启用 Claude 皮肤也能直接在输入框底部打开推理强度弹层，同时兼容并增强 dsh-claude-style。入口只显示当前档位，选择只更新预览，点击 Confirm 才提交；支持只读、冲突与未确认提示、同会话共享写锁。三套主题 GPT / Aurora / Nebula 可原地切换：GPT 新增 Arc 多向电弧簇与 Plasma 等离子碎闪双模式及切换按钮、球状闪电滑钮；Nebula 为纯黑事件视界与旋转吸积盘；支持连续跟手滑块与离散吸附、键盘与减少动态效果，亮暗跟随 DSH。
 repo: https://github.com/ccncana/dsh-effort-gpt-skin
 package: dsh-effort-gpt-skin
 rowId: effort-gpt-skin
