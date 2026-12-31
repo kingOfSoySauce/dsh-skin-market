@@ -20,21 +20,21 @@ modes:
   - light
   - dark
 install:
-  target: github:DawnCHL/dsh-islands-ui#fc3633630c976b4aa19bc9953a88e635337f370f
-  version: 1.3.2
-  commit: fc3633630c976b4aa19bc9953a88e635337f370f
+  target: github:DawnCHL/dsh-islands-ui#da30a20bc2650e04a9d0fe16b35a4d5c2eadbb57
+  version: 1.3.3
+  commit: da30a20bc2650e04a9d0fe16b35a4d5c2eadbb57
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-islands-ui
-    packageVersion: 1.3.2
-    integrity: sha512-7WS8iSBjfRFYBt4nASNuzubxgrW0UR5bFJYxosfs5xnTFrLfuIMskPp1LyG14s2NFwDqrxeLU/sy96PuAwBnKw==
+    packageVersion: 1.3.3
+    integrity: sha512-eO3zDSnnAhM9sRrpByOeAFHSPE5IaSDq6Ft/FAl7ma+i/dce3j8469qbLY9iYOQ+0lT/6ZEh+yBWQjFMEkFf6A==
   npm:
     name: dsh-islands-ui
-    version: 1.3.2
-    integrity: sha512-7WS8iSBjfRFYBt4nASNuzubxgrW0UR5bFJYxosfs5xnTFrLfuIMskPp1LyG14s2NFwDqrxeLU/sy96PuAwBnKw==
+    version: 1.3.3
+    integrity: sha512-eO3zDSnnAhM9sRrpByOeAFHSPE5IaSDq6Ft/FAl7ma+i/dce3j8469qbLY9iYOQ+0lT/6ZEh+yBWQjFMEkFf6A==
     repository: https://github.com/DawnCHL/dsh-islands-ui
-    gitHead: fc3633630c976b4aa19bc9953a88e635337f370f
+    gitHead: da30a20bc2650e04a9d0fe16b35a4d5c2eadbb57
 compatibility:
   dsh: ">=0.2.2-rc.1 <0.3.0-0"
   platform:
@@ -61,20 +61,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: fc3633630c976b4aa19bc9953a88e635337f370f
-    packageVersion: 1.3.2
+    commit: da30a20bc2650e04a9d0fe16b35a4d5c2eadbb57
+    packageVersion: 1.3.3
     scannerVersion: static-v2
-    dshVersion: ">=0.2.2-rc.1 <0.4.0-0"
+    dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-19T16:53:26.310Z
+    checkedAt: 2026-12-28T22:20:00.382Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 18
+starsSnapshot: 20
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-20T18:06:14.028Z
-metadataUpdatedAt: 2026-12-20T18:06:14.028Z
-starsUpdatedAt: 2026-12-15T09:53:38.280Z
-updatedAt: 2026-12-20T18:06:14.028Z
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

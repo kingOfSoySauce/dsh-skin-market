@@ -14,15 +14,12 @@ modes:
   - light
   - dark
 install:
-  target: github:jungenius-stack/dsh-zcode-ui#6c134ce52828a781f040d6571251fbc828f64838
-  version: 2.3.16
-  commit: 6c134ce52828a781f040d6571251fbc828f64838
+  target: github:jungenius-stack/dsh-zcode-ui#778a95ed883484f7a2c5426425c0c016cd2f4c05
+  version: 2.4.0
+  commit: 778a95ed883484f7a2c5426425c0c016cd2f4c05
   desktop:
-    mode: managed
-    registry: npm
-    packageName: dsh-zcode-ui
-    packageVersion: 2.3.16
-    integrity: sha512-aCBcfy18FRrFMh6D1ujC6b6A0IWBzE8KLrlJX/aCfcZUNL4nmPUn58X2Vkd8DXTsZp53/Mia1hg71wgH2FV9PQ==
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: ">=0.2.0-rc.2 <0.3.0-0"
   platform:
@@ -45,22 +42,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 >=0.2.0-rc.2 <0.3.0-0 未被本次检测范围 >=0.2.3-alpha.2 <0.4.0-0 完全覆盖（固定版本 6c134ce52828a781f040d6571251fbc828f64838）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.2.0-rc.2 <0.3.0-0 未被本次检测范围 >=0.2.3-alpha.2 <0.4.0-0 完全覆盖（固定版本 778a95ed883484f7a2c5426425c0c016cd2f4c05）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 6c134ce52828a781f040d6571251fbc828f64838
-    packageVersion: 2.3.16
+    commit: 778a95ed883484f7a2c5426425c0c016cd2f4c05
+    packageVersion: 2.4.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.3-alpha.2 <0.4.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-17T18:01:36.274Z
+    checkedAt: 2026-12-28T22:20:13.971Z
     findings: []
 license:
   code: Apache-2.0
   commercialUse: true
 starsSnapshot: 6
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-17T18:01:36.988Z
-metadataUpdatedAt: 2026-12-17T18:01:36.988Z
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
 starsUpdatedAt: 2026-11-27T21:02:40.588Z
-updatedAt: 2026-12-17T18:01:36.988Z
+updatedAt: 2026-12-29T19:58:16.679Z

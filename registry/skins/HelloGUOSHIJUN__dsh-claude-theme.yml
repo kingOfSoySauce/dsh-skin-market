@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:HelloGUOSHIJUN/dsh-claude-theme#ba4ac14fa08b08b008612a4467ba3a1dedb9f286
-  version: 1.3.9
-  commit: ba4ac14fa08b08b008612a4467ba3a1dedb9f286
+  target: github:HelloGUOSHIJUN/dsh-claude-theme#b0124ceed3c231c7975dee1c90ed4480aa0d64e9
+  version: 1.4.0
+  commit: b0124ceed3c231c7975dee1c90ed4480aa0d64e9
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-theme-claude
-    packageVersion: 1.3.9
-    integrity: sha512-wpF/HF1qjQnolAeNWrGNcdtQNIatP/bvc5BS72uvWXjjwTE4cUTVfYsl2NOJ9xki4YXtY+oNI0TM31k271K1QQ==
+    packageVersion: 1.4.0
+    integrity: sha512-Mgdpnha15pDJudW2RZvxd54lOIFEz/tlygTutF40HLRpUtIs4ULBB7hqQvisBsVIhc8aq521x8O1EHmRlVih3A==
   npm:
     name: dsh-theme-claude
-    version: 1.3.9
-    integrity: sha512-wpF/HF1qjQnolAeNWrGNcdtQNIatP/bvc5BS72uvWXjjwTE4cUTVfYsl2NOJ9xki4YXtY+oNI0TM31k271K1QQ==
+    version: 1.4.0
+    integrity: sha512-Mgdpnha15pDJudW2RZvxd54lOIFEz/tlygTutF40HLRpUtIs4ULBB7hqQvisBsVIhc8aq521x8O1EHmRlVih3A==
     repository: https://github.com/HelloGUOSHIJUN/dsh-claude-theme
-    gitHead: ba4ac14fa08b08b008612a4467ba3a1dedb9f286
+    gitHead: b0124ceed3c231c7975dee1c90ed4480aa0d64e9
 compatibility:
   dsh: 0.2.2-rc.5 || >=0.2.2-0
   platform:
@@ -53,22 +53,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.5 || >=0.2.2-0 未被本次检测范围 ^0.3.0-rc.2 完全覆盖（固定版本 ba4ac14fa08b08b008612a4467ba3a1dedb9f286）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.5 || >=0.2.2-0 未被本次检测范围 ^0.4.0-alpha.1 完全覆盖（固定版本 b0124ceed3c231c7975dee1c90ed4480aa0d64e9）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: ba4ac14fa08b08b008612a4467ba3a1dedb9f286
-    packageVersion: 1.3.9
+    commit: b0124ceed3c231c7975dee1c90ed4480aa0d64e9
+    packageVersion: 1.4.0
     scannerVersion: static-v2
-    dshVersion: ^0.3.0-rc.2
+    dshVersion: ^0.4.0-alpha.1
     mode: static
     result: pass
-    checkedAt: 2026-12-21T21:11:09.644Z
+    checkedAt: 2026-12-24T18:42:18.112Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 1
 featuredRank: 1564
-releaseUpdatedAt: 2026-12-22T19:08:22.078Z
-metadataUpdatedAt: 2026-12-22T19:08:22.078Z
+releaseUpdatedAt: 2026-12-25T18:40:32.049Z
+metadataUpdatedAt: 2026-12-25T18:40:32.049Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-22T19:08:22.078Z
+updatedAt: 2026-12-25T18:40:32.049Z

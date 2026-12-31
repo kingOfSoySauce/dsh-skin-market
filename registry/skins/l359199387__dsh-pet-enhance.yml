@@ -15,9 +15,9 @@ modes:
   - light
   - dark
 install:
-  target: github:l359199387/dsh-pet-enhance#76d1899aaa503f06dfc125e20e675a2b7a8fb66d
-  version: 1.0.0
-  commit: 76d1899aaa503f06dfc125e20e675a2b7a8fb66d
+  target: github:l359199387/dsh-pet-enhance#111a5048936eb93d94ec5f6c066aad1be1e26029
+  version: 1.0.2
+  commit: 111a5048936eb93d94ec5f6c066aad1be1e26029
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -25,6 +25,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/home.png
+  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/conversation.png
+  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -43,23 +47,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 76d1899aaa503f06dfc125e20e675a2b7a8fb66d
-    packageVersion: 1.0.0
+    commit: 111a5048936eb93d94ec5f6c066aad1be1e26029
+    packageVersion: 1.0.2
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-30T09:24:05.885Z
+    checkedAt: 2026-12-29T19:59:42.569Z
     findings: []
 license:
   code: Apache-2.0
   commercialUse: true
-starsSnapshot: 2
-marketScreenshots:
-  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/home.png
-  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/conversation.png
-  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/settings.png
 featuredRank: 1613
-releaseUpdatedAt: 2026-11-30T09:24:05.886Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-29T19:59:42.569Z
+metadataUpdatedAt: 2026-12-29T19:59:42.569Z
 starsUpdatedAt: 2026-12-18T17:45:10.840Z
-updatedAt: 2026-12-18T17:45:10.840Z
+updatedAt: 2026-12-29T19:59:42.569Z

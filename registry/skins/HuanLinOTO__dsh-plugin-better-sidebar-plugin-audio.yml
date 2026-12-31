@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio#cdf9c616f7eb8d61c56ab15fced6e7eb2d07bd75
+  target: github:HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio#617fae8c031a2a94282555d7319a8df0a198b2b5
   version: 0.1.1
-  commit: cdf9c616f7eb8d61c56ab15fced6e7eb2d07bd75
+  commit: 617fae8c031a2a94282555d7319a8df0a198b2b5
   desktop:
     mode: managed
     registry: npm
@@ -28,7 +28,7 @@ install:
     version: 0.1.1
     integrity: sha512-M4efY8tC3XOJJ5Rh77gTyPZrJS1UUE03wKnEQFaA5bgrzbbQpBVDRw66BifVaIVvr+kXct6H+ZmHnMBeHTQ5Cg==
     repository: https://github.com/HuanLinOTO/dsh-plugin-better-sidebar-plugin-audio
-    gitHead: cdf9c616f7eb8d61c56ab15fced6e7eb2d07bd75
+    gitHead: 617fae8c031a2a94282555d7319a8df0a198b2b5
 compatibility:
   dsh: unverified
   platform:
@@ -54,19 +54,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: cdf9c616f7eb8d61c56ab15fced6e7eb2d07bd75
+    commit: 617fae8c031a2a94282555d7319a8df0a198b2b5
     packageVersion: 0.1.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-13T23:17:05.780Z
+    checkedAt: 2026-12-24T18:40:58.422Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 5
 featuredRank: 0
-releaseUpdatedAt: 2026-12-13T23:17:06.665Z
-metadataUpdatedAt: 2026-12-13T23:17:06.665Z
+releaseUpdatedAt: 2026-12-25T18:40:32.049Z
+metadataUpdatedAt: 2026-12-25T18:40:32.049Z
 starsUpdatedAt: 2026-12-06T20:12:29.391Z
-updatedAt: 2026-12-13T23:17:06.665Z
+updatedAt: 2026-12-25T18:40:32.049Z

@@ -15,9 +15,9 @@ modes:
   - light
   - dark
 install:
-  target: github:jiangnanquan/dsh-ux#d4e2605e60d96d47ce256e7e6419159578490607
-  version: 2.1.2
-  commit: d4e2605e60d96d47ce256e7e6419159578490607
+  target: github:jiangnanquan/dsh-ux#0e43a32ae69414a425eca78f1240809e5cebb0cc
+  version: 2.2.0
+  commit: 0e43a32ae69414a425eca78f1240809e5cebb0cc
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -43,20 +43,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: d4e2605e60d96d47ce256e7e6419159578490607
-    packageVersion: 2.1.2
+    commit: 0e43a32ae69414a425eca78f1240809e5cebb0cc
+    packageVersion: 2.2.0
     scannerVersion: static-v2
-    dshVersion: ^0.1.0-rc.6 || ^0.2.0-rc.2 || ^0.3.0-rc.1
+    dshVersion: ^0.1.0-rc.6 || ^0.2.0-rc.2 || ^0.3.0-rc.1 || ^0.4.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-12-18T17:45:30.984Z
+    checkedAt: 2026-12-28T22:20:04.177Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 12
 featuredRank: 1034
-releaseUpdatedAt: 2026-12-18T17:45:31.333Z
-metadataUpdatedAt: 2026-12-18T17:45:31.333Z
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
 starsUpdatedAt: 2026-12-15T09:54:07.335Z
-updatedAt: 2026-12-18T17:45:31.333Z
+updatedAt: 2026-12-29T19:58:16.679Z

@@ -1,0 +1,72 @@
+id: fictionking.dsh.running.theme
+name:
+  zh: 小镇工坊
+  en: Town Workshop
+author: fictionking
+description: 八个角色用工作和待机动画显示对话进度。
+repo: https://github.com/fictionking/dsh-running-theme
+package: "@fictionking/dsh-running-theme"
+rowId: dsh-running-theme
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:fictionking/dsh-running-theme#b33a12303564e8ecfdb1030c6bd3016bdfffdabb
+  version: 0.6.3
+  commit: b33a12303564e8ecfdb1030c6bd3016bdfffdabb
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: "@fictionking/dsh-running-theme"
+    packageVersion: 0.6.3
+    integrity: sha512-oFyADFi7TNZOgVn6R0qgPAYt43M3+7ZseiSeirIYgpSuZto5uJm18rQs7c1lP3Epri98Gv9fN4XjknVC0dU6nQ==
+  npm:
+    name: "@fictionking/dsh-running-theme"
+    version: 0.6.3
+    integrity: sha512-oFyADFi7TNZOgVn6R0qgPAYt43M3+7ZseiSeirIYgpSuZto5uJm18rQs7c1lP3Epri98Gv9fN4XjknVC0dU6nQ==
+    repository: https://github.com/fictionking/dsh-running-theme
+    gitHead: b33a12303564e8ecfdb1030c6bd3016bdfffdabb
+compatibility:
+  dsh: 0.2.2-rc.1
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/fictionking/dsh-running-theme/1c1c14a432191aff9e9c92816625a397441d9a91/assets/preview-theme.webp
+  - https://raw.githubusercontent.com/fictionking/dsh-running-theme/1c1c14a432191aff9e9c92816625a397441d9a91/assets/preview-office.webp
+  - https://raw.githubusercontent.com/fictionking/dsh-running-theme/1c1c14a432191aff9e9c92816625a397441d9a91/assets/screenshots/running-scene-office.png
+listScreenshot: https://raw.githubusercontent.com/fictionking/dsh-running-theme/1c1c14a432191aff9e9c92816625a397441d9a91/assets/preview-theme.webp
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: improve
+    topic: pass
+  suggestions:
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: b33a12303564e8ecfdb1030c6bd3016bdfffdabb
+    packageVersion: 0.6.3
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.1"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-25T18:41:38.231Z
+    findings: []
+license:
+  code: PolyForm-Noncommercial-1.0.0
+  commercialUse: false
+starsSnapshot: 2
+featuredRank: 1661
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

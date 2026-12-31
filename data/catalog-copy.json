@@ -3188,8 +3188,8 @@
         "en": "DeepSeek Website-Inspired Skin"
       },
       "description": {
-        "zh": "以 DeepSeek 官网为灵感：深色为深蓝极光、粒子鲸鱼与星座网格，浅色为蓝色渐变与玻璃面板；右上角单个按钮切换主题，并同步宿主外观设置与标题栏配色。1.1.10 修复 DSH 0.3.0-rc.4 下隐藏常驻对话框误暂停粒子动画的问题，已通过 35 项界面回归；1.1.11 与 1.1.10 的运行时代码相同，同步了发布后的文档。最新 1.1.11 已发布到 npm 与 GitHub Release v1.1.11；市场当前固定安装版本仍为 1.1.9，待维护者刷新发行记录。",
-        "en": "Inspired by the DeepSeek website: deep-blue aurora, a particle whale and a constellation grid in dark mode, blue gradients and glass panels in light mode; one button in the top-right switches themes and syncs the host’s appearance setting and title-bar colors. Version 1.1.10 fixes hidden persistent dialogs pausing the particle animation on DSH 0.3.0-rc.4 and passes 35 UI regression checks; 1.1.11 keeps the same runtime code and syncs the published documentation. Version 1.1.11 is published to npm and GitHub Release v1.1.11. The market’s pinned install version remains 1.1.9 until maintainers refresh the release record."
+        "zh": "DeepSeek 官网风格皮肤：深色极光、粒子鲸鱼与星座背景，浅色玻璃主题；单一按钮切换主题，并同步宿主外观设置与标题栏配色。官方同源动效正式命名为「鲸跃云澜」（Whale over Cloud Waves）：浅色首页保留官方原生自动播放与真实点击触发；浅色会话在内容下方使用同源图集，支持发送后、回复结束与预览触发，并遵循深色、减少动态等保护。1.3.4 起设置采用草稿并先校验，点击“保存设置”才生效，关闭面板会放弃未保存修改。1.4.0 是保持原有深浅观感、全部动效与玻璃材质的性能版本：主题过渡仅作用于壳层容器，玻璃与卡片颜色改用 CSS 变量，主题刷新与玻璃扫描减负，交互时暂停背景动画，减少轮询与强制布局；本机 DSH 0.4.0-rc.1 无头 Chrome 实测主题切换主线程耗时 2.245s→0.786s、样式重算 2.038s→0.381s。声明支持 DSH ^0.3.0-rc.1 || ^0.4.0-rc.1，已发布到 npm 与 GitHub Release（v1.4.0）。",
+        "en": "DeepSeek-site-inspired skin for DSH Web and Desktop: dark aurora, particle whale and constellation backgrounds, a light glass theme, and one button that switches themes while syncing the host's appearance settings and title-bar colors. The official-atlas animation is officially named 鲸跃云澜 (Whale over Cloud Waves): the light home screen keeps the official native automatic playback and real click trigger, while light conversations draw the whale from the same official atlas beneath the content on send, reply completion and preview, with dark, reduced-motion and other guards. Settings are draft-based since 1.3.4: values are validated before Save settings applies them, and closing the panel discards unsaved changes. 1.4.0 is a performance release that keeps the existing light/dark look, every animation and glass material: theme transitions apply only to shell containers, glass and card colors move to CSS variables, theme refresh and glass scans do less work, background animation pauses during interaction, and polling and forced layouts are reduced. On local DSH 0.4.0-rc.1 in headless Chrome, a theme switch took 2.245s→0.786s of main-thread task time and 2.038s→0.381s of style recalculation. Declared support is DSH ^0.3.0-rc.1 || ^0.4.0-rc.1; published to npm and GitHub Release v1.4.0."
       },
       "descriptionPolicy": "show",
       "source": {
@@ -20238,6 +20238,744 @@
       },
       "override": true,
       "nameSource": "repository-evidence"
+    },
+    "1shenhan.dsh.mmd.pet": {
+      "name": {
+        "zh": "MMD 桌宠",
+        "en": "MMD Companion"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "以三维 MMD 角色为主，也可手动开启实验性的二维角色模式。",
+        "en": "Uses 3D MMD characters by default, with an optional experimental 2D mode."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "193757c3b164218b53cd84a90101aa3d20582aeeb1ef1fa62879d515788ea791",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "5ysy5.window.tea.theme": {
+      "name": {
+        "zh": "温笺",
+        "en": "Warm Note"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "柔和水彩风格主题：拱窗、甜点桌与花束插画铺进会话界面，浅绿纸与淡黄纸两套低饱和配色，可选花瓣飘落动效；右上角入口切换配色，左栏花信与甜点桌各有小交互。另有一个可让助手调整布局的 Skill，需从 Releases 单独安装。",
+        "en": "A soft watercolor theme: arched-window, dessert-table and bouquet illustrations behind the conversation, two low-saturation paper palettes (sage and cream) and optional falling petals; a corner entry switches palettes. A separate Skill for layout tweaks ships in Releases."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "ad3cf6c73979438b3282d35b73a6ef7009af473c87180e9f10281e9394cdfc0d",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "7tkt9zvyv7.cyber.lime.signal.theme": {
+      "name": {
+        "zh": "荧光信号",
+        "en": "Lime Signal"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "以工业风界面搭配霓虹色。",
+        "en": "Neon accents give the interface an industrial look."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "02ebe55b1ba0b01aa5caf068c94e31ccf42d3e23a406905b0f2e09860c3d3ead",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "asahimoon.dsh.hakimi.theme": {
+      "name": {
+        "zh": "哈基米星轨",
+        "en": "Hakimi Star Trails"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "移植自 Antigravity 桌面版的动态星轨主题。",
+        "en": "Brings animated star trails from the Antigravity desktop theme to the interface."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "af4f8de796e90f4c783afed40b8833f2461377a44ae6d9afba760115618f7c9f",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "brokenheart100.dsh.ink.panel": {
+      "name": {
+        "zh": "墨线漫画",
+        "en": "Ink Panel"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "米黄纸底配上墨黑描边、硬边阴影和漫画网点。点击朱红色印章切换主题，夜墨配色可跟随系统外观。",
+        "en": "Black outlines, hard shadows and halftone dots sit on cream paper. A red seal toggles the theme, and the dark Night Ink palette can follow the system appearance."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "2c95b5aff9369f814b159d8073b58daab15d48940b764447b4a89763c165f638",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "charles.fin.leo.mc.dsh.skin.liquid.pistachio": {
+      "name": {
+        "zh": "液态玻璃 · 双材质",
+        "en": "Liquid Glass Duo"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "可在清透水光和奶油磨砂两种界面质感之间切换。",
+        "en": "Switch between a clear, glossy finish and a creamy frosted look."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "666f03d895ae336d2a737e78ddd2570266e39e732343342ceab1b396775b5e15",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "cheeseagent.dsh.whale.office": {
+      "name": {
+        "zh": "鲸鱼工位",
+        "en": "Whale Desks"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "在主窗口外显示独立的无边框像素工位。",
+        "en": "A borderless pixel desk sits outside the main window."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "ed5d093a45c5e0e635a4584f17a343659b761f39a0c200c568d2a5ea835ac742",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "chen.en.run.dsh.whale.cursor": {
+      "name": {
+        "zh": "鲸鱼娘鼠标皮肤",
+        "en": "Whale Cursor"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "白色箭头配上鲸尾和气泡，也可以用角色立绘做指针。",
+        "en": "Pairs a white arrow with a whale tail and bubbles, or uses character art as the pointer."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "06fee9ee58117d3cf2374030d3c8fa0813d113326875118a14efbcf83e8de6de",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "collinsliu615.mc.harness.ui": {
+      "name": {
+        "zh": "MC 方块世界",
+        "en": "MC Block World"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "把 Web 界面换成 Minecraft 方块世界：深色像洞穴、浅色像平原，重写 126 个主题令牌，圆角归零、阴影改硬偏移，边框用四角四边拼成九宫格刻痕。工作区是箱子，每个运行中的任务挂一把会挥动的工具，推理强度用矿物表示，权限档位显示成游戏模式，底部状态行换成一排像素数值；只覆盖 Web UI，终端不变。",
+        "en": "Turns the Web UI into a Minecraft-style block world: dark reads as a cave and light as plains. All 126 theme tokens are rewritten, every corner radius is zeroed, shadows become hard offsets and borders are built as a notched nine-slice. Workspaces are chests, each running task wears a swinging tool, reasoning effort becomes an ore, the permission preset is a game mode and the bottom status row turns into pixel counters. The skin covers the Web UI only; the terminal is untouched."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "9060a2d33ab8287d1901e23b9a52d9037fbbd3e74710c2037a2bc13867ba0c11",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "dawnfz.dsh.antigravity.theme": {
+      "name": {
+        "zh": "Antigravity 主题",
+        "en": "Antigravity Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "把 DSH 换成 Google Antigravity 风格：浅/深双色外壳配悬浮圆角画布、顶部标题栏会话标题与视图页签、250px 可记忆宽度侧栏、同心四边嵌套输入框与 34 组模型厂商图标，内置离线 Inter 与 JetBrains Mono 字体，并提供 12 项可实时开关的视觉与布局特性；禁用即还原。",
+        "en": "Restyles DSH in a Google Antigravity-inspired shell: light/dark surfaces with a floating rounded canvas, session title and view tabs in a 40px top bar, a 250px sidebar that remembers its width, a nested composer with 34 model-vendor icons, bundled offline Inter and JetBrains Mono, and 12 live visual toggles that clean up on disable."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "1e4c40bcd293d438238aad392d75c6666d7f7d9f787046540067d8208a3887d0",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "doya16.dsh.selena": {
+      "name": {
+        "zh": "赛琳娜桌宠",
+        "en": "Selena Companion"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "《战双帕弥什》的赛琳娜随任务切换表情，并用语音回应。",
+        "en": "Selena from Punishing Gray Raven changes expressions with tasks and responds by voice."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "7d783cecc70f44da4f25e65a2ca41686dbc42b80c138d8359cb37b8692af36c1",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "fictionking.dsh.running.theme": {
+      "name": {
+        "zh": "小镇工坊",
+        "en": "Town Workshop"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "八个角色用工作和待机动画显示对话进度。",
+        "en": "Eight characters switch between work and idle animations to show progress."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "5963881361ca8a91f5ca83140fd0fa4be50ba02eacb0296cf1802a384a47a0a9",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "fourzkw.dsh": {
+      "name": {
+        "zh": "四季列车",
+        "en": "Four Seasons Train"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "把一列实时绘制的蒸汽火车放进 DSH 背景：春天落樱、夏天风筝、秋日暮色、冬夜极光随季节切换，右侧列车按钮可换季、调透明度与车速，点天空或按 H 收起界面。",
+        "en": "A real-time WebGL steam train journey behind DSH: cherry blossoms, kites, dusk and aurora across four seasons, with a train button for season, transparency and speed, and H to hide the UI."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "f9551d37dd83ef1a7c6f8269437580282737c6fe08d654539e051e0165507948",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "ggx332.answer.typography": {
+      "name": {
+        "zh": "回答排版",
+        "en": "Answer Typography"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "给助手回答加一层排版语言：颜色代表信息类型、字号字重代表重要程度——标题渐变底线、加粗高亮、行内代码、代码块、引用块、链接、彩色列表与表格各自成体系；纯 CSS 注入，不改渲染器，按主题墨色在明暗下自适应，仅作用于正式回答不含思考过程。",
+        "en": "Adds a visual grammar to assistant answers — colour for information type, size and weight for importance: gradient-underlined headings, highlighted bold, inline code, code blocks, quotes, links, coloured lists and tables. Pure CSS injection with no renderer changes, adapting to the theme ink for light/dark and scoped to final answers only."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "4c3c0249149cd634d269e63e146626b72217481de68218db13bc5d4aa50c9dac",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "jake1266.dsh.qq.ui": {
+      "name": {
+        "zh": "QQ 风格界面",
+        "en": "QQ-style Interface"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "根据宿主平台切换 Windows 或 macOS 版 QQ 风格界面，两套布局都支持浅色和深色模式。",
+        "en": "The interface follows the Windows or macOS look of QQ based on your platform. Both layouts support light and dark modes."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "188facb899716d98de5bccfdc81b5c84abad38081b665b064236741715aff885",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "jerry.hub26.dsh.claude.pet": {
+      "name": {
+        "zh": "Claude 桌宠",
+        "en": "Claude Companion"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "可在 Q 版、青年和成年三种形象之间切换。",
+        "en": "Choose a chibi, youthful or adult appearance."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "742a8406fc3156793dbdc007b344a98a9e5779d9d7d13e1bfb72dc725007186f",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "kengoljw.kurisu.dsh.skin": {
+      "name": {
+        "zh": "牧濑红莉栖",
+        "en": "Makise Kurisu"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "深色模式搭配深蓝和绯红，浅色模式以实验室白为底。",
+        "en": "Pairs deep blue and crimson in dark mode with a laboratory white background in light mode."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "b66cc37f826fc0a099536ac669bbbba1375f1bb22e2d7ac4f6e087ccf8c538ec",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "lambert686.dsh.lulu.theme": {
+      "name": {
+        "zh": "水豚噜噜主题",
+        "en": "Capybara Lulu"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "保留 DSH 原生浅色/深色底色与文字对比，只在 9 个 UI 槽位注入冰蓝/薄荷青动态边框与 13 组 71 帧无缝循环的 3D 水豚动画，并随对话运行状态切换。",
+        "en": "Keeps DSH native light/dark backgrounds and text contrast, adding cool-mist animated borders in nine UI slots and 13 seamless 71-frame 3D capybara loops that react to conversation state."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "767a7944ccb61db9516d4bd00bce939d659a915e6b732a1fc70b788b7672b035",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "lczment.dsh.theme.endfield": {
+      "name": {
+        "zh": "终末地主题",
+        "en": "Endfield Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "按 Alt + W 打开地图，点击信标回到近期会话。",
+        "en": "Press Alt + W to open the map and select a beacon to resume a recent chat."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "533ee24467630f40264588cfc4c3c973e23a55955710f513732ac5ef0c349d2b",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "linfz0.dshbearbuddy": {
+      "name": {
+        "zh": "小熊伙伴",
+        "en": "Bear Buddy"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "蜂蜜纸配色加等宽正文字体，三套护眼配色（蜂蜜米黄/暖白/浅豆绿）各有亮暗版和一张卡通壁纸，壁纸浓度三档可调；另附一只可拖动的像素小熊，跟随 agent 状态切换 8 种场景并随机说台词，尊重「减少动态效果」。",
+        "en": "A honey-paper palette with a monospace body font, three light/dark schemes each with a cartoon wallpaper at three density levels, plus a draggable pixel bear that switches between eight agent states and speaks random lines, honoring reduced motion."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "ad3096bf278dbea528b832e53b65ffab0287af376232a171e45d36ba63345317",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "lixinyue1218.dsh.theme.four.gentlemen": {
+      "name": {
+        "zh": "四君子",
+        "en": "Four Gentlemen"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "梅、兰、竹、菊四套主题各有配色、纹样和印色。可单独设置正文、控件和标题字体，也可开关纸纹、背景、题款和闲章。",
+        "en": "Plum blossom, orchid, bamboo and chrysanthemum each have a palette, pattern and seal color. Choose separate fonts for body text, controls and headings, and toggle paper grain, backgrounds, inscriptions and seals."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "f821e8caa6fc267e84ea6a73cf7f82300ed78d62739be071c8ba620403ef38ff",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "liyu56563.maker.dsh.p3r.ui": {
+      "name": {
+        "zh": "P3R 风格主题",
+        "en": "P3R Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "采用《女神异闻录 3 Reload》风格的蓝黑配色，渐变工作区下方泛起水波。",
+        "en": "A Persona 3 Reload–inspired blue and black palette with ripples below a gradient workspace."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "dab1eb015e95096275ac9350cef0c2aa3777938fcd9501787e886b5aecc38a6c",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "luckui.dsh.singinglab": {
+      "name": {
+        "zh": "大肥鱼唱歌实验室",
+        "en": "SingingLab"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "点一首歌，让大肥鱼在本机学唱。播放时歌词映在窗上，海面随音乐闪光，切到夜间模式还能看到雨景。",
+        "en": "Request a song and let Big Fish learn it on your computer. Lyrics appear on the window as the sea glitters in time with the music. Night mode adds rain."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "4c76e4852d5a2260f928c0b1c84cb0bc04a077b8d49a97f995180438d58d484f",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "luumoss.dsh.yache.pet": {
+      "name": {
+        "zh": "雅澈语音桌宠",
+        "en": "Yache Voice Companion"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "常驻桌面的语音助手，可用唤醒词呼叫。",
+        "en": "A desktop companion that responds to a wake word."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "ed6c89c0ff993b8f6e69d83c691ca0b6644528a43c073f905365a4608b4b43e2",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "meishijianong.oss.dsh.jiangnan.garden.theme": {
+      "name": {
+        "zh": "翠微游园",
+        "en": "Jade Courtyard"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "将江南园林带入聊天界面，可在晴昼和月夜两套动态景色之间切换。",
+        "en": "Bring a Jiangnan garden into your chat and switch between animated daylight and moonlit scenes."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "cf544f2f4f488886c3c8b0e5783dfc8386efaed3d59f555dbcba5faf338df52c",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "naclacg.clacude.moe.theme.for.dsh": {
+      "name": {
+        "zh": "Claude Moe 主题",
+        "en": "Claude Moe Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "把上游 claude-moe-theme 移植到 DSH Web：聊天区后方循环播放背景视频，启动/刷新时播放线稿上色与睁眼开场动画（静音，可跳过），暖琥珀/奶油色配色跟随 DSH 明暗，侧栏账户菜单可自定义头像与显示名并保存在本机 profile。",
+        "en": "Ports the upstream claude-moe-theme to the DSH Web GUI: a looping background video behind chats, a muted skippable line-art/eye-opening splash on launch, warm amber and cream colours following DSH light/dark, and a local-profile username/avatar override for the sidebar account menu."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "ba5160b35d347138cafed50fc9ebee1a068491037f94d4701eceb100cad9444a",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "orphbladean.dsh.nahida.theme": {
+      "name": {
+        "zh": "纳西妲主题",
+        "en": "Nahida Theme"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "以纳西妲为主角的界面主题。",
+        "en": "An interface theme featuring Nahida."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "03f759f033a9ee97f4e8494a04c2871c422bad0ebdd0694bf59b722f616bebec",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "project.felys.dsh.background.image": {
+      "name": {
+        "zh": "背景图（三张预设）",
+        "en": "Background Image"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "背景图插件，内置 Elysia、Cyrene、Remielle 三张默认壁纸，安装后可直接选用。",
+        "en": "A background-image plugin that ships with three default wallpapers: Elysia, Cyrene, and Remielle."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "a3bfd17de21230965042286c449b8e9104b5da3a5d0d3caea6ad3b65e4dbca27",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "qifanai.dsh.startup.abyss": {
+      "name": {
+        "zh": "深海回响 ABYSS",
+        "en": "Abyss Startup"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "18 秒深海冷启动动画加全界面深海皮肤，设置页可分别控制开屏、动态背景、HUD 与视差。",
+        "en": "An 18-second deep-sea cold-start splash plus a full deep-sea UI skin, with settings for splash, animated background, HUD, and parallax."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "1be4f0ed5ef83176f93247e0ee5928142dccce8b8e0d04088d69ccd6ecefa8d3",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "qifanai.dsh.startup.jarvis": {
+      "name": {
+        "zh": "贾维斯",
+        "en": "JARVIS"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "冷启动短片结束时，金红色扫光带出贾维斯战情室界面。",
+        "en": "A sweep of gold and red light transitions from the startup film to the JARVIS command center."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "4e41145edd1a6b8d2cff9bb10507549b8fc596c5b269ec17ba78e7605150b804",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "really530.dsh.pet.night.sky": {
+      "name": {
+        "zh": "星夜桌宠",
+        "en": "Starry Night Companion"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "用 35 张插画呈现不同姿态，默认在主窗口外独立显示。",
+        "en": "The companion has 35 illustrated poses and appears in a separate window by default."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "25a89fc219f3f24833396e6033709280c354a10e8c29ce53424d8cc6ef1b1171",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "shijx1024.dsh.drama.player": {
+      "name": {
+        "zh": "DeepSeek娘播放器",
+        "en": "DeepSeek Girl Player"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "在右侧栏扫码登录红果短剧，选集播放或从上次的位置续看。任务成功完成时自动暂停。需要 Windows x64 和 Desktop 0.2.2-rc.5。",
+        "en": "Sign in to Hongguo by QR code in the sidebar, choose an episode or resume where you left off. Playback pauses when a task finishes successfully. Requires Windows x64 and Desktop 0.2.2-rc.5."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "f5e7b5b1f57f8959dfa2f6310cf04e2e706244bbedb3e2c84c9bc78872d6de65",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "shimoxi2008.dsh.whale.welcome.splash": {
+      "name": {
+        "zh": "蓝鲸霓虹开场",
+        "en": "Neon Whale Intro"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "启动时以霓虹手写动画呈现蓝鲸主题。",
+        "en": "A neon handwriting animation opens the blue whale intro."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "802c72c6d83e545c5e77398822d8b0d262dcd0ecdd835491c268ff65e0538e2c",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "starcried.dsh.plugin": {
+      "name": {
+        "zh": "微光桌宠 · StarLite Desktop",
+        "en": "StarLite Desktop"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "默认角色微光用动作和气泡展示任务状态，双击可跳到需要查看的会话。需要 Windows 11 x64 和 WebView2。",
+        "en": "The default character, Weiguang, uses gestures and speech bubbles to show task status. Double-click to return to a conversation that needs attention. Requires Windows 11 x64 and WebView2."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "99c90ab3b87f71cf6f3275fb555cca9d7822a839902b0a8c6d2d312219702722",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "starmeteo.plugin": {
+      "name": {
+        "zh": "终末回响 · 镌宇留声",
+        "en": "Endfield Echoes"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "明日方舟：终末地演出主题，含五人舞台开场、唱片底纹对话页、篇章抽屉和本地配乐。",
+        "en": "An Arknights: Endfield concert theme with a five-character opening stage, vinyl-textured chat view, chapter drawer, and local music."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "3df82ddea1ab856c110d7e99b2b51f07f27978996b51689570a2685a144ff1e7",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "ste1lifex.dsh.fam.pet": {
+      "name": {
+        "zh": "梵·醺儿",
+        "en": "Femme Soule"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "把《酒鬼女神的酒诡》中的梵·醺儿带到桌面。",
+        "en": "Brings Femme Soule from Drunken Goddess Reflux to the desktop."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "f3f5843a9519bedc732e9c841074babe536ae6b2412f8a9296bac953f8012249",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "thestreamcode.deepseek.harness.theme.abyssal.whale": {
+      "name": {
+        "zh": "Abyssal Whale 深海鲸",
+        "en": "Abyssal Whale"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "OLED 优先的静态像素风深色主题：纯黑底与钴蓝光感，首页与插件图标用原创像素鲸鱼、星野与像素月，会话区背后叠一层半透明海床（海带、珊瑚、水母、蝠鲼、海星）；不运行 canvas/WebGL 循环、不发网络请求，素材内嵌在客户端。",
+        "en": "An OLED-first, static pixel-art dark theme: true-black surfaces with deep cobalt light, an original pixel whale, star field and pixel moon on the blank home screen, and a dimmed transparent seabed (kelp, coral, jellyfish, manta ray, starfish) behind active chats; no canvas/WebGL loop and no network calls, with artwork embedded in the client."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "435c30cf67fbb24718f4b7f62cfc7a7feb82ce71f79a2db4489a0836cb14b7c6",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "twhiteriver5.dotcom.dsh.prism.style": {
+      "name": {
+        "zh": "黑曜棱镜",
+        "en": "DeepSeek Prism"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "基于 Obsidian Prism 移植的 DSH 光学界面主题：3D 蓝鲸品牌位、字符波纹与星尘 HUD、四套深浅配色和七位像素伙伴。",
+        "en": "An Obsidian Prism-derived DSH optical interface: 3D whale brand mark, character-ripple and stardust HUD, four light/dark palettes, and seven pixel companions."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "ead07d915059301c74d8ad283e31c9369bd4d57a61f55dd2fcc1506a736d1351",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "xiaxin1235.host": {
+      "name": {
+        "zh": "鲸鱼助手 WhaleMaid",
+        "en": "WhaleMaid"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "搭配兼容桌宠显示待办提醒。可在授权范围内执行项目任务，实验性的宅邸视图用房间和摆件显示任务进度，默认关闭。",
+        "en": "Pair WhaleMaid with a compatible desktop pet for task alerts. It can run project tasks within your approved scope. The optional Mansion view shows progress through rooms and furnishings and is off by default."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "c48fb250f326039302d2d0b02e886be10469f9a1561c7242929d3585e4f166ad",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "zeki520.dsh.boot.nexus": {
+      "name": {
+        "zh": "Nexus 开机演出",
+        "en": "Nexus Startup"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "提供片头、冷启动、壁纸和屏保，同一时间只播放一种。",
+        "en": "Plays one visual at a time, from intros and cold starts to wallpapers and screensavers."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "773af43ede77e553737a10b853368e5a8fef39705427eb1e80a386e30d29192a",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
+    },
+    "zhu101111.dsh.cyber.obsidian": {
+      "name": {
+        "zh": "Cyber Obsidian · 赛博黑曜石",
+        "en": "Cyber Obsidian"
+      },
+      "descriptionPolicy": "show",
+      "description": {
+        "zh": "暗黑极客主题：完整重绘设计令牌、侧栏、气泡、代码块与工具步骤卡片，空白处点击会扩散暖金/冰蓝 ASCII 字符波纹，底部流光输入框；首页右上角有本地会话统计仪表盘，还能养一只可拖拽的原创像素小蓝鲸（9 种工作动作与点击互动）。",
+        "en": "A dark geek theme that repaints DSH tokens, sidebar, bubbles, code blocks and tool cards, adds ASCII ripple rings on blank-area clicks and a flowing composer edge, a local session-statistics dashboard on the home screen, and an original pixel blue whale pet with nine work animations and click interactions."
+      },
+      "source": {
+        "kind": "curated",
+        "hash": "08e4baf091628c02b4f518a255d58c14741111d1e6abf146e9981dd842e49d35",
+        "approvedAt": "2026-12-26"
+      },
+      "override": true,
+      "nameSource": "pinned README + maintainer copy review"
     }
   }
 }

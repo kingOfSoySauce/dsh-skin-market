@@ -1,0 +1,71 @@
+id: asahimoon.dsh.hakimi.theme
+name:
+  zh: 哈基米星轨
+  en: Hakimi Star Trails
+author: AsahiMoon
+description: 移植自 Antigravity 桌面版的动态星轨主题。
+repo: https://github.com/AsahiMoon/dsh-hakimi-theme
+package: dsh-hakimi-theme
+rowId: hakimi-theme
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:AsahiMoon/dsh-hakimi-theme#34693acd96dcbadd7189e354c208b5f342dc77a2
+  version: 1.2.5
+  commit: 34693acd96dcbadd7189e354c208b5f342dc77a2
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-hakimi-theme
+    packageVersion: 1.2.5
+    integrity: sha512-5OhbgxG+Lt3vNkmqnPDQWyoe/fxC9Yckfs0btYf8JgVYYxBepWCSOnugmgJN9XYrRPwkKupQoBRz9I1HlGTX/g==
+  npm:
+    name: dsh-hakimi-theme
+    version: 1.2.5
+    integrity: sha512-5OhbgxG+Lt3vNkmqnPDQWyoe/fxC9Yckfs0btYf8JgVYYxBepWCSOnugmgJN9XYrRPwkKupQoBRz9I1HlGTX/g==
+    repository: https://github.com/AsahiMoon/dsh-hakimi-theme
+    gitHead: 34693acd96dcbadd7189e354c208b5f342dc77a2
+compatibility:
+  dsh: ">=0.2.2-rc.1 <0.3.0 || >=0.3.0-0"
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/AsahiMoon/dsh-hakimi-theme/db1ea8543c884514b1cfaa77aa7932a1af1bf9c9/docs/preview-readme.jpg
+  - https://raw.githubusercontent.com/AsahiMoon/dsh-hakimi-theme/db1ea8543c884514b1cfaa77aa7932a1af1bf9c9/assets/hero.webp
+  - https://raw.githubusercontent.com/AsahiMoon/dsh-hakimi-theme/db1ea8543c884514b1cfaa77aa7932a1af1bf9c9/docs/preview.png
+listScreenshot: https://raw.githubusercontent.com/AsahiMoon/dsh-hakimi-theme/db1ea8543c884514b1cfaa77aa7932a1af1bf9c9/docs/preview-readme.jpg
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: healthy
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions: []
+  scan:
+    commit: 34693acd96dcbadd7189e354c208b5f342dc77a2
+    packageVersion: 1.2.5
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.2-rc.1 <0.3.0 || >=0.3.0-0"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-25T18:41:59.454Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+starsSnapshot: 1
+featuredRank: 1653
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

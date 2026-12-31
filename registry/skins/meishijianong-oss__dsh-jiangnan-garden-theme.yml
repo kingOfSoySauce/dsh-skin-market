@@ -1,0 +1,61 @@
+id: meishijianong.oss.dsh.jiangnan.garden.theme
+name:
+  zh: 翠微游园
+  en: Jade Courtyard
+author: meishijianong-oss
+description: 将江南园林带入聊天界面，可在晴昼和月夜两套动态景色之间切换。
+repo: https://github.com/meishijianong-oss/dsh-jiangnan-garden-theme
+package: dsh-jiangnan-garden-theme
+rowId: jiangnan-garden-theme
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:meishijianong-oss/dsh-jiangnan-garden-theme#ce45c3896c6b33cb194064d201b851e946702afb
+  version: 2.0.0
+  commit: ce45c3896c6b33cb194064d201b851e946702afb
+compatibility:
+  dsh: 0.3.0-rc.4 || ^0.3.0-rc.4
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/meishijianong-oss/dsh-jiangnan-garden-theme/ce45c3896c6b33cb194064d201b851e946702afb/assets/screenshots/home-dark.png
+  - https://raw.githubusercontent.com/meishijianong-oss/dsh-jiangnan-garden-theme/ce45c3896c6b33cb194064d201b851e946702afb/assets/screenshots/home-light.png
+  - https://raw.githubusercontent.com/meishijianong-oss/dsh-jiangnan-garden-theme/ce45c3896c6b33cb194064d201b851e946702afb/assets/artwork/chat-light.jpg
+  - https://raw.githubusercontent.com/meishijianong-oss/dsh-jiangnan-garden-theme/ce45c3896c6b33cb194064d201b851e946702afb/assets/artwork/chat-dark.jpg
+listScreenshot: https://raw.githubusercontent.com/meishijianong-oss/dsh-jiangnan-garden-theme/ce45c3896c6b33cb194064d201b851e946702afb/assets/screenshots/home-dark.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 0.3.0-rc.4 || ^0.3.0-rc.4 未被本次检测范围 ^0.3.0-rc.4 完全覆盖（固定版本 ce45c3896c6b33cb194064d201b851e946702afb）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: ce45c3896c6b33cb194064d201b851e946702afb
+    packageVersion: 2.0.0
+    scannerVersion: static-v2
+    dshVersion: ^0.3.0-rc.4
+    mode: static
+    result: pass
+    checkedAt: 2026-12-25T18:43:35.622Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+starsSnapshot: 0
+featuredRank: 1674
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-29T19:58:16.679Z

@@ -1,0 +1,65 @@
+id: xiaxin1235.host
+name:
+  zh: 鲸鱼助手 WhaleMaid
+  en: WhaleMaid
+author: Xiaxin1235
+description: 搭配兼容桌宠显示待办提醒。可在授权范围内执行项目任务，实验性的宅邸视图用房间和摆件显示任务进度，默认关闭。
+repo: https://github.com/Xiaxin1235/WhaleMaid
+subpath: packages/host
+package: dsh-whalemaid
+rowId: whaledot
+category: pet
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:Xiaxin1235/WhaleMaid#565fe1d0b7c961ec8716f373f9549e9f764ab45c&path:/packages/host
+  version: 1.8.0
+  commit: 565fe1d0b7c961ec8716f373f9549e9f764ab45c
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
+compatibility:
+  dsh: 0.2.1-rc.2
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/Xiaxin1235/WhaleMaid/c86ca0e65c70325c8ba7a712f48d9d5c171c781e/packages/host/welcome/dafeiyu.gif
+listScreenshot: https://raw.githubusercontent.com/Xiaxin1235/WhaleMaid/c86ca0e65c70325c8ba7a712f48d9d5c171c781e/packages/host/welcome/dafeiyu.gif
+review:
+  compatibility: verified
+  preview: verified
+  installation: manual-only
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: improve
+    installCommand: pass
+    topic: pass
+  suggestions:
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+  scan:
+    commit: 565fe1d0b7c961ec8716f373f9549e9f764ab45c
+    packageVersion: 1.8.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
+    mode: static
+    result: unknown
+    checkedAt: 2026-12-29T19:58:45.781Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1689
+starsSnapshot: 11
+releaseUpdatedAt: 2026-12-29T19:58:46.291Z
+metadataUpdatedAt: 2026-12-29T19:58:46.291Z
+starsUpdatedAt: 2026-12-29T19:58:46.291Z
+updatedAt: 2026-12-29T19:58:46.291Z

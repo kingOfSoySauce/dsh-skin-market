@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Natasha123-bit/dsh-vibrancy-skin#9a0091936b1bf975764b4c22d21f05a9b589b704
-  version: 1.6.1
-  commit: 9a0091936b1bf975764b4c22d21f05a9b589b704
+  target: github:Natasha123-bit/dsh-vibrancy-skin#4da6f901bd57c02a9237e4518519051973f99e6f
+  version: 1.7.1
+  commit: 4da6f901bd57c02a9237e4518519051973f99e6f
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-vibrancy-skin
-    packageVersion: 1.6.1
-    integrity: sha512-oHQPtM4s0MPjWztH5QaAglA24zVKXGxGq61+GrjDJzdxjZ5M3k5xK6ttTNkVgjGmxUNHs/SfSLLRBW7GvBzSGg==
+    packageVersion: 1.7.1
+    integrity: sha512-/KpelPjuC2CKbnXl0bTSR43uiAx6US/H1rAk4FRIaskjAGqR1NDqOQ2nCwxpM2MFTKJ2dbxsRu3LUkFw2t/ODg==
   npm:
     name: dsh-vibrancy-skin
-    version: 1.6.1
-    integrity: sha512-oHQPtM4s0MPjWztH5QaAglA24zVKXGxGq61+GrjDJzdxjZ5M3k5xK6ttTNkVgjGmxUNHs/SfSLLRBW7GvBzSGg==
+    version: 1.7.1
+    integrity: sha512-/KpelPjuC2CKbnXl0bTSR43uiAx6US/H1rAk4FRIaskjAGqR1NDqOQ2nCwxpM2MFTKJ2dbxsRu3LUkFw2t/ODg==
     repository: https://github.com/Natasha123-bit/dsh-vibrancy-skin
-    gitHead: 9a0091936b1bf975764b4c22d21f05a9b589b704
+    gitHead: 4da6f901bd57c02a9237e4518519051973f99e6f
 compatibility:
   dsh: ">=0.1.7-rc.1 || ^0.2.0-rc.1"
   platform:
@@ -46,28 +46,29 @@ review:
 health:
   status: improvements
   checks:
-    readmeScreenshots: improve
-    compatibility: pass
+    readmeScreenshots: pass
+    compatibility: improve
     installation: pass
-    installCommand: pass
+    installCommand: improve
     topic: pass
   suggestions:
-    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 9a0091936b1bf975764b4c22d21f05a9b589b704
-    packageVersion: 1.6.1
+    commit: 4da6f901bd57c02a9237e4518519051973f99e6f
+    packageVersion: 1.7.1
     scannerVersion: static-v2
     dshVersion: ">=0.1.7-rc.1 || ^0.2.0-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:45:19.089Z
+    checkedAt: 2026-12-23T19:06:19.808Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 0
 featuredRank: 1412
-releaseUpdatedAt: 2026-11-15T20:45:20.561Z
-metadataUpdatedAt: 2026-11-15T20:45:20.561Z
+releaseUpdatedAt: 2026-12-25T18:40:32.049Z
+metadataUpdatedAt: 2026-12-25T18:40:32.049Z
 starsUpdatedAt: 2026-11-14T11:57:59.992Z
-updatedAt: 2026-11-15T20:45:20.561Z
+updatedAt: 2026-12-25T18:40:32.049Z

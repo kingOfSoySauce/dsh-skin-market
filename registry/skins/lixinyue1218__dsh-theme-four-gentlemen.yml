@@ -1,0 +1,67 @@
+id: lixinyue1218.dsh.theme.four.gentlemen
+name:
+  zh: 四君子
+  en: Four Gentlemen
+author: lixinyue1218
+description: 梅、兰、竹、菊四套主题各有配色、纹样和印色。可单独设置正文、控件和标题字体，也可开关纸纹、背景、题款和闲章。
+repo: https://github.com/lixinyue1218/dsh-theme-four-gentlemen
+package: "@lixinyue1218/dsh-theme-four-gentlemen"
+rowId: theme-paper-ink
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:lixinyue1218/dsh-theme-four-gentlemen#65f17408f308cc54518bf36f5630074022a9130a
+  version: 2.2.1
+  commit: 65f17408f308cc54518bf36f5630074022a9130a
+  npm:
+    name: "@lixinyue1218/dsh-theme-four-gentlemen"
+    version: 2.2.1
+    integrity: sha512-bxF9sajterlRPY6NT60Y2uwCYJetvlMaYy0E8QA5tHLPBXA80tArTCP+nWc9bZBm93yGkPSPzRXN0n6lRxT/RA==
+    repository: https://github.com/lixinyue1218/dsh-theme-four-gentlemen
+    gitHead: 65f17408f308cc54518bf36f5630074022a9130a
+compatibility:
+  dsh: ^0.3.0-rc.1
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/lixinyue1218/dsh-theme-four-gentlemen/65f17408f308cc54518bf36f5630074022a9130a/assets/screenshot-mei.jpg
+  - https://raw.githubusercontent.com/lixinyue1218/dsh-theme-four-gentlemen/65f17408f308cc54518bf36f5630074022a9130a/assets/screenshot-lan.jpg
+  - https://raw.githubusercontent.com/lixinyue1218/dsh-theme-four-gentlemen/65f17408f308cc54518bf36f5630074022a9130a/assets/screenshot-zhu.jpg
+  - https://raw.githubusercontent.com/lixinyue1218/dsh-theme-four-gentlemen/65f17408f308cc54518bf36f5630074022a9130a/assets/screenshot-ju.jpg
+listScreenshot: https://raw.githubusercontent.com/lixinyue1218/dsh-theme-four-gentlemen/65f17408f308cc54518bf36f5630074022a9130a/assets/screenshot-mei.jpg
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: improve
+    topic: pass
+  suggestions:
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: 65f17408f308cc54518bf36f5630074022a9130a
+    packageVersion: 2.2.1
+    scannerVersion: static-v2
+    dshVersion: ^0.3.0-rc.1
+    mode: static
+    result: pass
+    checkedAt: 2026-12-17T18:02:54.949Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+starsSnapshot: 1
+featuredRank: 1670
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

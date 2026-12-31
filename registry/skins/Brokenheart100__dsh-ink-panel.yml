@@ -1,0 +1,66 @@
+id: brokenheart100.dsh.ink.panel
+name:
+  zh: 墨线漫画
+  en: Ink Panel
+author: Brokenheart100
+description: 米黄纸底配上墨黑描边、硬边阴影和漫画网点。点击朱红色印章切换主题，夜墨配色可跟随系统外观。
+repo: https://github.com/Brokenheart100/dsh-ink-panel
+package: dsh-ink-panel
+rowId: ink-panel
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:Brokenheart100/dsh-ink-panel#1c0db37e8f31b7c022ab262023375a85aeb3ac45
+  version: 1.1.4
+  commit: 1c0db37e8f31b7c022ab262023375a85aeb3ac45
+  npm:
+    name: dsh-ink-panel
+    version: 1.1.4
+    integrity: sha512-5t/rC2xvtRZU3jNyyg4DLpsnKLbKUyTIiskpCml8qKj07PcwuO6MwpZxIOapjnCgSIPNvsDJR437qcDmmEP4sQ==
+    repository: https://github.com/Brokenheart100/dsh-ink-panel
+    gitHead: 1c0db37e8f31b7c022ab262023375a85aeb3ac45
+compatibility:
+  dsh: 0.2.2-rc.3
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/Brokenheart100/dsh-ink-panel/1c0db37e8f31b7c022ab262023375a85aeb3ac45/docs/preview.png
+  - https://raw.githubusercontent.com/Brokenheart100/dsh-ink-panel/1c0db37e8f31b7c022ab262023375a85aeb3ac45/docs/preview-night.png
+listScreenshot: https://raw.githubusercontent.com/Brokenheart100/dsh-ink-panel/1c0db37e8f31b7c022ab262023375a85aeb3ac45/docs/preview.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: 1c0db37e8f31b7c022ab262023375a85aeb3ac45
+    packageVersion: 1.1.4
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-09T23:23:18.729Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+starsSnapshot: 0
+featuredRank: 1652
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-28T07:23:21.886Z
+updatedAt: 2026-12-29T19:58:16.679Z

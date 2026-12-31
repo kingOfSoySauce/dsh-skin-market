@@ -1,0 +1,61 @@
+id: kengoljw.kurisu.dsh.skin
+name:
+  zh: 牧濑红莉栖
+  en: Makise Kurisu
+author: kengoljw
+description: 深色模式搭配深蓝和绯红，浅色模式以实验室白为底。
+repo: https://github.com/kengoljw/kurisu-dsh-skin
+package: dsh-skin-kurisu
+rowId: dsh-skin-kurisu
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:kengoljw/kurisu-dsh-skin#4313a246f2e9e5f705c6711ebb78394df2228457
+  version: 1.12.7
+  commit: 4313a246f2e9e5f705c6711ebb78394df2228457
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/kengoljw/kurisu-dsh-skin/4313a246f2e9e5f705c6711ebb78394df2228457/preview/preview-dark.png
+  - https://raw.githubusercontent.com/kengoljw/kurisu-dsh-skin/4313a246f2e9e5f705c6711ebb78394df2228457/preview/preview-light.png
+  - https://raw.githubusercontent.com/kengoljw/kurisu-dsh-skin/4313a246f2e9e5f705c6711ebb78394df2228457/preview/splash-themed.png
+listScreenshot: https://raw.githubusercontent.com/kengoljw/kurisu-dsh-skin/4313a246f2e9e5f705c6711ebb78394df2228457/preview/preview-dark.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: improve
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+    - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+  scan:
+    commit: 4313a246f2e9e5f705c6711ebb78394df2228457
+    packageVersion: 1.12.7
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-08T23:33:53.182Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+starsSnapshot: 2
+featuredRank: 1666
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

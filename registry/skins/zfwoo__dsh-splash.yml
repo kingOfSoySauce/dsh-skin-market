@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:zfwoo/dsh-splash#5d46ec553cf26bd606ae15b7ff72da1d8fc48585
-  version: 1.0.3
-  commit: 5d46ec553cf26bd606ae15b7ff72da1d8fc48585
+  target: github:zfwoo/dsh-splash#7daee071f9d4ce5097a7b966c491475b148e08ef
+  version: 1.0.5
+  commit: 7daee071f9d4ce5097a7b966c491475b148e08ef
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -45,22 +45,22 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 5d46ec553cf26bd606ae15b7ff72da1d8fc48585
-    packageVersion: 1.0.3
+    commit: 7daee071f9d4ce5097a7b966c491475b148e08ef
+    packageVersion: 1.0.5
     scannerVersion: static-v2
-    dshVersion: 0.1.6-alpha.2 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4
+    dshVersion: 0.1.6-alpha.2 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5 || 0.4.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-12-19T16:56:33.273Z
+    checkedAt: 2026-12-27T18:09:24.445Z
     findings: []
 license:
-  code: MIT
-  commercialUse: true
+  code: SEE LICENSE IN LICENSE
+  commercialUse: false
 starsSnapshot: 0
 marketScreenshots:
   - skin-screenshots/zfwoo__dsh-splash/13515fc004ce15c40eb2b62f4447b1872a056fe5/launch.gif
 featuredRank: 1502
-releaseUpdatedAt: 2026-12-20T18:06:14.028Z
-metadataUpdatedAt: 2026-12-20T18:06:14.028Z
+releaseUpdatedAt: 2026-12-27T18:09:24.575Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
 starsUpdatedAt: 2026-11-14T12:00:04.493Z
-updatedAt: 2026-12-20T18:06:14.028Z
+updatedAt: 2026-12-29T19:58:16.679Z

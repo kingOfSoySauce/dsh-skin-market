@@ -3,7 +3,7 @@ name:
   zh: 新拟态主题
   en: Neumorphic Theme with Notch
 author: Earheart-spy
-description: 新拟态（Neumorphism）风格的 DSH 主题：冷灰画布、双向软阴影、明暗双模式；顶部功能刘海显示时间、峰谷倒计时、今日与本次会话费用、账户余额，并在 OpenCode Go 模型下自动切换成 5 时/本周/本月额度；33 项元素可以逐项调凸起与内凹；输入框下方标出当前 Git 分支与 AI 正在使用的 worktree；兼容 DSH 0.2 与 0.3（0.3 换了 Web 路由的准入接口，0.6.1 起已适配）。
+description: 新拟态（Neumorphism）风格的 DSH 主题：冷灰画布、双向软阴影、明暗双模式；顶部功能刘海显示时间、峰谷倒计时、今日与本次会话费用、账户余额，并在 OpenCode Go 模型下自动切换成 5 时/本周/本月额度；33 项元素可以逐项调凸起与内凹；输入框下方标出当前 Git 分支与 AI 正在使用的 worktree；立体鲸鱼动画用键帽、方块和字符沿官方轮廓重新拼成，可在新会话首页或任意会话空白处播放，每次自动换一套排列，支持开启新会话自动播放，以及键帽、混搭、方块、字符、随机五种画法（立体鲸鱼仅在 DSH 0.4.0-rc.1 验证过）。
 repo: https://github.com/Earheart-spy/dsh-nitai-theme
 package: dsh-nitai-theme
 rowId: nitai-theme
@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Earheart-spy/dsh-nitai-theme#66399c34abfcb2b3264472a5fdbcd47e2c3e478b
-  version: 0.6.1
-  commit: 66399c34abfcb2b3264472a5fdbcd47e2c3e478b
+  target: github:Earheart-spy/dsh-nitai-theme#157420d9d04771359cab6bc1d3b3cdca14261efc
+  version: 0.9.0
+  commit: 157420d9d04771359cab6bc1d3b3cdca14261efc
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -25,14 +25,15 @@ compatibility:
   platform:
     - web
 screenshots:
-  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/66399c34abfcb2b3264472a5fdbcd47e2c3e478b/docs/desktop-light.png
-  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/66399c34abfcb2b3264472a5fdbcd47e2c3e478b/docs/desktop-dark.png
-  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/66399c34abfcb2b3264472a5fdbcd47e2c3e478b/docs/desktop-light-panel.png
-  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/66399c34abfcb2b3264472a5fdbcd47e2c3e478b/docs/desktop-dark-panel.png
-  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/66399c34abfcb2b3264472a5fdbcd47e2c3e478b/docs/hover-card-light.png
-  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/66399c34abfcb2b3264472a5fdbcd47e2c3e478b/docs/hover-card-dark.png
-  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/66399c34abfcb2b3264472a5fdbcd47e2c3e478b/docs/git-branch-row.png
-listScreenshot: https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/66399c34abfcb2b3264472a5fdbcd47e2c3e478b/docs/desktop-light.png
+  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/157420d9d04771359cab6bc1d3b3cdca14261efc/docs/whale-light.png
+  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/157420d9d04771359cab6bc1d3b3cdca14261efc/docs/whale-dark.png
+  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/157420d9d04771359cab6bc1d3b3cdca14261efc/docs/whale-conversation-light.png
+  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/157420d9d04771359cab6bc1d3b3cdca14261efc/docs/whale-conversation-dark.png
+  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/157420d9d04771359cab6bc1d3b3cdca14261efc/docs/whale-settings.png
+  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/157420d9d04771359cab6bc1d3b3cdca14261efc/docs/desktop-light-panel.png
+  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/157420d9d04771359cab6bc1d3b3cdca14261efc/docs/desktop-dark-panel.png
+  - https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/157420d9d04771359cab6bc1d3b3cdca14261efc/docs/git-branch-row.png
+listScreenshot: https://raw.githubusercontent.com/Earheart-spy/dsh-nitai-theme/157420d9d04771359cab6bc1d3b3cdca14261efc/docs/whale-light.png
 review:
   compatibility: verified
   preview: verified
@@ -47,20 +48,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 66399c34abfcb2b3264472a5fdbcd47e2c3e478b
-    packageVersion: 0.6.1
+    commit: 157420d9d04771359cab6bc1d3b3cdca14261efc
+    packageVersion: 0.9.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:54:51.499Z
+    checkedAt: 2026-12-29T19:59:36.781Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-15T09:54:54.833Z
-metadataUpdatedAt: 2026-12-15T09:54:54.833Z
+starsSnapshot: 2
+releaseUpdatedAt: 2026-12-29T19:59:40.773Z
+metadataUpdatedAt: 2026-12-29T19:59:40.773Z
 starsUpdatedAt: 2026-11-14T00:23:26.179Z
-updatedAt: 2026-12-15T09:54:54.833Z
+updatedAt: 2026-12-29T19:59:40.773Z

@@ -1,0 +1,71 @@
+id: dawnfz.dsh.antigravity.theme
+name:
+  zh: Antigravity 主题
+  en: Antigravity Theme
+author: DawnFz
+description: 把 DSH 换成 Google Antigravity 风格：浅/深双色外壳配悬浮圆角画布、顶部标题栏会话标题与视图页签、250px 可记忆宽度侧栏、同心四边嵌套输入框与 34 组模型厂商图标，内置离线 Inter 与 JetBrains Mono 字体，并提供 12 项可实时开关的视觉与布局特性；禁用即还原。
+repo: https://github.com/DawnFz/dsh-antigravity-theme
+package: dsh-antigravity-theme
+rowId: antigravity-theme
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:DawnFz/dsh-antigravity-theme#cf600312b62491df021cdc7a227eed10f021bb13
+  version: 1.1.2
+  commit: cf600312b62491df021cdc7a227eed10f021bb13
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-antigravity-theme
+    packageVersion: 1.1.2
+    integrity: sha512-aO1+63n8nswFEeskyKDAHrKRlU27bh6JB2K45v8EeVC/WQ+H4AGgM9l9DepYWHw5aL+YWAy/1q9e8bmQPU8eCg==
+  npm:
+    name: dsh-antigravity-theme
+    version: 1.1.2
+    integrity: sha512-aO1+63n8nswFEeskyKDAHrKRlU27bh6JB2K45v8EeVC/WQ+H4AGgM9l9DepYWHw5aL+YWAy/1q9e8bmQPU8eCg==
+    repository: https://github.com/DawnFz/dsh-antigravity-theme
+    gitHead: cf600312b62491df021cdc7a227eed10f021bb13
+compatibility:
+  dsh: ^0.3.0-rc.1
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/DawnFz/dsh-antigravity-theme/ee905a2ecdc85f0e3ac1b9ebde05d0b44502e81b/assets/screenshot-1-light-expanded.png
+  - https://raw.githubusercontent.com/DawnFz/dsh-antigravity-theme/ee905a2ecdc85f0e3ac1b9ebde05d0b44502e81b/assets/screenshot-2-light-collapsed.png
+listScreenshot: https://raw.githubusercontent.com/DawnFz/dsh-antigravity-theme/ee905a2ecdc85f0e3ac1b9ebde05d0b44502e81b/assets/screenshot-1-light-expanded.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 ^0.3.0-rc.1 未被本次检测范围 ^0.4.0-rc.1 完全覆盖（固定版本 cf600312b62491df021cdc7a227eed10f021bb13）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: cf600312b62491df021cdc7a227eed10f021bb13
+    packageVersion: 1.1.2
+    scannerVersion: static-v2
+    dshVersion: ^0.4.0-rc.1
+    mode: static
+    result: pass
+    checkedAt: 2026-12-29T19:59:01.051Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1658
+starsSnapshot: 5
+releaseUpdatedAt: 2026-12-29T19:59:02.759Z
+metadataUpdatedAt: 2026-12-29T19:59:02.759Z
+starsUpdatedAt: 2026-12-29T19:59:02.759Z
+updatedAt: 2026-12-29T19:59:02.759Z

@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Zeppeli777/dsh-stardew-skin#396ddd28e250da998ab0c0e20f0492d2d9ca247c
-  version: 0.2.3
-  commit: 396ddd28e250da998ab0c0e20f0492d2d9ca247c
+  target: github:Zeppeli777/dsh-stardew-skin#2c38b62449e1761e886a4fad15fa4e95152193f4
+  version: 0.4.0
+  commit: 2c38b62449e1761e886a4fad15fa4e95152193f4
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-theme-stardew-valley
-    packageVersion: 0.2.3
-    integrity: sha512-CSjebF1pYOztbZ7zye6MJIBVAnAhu4Lj2wbHYxqvhsY8Bu4TgKpv4FtEvq168TbaF4n4Q6az2rf5xKlgRcqn3Q==
+    packageVersion: 0.4.0
+    integrity: sha512-iJ1xlXNwSS6TnjoWWt3gIT/bvPTnjBzQE3UuehtCylNRUzOp+B9n/TVyHynb8g0X5PvHm8a0AozoCW4+BRMLFA==
   npm:
     name: dsh-theme-stardew-valley
-    version: 0.2.3
-    integrity: sha512-CSjebF1pYOztbZ7zye6MJIBVAnAhu4Lj2wbHYxqvhsY8Bu4TgKpv4FtEvq168TbaF4n4Q6az2rf5xKlgRcqn3Q==
+    version: 0.4.0
+    integrity: sha512-iJ1xlXNwSS6TnjoWWt3gIT/bvPTnjBzQE3UuehtCylNRUzOp+B9n/TVyHynb8g0X5PvHm8a0AozoCW4+BRMLFA==
     repository: https://github.com/Zeppeli777/dsh-stardew-skin
-    gitHead: 396ddd28e250da998ab0c0e20f0492d2d9ca247c
+    gitHead: 2c38b62449e1761e886a4fad15fa4e95152193f4
 compatibility:
   dsh: 0.1.2-rc.1 ~0.2.2-rc.1 || 0.1.2-rc.1 ~0.2.1-rc.3
   platform:
@@ -48,33 +48,34 @@ screenshots:
   - https://raw.githubusercontent.com/Zeppeli777/dsh-stardew-skin/396ddd28e250da998ab0c0e20f0492d2d9ca247c/screenshots/chat-page-fixed.png
 listScreenshot: https://raw.githubusercontent.com/Zeppeli777/dsh-stardew-skin/396ddd28e250da998ab0c0e20f0492d2d9ca247c/screenshots/theme-preview.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
-  status: healthy
+  status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions: []
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 0.1.2-rc.1 ~0.2.2-rc.1 || 0.1.2-rc.1 ~0.2.1-rc.3 未被本次检测范围 0.1.2-rc.1 ~0.2.2-rc.1 || 0.1.2-rc.1 ~0.3.0-rc.5 完全覆盖（固定版本 2c38b62449e1761e886a4fad15fa4e95152193f4）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 396ddd28e250da998ab0c0e20f0492d2d9ca247c
-    packageVersion: 0.2.3
+    commit: 2c38b62449e1761e886a4fad15fa4e95152193f4
+    packageVersion: 0.4.0
     scannerVersion: static-v2
-    dshVersion: 0.1.2-rc.1 ~0.2.2-rc.1 || 0.1.2-rc.1 ~0.2.1-rc.3
+    dshVersion: 0.1.2-rc.1 ~0.2.2-rc.1 || 0.1.2-rc.1 ~0.3.0-rc.5
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:46:35.594Z
+    checkedAt: 2026-12-24T18:44:52.340Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 0
 featuredRank: 1503
-releaseUpdatedAt: 2026-11-15T20:46:36.796Z
-metadataUpdatedAt: 2026-11-15T20:46:36.796Z
+releaseUpdatedAt: 2026-12-25T18:40:32.049Z
+metadataUpdatedAt: 2026-12-25T18:40:32.049Z
 starsUpdatedAt: 2026-11-14T12:00:04.493Z
-updatedAt: 2026-11-15T20:46:36.796Z
+updatedAt: 2026-12-25T18:40:32.049Z

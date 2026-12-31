@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:hakudi-a/Eva_dsh_Asuka_Rei#26fb3ca7cacad33f2c5419e459a26a50fa51d08d
-  version: 1.1.0
-  commit: 26fb3ca7cacad33f2c5419e459a26a50fa51d08d
+  target: github:hakudi-a/Eva_dsh_Asuka_Rei#e1dd1bc85518d211f0b2f106689e5f2b1f7fe639
+  version: 1.2.0
+  commit: e1dd1bc85518d211f0b2f106689e5f2b1f7fe639
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -45,22 +45,22 @@ health:
     topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - DSH 兼容范围待核对：保留的市场范围 >=0.2.2-rc.1 || 0.2.2-rc.3 未被本次检测范围 >=0.3.0-rc.4 <0.4.0-0 完全覆盖（固定版本 26fb3ca7cacad33f2c5419e459a26a50fa51d08d）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.3.0-rc.4 <0.4.0-0 未被本次检测范围 >=0.4.0-rc.1 <0.5.0-0 完全覆盖（固定版本 e1dd1bc85518d211f0b2f106689e5f2b1f7fe639）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 26fb3ca7cacad33f2c5419e459a26a50fa51d08d
-    packageVersion: 1.1.0
+    commit: e1dd1bc85518d211f0b2f106689e5f2b1f7fe639
+    packageVersion: 1.2.0
     scannerVersion: static-v2
-    dshVersion: ">=0.3.0-rc.4 <0.4.0-0"
+    dshVersion: ">=0.4.0-rc.1 <0.5.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-21T21:12:08.942Z
+    checkedAt: 2026-12-28T22:21:25.220Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 0
+starsSnapshot: 1
 featuredRank: 1560
-releaseUpdatedAt: 2026-12-22T19:08:22.078Z
-metadataUpdatedAt: 2026-12-22T19:08:22.078Z
-starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-22T19:08:22.078Z
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2026-12-29T19:58:16.679Z

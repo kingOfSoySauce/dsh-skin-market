@@ -1,0 +1,65 @@
+id: charles.fin.leo.mc.dsh.skin.liquid.pistachio
+name:
+  zh: 液态玻璃 · 双材质
+  en: Liquid Glass Duo
+author: charles-fin-leo-mc
+description: 可在清透水光和奶油磨砂两种界面质感之间切换。
+repo: https://github.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio
+package: dsh-skin-liquid-pistachio
+rowId: ui-skin-liquid-pistachio
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:charles-fin-leo-mc/dsh-skin-liquid-pistachio#213df669da94523532b5d175cd900b2c354555fa
+  version: 3.0.2
+  commit: 213df669da94523532b5d175cd900b2c354555fa
+  npm:
+    name: dsh-skin-liquid-pistachio
+    version: 3.0.2
+    integrity: sha512-ATsdX+yRmVH5P2isKUsTciawQfJvYvXaWgr6Cp/IYUv7fkfnog4oNpLsGTS8BJUIMspc+AwQlWNHVFPUr/kbWA==
+    repository: https://github.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio
+    gitHead: 213df669da94523532b5d175cd900b2c354555fa
+compatibility:
+  dsh: 0.2.0-rc.2
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio/213df669da94523532b5d175cd900b2c354555fa/assets/screenshots/01-crystal-pistachio-light.png
+  - https://raw.githubusercontent.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio/213df669da94523532b5d175cd900b2c354555fa/assets/screenshots/03-crystal-taro-dark.png
+  - https://raw.githubusercontent.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio/213df669da94523532b5d175cd900b2c354555fa/assets/screenshots/05-frost-pistachio-light.png
+listScreenshot: https://raw.githubusercontent.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio/213df669da94523532b5d175cd900b2c354555fa/assets/screenshots/01-crystal-pistachio-light.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: healthy
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions: []
+  scan:
+    commit: 213df669da94523532b5d175cd900b2c354555fa
+    packageVersion: 3.0.2
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.0-rc.2 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-19T16:55:24.673Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+starsSnapshot: 1
+featuredRank: 1655
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

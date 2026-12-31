@@ -1,0 +1,76 @@
+id: starcried.dsh.plugin
+name:
+  zh: 微光桌宠 · StarLite Desktop
+  en: StarLite Desktop
+author: StarCried
+description: 默认角色微光用动作和气泡展示任务状态，双击可跳到需要查看的会话。需要 Windows 11 x64 和 WebView2。
+repo: https://github.com/StarCried/starlite-desktop
+subpath: packages/dsh-plugin
+package: starlite-desktop
+rowId: starlite-desktop
+category: pet
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:StarCried/starlite-desktop#5730da2035be6f1dea9703551fa1f229bfda1180&path:/packages/dsh-plugin
+  version: 0.5.2
+  commit: 5730da2035be6f1dea9703551fa1f229bfda1180
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: starlite-desktop
+    packageVersion: 0.5.2
+    integrity: sha512-k8nCngGEmHmZoXeYfT+NKI83/RNFDaL1B3vXCP+dt1MUAM5cC21z/VJLL7Bp+1SqlLNSHGM79GzLJJlJxG361A==
+  npm:
+    name: starlite-desktop
+    version: 0.5.2
+    integrity: sha512-k8nCngGEmHmZoXeYfT+NKI83/RNFDaL1B3vXCP+dt1MUAM5cC21z/VJLL7Bp+1SqlLNSHGM79GzLJJlJxG361A==
+    repository: https://github.com/StarCried/starlite-desktop
+    gitHead: 5730da2035be6f1dea9703551fa1f229bfda1180
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/StarCried/starlite-desktop/61b25ebe80dd0250993fea9419f459b54da7cb83/docs/images/work-progress.gif
+  - https://raw.githubusercontent.com/StarCried/starlite-desktop/61b25ebe80dd0250993fea9419f459b54da7cb83/docs/images/answer-in-place.gif
+  - https://raw.githubusercontent.com/StarCried/starlite-desktop/61b25ebe80dd0250993fea9419f459b54da7cb83/docs/images/agent-wave.gif
+listScreenshot: https://raw.githubusercontent.com/StarCried/starlite-desktop/61b25ebe80dd0250993fea9419f459b54da7cb83/docs/images/work-progress.gif
+review:
+  compatibility: unverified
+  preview: verified
+  installation: manual-only
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: improve
+    installCommand: pass
+    topic: pass
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+    - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
+    - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
+  scan:
+    commit: 5730da2035be6f1dea9703551fa1f229bfda1180
+    packageVersion: 0.5.2
+    scannerVersion: static-v2
+    mode: static
+    result: unknown
+    checkedAt: 2026-12-29T19:59:05.367Z
+    findings:
+      - code: client-source-unavailable
+        message: 无法读取固定版本的 client 入口，静态扫描结果未知。
+license:
+  code: BSD-2-Clause
+  commercialUse: true
+featuredRank: 1684
+starsSnapshot: 5
+releaseUpdatedAt: 2026-12-29T19:59:07.821Z
+metadataUpdatedAt: 2026-12-29T19:59:07.821Z
+starsUpdatedAt: 2026-12-29T19:59:07.821Z
+updatedAt: 2026-12-29T19:59:07.821Z

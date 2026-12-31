@@ -18,21 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:Max-Null/dsh-node-appearance#572789356622f473c536b272efe961be0604055a
-  version: 0.11.2
-  commit: 572789356622f473c536b272efe961be0604055a
+  target: github:Max-Null/dsh-node-appearance#7d856d70c0e43db435e695b4d29a2a2961bd5610
+  version: 0.11.3
+  commit: 7d856d70c0e43db435e695b4d29a2a2961bd5610
   desktop:
     mode: managed
     registry: npm
     packageName: "@max-null/dsh-node-appearance"
-    packageVersion: 0.11.2
-    integrity: sha512-hfQs7zzpSBDmsVtwo2Watra3GP1W4v/WORxprHVYLob5H+SAzdXniHF2Gdi33nx1hK3ATjZGVKMi0OoBOs5tIA==
+    packageVersion: 0.11.3
+    integrity: sha512-81TjRIb+G2P9lRrera5buBF8051wtPfwfNoPflAtDfV2MJFEozOzIZaHHODamtJEoRbi6iDdW1AnP5p3kGXdzw==
   npm:
     name: "@max-null/dsh-node-appearance"
-    version: 0.11.2
-    integrity: sha512-hfQs7zzpSBDmsVtwo2Watra3GP1W4v/WORxprHVYLob5H+SAzdXniHF2Gdi33nx1hK3ATjZGVKMi0OoBOs5tIA==
+    version: 0.11.3
+    integrity: sha512-81TjRIb+G2P9lRrera5buBF8051wtPfwfNoPflAtDfV2MJFEozOzIZaHHODamtJEoRbi6iDdW1AnP5p3kGXdzw==
     repository: https://github.com/Max-Null/dsh-node-appearance
-    gitHead: 572789356622f473c536b272efe961be0604055a
+    gitHead: 7d856d70c0e43db435e695b4d29a2a2961bd5610
 compatibility:
   dsh: ">=0.1.7-rc.2 <0.3.0"
   platform:
@@ -59,13 +59,13 @@ health:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: 572789356622f473c536b272efe961be0604055a
-    packageVersion: 0.11.2
+    commit: 7d856d70c0e43db435e695b4d29a2a2961bd5610
+    packageVersion: 0.11.3
     scannerVersion: static-v2
-    dshVersion: ">=0.1.7-rc.2 <0.3.0 || >=0.3.0-rc.2 <0.4.0-0"
+    dshVersion: ">=0.1.7-rc.2 <0.3.0 || >=0.3.0-rc.2 <0.4.0-0 || >=0.4.0-alpha.1 <0.4.1-0"
     mode: static
     result: unknown
-    checkedAt: 2026-12-15T09:54:39.198Z
+    checkedAt: 2026-12-27T18:06:51.261Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -74,7 +74,7 @@ license:
   commercialUse: true
 featuredRank: 1573
 starsSnapshot: 3
-releaseUpdatedAt: 2026-12-15T09:54:41.475Z
-metadataUpdatedAt: 2026-12-15T09:54:41.475Z
+releaseUpdatedAt: 2026-12-27T18:06:52.890Z
+metadataUpdatedAt: 2026-12-27T18:06:52.890Z
 starsUpdatedAt: 2026-11-28T08:54:19.354Z
-updatedAt: 2026-12-15T09:54:41.475Z
+updatedAt: 2026-12-27T18:06:52.890Z

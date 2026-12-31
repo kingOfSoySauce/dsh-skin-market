@@ -1,0 +1,62 @@
+id: ste1lifex.dsh.fam.pet
+name:
+  zh: 梵·醺儿
+  en: Femme Soule
+author: ste1lifex
+description: 把《酒鬼女神的酒诡》中的梵·醺儿带到桌面。
+repo: https://github.com/ste1lifex/dsh-fam-pet
+package: dsh-fam-pet
+rowId: dsh-fam-pet
+category: pet
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:ste1lifex/dsh-fam-pet#ac1cfce40eb7fae44e04fac29ed57622c8c80889
+  version: 1.6.0
+  commit: ac1cfce40eb7fae44e04fac29ed57622c8c80889
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
+compatibility:
+  dsh: ">=0.2.0"
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/ste1lifex/dsh-fam-pet/33d914d39607ee1461120765d94187dfd86bc1ea/docs/preview/pet-hero.png
+  - https://raw.githubusercontent.com/ste1lifex/dsh-fam-pet/33d914d39607ee1461120765d94187dfd86bc1ea/docs/preview/panel-ui.png
+listScreenshot: https://raw.githubusercontent.com/ste1lifex/dsh-fam-pet/33d914d39607ee1461120765d94187dfd86bc1ea/docs/preview/pet-hero.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: improve
+    topic: pass
+  suggestions:
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: ac1cfce40eb7fae44e04fac29ed57622c8c80889
+    packageVersion: 1.6.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.0"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-27T18:06:13.744Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+starsSnapshot: 50
+featuredRank: 1683
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

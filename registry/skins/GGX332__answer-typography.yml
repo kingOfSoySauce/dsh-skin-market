@@ -1,0 +1,59 @@
+id: ggx332.answer.typography
+name:
+  zh: 回答排版
+  en: Answer Typography
+author: GGX332
+description: 给助手回答加一层排版语言：颜色代表信息类型、字号字重代表重要程度——标题渐变底线、加粗高亮、行内代码、代码块、引用块、链接、彩色列表与表格各自成体系；纯 CSS 注入，不改渲染器，按主题墨色在明暗下自适应，仅作用于正式回答不含思考过程。
+repo: https://github.com/GGX332/answer-typography
+package: "@local/answer-typography"
+rowId: answer-typography
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:GGX332/answer-typography#0f536936a4183ca99d673c3bf50ef996eb629000
+  version: 1.1.0
+  commit: 0f536936a4183ca99d673c3bf50ef996eb629000
+compatibility:
+  dsh: unverified
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/GGX332/answer-typography/0f536936a4183ca99d673c3bf50ef996eb629000/docs/preview-headings.png
+  - https://raw.githubusercontent.com/GGX332/answer-typography/0f536936a4183ca99d673c3bf50ef996eb629000/docs/preview-table.png
+listScreenshot: https://raw.githubusercontent.com/GGX332/answer-typography/0f536936a4183ca99d673c3bf50ef996eb629000/docs/preview-headings.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: improve
+    topic: pass
+  suggestions:
+    - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
+    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  scan:
+    commit: 0f536936a4183ca99d673c3bf50ef996eb629000
+    packageVersion: 1.1.0
+    scannerVersion: static-v2
+    mode: static
+    result: pass
+    checkedAt: 2026-12-28T22:22:25.081Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+starsSnapshot: 4
+featuredRank: 1662
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

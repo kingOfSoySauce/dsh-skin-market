@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:yanzwzz/dsh-whale-girl-pet#bdf423c8630ef25e2c85f47a1e2852bd2bb51176
-  version: 0.3.12
-  commit: bdf423c8630ef25e2c85f47a1e2852bd2bb51176
+  target: github:yanzwzz/dsh-whale-girl-pet#8b2667f2df0d7de272f1b97e6a1c699b9de237da
+  version: 0.3.13
+  commit: 8b2667f2df0d7de272f1b97e6a1c699b9de237da
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-whale-girl-pet
-    packageVersion: 0.3.12
-    integrity: sha512-KBWx+xZxrUHn7NWItMpAGTSQ4HH09iht3AiTW4aFBYpotgpsmW98nUepLqayJChgxbJhqqdooMNJXtxmvWbDkA==
+    packageVersion: 0.3.13
+    integrity: sha512-ARKwJoRlA4u0HCQQlkuIMd41jmxPFSyKusaO2jiMoltpg+fVzwn1Mz3lwLYnLh7QTFVRPMTfRFEMixhiotK8oA==
   npm:
     name: dsh-whale-girl-pet
-    version: 0.3.12
-    integrity: sha512-KBWx+xZxrUHn7NWItMpAGTSQ4HH09iht3AiTW4aFBYpotgpsmW98nUepLqayJChgxbJhqqdooMNJXtxmvWbDkA==
+    version: 0.3.13
+    integrity: sha512-ARKwJoRlA4u0HCQQlkuIMd41jmxPFSyKusaO2jiMoltpg+fVzwn1Mz3lwLYnLh7QTFVRPMTfRFEMixhiotK8oA==
     repository: https://github.com/yanzwzz/dsh-whale-girl-pet
-    gitHead: bdf423c8630ef25e2c85f47a1e2852bd2bb51176
+    gitHead: 8b2667f2df0d7de272f1b97e6a1c699b9de237da
 compatibility:
   dsh: ^0.1.0-rc.6
   platform:
@@ -51,15 +51,15 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 ^0.1.0-rc.6 未被本次检测范围 ^0.2.0-rc.1 || ^0.3.0-rc.1 完全覆盖（固定版本 bdf423c8630ef25e2c85f47a1e2852bd2bb51176）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 ^0.1.0-rc.6 未被本次检测范围 ^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.4.0-alpha.1 完全覆盖（固定版本 8b2667f2df0d7de272f1b97e6a1c699b9de237da）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: bdf423c8630ef25e2c85f47a1e2852bd2bb51176
-    packageVersion: 0.3.12
+    commit: 8b2667f2df0d7de272f1b97e6a1c699b9de237da
+    packageVersion: 0.3.13
     scannerVersion: static-v2
-    dshVersion: ^0.2.0-rc.1 || ^0.3.0-rc.1
+    dshVersion: ^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.4.0-alpha.1
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:53:51.444Z
+    checkedAt: 2026-12-24T18:40:19.732Z
     findings: []
 license:
   code: MIT
@@ -70,7 +70,7 @@ marketScreenshots:
   - skin-screenshots/yanzwzz__dsh-whale-girl-pet/b5ce53cfa87b9fc669eef2aabe64946bb77adb72/conversation.png
   - skin-screenshots/yanzwzz__dsh-whale-girl-pet/b5ce53cfa87b9fc669eef2aabe64946bb77adb72/settings.png
 featuredRank: 968
-releaseUpdatedAt: 2026-12-20T18:06:14.028Z
-metadataUpdatedAt: 2026-12-15T23:17:53.695Z
+releaseUpdatedAt: 2026-12-25T18:40:32.049Z
+metadataUpdatedAt: 2026-12-25T18:40:32.049Z
 starsUpdatedAt: 2026-12-20T18:06:14.028Z
-updatedAt: 2026-12-20T18:06:14.028Z
+updatedAt: 2026-12-25T18:40:32.049Z

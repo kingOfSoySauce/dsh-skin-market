@@ -1,0 +1,62 @@
+id: lczment.dsh.theme.endfield
+name:
+  zh: 终末地主题
+  en: Endfield Theme
+author: lczment
+description: 按 Alt + W 打开地图，点击信标回到近期会话。
+repo: https://github.com/lczment/dsh-theme-endfield
+package: "@lczment/dsh-theme-endfield"
+rowId: dsh-theme-endfield
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:lczment/dsh-theme-endfield#b4190ab8b8697524db5f24f19ab14ea215d51497
+  version: 0.1.0
+  commit: b4190ab8b8697524db5f24f19ab14ea215d51497
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
+compatibility:
+  dsh: 0.2.1-rc.5
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/lczment/dsh-theme-endfield/e3f4d7b721a320482062105b0503b405260f2989/docs/images/watch-orbit.gif
+  - https://raw.githubusercontent.com/lczment/dsh-theme-endfield/e3f4d7b721a320482062105b0503b405260f2989/docs/images/watch-panels.gif
+  - https://raw.githubusercontent.com/lczment/dsh-theme-endfield/e3f4d7b721a320482062105b0503b405260f2989/docs/images/settings-dark.jpg
+listScreenshot: https://raw.githubusercontent.com/lczment/dsh-theme-endfield/e3f4d7b721a320482062105b0503b405260f2989/docs/images/watch-orbit.gif
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: healthy
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions: []
+  scan:
+    commit: b4190ab8b8697524db5f24f19ab14ea215d51497
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.1-rc.5"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-23T19:03:58.404Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+starsSnapshot: 3
+featuredRank: 1669
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

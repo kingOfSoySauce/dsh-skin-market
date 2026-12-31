@@ -1,0 +1,71 @@
+id: jerry.hub26.dsh.claude.pet
+name:
+  zh: Claude 桌宠
+  en: Claude Companion
+author: JERRY-hub26
+description: 可在 Q 版、青年和成年三种形象之间切换。
+repo: https://github.com/JERRY-hub26/dsh-claude-pet
+package: dsh-claude-pet
+rowId: claude-pet
+category: pet
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:JERRY-hub26/dsh-claude-pet#d028f191f2218d4a0f7923cdcc649b6f67453769
+  version: 0.7.1
+  commit: d028f191f2218d4a0f7923cdcc649b6f67453769
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-claude-pet
+    packageVersion: 0.7.1
+    integrity: sha512-kpVlestYIzVtX2ICGsddQcbkJ/2xcLmc/QzY2RtdsVOsE0ukPZhcrTz6bb3qGnmpMzdLXDISKyRAtXvpSXu8Ow==
+  npm:
+    name: dsh-claude-pet
+    version: 0.7.1
+    integrity: sha512-kpVlestYIzVtX2ICGsddQcbkJ/2xcLmc/QzY2RtdsVOsE0ukPZhcrTz6bb3qGnmpMzdLXDISKyRAtXvpSXu8Ow==
+    repository: https://github.com/JERRY-hub26/dsh-claude-pet
+    gitHead: d028f191f2218d4a0f7923cdcc649b6f67453769
+compatibility:
+  dsh: ">=0.2.0"
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/e24c4e834546e2ac6d7f9e328c850436bb821db1/docs/pet-demo.gif
+  - https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/e24c4e834546e2ac6d7f9e328c850436bb821db1/docs/screenshots/cover.png
+  - https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/e24c4e834546e2ac6d7f9e328c850436bb821db1/docs/screenshots/settings-page.png
+listScreenshot: https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/e24c4e834546e2ac6d7f9e328c850436bb821db1/docs/pet-demo.gif
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: healthy
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions: []
+  scan:
+    commit: d028f191f2218d4a0f7923cdcc649b6f67453769
+    packageVersion: 0.7.1
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.0"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-29T19:58:41.864Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+featuredRank: 1665
+starsSnapshot: 14
+releaseUpdatedAt: 2026-12-29T19:58:44.291Z
+metadataUpdatedAt: 2026-12-29T19:58:44.291Z
+starsUpdatedAt: 2026-12-29T19:58:44.291Z
+updatedAt: 2026-12-29T19:58:44.291Z

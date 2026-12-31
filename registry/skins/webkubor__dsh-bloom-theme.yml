@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:webkubor/dsh-bloom-theme#d4e8355a543181f8bd232ab90f0e5f6c37bec26c
-  version: 0.34.0
-  commit: d4e8355a543181f8bd232ab90f0e5f6c37bec26c
+  target: github:webkubor/dsh-bloom-theme#ec195f0a17d37f4c1bc96fdf3abe9ad7f93b61c8
+  version: 0.36.1
+  commit: ec195f0a17d37f4c1bc96fdf3abe9ad7f93b61c8
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-bloom-theme
-    packageVersion: 0.34.0
-    integrity: sha512-VQ9ncbnfxwrGEHigcKgm77jDyEPQC6ir+NMRgc6Ml/tGcXb75qnaX16IUyz24l4IxRkZySmqyS820825Z9L+Ng==
+    packageVersion: 0.36.1
+    integrity: sha512-c1ymSNbAsZSfgDJjhf/OFDm6+0Q3QQP3LMdc5UJoxeulIsFWZsIfgIBJM3pT/uSMRwwPaqQQxCBgBXpDvq6nZA==
   npm:
     name: dsh-bloom-theme
-    version: 0.34.0
-    integrity: sha512-VQ9ncbnfxwrGEHigcKgm77jDyEPQC6ir+NMRgc6Ml/tGcXb75qnaX16IUyz24l4IxRkZySmqyS820825Z9L+Ng==
+    version: 0.36.1
+    integrity: sha512-c1ymSNbAsZSfgDJjhf/OFDm6+0Q3QQP3LMdc5UJoxeulIsFWZsIfgIBJM3pT/uSMRwwPaqQQxCBgBXpDvq6nZA==
     repository: https://github.com/webkubor/dsh-bloom-theme
-    gitHead: d4e8355a543181f8bd232ab90f0e5f6c37bec26c
+    gitHead: ec195f0a17d37f4c1bc96fdf3abe9ad7f93b61c8
 compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
@@ -56,20 +56,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: d4e8355a543181f8bd232ab90f0e5f6c37bec26c
-    packageVersion: 0.34.0
+    commit: ec195f0a17d37f4c1bc96fdf3abe9ad7f93b61c8
+    packageVersion: 0.36.1
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-17T18:01:10.465Z
+    checkedAt: 2026-12-29T19:58:19.929Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 389
 featuredRank: 193
-releaseUpdatedAt: 2026-12-17T18:01:11.975Z
-metadataUpdatedAt: 2026-12-17T18:01:11.975Z
-starsUpdatedAt: 2026-12-22T19:08:22.078Z
-updatedAt: 2026-12-22T19:08:22.078Z
+starsSnapshot: 414
+releaseUpdatedAt: 2026-12-29T19:58:22.258Z
+metadataUpdatedAt: 2026-12-29T19:58:22.258Z
+starsUpdatedAt: 2026-12-29T19:58:22.258Z
+updatedAt: 2026-12-29T19:58:22.258Z

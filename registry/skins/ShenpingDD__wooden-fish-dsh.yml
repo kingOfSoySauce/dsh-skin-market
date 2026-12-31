@@ -5,7 +5,7 @@ name:
 author: ShenpingDD
 description: 🪵 电子木鱼桌宠 — A clickable wooden-fish desktop pet for the DeepSeek Harness web GUI. Click to knock, counts per day, trends in settings.
 repo: https://github.com/ShenpingDD/wooden-fish-dsh
-package: dsh-wooden-fish
+package: "@shenpingdd/dsh-wooden-fish"
 rowId: dsh-wooden-fish
 category: pet
 tags:
@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:ShenpingDD/wooden-fish-dsh#e1d3df236c896d523f302de97196653a622b4d7e
-  version: 2.0.1
-  commit: e1d3df236c896d523f302de97196653a622b4d7e
+  target: github:ShenpingDD/wooden-fish-dsh#c9be9698d059449a66f26bd7d4142457ab8000e2
+  version: 2.1.0
+  commit: c9be9698d059449a66f26bd7d4142457ab8000e2
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -41,13 +41,13 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: e1d3df236c896d523f302de97196653a622b4d7e
-    packageVersion: 2.0.1
+    commit: c9be9698d059449a66f26bd7d4142457ab8000e2
+    packageVersion: 2.1.0
     scannerVersion: static-v2
-    dshVersion: ">=0.2.2-rc.1 <0.3.0-0"
+    dshVersion: ">=0.2.2-rc.1 <0.5.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-11-24T22:20:31.901Z
+    checkedAt: 2026-12-27T18:09:01.439Z
     findings: []
 license:
   code: MIT
@@ -56,7 +56,7 @@ starsSnapshot: 0
 marketScreenshots:
   - skin-screenshots/ShenpingDD__wooden-fish-dsh/9b4514098e91cdff880f439a18abd3c18efafbf4/home.png
 featuredRank: 1000
-releaseUpdatedAt: 2026-11-25T21:28:40.788Z
-metadataUpdatedAt: 2026-12-10T23:18:57.871Z
+releaseUpdatedAt: 2026-12-27T18:09:01.748Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-12-10T23:18:57.871Z
+updatedAt: 2026-12-29T19:58:16.679Z

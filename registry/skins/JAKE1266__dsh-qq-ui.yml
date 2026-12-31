@@ -1,0 +1,57 @@
+id: jake1266.dsh.qq.ui
+name:
+  zh: QQ 风格界面
+  en: QQ-style Interface
+author: JAKE1266
+description: 根据宿主平台切换 Windows 或 macOS 版 QQ 风格界面，两套布局都支持浅色和深色模式。
+repo: https://github.com/JAKE1266/dsh-qq-ui
+package: dsh-qq-ui
+rowId: dsh-qq-ui
+category: skin
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:JAKE1266/dsh-qq-ui#b2c02786b7af646aba51c75f098a3fef21f518db
+  version: 1.0.0
+  commit: b2c02786b7af646aba51c75f098a3fef21f518db
+compatibility:
+  dsh: ">=0.2.0-rc.2 <0.3.0-0"
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/JAKE1266/dsh-qq-ui/b2c02786b7af646aba51c75f098a3fef21f518db/assets/preview.png
+listScreenshot: https://raw.githubusercontent.com/JAKE1266/dsh-qq-ui/b2c02786b7af646aba51c75f098a3fef21f518db/assets/preview.png
+review:
+  compatibility: verified
+  preview: verified
+  installation: verified
+health:
+  status: healthy
+  checks:
+    readmeScreenshots: pass
+    compatibility: pass
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions: []
+  scan:
+    commit: b2c02786b7af646aba51c75f098a3fef21f518db
+    packageVersion: 1.0.0
+    scannerVersion: static-v2
+    dshVersion: ">=0.2.0-rc.2 <0.3.0-0"
+    mode: static
+    result: pass
+    checkedAt: 2026-12-24T18:42:21.253Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+starsSnapshot: 1
+featuredRank: 1664
+releaseUpdatedAt: 2026-12-28T07:23:21.886Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

@@ -1,0 +1,63 @@
+id: really530.dsh.pet.night.sky
+name:
+  zh: 星夜桌宠
+  en: Starry Night Companion
+author: really530
+description: 用 35 张插画呈现不同姿态，默认在主窗口外独立显示。
+repo: https://github.com/really530/dsh-pet-night-sky
+package: dsh-pet-night-sky
+rowId: night-sky-pet
+category: pet
+tags:
+  - appearance
+modes:
+  - light
+  - dark
+install:
+  target: github:really530/dsh-pet-night-sky#6392136e03aebdcd2bece22c2835f2a6c23fad6b
+  version: 0.1.0
+  commit: 6392136e03aebdcd2bece22c2835f2a6c23fad6b
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
+compatibility:
+  dsh: ^0.3.0-rc.4
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/really530/dsh-pet-night-sky/79dfd343c236d83115d390ef2aabc3f35e8f7dc5/docs/screenshots/01-greet.png
+  - https://raw.githubusercontent.com/really530/dsh-pet-night-sky/79dfd343c236d83115d390ef2aabc3f35e8f7dc5/docs/screenshots/poses-contact-sheet.jpg
+  - https://raw.githubusercontent.com/really530/dsh-pet-night-sky/79dfd343c236d83115d390ef2aabc3f35e8f7dc5/docs/screenshots/02-thinking.png
+listScreenshot: https://raw.githubusercontent.com/really530/dsh-pet-night-sky/79dfd343c236d83115d390ef2aabc3f35e8f7dc5/docs/screenshots/01-greet.png
+review:
+  compatibility: unverified
+  preview: verified
+  installation: verified
+health:
+  status: improvements
+  checks:
+    readmeScreenshots: pass
+    compatibility: improve
+    installation: pass
+    installCommand: pass
+    topic: pass
+  suggestions:
+    - DSH 兼容范围待核对：保留的市场范围 ^0.3.0-rc.4 未被本次检测范围 ^0.4.0-rc.1 完全覆盖（固定版本 6392136e03aebdcd2bece22c2835f2a6c23fad6b）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  scan:
+    commit: 6392136e03aebdcd2bece22c2835f2a6c23fad6b
+    packageVersion: 0.1.0
+    scannerVersion: static-v2
+    dshVersion: ^0.4.0-rc.1
+    mode: static
+    result: pass
+    checkedAt: 2026-12-27T18:07:10.161Z
+    findings: []
+license:
+  code: MIT
+  commercialUse: true
+starsSnapshot: 2
+featuredRank: 1679
+releaseUpdatedAt: 2026-12-29T19:58:16.679Z
+metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsUpdatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2026-12-29T19:58:16.679Z

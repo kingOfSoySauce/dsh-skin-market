@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:ssamurias/dsh-fish#48866d2158a763a67c3c1a9f62e352ed6a935613
-  version: 1.4.3
-  commit: 48866d2158a763a67c3c1a9f62e352ed6a935613
+  target: github:ssamurias/dsh-fish#81840093983b206c90bde7730a93c8c15a1d30b5
+  version: 1.4.6
+  commit: 81840093983b206c90bde7730a93c8c15a1d30b5
   desktop:
     mode: manual-only
     reason: npm-repository-mismatch
@@ -48,20 +48,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 48866d2158a763a67c3c1a9f62e352ed6a935613
-    packageVersion: 1.4.3
+    commit: 81840093983b206c90bde7730a93c8c15a1d30b5
+    packageVersion: 1.4.6
     scannerVersion: static-v2
-    dshVersion: ">=0.2.0-rc.1 <0.4.0"
+    dshVersion: ">=0.2.0-rc.1 <0.5.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-22T19:08:25.962Z
+    checkedAt: 2026-12-29T19:58:21.962Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1264
-starsSnapshot: 251
-releaseUpdatedAt: 2026-12-22T19:08:26.605Z
-metadataUpdatedAt: 2026-12-22T19:08:26.605Z
-starsUpdatedAt: 2026-12-22T19:08:26.605Z
-updatedAt: 2026-12-22T19:08:26.605Z
+starsSnapshot: 259
+releaseUpdatedAt: 2026-12-29T19:58:23.281Z
+metadataUpdatedAt: 2026-12-29T19:58:23.281Z
+starsUpdatedAt: 2026-12-29T19:58:23.281Z
+updatedAt: 2026-12-29T19:58:23.281Z
