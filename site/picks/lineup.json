@@ -1,5 +1,6 @@
 {
   "firstDay": "2026-12-26",
   "opening": ["glass", "code", "retro", "industrial"],
+  "rotation": { "day": "2026-12-31", "replace": { "glass": "comic", "industrial": "bubble" } },
   "schedule": ["stars", "ink"]
 }

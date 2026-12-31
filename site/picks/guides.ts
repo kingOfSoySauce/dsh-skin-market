@@ -32,6 +32,8 @@ export const guides = [...newGuides, ...classics]
 // The morning brief also reads this calendar. One release per fortnight,
 // or null to hold a slot. Never rotate back to the start.
 const firstDay = Date.parse(lineup.firstDay + 'T00:00:00+08:00')
+const rotationDay = Date.parse(lineup.rotation.day + 'T00:00:00+08:00')
+const replacements: Record<string, string> = lineup.rotation.replace
 const fortnight = 14 * 86400000
 const { opening, schedule }: { opening: string[]; schedule: (string | null)[] } = lineup
 
@@ -40,7 +42,8 @@ export function homeGuides<T extends { id: string }>(all: T[], now: number, requ
   const elapsed = Math.max(0, Math.floor((now - firstDay) / fortnight))
   // Apply the date cutoff before checking images. A missing cover can keep
   // an earlier guide on display but cannot advance a future release.
-  const released = [...opening, ...schedule.slice(0, elapsed)]
+  const current = now < rotationDay ? opening : opening.map(id => replacements[id] ?? id)
+  const released = [...current, ...schedule.slice(0, elapsed)]
   const deck = released.flatMap(id => id === null ? [] : byId.get(id) ?? []).slice(-opening.length)
   const selected = requested && byId.get(requested)
   if (selected && !deck.includes(selected)) {

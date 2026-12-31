@@ -40,6 +40,11 @@ describe('homepage skin guides', () => {
     }
   })
 
+  // The interaction fixtures below contain only the four original covers.
+  beforeEach(() => {
+    vi.spyOn(Date, 'now').mockReturnValue(Date.parse('2026-12-27T12:00:00+08:00'))
+  })
+
   const pick = ([id, , , shot]: Guide['choices'][number]): CatalogSkin => ({
     ...skin, id, package: id, name: { zh: id, en: id },
     screenshots: [`https://example.com/${shot ?? 'preview.png'}`],
@@ -110,10 +115,13 @@ describe('homepage skin guides', () => {
     expect(all).toHaveLength(8)
     const lineup = (date: string) => homeGuides(all, Date.parse(date), null).map(g => g.id)
     const initial = ['glass', 'code', 'retro', 'industrial']
-    const second = ['code', 'retro', 'industrial', 'stars']
-    const final = ['retro', 'industrial', 'stars', 'ink']
+    const rotated = ['comic', 'code', 'retro', 'bubble']
+    const second = ['code', 'retro', 'bubble', 'stars']
+    const final = ['retro', 'bubble', 'stars', 'ink']
     expect(lineup('2026-12-26T00:00:00+08:00')).toEqual(initial)
-    expect(lineup('2027-01-08T15:59:59.999Z')).toEqual(initial)
+    expect(lineup('2026-12-30T15:59:59.999Z')).toEqual(initial)
+    expect(lineup('2026-12-30T16:00:00Z')).toEqual(rotated)
+    expect(lineup('2027-01-08T15:59:59.999Z')).toEqual(rotated)
     expect(lineup('2027-01-08T16:00:00Z')).toEqual(second)
     expect(lineup('2027-01-22T15:59:59.999Z')).toEqual(second)
     expect(lineup('2027-01-22T16:00:00Z')).toEqual(final)
@@ -128,22 +136,24 @@ describe('homepage skin guides', () => {
     const start = Date.parse('2026-12-26T12:00:00+08:00')
     const january = Date.parse('2027-01-09T12:00:00+08:00')
     expect(homeGuides(missing('glass'), start, null).map(g => g.id)).toEqual(['code', 'retro', 'industrial'])
-    expect(homeGuides(missing('stars'), january, null).map(g => g.id)).toEqual(['glass', 'code', 'retro', 'industrial'])
-    expect(homeGuides(missing('retro'), january, null).map(g => g.id)).toEqual(['glass', 'code', 'industrial', 'stars'])
+    expect(homeGuides(missing('stars'), january, null).map(g => g.id)).toEqual(['comic', 'code', 'retro', 'bubble'])
+    expect(homeGuides(missing('retro'), january, null).map(g => g.id)).toEqual(['comic', 'code', 'bubble', 'stars'])
   })
 
   it('allows old and off-schedule links without changing the regular lineup', () => {
     const all = resolveGuides(complete, new Set())
     const at = Date.parse('2027-01-23T00:00:00+08:00')
     const linked = (id: string | null) => homeGuides(all, at, id).map(g => g.id)
-    for (const id of ['glass', 'code', 'comic', 'bubble']) {
-      expect(linked(id)).toEqual(['retro', 'industrial', 'stars', id])
+    for (const id of ['glass', 'code', 'comic', 'industrial']) {
+      expect(linked(id)).toEqual(['retro', 'bubble', 'stars', id])
     }
-    expect(linked('unknown')).toEqual(['retro', 'industrial', 'stars', 'ink'])
+    expect(linked('unknown')).toEqual(['retro', 'bubble', 'stars', 'ink'])
     expect(linked('stars')).toEqual(linked(null))
   })
 
   it('keeps the directory accessible when only an unscheduled guide has usable covers', () => {
+    vi.useFakeTimers()
+    vi.setSystemTime(new Date('2026-12-26T01:00:00+08:00'))
     const comic = newGuides.find(g => g.id === 'comic')!
     const skins = comic.choices.map(pick)
     const all = resolveGuides(skins, new Set())
@@ -229,6 +239,7 @@ describe('homepage skin guides', () => {
 
     beforeEach(() => {
       vi.useFakeTimers()
+      vi.setSystemTime(new Date('2026-12-27T12:00:00+08:00'))
       motion(false)
     })
 
