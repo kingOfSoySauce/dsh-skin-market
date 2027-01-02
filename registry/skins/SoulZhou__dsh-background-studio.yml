@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:SoulZhou/dsh-background-studio#894d6f5c6b4bb1cea48961443c800a1a604b4c53
+  target: github:SoulZhou/dsh-background-studio#3415bb3da6e389520a779c7a0b679298612871e8
   version: 0.4.1
-  commit: 894d6f5c6b4bb1cea48961443c800a1a604b4c53
+  commit: 3415bb3da6e389520a779c7a0b679298612871e8
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -48,13 +48,13 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 894d6f5c6b4bb1cea48961443c800a1a604b4c53
+    commit: 3415bb3da6e389520a779c7a0b679298612871e8
     packageVersion: 0.4.1
     scannerVersion: static-v2
-    dshVersion: ^0.2.1-rc.1 || >=0.3.0-0 <0.4.0-0
+    dshVersion: ^0.2.1-rc.1 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:57:16.331Z
+    checkedAt: 2026-12-31T19:54:32.339Z
     findings: []
 license:
   code: MIT
@@ -63,7 +63,7 @@ starsSnapshot: 0
 marketScreenshots:
   - skin-screenshots/SoulZhou__dsh-background-studio/7f3b659ce3628b09969b4baaad3e38e98f1f1050/home.gif
 featuredRank: 1443
-releaseUpdatedAt: 2026-12-15T09:57:17.457Z
-metadataUpdatedAt: 2026-12-15T23:17:53.695Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-11-14T11:59:04.760Z
-updatedAt: 2026-12-15T23:17:53.695Z
+updatedAt: 2027-01-02T18:13:39.820Z

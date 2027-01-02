@@ -17,9 +17,9 @@ modes:
   - light
   - dark
 install:
-  target: github:hakudi-a/Eva_dsh_Asuka_Rei#e1dd1bc85518d211f0b2f106689e5f2b1f7fe639
-  version: 1.2.0
-  commit: e1dd1bc85518d211f0b2f106689e5f2b1f7fe639
+  target: github:hakudi-a/Eva_dsh_Asuka_Rei#c49fbeefd66b71f886a3c4b850d26e55d3085e4f
+  version: 1.3.2
+  commit: c49fbeefd66b71f886a3c4b850d26e55d3085e4f
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -32,35 +32,33 @@ screenshots:
   - https://raw.githubusercontent.com/hakudi-a/Eva_dsh_Asuka_Rei/8f13154f311a145b895f56a606f36b90193f75d0/assets/screenshot-light.png
 listScreenshot: https://raw.githubusercontent.com/hakudi-a/Eva_dsh_Asuka_Rei/8f13154f311a145b895f56a606f36b90193f75d0/assets/screenshot-dark.png
 review:
-  compatibility: unverified
+  compatibility: verified
   preview: verified
   installation: verified
 health:
-  status: improvements
+  status: healthy
   checks:
-    readmeScreenshots: improve
-    compatibility: improve
+    readmeScreenshots: pass
+    compatibility: pass
     installation: pass
     installCommand: pass
     topic: pass
-  suggestions:
-    - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
-    - DSH 兼容范围待核对：保留的市场范围 >=0.3.0-rc.4 <0.4.0-0 未被本次检测范围 >=0.4.0-rc.1 <0.5.0-0 完全覆盖（固定版本 e1dd1bc85518d211f0b2f106689e5f2b1f7fe639）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+  suggestions: []
   scan:
-    commit: e1dd1bc85518d211f0b2f106689e5f2b1f7fe639
-    packageVersion: 1.2.0
+    commit: c49fbeefd66b71f886a3c4b850d26e55d3085e4f
+    packageVersion: 1.3.2
     scannerVersion: static-v2
-    dshVersion: ">=0.4.0-rc.1 <0.5.0-0"
+    dshVersion: ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
     mode: static
     result: pass
-    checkedAt: 2026-12-28T22:21:25.220Z
+    checkedAt: 2027-01-02T18:15:06.077Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 1
 featuredRank: 1560
-releaseUpdatedAt: 2026-12-29T19:58:16.679Z
-metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+starsSnapshot: 1
+releaseUpdatedAt: 2027-01-02T18:15:06.409Z
+metadataUpdatedAt: 2027-01-02T18:15:06.409Z
 starsUpdatedAt: 2026-12-25T18:40:32.049Z
-updatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2027-01-02T18:15:06.409Z

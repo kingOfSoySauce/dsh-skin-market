@@ -14,9 +14,12 @@ modes:
   - light
   - dark
 install:
-  target: github:meishijianong-oss/dsh-jiangnan-garden-theme#ce45c3896c6b33cb194064d201b851e946702afb
-  version: 2.0.0
-  commit: ce45c3896c6b33cb194064d201b851e946702afb
+  target: github:meishijianong-oss/dsh-jiangnan-garden-theme#5efb8fe65a515d93810d96a3308256019c6294c1
+  version: 2.0.1
+  commit: 5efb8fe65a515d93810d96a3308256019c6294c1
+  desktop:
+    mode: manual-only
+    reason: npm-package-not-found
 compatibility:
   dsh: 0.3.0-rc.4 || ^0.3.0-rc.4
   platform:
@@ -40,22 +43,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 0.3.0-rc.4 || ^0.3.0-rc.4 未被本次检测范围 ^0.3.0-rc.4 完全覆盖（固定版本 ce45c3896c6b33cb194064d201b851e946702afb）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.3.0-rc.4 || ^0.3.0-rc.4 未被本次检测范围 ^0.3.0-rc.4 || ^0.4.0-rc.1 完全覆盖（固定版本 5efb8fe65a515d93810d96a3308256019c6294c1）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: ce45c3896c6b33cb194064d201b851e946702afb
-    packageVersion: 2.0.0
+    commit: 5efb8fe65a515d93810d96a3308256019c6294c1
+    packageVersion: 2.0.1
     scannerVersion: static-v2
-    dshVersion: ^0.3.0-rc.4
+    dshVersion: ^0.3.0-rc.4 || ^0.4.0-rc.1
     mode: static
     result: pass
-    checkedAt: 2026-12-25T18:43:35.622Z
+    checkedAt: 2026-12-30T23:41:28.248Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 0
 featuredRank: 1674
-releaseUpdatedAt: 2026-12-28T07:23:21.886Z
-metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-12-28T07:23:21.886Z
-updatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2027-01-02T18:13:39.820Z

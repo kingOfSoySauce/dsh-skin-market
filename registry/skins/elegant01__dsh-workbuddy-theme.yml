@@ -16,21 +16,21 @@ tags:
 modes:
   - light
 install:
-  target: github:elegant01/dsh-workbuddy-theme#c5b8c625daf9f79d61eb86d89ef0e910a05344a6
-  version: 2.8.0
-  commit: c5b8c625daf9f79d61eb86d89ef0e910a05344a6
+  target: github:elegant01/dsh-workbuddy-theme#a923f19a1edfae62200ea825c086afab65c8281a
+  version: 2.11.0
+  commit: a923f19a1edfae62200ea825c086afab65c8281a
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-workbuddy-theme
-    packageVersion: 2.8.0
-    integrity: sha512-GQEWZL5HH/PK5qtNfz/jq+Geaf9Ur10Nk2PTW1e+0L/BDJuGbQea/MVtY1iuIBJtDQCEYvnSiLe5250BHDcHWQ==
+    packageVersion: 2.11.0
+    integrity: sha512-sJo4fL7kja2Sp5JYRBpbPWlNfgU6oGuihKBKwYO5kelFjlLUr/7YgxslS9Spo/fXkJAs+M7tUEmqY/Ojslm5yg==
   npm:
     name: dsh-workbuddy-theme
-    version: 2.8.0
-    integrity: sha512-GQEWZL5HH/PK5qtNfz/jq+Geaf9Ur10Nk2PTW1e+0L/BDJuGbQea/MVtY1iuIBJtDQCEYvnSiLe5250BHDcHWQ==
+    version: 2.11.0
+    integrity: sha512-sJo4fL7kja2Sp5JYRBpbPWlNfgU6oGuihKBKwYO5kelFjlLUr/7YgxslS9Spo/fXkJAs+M7tUEmqY/Ojslm5yg==
     repository: https://github.com/elegant01/dsh-workbuddy-theme
-    gitHead: c5b8c625daf9f79d61eb86d89ef0e910a05344a6
+    gitHead: a923f19a1edfae62200ea825c086afab65c8281a
 compatibility:
   dsh: <0.5.0-0
   platform:
@@ -52,20 +52,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: c5b8c625daf9f79d61eb86d89ef0e910a05344a6
-    packageVersion: 2.8.0
+    commit: a923f19a1edfae62200ea825c086afab65c8281a
+    packageVersion: 2.11.0
     scannerVersion: static-v2
     dshVersion: <0.5.0-0
     mode: static
     result: pass
-    checkedAt: 2026-12-29T20:01:50.669Z
+    checkedAt: 2026-12-31T19:53:50.149Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1556
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-29T20:01:50.950Z
-metadataUpdatedAt: 2026-12-29T20:01:50.950Z
+featuredRank: 1556
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-11-28T08:54:06.932Z
-updatedAt: 2026-12-29T20:01:50.950Z
+updatedAt: 2027-01-02T18:13:39.820Z

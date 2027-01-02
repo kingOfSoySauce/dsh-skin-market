@@ -20,9 +20,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Small-tailqwq/dsh-deep-whale#1b7ff64ae28a24d6191a99a09809af81cebbaf68&path:/maid-atelier
+  target: github:Small-tailqwq/dsh-deep-whale#0906cc0abf2db796c10967660847ed738b421625&path:/maid-atelier
   version: 0.4.0-rc.1
-  commit: 1b7ff64ae28a24d6191a99a09809af81cebbaf68
+  commit: 0906cc0abf2db796c10967660847ed738b421625
   desktop:
     mode: manual-only
     reason: npm-version-not-stable
@@ -37,7 +37,7 @@ install:
     version: 0.4.0-rc.1
     integrity: sha512-AunK2PuI6x06aa1mQ7ornIR8Jk5qIyKN0EEbp1k58ZRLavxy+nDbpIIIOm7uZzgkogLRMcZgVwEQcEYr6M83eQ==
     repository: https://github.com/Small-tailqwq/dsh-deep-whale
-    gitHead: 1b7ff64ae28a24d6191a99a09809af81cebbaf68
+    gitHead: 0906cc0abf2db796c10967660847ed738b421625
 compatibility:
   dsh: 0.1.0-rc.6
   platform:
@@ -61,20 +61,20 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 1b7ff64ae28a24d6191a99a09809af81cebbaf68
+    commit: 0906cc0abf2db796c10967660847ed738b421625
     packageVersion: 0.4.0-rc.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-27T18:06:04.782Z
+    checkedAt: 2026-12-31T19:51:32.277Z
     findings: []
 license:
-  code: SEE LICENSE IN LICENSE
+  code: (MIT AND CC-BY-NC-SA-4.0)
   commercialUse: false
   notice: 仅限非商业使用；详情页必须保留原仓库 NOTICE 署名链。
-starsSnapshot: 3230
+starsSnapshot: 3240
 featuredRank: 2
-releaseUpdatedAt: 2026-12-27T18:06:05.537Z
-metadataUpdatedAt: 2026-12-27T18:06:05.537Z
-starsUpdatedAt: 2026-12-29T19:58:16.679Z
-updatedAt: 2026-12-29T19:58:16.679Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
+starsUpdatedAt: 2027-01-02T18:13:39.820Z
+updatedAt: 2027-01-02T18:13:39.820Z

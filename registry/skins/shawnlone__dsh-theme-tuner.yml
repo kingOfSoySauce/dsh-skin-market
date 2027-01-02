@@ -15,21 +15,21 @@ modes:
   - light
   - dark
 install:
-  target: github:shawnlone/dsh-theme-tuner#c0dd8333b6e25eded1c3221529707929228da5c8
-  version: 0.1.4
-  commit: c0dd8333b6e25eded1c3221529707929228da5c8
+  target: github:shawnlone/dsh-theme-tuner#a87b41e0c9ad92210d1ee55e313c80e98dfd32c8
+  version: 0.1.5
+  commit: a87b41e0c9ad92210d1ee55e313c80e98dfd32c8
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-theme-tuner
-    packageVersion: 0.1.4
-    integrity: sha512-20lqRM2RhS3PargdBOQ5aYEHRkRnZvLqXFdaIbXooWzJ1i8marCBHkaGi/0OWh+MXcjkH65zMPqKPd2jJuSS0Q==
+    packageVersion: 0.1.5
+    integrity: sha512-Ky9jbZO70BS8pvx2osayIvvzi4W7k6aVwniMXi6jPOcZpu7L9rDZs/QsxThzbdI3tSXzJgFbELNfEb92pYH3rw==
   npm:
     name: dsh-theme-tuner
-    version: 0.1.4
-    integrity: sha512-20lqRM2RhS3PargdBOQ5aYEHRkRnZvLqXFdaIbXooWzJ1i8marCBHkaGi/0OWh+MXcjkH65zMPqKPd2jJuSS0Q==
+    version: 0.1.5
+    integrity: sha512-Ky9jbZO70BS8pvx2osayIvvzi4W7k6aVwniMXi6jPOcZpu7L9rDZs/QsxThzbdI3tSXzJgFbELNfEb92pYH3rw==
     repository: https://github.com/shawnlone/dsh-theme-tuner
-    gitHead: c0dd8333b6e25eded1c3221529707929228da5c8
+    gitHead: a87b41e0c9ad92210d1ee55e313c80e98dfd32c8
 compatibility:
   dsh: ">=0.1.1-rc.2 <=0.1.2-rc.1"
   platform:
@@ -51,22 +51,22 @@ health:
     installCommand: pass
     topic: pass
   suggestions:
-    - DSH 兼容范围待核对：保留的市场范围 >=0.1.1-rc.2 <=0.1.2-rc.1 未被本次检测范围 >=0.1.1-rc.2 <0.3.0 完全覆盖（固定版本 c0dd8333b6e25eded1c3221529707929228da5c8）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.1.1-rc.2 <=0.1.2-rc.1 未被本次检测范围 ^0.4.0-rc.2 完全覆盖（固定版本 a87b41e0c9ad92210d1ee55e313c80e98dfd32c8）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: c0dd8333b6e25eded1c3221529707929228da5c8
-    packageVersion: 0.1.4
+    commit: a87b41e0c9ad92210d1ee55e313c80e98dfd32c8
+    packageVersion: 0.1.5
     scannerVersion: static-v2
-    dshVersion: ">=0.1.1-rc.2 <0.3.0"
+    dshVersion: ^0.4.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-10-13T01:17:55.926Z
+    checkedAt: 2026-12-31T19:52:19.169Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 3
 featuredRank: 1064
-releaseUpdatedAt: 2026-11-09T00:14:37.968Z
-metadataUpdatedAt: 2026-10-13T01:17:57.860Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-10-15T22:09:24.184Z
-updatedAt: 2026-11-09T00:14:37.968Z
+updatedAt: 2027-01-02T18:13:39.820Z

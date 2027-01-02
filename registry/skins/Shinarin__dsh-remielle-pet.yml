@@ -14,9 +14,9 @@ modes:
   - light
   - dark
 install:
-  target: github:Shinarin/dsh-remielle-pet#daa0c8d1df4fb3decc75c6a6c1eae6e5299f92cb
+  target: github:Shinarin/dsh-remielle-pet#693cc6b8a2b1fb7f423359933535bd2a902bba1f
   version: 1.1.1
-  commit: daa0c8d1df4fb3decc75c6a6c1eae6e5299f92cb
+  commit: 693cc6b8a2b1fb7f423359933535bd2a902bba1f
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -24,6 +24,10 @@ compatibility:
   dsh: unverified
   platform:
     - web
+marketScreenshots:
+  - skin-screenshots/Shinarin__dsh-remielle-pet/daa0c8d1df4fb3decc75c6a6c1eae6e5299f92cb/home.png
+  - skin-screenshots/Shinarin__dsh-remielle-pet/daa0c8d1df4fb3decc75c6a6c1eae6e5299f92cb/conversation.png
+  - skin-screenshots/Shinarin__dsh-remielle-pet/daa0c8d1df4fb3decc75c6a6c1eae6e5299f92cb/settings.png
 screenshots:
   - https://raw.githubusercontent.com/Shinarin/dsh-remielle-pet/daa0c8d1df4fb3decc75c6a6c1eae6e5299f92cb/docs/settings.png
 listScreenshot: https://raw.githubusercontent.com/Shinarin/dsh-remielle-pet/daa0c8d1df4fb3decc75c6a6c1eae6e5299f92cb/docs/settings.png
@@ -42,23 +46,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: daa0c8d1df4fb3decc75c6a6c1eae6e5299f92cb
+    commit: 693cc6b8a2b1fb7f423359933535bd2a902bba1f
     packageVersion: 1.1.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-10-26T01:52:23.441Z
+    checkedAt: 2027-01-02T18:14:46.555Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 2
-marketScreenshots:
-  - skin-screenshots/Shinarin__dsh-remielle-pet/daa0c8d1df4fb3decc75c6a6c1eae6e5299f92cb/home.png
-  - skin-screenshots/Shinarin__dsh-remielle-pet/daa0c8d1df4fb3decc75c6a6c1eae6e5299f92cb/conversation.png
-  - skin-screenshots/Shinarin__dsh-remielle-pet/daa0c8d1df4fb3decc75c6a6c1eae6e5299f92cb/settings.png
 featuredRank: 999
-releaseUpdatedAt: 2026-10-25T18:22:32.727Z
-metadataUpdatedAt: 2026-12-09T23:20:29.890Z
+starsSnapshot: 2
+releaseUpdatedAt: 2027-01-02T18:14:46.689Z
+metadataUpdatedAt: 2027-01-02T18:14:46.689Z
 starsUpdatedAt: 2026-10-27T23:01:04.741Z
-updatedAt: 2026-12-09T23:20:29.890Z
+updatedAt: 2027-01-02T18:14:46.689Z

@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:abcd753951-gg/dsh-claude-mode#9340697cddd5f488f21b67130c348e8df0ce84c7
-  version: 1.4.1
-  commit: 9340697cddd5f488f21b67130c348e8df0ce84c7
+  target: github:abcd753951-gg/dsh-claude-mode#06a275ea567334efe785c62f5edaf97c4ee6487a
+  version: 1.4.2
+  commit: 06a275ea567334efe785c62f5edaf97c4ee6487a
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -50,22 +50,22 @@ health:
     topic: pass
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
-    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 || 0.1.2-rc.1 未被本次检测范围 ^0.3.0-rc.2 完全覆盖（固定版本 9340697cddd5f488f21b67130c348e8df0ce84c7）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.2-rc.1 || 0.1.2-rc.1 未被本次检测范围 ^0.4.0-rc.2 完全覆盖（固定版本 06a275ea567334efe785c62f5edaf97c4ee6487a）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 9340697cddd5f488f21b67130c348e8df0ce84c7
-    packageVersion: 1.4.1
+    commit: 06a275ea567334efe785c62f5edaf97c4ee6487a
+    packageVersion: 1.4.2
     scannerVersion: static-v2
-    dshVersion: ^0.3.0-rc.2
+    dshVersion: ^0.4.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-12-15T09:56:08.768Z
+    checkedAt: 2027-01-01T19:49:13.790Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 0
 featuredRank: 1208
-releaseUpdatedAt: 2026-12-15T09:56:11.581Z
-metadataUpdatedAt: 2026-12-15T09:56:11.581Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-11-14T07:53:29.580Z
-updatedAt: 2026-12-15T09:56:11.581Z
+updatedAt: 2027-01-02T18:13:39.820Z

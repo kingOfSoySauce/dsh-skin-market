@@ -16,22 +16,13 @@ modes:
   - light
   - dark
 install:
-  target: github:TQSY114514/dsh-ui-appearance#1a3cf8f113202411d3c101fd7e13e261a5668a09
-  version: 0.1.33
-  commit: 1a3cf8f113202411d3c101fd7e13e261a5668a09
+  target: github:TQSY114514/dsh-ui-appearance#dd5ca98dc92cd7154c4ce87f69ce275f2d24e2e6
+  version: 0.3.0
+  commit: dd5ca98dc92cd7154c4ce87f69ce275f2d24e2e6
   desktop:
-    mode: managed
-    registry: npm
-    packageName: dsh-ui-appearance
-    packageVersion: 0.1.33
-    integrity: sha512-nfH2hzENK5C01KYVNffw9T/PrwBklqlqcUwSj5AKUQqS8t40zHw0dRs6QPKOyZMmormCFx9WqJO8KVIQDKFMLg==
-  allowBuild: dsh-ui-appearance@https://codeload.github.com/TQSY114514/dsh-ui-appearance/tar.gz/1a3cf8f113202411d3c101fd7e13e261a5668a09
-  npm:
-    name: dsh-ui-appearance
-    version: 0.1.33
-    integrity: sha512-nfH2hzENK5C01KYVNffw9T/PrwBklqlqcUwSj5AKUQqS8t40zHw0dRs6QPKOyZMmormCFx9WqJO8KVIQDKFMLg==
-    repository: https://github.com/TQSY114514/dsh-ui-appearance
-    gitHead: 1a3cf8f113202411d3c101fd7e13e261a5668a09
+    mode: manual-only
+    reason: npm-package-not-found
+  allowBuild: dsh-ui-appearance@https://codeload.github.com/TQSY114514/dsh-ui-appearance/tar.gz/dd5ca98dc92cd7154c4ce87f69ce275f2d24e2e6
 compatibility:
   dsh: unverified
   platform:
@@ -63,12 +54,12 @@ health:
     - 建议补全稳定的 package 名称、dsh.client Web 声明、row ID 和已构建客户端入口，以符合 dsh 插件要求并获得更顺畅的一键安装体验。
     - 固定版本静态扫描无法完成，市场暂不提供该版本的一键安装。
   scan:
-    commit: 1a3cf8f113202411d3c101fd7e13e261a5668a09
-    packageVersion: 0.1.33
+    commit: dd5ca98dc92cd7154c4ce87f69ce275f2d24e2e6
+    packageVersion: 0.3.0
     scannerVersion: static-v2
     mode: static
     result: unknown
-    checkedAt: 2026-12-12T05:32:48.773Z
+    checkedAt: 2027-01-02T18:13:51.550Z
     findings:
       - code: client-source-unavailable
         message: 无法读取固定版本的 client 入口，静态扫描结果未知。
@@ -76,8 +67,8 @@ license:
   code: MIT
   commercialUse: true
 featuredRank: 36
-starsSnapshot: 36
-releaseUpdatedAt: 2026-12-12T05:32:51.165Z
-metadataUpdatedAt: 2026-12-12T05:32:51.165Z
-starsUpdatedAt: 2026-12-15T09:53:57.195Z
-updatedAt: 2026-12-15T09:53:57.195Z
+starsSnapshot: 39
+releaseUpdatedAt: 2027-01-02T18:13:52.572Z
+metadataUpdatedAt: 2027-01-02T18:13:52.572Z
+starsUpdatedAt: 2027-01-02T18:13:52.572Z
+updatedAt: 2027-01-02T18:13:52.572Z

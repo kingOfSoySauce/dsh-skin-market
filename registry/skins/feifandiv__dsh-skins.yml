@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:feifandiv/dsh-skins#ef106032b13063d62143ff68d34aff505bb5379a
-  version: 1.1.0
-  commit: ef106032b13063d62143ff68d34aff505bb5379a
+  target: github:feifandiv/dsh-skins#82f71fef9677aaaad7e18104e789065869e1c1e3
+  version: 1.1.1
+  commit: 82f71fef9677aaaad7e18104e789065869e1c1e3
   desktop:
     mode: managed
     registry: npm
     packageName: "@fanfan4589/dsh-skins"
-    packageVersion: 1.1.0
-    integrity: sha512-ApYAI/sGcAGxE7tWwAwL+zRZN6zP2q/HW0djH9KXPfH6IRE0bJUsbHjLhdR7tcJLvZV/i3Jm9dB+Zhb1Qdwmow==
+    packageVersion: 1.1.1
+    integrity: sha512-+CNR87X+SNcRdP33DbLM3JBUmFetcsTlwIHhIrV2/8aechg2KURE2v9uj/SAJA4UBj42hnmo9Ti5cwos6XUYrQ==
   npm:
     name: "@fanfan4589/dsh-skins"
-    version: 1.1.0
-    integrity: sha512-ApYAI/sGcAGxE7tWwAwL+zRZN6zP2q/HW0djH9KXPfH6IRE0bJUsbHjLhdR7tcJLvZV/i3Jm9dB+Zhb1Qdwmow==
+    version: 1.1.1
+    integrity: sha512-+CNR87X+SNcRdP33DbLM3JBUmFetcsTlwIHhIrV2/8aechg2KURE2v9uj/SAJA4UBj42hnmo9Ti5cwos6XUYrQ==
     repository: https://github.com/feifandiv/dsh-skins
-    gitHead: ef106032b13063d62143ff68d34aff505bb5379a
+    gitHead: 82f71fef9677aaaad7e18104e789065869e1c1e3
 compatibility:
   dsh: ">=0.2.1-rc.1"
   platform:
@@ -55,20 +55,20 @@ health:
   suggestions:
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: ef106032b13063d62143ff68d34aff505bb5379a
-    packageVersion: 1.1.0
+    commit: 82f71fef9677aaaad7e18104e789065869e1c1e3
+    packageVersion: 1.1.1
     scannerVersion: static-v2
     dshVersion: ">=0.2.1-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-11-15T20:44:17.809Z
+    checkedAt: 2026-12-31T19:52:57.369Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 1
 featuredRank: 1334
-releaseUpdatedAt: 2026-11-15T20:44:18.859Z
-metadataUpdatedAt: 2026-11-15T20:44:18.859Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-11-26T23:38:30.016Z
-updatedAt: 2026-11-26T23:38:30.016Z
+updatedAt: 2027-01-02T18:13:39.820Z

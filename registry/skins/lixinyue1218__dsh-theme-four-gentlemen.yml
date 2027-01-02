@@ -14,15 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:lixinyue1218/dsh-theme-four-gentlemen#65f17408f308cc54518bf36f5630074022a9130a
-  version: 2.2.1
-  commit: 65f17408f308cc54518bf36f5630074022a9130a
+  target: github:lixinyue1218/dsh-theme-four-gentlemen#8b2648cb23fa7ed0c67bd7eb585df4d794bbb4b9
+  version: 2.2.2
+  commit: 8b2648cb23fa7ed0c67bd7eb585df4d794bbb4b9
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: "@lixinyue1218/dsh-theme-four-gentlemen"
+    packageVersion: 2.2.2
+    integrity: sha512-fPFCvToYBBESP10EM8iuB40ysneuIkDFIuS2LuDw+f4xXr665ip4i4ZnV1Nm8KVPL1il6ZBqaoQtFCG+BWtoNA==
   npm:
     name: "@lixinyue1218/dsh-theme-four-gentlemen"
-    version: 2.2.1
-    integrity: sha512-bxF9sajterlRPY6NT60Y2uwCYJetvlMaYy0E8QA5tHLPBXA80tArTCP+nWc9bZBm93yGkPSPzRXN0n6lRxT/RA==
+    version: 2.2.2
+    integrity: sha512-fPFCvToYBBESP10EM8iuB40ysneuIkDFIuS2LuDw+f4xXr665ip4i4ZnV1Nm8KVPL1il6ZBqaoQtFCG+BWtoNA==
     repository: https://github.com/lixinyue1218/dsh-theme-four-gentlemen
-    gitHead: 65f17408f308cc54518bf36f5630074022a9130a
+    gitHead: 8b2648cb23fa7ed0c67bd7eb585df4d794bbb4b9
 compatibility:
   dsh: ^0.3.0-rc.1
   platform:
@@ -38,30 +44,29 @@ review:
   preview: verified
   installation: verified
 health:
-  status: improvements
+  status: healthy
   checks:
     readmeScreenshots: pass
     compatibility: pass
     installation: pass
-    installCommand: improve
+    installCommand: pass
     topic: pass
-  suggestions:
-    - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
+  suggestions: []
   scan:
-    commit: 65f17408f308cc54518bf36f5630074022a9130a
-    packageVersion: 2.2.1
+    commit: 8b2648cb23fa7ed0c67bd7eb585df4d794bbb4b9
+    packageVersion: 2.2.2
     scannerVersion: static-v2
-    dshVersion: ^0.3.0-rc.1
+    dshVersion: ^0.3.0-rc.1 || ^0.4.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-12-17T18:02:54.949Z
+    checkedAt: 2027-01-01T19:48:47.171Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 1
 featuredRank: 1670
-releaseUpdatedAt: 2026-12-29T19:58:16.679Z
-metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-12-29T19:58:16.679Z
-updatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2027-01-02T18:13:39.820Z

@@ -18,12 +18,21 @@ modes:
   - light
   - dark
 install:
-  target: github:LeeRolling/dsh-boot-suite#6943acf46fd28a64c71f96eeb79de75414b2858e
+  target: github:LeeRolling/dsh-boot-suite#62995118b6270cb2f179da53e7ea4129fbd80b19
   version: 2.16.22
-  commit: 6943acf46fd28a64c71f96eeb79de75414b2858e
+  commit: 62995118b6270cb2f179da53e7ea4129fbd80b19
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-boot-suite
+    packageVersion: 2.16.22
+    integrity: sha512-Jy8XzJ7vKu9g0jHNHSUq9yimn2aAHa7+KrYp4zyzy3xu9J1yOD0zuPvZCCNFuJeKq52TOgWHSf9IIE61axDfDw==
+  npm:
+    name: dsh-boot-suite
+    version: 2.16.22
+    integrity: sha512-Jy8XzJ7vKu9g0jHNHSUq9yimn2aAHa7+KrYp4zyzy3xu9J1yOD0zuPvZCCNFuJeKq52TOgWHSf9IIE61axDfDw==
+    repository: https://github.com/LeeRolling/dsh-boot-suite
+    gitHead: 62995118b6270cb2f179da53e7ea4129fbd80b19
 compatibility:
   dsh: unverified
   platform:
@@ -46,19 +55,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 6943acf46fd28a64c71f96eeb79de75414b2858e
+    commit: 62995118b6270cb2f179da53e7ea4129fbd80b19
     packageVersion: 2.16.22
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-28T22:19:45.721Z
+    checkedAt: 2026-12-30T23:38:20.732Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-starsSnapshot: 239
+starsSnapshot: 243
 featuredRank: 1109
-releaseUpdatedAt: 2026-12-29T19:58:16.679Z
-metadataUpdatedAt: 2026-12-29T19:58:16.679Z
-starsUpdatedAt: 2026-12-29T19:58:16.679Z
-updatedAt: 2026-12-29T19:58:16.679Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
+starsUpdatedAt: 2027-01-02T18:13:39.820Z
+updatedAt: 2027-01-02T18:13:39.820Z

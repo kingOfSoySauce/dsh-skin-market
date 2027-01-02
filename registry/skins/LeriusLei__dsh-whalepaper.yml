@@ -18,9 +18,9 @@ modes:
   - light
   - dark
 install:
-  target: github:LeriusLei/dsh-whalepaper#dfd7433bac3e87380f2c8f04f4b3e62faa8f4cf0
-  version: 0.6.1
-  commit: dfd7433bac3e87380f2c8f04f4b3e62faa8f4cf0
+  target: github:LeriusLei/dsh-whalepaper#ac2f3af91e547b7887ef935901c078f566299dd7
+  version: 0.6.2
+  commit: ac2f3af91e547b7887ef935901c078f566299dd7
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -52,19 +52,19 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: dfd7433bac3e87380f2c8f04f4b3e62faa8f4cf0
-    packageVersion: 0.6.1
+    commit: ac2f3af91e547b7887ef935901c078f566299dd7
+    packageVersion: 0.6.2
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-11-14T23:45:48.601Z
+    checkedAt: 2027-01-01T19:48:11.535Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 2
 featuredRank: 1381
-releaseUpdatedAt: 2026-11-14T23:45:51.614Z
-metadataUpdatedAt: 2026-11-14T23:45:51.614Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-11-14T11:57:59.992Z
-updatedAt: 2026-11-14T23:45:51.614Z
+updatedAt: 2027-01-02T18:13:39.820Z
