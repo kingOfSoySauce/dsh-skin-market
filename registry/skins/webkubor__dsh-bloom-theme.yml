@@ -16,21 +16,21 @@ modes:
   - light
   - dark
 install:
-  target: github:webkubor/dsh-bloom-theme#ec195f0a17d37f4c1bc96fdf3abe9ad7f93b61c8
-  version: 0.36.1
-  commit: ec195f0a17d37f4c1bc96fdf3abe9ad7f93b61c8
+  target: github:webkubor/dsh-bloom-theme#0d396b56ad380a568d0115609850e01a4543492d
+  version: 0.37.0
+  commit: 0d396b56ad380a568d0115609850e01a4543492d
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-bloom-theme
-    packageVersion: 0.36.1
-    integrity: sha512-c1ymSNbAsZSfgDJjhf/OFDm6+0Q3QQP3LMdc5UJoxeulIsFWZsIfgIBJM3pT/uSMRwwPaqQQxCBgBXpDvq6nZA==
+    packageVersion: 0.37.0
+    integrity: sha512-cOUcojeE79I2XYU9+/wGYJVbCegDCDvvcUe2m3YVh1vxiXT21ml91grGMbuf8omCroxNyKIK5IZ6xkv0zJKIcA==
   npm:
     name: dsh-bloom-theme
-    version: 0.36.1
-    integrity: sha512-c1ymSNbAsZSfgDJjhf/OFDm6+0Q3QQP3LMdc5UJoxeulIsFWZsIfgIBJM3pT/uSMRwwPaqQQxCBgBXpDvq6nZA==
+    version: 0.37.0
+    integrity: sha512-cOUcojeE79I2XYU9+/wGYJVbCegDCDvvcUe2m3YVh1vxiXT21ml91grGMbuf8omCroxNyKIK5IZ6xkv0zJKIcA==
     repository: https://github.com/webkubor/dsh-bloom-theme
-    gitHead: ec195f0a17d37f4c1bc96fdf3abe9ad7f93b61c8
+    gitHead: 0d396b56ad380a568d0115609850e01a4543492d
 compatibility:
   dsh: ">=0.2.2-rc.1"
   platform:
@@ -56,20 +56,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: ec195f0a17d37f4c1bc96fdf3abe9ad7f93b61c8
-    packageVersion: 0.36.1
+    commit: 0d396b56ad380a568d0115609850e01a4543492d
+    packageVersion: 0.37.0
     scannerVersion: static-v2
     dshVersion: ">=0.2.2-rc.1"
     mode: static
     result: pass
-    checkedAt: 2026-12-29T19:58:19.929Z
+    checkedAt: 2026-12-31T19:51:35.297Z
     findings: []
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 428
 featuredRank: 193
-starsSnapshot: 414
-releaseUpdatedAt: 2026-12-29T19:58:22.258Z
-metadataUpdatedAt: 2026-12-29T19:58:22.258Z
-starsUpdatedAt: 2026-12-29T19:58:22.258Z
-updatedAt: 2026-12-29T19:58:22.258Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
+starsUpdatedAt: 2027-01-02T18:13:39.820Z
+updatedAt: 2027-01-02T18:13:39.820Z

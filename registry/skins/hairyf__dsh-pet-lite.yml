@@ -17,22 +17,22 @@ modes:
   - light
   - dark
 install:
-  target: github:hairyf/dsh-pet-lite#b6a5ea1e833190005482ed8dfa64a408d86bdb56
-  version: 0.3.4
-  commit: b6a5ea1e833190005482ed8dfa64a408d86bdb56
+  target: github:hairyf/dsh-pet-lite#4d4b98cea57182e07a5791a890fd2b67115d792e
+  version: 0.4.0
+  commit: 4d4b98cea57182e07a5791a890fd2b67115d792e
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-pet-lite
-    packageVersion: 0.3.4
-    integrity: sha512-lLhc9UBaax8/31WtEke4hwSmBrWtW9iFb4l28XVu1oVhc+CFEyspyR2cfD8INg5fSIdWs85P98apQE5PpcL+tg==
-  allowBuild: dsh-pet-lite@https://codeload.github.com/hairyf/dsh-pet-lite/tar.gz/b6a5ea1e833190005482ed8dfa64a408d86bdb56
+    packageVersion: 0.4.0
+    integrity: sha512-CDXR2EKdo6hC1+USoJkpnvWwhqaYMYNXrIg9+3r/pMZmhqZXtYVav66crO/4Paj2UHlI4GuS0B2KD+S5AbWd0A==
+  allowBuild: dsh-pet-lite@https://codeload.github.com/hairyf/dsh-pet-lite/tar.gz/4d4b98cea57182e07a5791a890fd2b67115d792e
   npm:
     name: dsh-pet-lite
-    version: 0.3.4
-    integrity: sha512-lLhc9UBaax8/31WtEke4hwSmBrWtW9iFb4l28XVu1oVhc+CFEyspyR2cfD8INg5fSIdWs85P98apQE5PpcL+tg==
+    version: 0.4.0
+    integrity: sha512-CDXR2EKdo6hC1+USoJkpnvWwhqaYMYNXrIg9+3r/pMZmhqZXtYVav66crO/4Paj2UHlI4GuS0B2KD+S5AbWd0A==
     repository: https://github.com/hairyf/dsh-pet-lite
-    gitHead: b6a5ea1e833190005482ed8dfa64a408d86bdb56
+    gitHead: 4d4b98cea57182e07a5791a890fd2b67115d792e
 compatibility:
   dsh: ">=0.3.0-alpha.1 <0.4.0"
   platform:
@@ -41,34 +41,35 @@ screenshots:
   - https://raw.githubusercontent.com/hairyf/dsh-pet-lite/7114c6c748a952b017fee5c6fd1d7be85c2d0b76/docs/screenshots/pet-settings.png
 listScreenshot: https://raw.githubusercontent.com/hairyf/dsh-pet-lite/7114c6c748a952b017fee5c6fd1d7be85c2d0b76/docs/screenshots/pet-settings.png
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: pass
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: improve
   suggestions:
     - 建议为仓库添加 dsh-plugin Topic，方便用户和 DSH 皮肤市场发现它。
+    - DSH 兼容范围待核对：保留的市场范围 >=0.3.0-alpha.1 <0.4.0 未被本次检测范围 >=0.4.0-rc.1 <0.5.0 完全覆盖（固定版本 4d4b98cea57182e07a5791a890fd2b67115d792e）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: b6a5ea1e833190005482ed8dfa64a408d86bdb56
-    packageVersion: 0.3.4
+    commit: 4d4b98cea57182e07a5791a890fd2b67115d792e
+    packageVersion: 0.4.0
     scannerVersion: static-v2
-    dshVersion: ">=0.3.0-alpha.1 <0.4.0"
+    dshVersion: ">=0.4.0-rc.1 <0.5.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-24T18:42:17.539Z
+    checkedAt: 2026-12-31T19:52:59.284Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1223
 starsSnapshot: 1
-releaseUpdatedAt: 2026-12-25T18:40:32.049Z
-metadataUpdatedAt: 2026-12-25T18:40:32.049Z
+featuredRank: 1223
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-11-14T07:55:24.352Z
-updatedAt: 2026-12-25T18:40:32.049Z
+updatedAt: 2027-01-02T18:13:39.820Z

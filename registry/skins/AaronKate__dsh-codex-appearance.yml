@@ -15,18 +15,18 @@ modes:
   - light
   - dark
 install:
-  target: github:AaronKate/dsh-codex-appearance#3a4b76ba0f5cad5aa5415b0a6ba90d14f607db0f
-  version: 0.3.35
-  commit: 3a4b76ba0f5cad5aa5415b0a6ba90d14f607db0f
+  target: github:AaronKate/dsh-codex-appearance#66c010ba1e31f009f0a7f66937a5e4f905027d0a
+  version: 0.3.37
+  commit: 66c010ba1e31f009f0a7f66937a5e4f905027d0a
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
   npm:
     name: dsh-eye-comfort
-    version: 0.3.35
-    integrity: sha512-HpQeWAehG8N0SNo1qrHeR7oJ022+pz+zCHR6z/+USQC/mxrR1FLMbrAtRTWaeprync78R+lBbjVinR9aaR64CQ==
+    version: 0.3.37
+    integrity: sha512-dSaTdOpH3qXGwBS+2YByfp6NGPQ0IGtkOh7YX8wwO+TwURq6VhJ8Z+kPWK2IfsCvxDn3J16lwz0foyrF/YYvgA==
     repository: https://github.com/AaronKate/dsh-codex-appearance
-    gitHead: 3a4b76ba0f5cad5aa5415b0a6ba90d14f607db0f
+    gitHead: 66c010ba1e31f009f0a7f66937a5e4f905027d0a
 compatibility:
   dsh: 0.2.0-rc.2
   platform:
@@ -52,19 +52,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 3a4b76ba0f5cad5aa5415b0a6ba90d14f607db0f
-    packageVersion: 0.3.35
+    commit: 66c010ba1e31f009f0a7f66937a5e4f905027d0a
+    packageVersion: 0.3.37
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-29T19:59:29.787Z
+    checkedAt: 2026-12-30T23:39:21.412Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1000
 starsSnapshot: 2
-releaseUpdatedAt: 2026-12-29T19:59:32.737Z
-metadataUpdatedAt: 2026-12-29T19:59:32.737Z
+featuredRank: 1000
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-12-16T21:08:15.448Z
-updatedAt: 2026-12-29T19:59:32.737Z
+updatedAt: 2027-01-02T18:13:39.820Z

@@ -14,21 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:JERRY-hub26/dsh-claude-pet#d028f191f2218d4a0f7923cdcc649b6f67453769
-  version: 0.7.1
-  commit: d028f191f2218d4a0f7923cdcc649b6f67453769
+  target: github:JERRY-hub26/dsh-claude-pet#acf94d246cc01bfc22b377d09bd30bf4c8f2723a
+  version: 0.7.2
+  commit: acf94d246cc01bfc22b377d09bd30bf4c8f2723a
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-claude-pet
-    packageVersion: 0.7.1
-    integrity: sha512-kpVlestYIzVtX2ICGsddQcbkJ/2xcLmc/QzY2RtdsVOsE0ukPZhcrTz6bb3qGnmpMzdLXDISKyRAtXvpSXu8Ow==
+    packageVersion: 0.7.2
+    integrity: sha512-4uyz8LreR+GJUl+IHIsMBDdjYxNWMp5PCFxLE/JFbIIJfrskHxzaYpL8EKC/ERtgGD/MTOdyXI6oOJEFPcdbHA==
   npm:
     name: dsh-claude-pet
-    version: 0.7.1
-    integrity: sha512-kpVlestYIzVtX2ICGsddQcbkJ/2xcLmc/QzY2RtdsVOsE0ukPZhcrTz6bb3qGnmpMzdLXDISKyRAtXvpSXu8Ow==
+    version: 0.7.2
+    integrity: sha512-4uyz8LreR+GJUl+IHIsMBDdjYxNWMp5PCFxLE/JFbIIJfrskHxzaYpL8EKC/ERtgGD/MTOdyXI6oOJEFPcdbHA==
     repository: https://github.com/JERRY-hub26/dsh-claude-pet
-    gitHead: d028f191f2218d4a0f7923cdcc649b6f67453769
+    gitHead: acf94d246cc01bfc22b377d09bd30bf4c8f2723a
 compatibility:
   dsh: ">=0.2.0"
   platform:
@@ -52,20 +52,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: d028f191f2218d4a0f7923cdcc649b6f67453769
-    packageVersion: 0.7.1
+    commit: acf94d246cc01bfc22b377d09bd30bf4c8f2723a
+    packageVersion: 0.7.2
     scannerVersion: static-v2
     dshVersion: ">=0.2.0"
     mode: static
     result: pass
-    checkedAt: 2026-12-29T19:58:41.864Z
+    checkedAt: 2027-01-02T18:13:57.119Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 featuredRank: 1665
-starsSnapshot: 14
-releaseUpdatedAt: 2026-12-29T19:58:44.291Z
-metadataUpdatedAt: 2026-12-29T19:58:44.291Z
-starsUpdatedAt: 2026-12-29T19:58:44.291Z
-updatedAt: 2026-12-29T19:58:44.291Z
+starsSnapshot: 15
+releaseUpdatedAt: 2027-01-02T18:13:58.443Z
+metadataUpdatedAt: 2027-01-02T18:13:58.443Z
+starsUpdatedAt: 2027-01-02T18:13:58.443Z
+updatedAt: 2027-01-02T18:13:58.443Z

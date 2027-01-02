@@ -34,9 +34,6 @@ compatibility:
   dsh: 0.1.0-rc.6
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/Sutera-Diffusus__dsh-whale-musume/120b6e244fab2a7c841b768b98d3aebae22ec8de/home.png
-  - skin-screenshots/Sutera-Diffusus__dsh-whale-musume/120b6e244fab2a7c841b768b98d3aebae22ec8de/conversation.png
 screenshots:
   - https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/ba9c69480ec4e606ff654160348eb3682a483dd7/docs/images/homepage-promo.png
   - https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/ba9c69480ec4e606ff654160348eb3682a483dd7/docs/images/preview-idle-coffee.png
@@ -67,9 +64,12 @@ health:
 license:
   code: MIT
   commercialUse: true
+starsSnapshot: 244
+marketScreenshots:
+  - skin-screenshots/Sutera-Diffusus__dsh-whale-musume/120b6e244fab2a7c841b768b98d3aebae22ec8de/home.png
+  - skin-screenshots/Sutera-Diffusus__dsh-whale-musume/120b6e244fab2a7c841b768b98d3aebae22ec8de/conversation.png
 featuredRank: 1033
-starsSnapshot: 243
 releaseUpdatedAt: 2026-12-29T19:58:24.463Z
-metadataUpdatedAt: 2026-12-29T19:58:24.463Z
-starsUpdatedAt: 2026-12-25T18:40:32.049Z
-updatedAt: 2026-12-29T19:58:24.463Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
+starsUpdatedAt: 2027-01-02T18:13:39.820Z
+updatedAt: 2027-01-02T18:13:39.820Z

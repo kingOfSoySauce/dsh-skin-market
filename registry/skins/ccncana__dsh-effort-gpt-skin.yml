@@ -17,21 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:ccncana/dsh-effort-gpt-skin#10ff45ff37d6ca3d73efa180527a4f2acaf3b711
-  version: 2.0.2
-  commit: 10ff45ff37d6ca3d73efa180527a4f2acaf3b711
+  target: github:ccncana/dsh-effort-gpt-skin#1354be2899ffab947a4e098618fe7d09f9f066ca
+  version: 2.1.0
+  commit: 1354be2899ffab947a4e098618fe7d09f9f066ca
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-effort-gpt-skin
-    packageVersion: 2.0.2
-    integrity: sha512-AUN5bDGGyS5QC6CVWro3198Ab61qF5exinkhjjeSjubsRxvnFivZCksUcy1hKoLpd6fDOPtLTvwgrIW4rWSarQ==
+    packageVersion: 2.1.0
+    integrity: sha512-dOR6pbvBvp+EN/n+bw1vFCSveInGmlO1/SI7TJhouBkqpO47D8m78xf1K0h7uAxCbKFuPLRAZH9Rz3dPFB1nBg==
   npm:
     name: dsh-effort-gpt-skin
-    version: 2.0.2
-    integrity: sha512-AUN5bDGGyS5QC6CVWro3198Ab61qF5exinkhjjeSjubsRxvnFivZCksUcy1hKoLpd6fDOPtLTvwgrIW4rWSarQ==
+    version: 2.1.0
+    integrity: sha512-dOR6pbvBvp+EN/n+bw1vFCSveInGmlO1/SI7TJhouBkqpO47D8m78xf1K0h7uAxCbKFuPLRAZH9Rz3dPFB1nBg==
     repository: https://github.com/ccncana/dsh-effort-gpt-skin
-    gitHead: 10ff45ff37d6ca3d73efa180527a4f2acaf3b711
+    gitHead: 1354be2899ffab947a4e098618fe7d09f9f066ca
 compatibility:
   dsh: ^0.3.0-rc.4
   platform:
@@ -57,20 +57,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 10ff45ff37d6ca3d73efa180527a4f2acaf3b711
-    packageVersion: 2.0.2
+    commit: 1354be2899ffab947a4e098618fe7d09f9f066ca
+    packageVersion: 2.1.0
     scannerVersion: static-v2
     dshVersion: ^0.3.0-rc.4 || ^0.4.0-alpha.1
     mode: static
     result: pass
-    checkedAt: 2026-12-28T22:22:11.370Z
+    checkedAt: 2026-12-31T19:53:41.872Z
     findings: []
 license:
   code: SEE LICENSE IN LICENSE
   commercialUse: false
 starsSnapshot: 0
 featuredRank: 1000
-releaseUpdatedAt: 2026-12-29T19:58:16.679Z
-metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-12-22T05:36:51.458Z
-updatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2027-01-02T18:13:39.820Z

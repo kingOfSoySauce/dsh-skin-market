@@ -16,9 +16,9 @@ modes:
   - light
   - dark
 install:
-  target: github:HwFee/HwFee-dsh#e41f48ba39e0a92d194612f2f651a180439172a1&path:/plugins/cds-theme
-  version: 0.1.11
-  commit: e41f48ba39e0a92d194612f2f651a180439172a1
+  target: github:HwFee/HwFee-dsh#fb6fc1c40ab0e08fc5cb58493ad8fbf58318b756&path:/plugins/cds-theme
+  version: 0.1.12
+  commit: fb6fc1c40ab0e08fc5cb58493ad8fbf58318b756
   desktop:
     mode: manual-only
     reason: 尚无与此固定版本对应的经验证npm安装包，请使用项目说明中的安装方式。
@@ -45,19 +45,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: e41f48ba39e0a92d194612f2f651a180439172a1
-    packageVersion: 0.1.11
+    commit: fb6fc1c40ab0e08fc5cb58493ad8fbf58318b756
+    packageVersion: 0.1.12
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-15T23:18:51.964Z
+    checkedAt: 2026-12-31T19:52:14.890Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 3
 featuredRank: 999
-releaseUpdatedAt: 2026-12-15T23:18:52.291Z
-metadataUpdatedAt: 2026-12-15T23:18:52.291Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-11-06T00:08:18.130Z
-updatedAt: 2026-12-15T23:18:52.291Z
+updatedAt: 2027-01-02T18:13:39.820Z

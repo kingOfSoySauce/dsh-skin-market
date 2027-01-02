@@ -14,15 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:charles-fin-leo-mc/dsh-skin-liquid-pistachio#213df669da94523532b5d175cd900b2c354555fa
-  version: 3.0.2
-  commit: 213df669da94523532b5d175cd900b2c354555fa
+  target: github:charles-fin-leo-mc/dsh-skin-liquid-pistachio#7dd7a888f71dd59469ea687e396b6853cc7810cb
+  version: 3.0.3
+  commit: 7dd7a888f71dd59469ea687e396b6853cc7810cb
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-skin-liquid-pistachio
+    packageVersion: 3.0.3
+    integrity: sha512-MD/ioAGX5Oi026im4BgcjkI1MuaLvRC1UpO5KC4CB5Cp7W0HM0dHJOezAsLaYYtY4rtfFwuDjIT8JZPRqnpuEQ==
   npm:
     name: dsh-skin-liquid-pistachio
-    version: 3.0.2
-    integrity: sha512-ATsdX+yRmVH5P2isKUsTciawQfJvYvXaWgr6Cp/IYUv7fkfnog4oNpLsGTS8BJUIMspc+AwQlWNHVFPUr/kbWA==
+    version: 3.0.3
+    integrity: sha512-MD/ioAGX5Oi026im4BgcjkI1MuaLvRC1UpO5KC4CB5Cp7W0HM0dHJOezAsLaYYtY4rtfFwuDjIT8JZPRqnpuEQ==
     repository: https://github.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio
-    gitHead: 213df669da94523532b5d175cd900b2c354555fa
+    gitHead: 7dd7a888f71dd59469ea687e396b6853cc7810cb
 compatibility:
   dsh: 0.2.0-rc.2
   platform:
@@ -46,20 +52,20 @@ health:
     topic: pass
   suggestions: []
   scan:
-    commit: 213df669da94523532b5d175cd900b2c354555fa
-    packageVersion: 3.0.2
+    commit: 7dd7a888f71dd59469ea687e396b6853cc7810cb
+    packageVersion: 3.0.3
     scannerVersion: static-v2
-    dshVersion: ">=0.2.0-rc.2 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
+    dshVersion: ">=0.2.0-rc.2"
     mode: static
     result: pass
-    checkedAt: 2026-12-19T16:55:24.673Z
+    checkedAt: 2027-01-01T19:48:31.067Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 1
 featuredRank: 1655
-releaseUpdatedAt: 2026-12-29T19:58:16.679Z
-metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-12-29T19:58:16.679Z
-updatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2027-01-02T18:13:39.820Z

@@ -25,10 +25,6 @@ compatibility:
   dsh: unverified
   platform:
     - web
-marketScreenshots:
-  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/home.png
-  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/conversation.png
-  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/settings.png
 screenshots: []
 review:
   compatibility: unverified
@@ -57,9 +53,13 @@ health:
 license:
   code: Apache-2.0
   commercialUse: true
-featuredRank: 1613
 starsSnapshot: 2
+marketScreenshots:
+  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/home.png
+  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/conversation.png
+  - skin-screenshots/l359199387__dsh-pet-enhance/76d1899aaa503f06dfc125e20e675a2b7a8fb66d/settings.png
+featuredRank: 1613
 releaseUpdatedAt: 2026-12-29T19:59:42.569Z
-metadataUpdatedAt: 2026-12-29T19:59:42.569Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-12-18T17:45:10.840Z
-updatedAt: 2026-12-29T19:59:42.569Z
+updatedAt: 2027-01-02T18:13:39.820Z

@@ -15,21 +15,21 @@ modes:
   - light
   - dark
 install:
-  target: github:zmm863-commits/dsh-client-ui-paopaocat#1970fa791fe514c52fa52a5d4db6a40b9c50c2d0
-  version: 0.3.4
-  commit: 1970fa791fe514c52fa52a5d4db6a40b9c50c2d0
+  target: github:zmm863-commits/dsh-client-ui-paopaocat#0635c2c61a6acce10985e2def706303605d22af6
+  version: 0.3.5
+  commit: 0635c2c61a6acce10985e2def706303605d22af6
   desktop:
     mode: managed
     registry: npm
     packageName: dsh-client-ui-paopaocat
-    packageVersion: 0.3.4
-    integrity: sha512-/dAe/yNx0cwP7gbM35v8s5vURS9dl87kindqeLEdtEE3KJYY9rlUU39FNsmPIdakbBtujJivKaOWrr7uIiNbOA==
+    packageVersion: 0.3.5
+    integrity: sha512-sUpzDjlDBVyUY8S+VuzN09UnslcYV+cKdjZq/1fmFHChAzrUil7CVy7cun8SzL4MGNx5QajKc93FKghKfKmwZA==
   npm:
     name: dsh-client-ui-paopaocat
-    version: 0.3.4
-    integrity: sha512-/dAe/yNx0cwP7gbM35v8s5vURS9dl87kindqeLEdtEE3KJYY9rlUU39FNsmPIdakbBtujJivKaOWrr7uIiNbOA==
+    version: 0.3.5
+    integrity: sha512-sUpzDjlDBVyUY8S+VuzN09UnslcYV+cKdjZq/1fmFHChAzrUil7CVy7cun8SzL4MGNx5QajKc93FKghKfKmwZA==
     repository: https://github.com/zmm863-commits/dsh-client-ui-paopaocat
-    gitHead: 1970fa791fe514c52fa52a5d4db6a40b9c50c2d0
+    gitHead: 0635c2c61a6acce10985e2def706303605d22af6
 compatibility:
   dsh: 0.2.0-rc.2
   platform:
@@ -38,34 +38,35 @@ screenshots:
   - https://raw.githubusercontent.com/zmm863-commits/dsh-client-ui-paopaocat/1970fa791fe514c52fa52a5d4db6a40b9c50c2d0/screenshots/01-home.jpg
 listScreenshot: https://raw.githubusercontent.com/zmm863-commits/dsh-client-ui-paopaocat/1970fa791fe514c52fa52a5d4db6a40b9c50c2d0/screenshots/01-home.jpg
 review:
-  compatibility: verified
+  compatibility: unverified
   preview: verified
   installation: verified
 health:
   status: improvements
   checks:
     readmeScreenshots: improve
-    compatibility: pass
+    compatibility: improve
     installation: pass
     installCommand: pass
     topic: pass
   suggestions:
     - 建议在 README 中加入至少一张仓库内的真实界面截图，并让图片路径随仓库一起版本化，方便用户预览和市场稳定展示。
+    - DSH 兼容范围待核对：保留的市场范围 0.2.0-rc.2 未被本次检测范围 ^0.4.0-rc.2 完全覆盖（固定版本 0635c2c61a6acce10985e2def706303605d22af6）。已保留原字段，请人工核对；此项是声明冲突，不代表已验证运行失败。
   scan:
-    commit: 1970fa791fe514c52fa52a5d4db6a40b9c50c2d0
-    packageVersion: 0.3.4
+    commit: 0635c2c61a6acce10985e2def706303605d22af6
+    packageVersion: 0.3.5
     scannerVersion: static-v2
-    dshVersion: ^0.1.2-rc.1 || ^0.2.0-rc.1
+    dshVersion: ^0.4.0-rc.2
     mode: static
     result: pass
-    checkedAt: 2026-10-24T21:34:14.957Z
+    checkedAt: 2026-12-30T23:42:09.001Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 0
 featuredRank: 1000
-releaseUpdatedAt: 2026-10-25T18:20:01.273Z
-metadataUpdatedAt: 2026-11-09T07:19:00.342Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-10-24T21:34:17.947Z
-updatedAt: 2026-11-09T07:19:00.342Z
+updatedAt: 2027-01-02T18:13:39.820Z

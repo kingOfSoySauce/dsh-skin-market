@@ -14,15 +14,21 @@ modes:
   - light
   - dark
 install:
-  target: github:CheeseAgent/dsh-whale-office#3aaeb7186347e5668479f8b26d07fcfb90ba08ea
-  version: 0.4.3
-  commit: 3aaeb7186347e5668479f8b26d07fcfb90ba08ea
+  target: github:CheeseAgent/dsh-whale-office#9468d4c99b8d237d63a3fb51b13916d349809b80
+  version: 0.6.2
+  commit: 9468d4c99b8d237d63a3fb51b13916d349809b80
+  desktop:
+    mode: managed
+    registry: npm
+    packageName: dsh-whale-office
+    packageVersion: 0.6.2
+    integrity: sha512-caMopY5y15N9iGSuaSc+/EsX7WYhzf++7LMMhfKcVqKAeD/D2STSbi91m27dcD3WRRRxsGGMyns1LC+g9yEs1Q==
   npm:
     name: dsh-whale-office
-    version: 0.4.3
-    integrity: sha512-laEEUFrjOJx3nPaSRsOq7r5eY0M2+5gk1fJ1UJkKC3TeIjWhwLzGhOsUp/LvjbuG7EFG1y++2jGPcScYyuDMPw==
+    version: 0.6.2
+    integrity: sha512-caMopY5y15N9iGSuaSc+/EsX7WYhzf++7LMMhfKcVqKAeD/D2STSbi91m27dcD3WRRRxsGGMyns1LC+g9yEs1Q==
     repository: https://github.com/CheeseAgent/dsh-whale-office
-    gitHead: 3aaeb7186347e5668479f8b26d07fcfb90ba08ea
+    gitHead: 9468d4c99b8d237d63a3fb51b13916d349809b80
 compatibility:
   dsh: 0.3.0-rc.2
   platform:
@@ -45,19 +51,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 3aaeb7186347e5668479f8b26d07fcfb90ba08ea
-    packageVersion: 0.4.3
+    commit: 9468d4c99b8d237d63a3fb51b13916d349809b80
+    packageVersion: 0.6.2
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-20T17:14:32.252Z
+    checkedAt: 2026-12-31T19:52:26.656Z
     findings: []
 license:
   code: MIT
   commercialUse: true
 starsSnapshot: 2
 featuredRank: 1656
-releaseUpdatedAt: 2026-12-29T19:58:16.679Z
-metadataUpdatedAt: 2026-12-29T19:58:16.679Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-12-29T19:58:16.679Z
-updatedAt: 2026-12-29T19:58:16.679Z
+updatedAt: 2027-01-02T18:13:39.820Z

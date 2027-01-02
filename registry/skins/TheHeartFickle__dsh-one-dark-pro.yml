@@ -15,9 +15,9 @@ modes:
   - light
   - dark
 install:
-  target: github:TheHeartFickle/dsh-one-dark-pro#0071f108f84eff24f3ba44c3eb7176dbfafadba7
-  version: 0.1.0
-  commit: 0071f108f84eff24f3ba44c3eb7176dbfafadba7
+  target: github:TheHeartFickle/dsh-one-dark-pro#3ab4f5d0e579e2a7bad9f453cdb4448f1d4d038b
+  version: 0.1.1
+  commit: 3ab4f5d0e579e2a7bad9f453cdb4448f1d4d038b
   desktop:
     mode: manual-only
     reason: npm-package-not-found
@@ -43,12 +43,12 @@ health:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
     - 建议在 README 中补充可复制的 DSH 安装命令，方便用户直接使用。
   scan:
-    commit: 0071f108f84eff24f3ba44c3eb7176dbfafadba7
-    packageVersion: 0.1.0
+    commit: 3ab4f5d0e579e2a7bad9f453cdb4448f1d4d038b
+    packageVersion: 0.1.1
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-02T10:42:53.353Z
+    checkedAt: 2026-12-30T23:41:49.833Z
     findings: []
 license:
   code: MIT
@@ -59,7 +59,7 @@ marketScreenshots:
   - skin-screenshots/TheHeartFickle__dsh-one-dark-pro/0071f108f84eff24f3ba44c3eb7176dbfafadba7/conversation.png
   - skin-screenshots/TheHeartFickle__dsh-one-dark-pro/0071f108f84eff24f3ba44c3eb7176dbfafadba7/settings.png
 featuredRank: 1623
-releaseUpdatedAt: 2026-12-02T10:42:53.353Z
-metadataUpdatedAt: 2026-12-10T23:18:57.871Z
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-11-29T05:29:24.367Z
-updatedAt: 2026-12-10T23:18:57.871Z
+updatedAt: 2027-01-02T18:13:39.820Z

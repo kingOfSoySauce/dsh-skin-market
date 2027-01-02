@@ -17,12 +17,21 @@ modes:
   - light
   - dark
 install:
-  target: github:heinrich0505/dsh-theme-material#7c541a75aeb1ac229fcc07a8aecb08d439a8e097
-  version: 0.4.4
-  commit: 7c541a75aeb1ac229fcc07a8aecb08d439a8e097
+  target: github:heinrich0505/dsh-theme-material#5e16dce40fb9478138ca61f5b1be1c538fadd1ed
+  version: 0.4.5
+  commit: 5e16dce40fb9478138ca61f5b1be1c538fadd1ed
   desktop:
-    mode: manual-only
-    reason: npm-package-not-found
+    mode: managed
+    registry: npm
+    packageName: dsh-theme-material
+    packageVersion: 0.4.5
+    integrity: sha512-TSq1uBv5IPIiBfEF5CR7AE7Aew9hr2dERIps64q62hXYhflwZeM+i0usovYEyU5fRtVVxRWEFbZf/yFNrBqlow==
+  npm:
+    name: dsh-theme-material
+    version: 0.4.5
+    integrity: sha512-TSq1uBv5IPIiBfEF5CR7AE7Aew9hr2dERIps64q62hXYhflwZeM+i0usovYEyU5fRtVVxRWEFbZf/yFNrBqlow==
+    repository: https://github.com/heinrich0505/dsh-theme-material
+    gitHead: 5e16dce40fb9478138ca61f5b1be1c538fadd1ed
 compatibility:
   dsh: unverified
   platform:
@@ -52,19 +61,19 @@ health:
   suggestions:
     - 建议在 README 或 package.json 中明确声明支持的 DSH Web 版本范围（例如 0.1.0-rc.6 或兼容区间），方便用户在安装前确认环境。
   scan:
-    commit: 7c541a75aeb1ac229fcc07a8aecb08d439a8e097
-    packageVersion: 0.4.4
+    commit: 5e16dce40fb9478138ca61f5b1be1c538fadd1ed
+    packageVersion: 0.4.5
     scannerVersion: static-v2
     mode: static
     result: pass
-    checkedAt: 2026-12-29T20:02:04.947Z
+    checkedAt: 2026-12-30T23:41:07.813Z
     findings: []
 license:
   code: MIT
   commercialUse: true
-featuredRank: 1350
 starsSnapshot: 0
-releaseUpdatedAt: 2026-12-29T20:02:09.580Z
-metadataUpdatedAt: 2026-12-29T20:02:09.580Z
+featuredRank: 1350
+releaseUpdatedAt: 2027-01-02T18:13:39.820Z
+metadataUpdatedAt: 2027-01-02T18:13:39.820Z
 starsUpdatedAt: 2026-11-14T11:56:57.679Z
-updatedAt: 2026-12-29T20:02:09.580Z
+updatedAt: 2027-01-02T18:13:39.820Z
