@@ -1400,16 +1400,6 @@
         "observedAt": "2026-11-14T23:50:15.754Z"
       }
     },
-    "bitdg.music-player": {
-      "schema": "install-policy-v1",
-      "mode": "github",
-      "package": "@dship/music-player",
-      "resolved": {
-        "version": "0.4.2",
-        "commit": "50f733a801bc534dda4bb7420cc1743576c8048e",
-        "observedAt": "2026-11-14T23:50:15.754Z"
-      }
-    },
     "bosaiting.dsh.process.tree": {
       "schema": "install-policy-v1",
       "mode": "npm",
